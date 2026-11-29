@@ -706,6 +706,51 @@ def step_kennis(tmp: Path, subj: Path, bank: Path, S: list[str]) -> bool:
     it_broken("IT13: rule not in CvTE form", lambda d: d["vragen"][0]["cv"].update({"rules": ["Let op de variabele kosten."]}), "items_check.py", "IT13")
     it_broken("IT13: the word misconcept in a rule", lambda d: d["vragen"][1]["cv"]["rules"].__setitem__(1, "Als het misconcept is gebruikt, het eerste scorepunt niet toekennen."), "items_check.py", "IT13")
     (R / "33_items/O2.json").write_text(good, encoding="utf-8")
+
+    print("# specs/38 step 5 - misconception check, cv-only repair shortcut")
+    ok &= run("misconcept_cards", f"{t}/misconcept_cards.py", str(R))
+    mc = load(R / "34_misconcept_cards/O2.json")
+    ok &= check("cards file: per vraag only misconception and typical wrong answer",
+                [sorted(v) for v in mc["vragen"]] == [["card_id", "misconception", "typical_wrong_answer", "vraag"]] * 2)
+    ans = lambda n, nums: {"vraag": n, "answer_text": "…", "numbers": [{"label": "x", "value": x} for x in nums],
+                           "confidence": "medium", "ambiguity_notes": []}
+    def misc(answers):
+        (R / "34_misconcept").mkdir(exist_ok=True)
+        (R / "34_misconcept/O2.json").write_text(json.dumps({"opgave_id": "O2", "answers": answers}), encoding="utf-8")
+        run("misconcept_check", f"{t}/misconcept_check.py", str(R), "--opgave", "O2")
+        return {r["vraag_id"]: r for r in load(R / "34_misconcept_check.json")["opgaven"][0]["vragen"]}
+    m = misc([ans(3, [1800]), ans(4, [5000, 1800, 3200])])
+    ok &= check("V3 caught at the trap value; V4 deels (the trap reaches the correct conclusion by chance)",
+                m["O2-V3"]["catches"] == "ja" and m["O2-V3"]["trap_realised"] and m["O2-V4"]["catches"] == "deels")
+    m = misc([ans(3, [5000]), ans(4, [800])])
+    ok &= check("the misconception answer holds the correct value -> nee (warning)", m["O2-V3"]["catches"] == "nee"
+                and "not caught" in run.last and m["O2-V4"]["catches"] == "nee")
+    d = json.loads(good); d["vragen"][1]["trap"].update({"wrong_conclusion": "nee", "correct_conclusion": "ja"})
+    (R / "33_items/O2.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    m = misc([ans(3, [1800]), ans(4, [800])])
+    ok &= check("same number, other conclusion -> deels with a note", m["O2-V4"]["catches"] == "deels" and "conclusion" in m["O2-V4"]["note"])
+    m = misc([ans(3, [1800])])
+    ok &= check("no answer for V4 -> missing", m["O2-V4"]["status"] == "missing")
+    (R / "33_items/O2.json").write_text(good, encoding="utf-8")
+
+    SB = f"{t}/student_build.py"
+    run("student_build O2 (writes the scoring fingerprint)", SB, str(R), "--opgave", "O2")
+    ok &= run("check-unchanged after no change: exit 0", SB, str(R), "--opgave", "O2", "--check-unchanged")
+    d = json.loads(good); d["vragen"][0]["cv"]["rules"][0] = "Als de omzet is berekend zonder de prijs, het scorepunt niet toekennen."
+    d["vragen"][0]["cv"]["model_answer"] += " (Aangevuld.)"
+    (R / "33_items/O2.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    ok &= run("a cv-only repair: exit 0 (no full T4)", SB, str(R), "--opgave", "O2", "--check-unchanged")
+    d2 = json.loads(json.dumps(d)); sp = d2["vragen"][1]["cv"]["scorepunten"]; sp[0]["points"] += 1; sp[1]["points"] -= 1
+    (R / "33_items/O2.json").write_text(json.dumps(d2, ensure_ascii=False), encoding="utf-8")
+    ok &= run("scorepunt points moved: exit 1 (full T4)", SB, str(R), "--opgave", "O2", "--check-unchanged", expect_fail=True)
+    ok &= check("names the scoring structure", "scoring structure" in run.last)
+    d3 = json.loads(json.dumps(d)); d3["vragen"][0]["task"] = d3["vragen"][0].get("task", "") + " Rond af op hele euro's."
+    (R / "33_items/O2.json").write_text(json.dumps(d3, ensure_ascii=False), encoding="utf-8")
+    run("re-sync after the scorepunt test", SB, str(R), "--opgave", "O2")
+    (R / "33_items/O2.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    ok &= run("student text changed: exit 1 (full T4)", SB, str(R), "--opgave", "O2", "--check-unchanged", expect_fail=True)
+    ok &= check("names the student text", "student text" in run.last)
+    (R / "33_items/O2.json").write_text(good, encoding="utf-8")
     return ok
 
 
