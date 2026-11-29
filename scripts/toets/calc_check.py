@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """T3 — recompute every calculation of an opgave's correctievoorschrift (specs/34 §3, CC).
 
-Usage: calc_check.py <run_dir> --opgave <id> [--subjects <dir>]
+Usage: calc_check.py <run_dir> --opgave <id> [--file <items.json>] [--subjects <dir>]
 
 Reads 33_items/<opgave>.json. Every `calc.expr` is evaluated with a safe evaluator (nlnum.safe_eval: numbers, names,
 + - * / ** ( ), min, max, round, abs, sum) over `data` plus the earlier calc names of the opgave (also across
@@ -132,7 +132,9 @@ def main(argv: list[str]) -> None:
         sys.exit(2)
     R, oid = Path(argv[1]), opt(argv, "--opgave")
     rep = Report(f"calc_check {oid}")
-    items = load_json(R / "33_items" / f"{oid}.json")
+    path = Path(opt(argv, "--file")) if opt(argv, "--file") else R / "33_items" / f"{oid}.json"
+    out_tag = path.stem if opt(argv, "--file") else oid
+    items = load_json(path)
     vals, errs = evaluate(items)
     for tag, msg in errs:
         rep.fail("CC", f"{tag}: {msg}")
@@ -162,7 +164,7 @@ def main(argv: list[str]) -> None:
             if c["name"] not in used and not in_answer:
                 rep.fail("CC", f"{tag}: calc is not used (no later calc, no calc_ref, not in the model answer)")
     traps = check_traps(rep, items, vals)
-    save_json(R / "33_checks" / f"{oid}.calc.json", {"opgave_id": oid, "values": vals, "traps": traps})
+    save_json(R / "33_checks" / f"{out_tag}.calc.json", {"opgave_id": oid, "values": vals, "traps": traps})
     rep.info("CC", f"{len(vals)} calculations recomputed")
     rep.print_and_exit()
 

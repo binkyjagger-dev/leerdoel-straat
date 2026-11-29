@@ -16,6 +16,7 @@
     "reading_budget_pct": {"type": ["number", "null"],
                            "description": "reading budget as % of the CE words per point (specs/36 D1); null = no budget; absent in the teacher's file = asked in T1 (O10: 20–150)"},
     "matrix": {"type": "array", "items": {"$ref": "#/$defs/matrix_row"}},
+    "variants": {"type": "boolean", "description": "two variants per vraag and pause V (specs/38 §5.5); absent = true"},
     "criteria_include": {"type": ["array", "null"], "items": {"type": "string"}},
     "criteria_exclude": {"type": ["array", "null"], "items": {"type": "string"}},
     "bloom_mix": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/bloom_mix"}],
@@ -62,7 +63,8 @@
         "criteria_include": {"type": ["array", "null"]}, "criteria_exclude": {"type": ["array", "null"]},
         "bloom_mix": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/bloom_mix"}]},
         "knobs": {"type": "object", "additionalProperties": {"$ref": "#/$defs/knob_setting"}},
-        "avoid_contexts": {"type": ["array", "null"]}, "conventions": {"type": ["object", "null"]}
+        "avoid_contexts": {"type": ["array", "null"]}, "conventions": {"type": ["object", "null"]},
+        "variants": {"type": "boolean"}
       },
       "not": {"anyOf": [{"required": ["title"]}, {"required": ["contexts"]}, {"required": ["reuse"]}]}
     }

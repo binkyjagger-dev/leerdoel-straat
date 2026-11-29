@@ -751,7 +751,52 @@ def step_kennis(tmp: Path, subj: Path, bank: Path, S: list[str]) -> bool:
     ok &= run("student text changed: exit 1 (full T4)", SB, str(R), "--opgave", "O2", "--check-unchanged", expect_fail=True)
     ok &= check("names the student text", "student text" in run.last)
     (R / "33_items/O2.json").write_text(good, encoding="utf-8")
+
+    print("# specs/38 step 6 - variants (--file on the checks, variants_report, keuze schema)")
+    VD = R / "33_varianten"; VD.mkdir(exist_ok=True)
+    A = json.loads(good)
+    for v in A["vragen"]:
+        v["variant_mechanism"] = intent_of_(v["vraag_id"], bp)["mechanism"]
+    B = json.loads(json.dumps(A))
+    B["vragen"][0]["variant_mechanism"] = "terugredeneren vanuit een uitkomst"
+    B["vragen"][0]["task"] = B["vragen"][0].get("task", "") + " Laat zien hoe je aan je antwoord komt."
+    (VD / "O2.A.json").write_text(json.dumps(A, ensure_ascii=False), encoding="utf-8")
+    (VD / "O2.B.json").write_text(json.dumps(B, ensure_ascii=False), encoding="utf-8")
+    before = (R / "33_items/O2.json").read_bytes()
+    for x in ("A", "B"):
+        F = ["--opgave", "O2", "--file", str(VD / f"O2.{x}.json"), *S]
+        ok &= run(f"items_check --file O2.{x}", f"{t}/items_check.py", str(R), *F)
+        ok &= run(f"calc_check --file O2.{x}", f"{t}/calc_check.py", str(R), *F)
+        ok &= run(f"figures --file O2.{x}", f"{t}/figures.py", str(R), *F)
+        ok &= run(f"overlap_check --file O2.{x}", f"{t}/overlap_check.py", str(R), *F)
+    ok &= check("variant reports under 33_checks/O2.A.* and O2.B.*; 33_items/O2.json untouched",
+                all((R / "33_checks" / f"O2.{x}{e}").exists() for x in "AB" for e in (".json", ".calc.json", ".figures.json", ".overlap.json"))
+                and (R / "33_items/O2.json").read_bytes() == before)
+    d = json.loads(json.dumps(bp))
+    d["opgaven"] = [o for o in d["opgaven"] if o["opgave_id"] == "O2"]
+    keep_bp = (R / "32_blueprint.json").read_text(encoding="utf-8")
+    (R / "32_blueprint.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    ok &= run("variants_report", f"{t}/variants_report.py", str(R))
+    vm = (R / "output/varianten.md").read_text(encoding="utf-8")
+    ok &= check("varianten.md: misconcept, A and B mechanisms, the trap's wrong value next to the correct one",
+                "*Misconcept X1.1-01-m1:*" in vm and "**Variant B** — mechanisme *terugredeneren vanuit een uitkomst*" in vm
+                and "*Fout antwoord van het misconcept:* € 1.800 (goed: € 5.000)" in vm and "dezelfde intro en bronnen" in vm)
+    (VD / "O2.B.json").unlink()
+    ok &= run("variants_report without a B file fails", f"{t}/variants_report.py", str(R), expect_fail=True)
+    (R / "32_blueprint.json").write_text(keep_bp, encoding="utf-8")
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from common import validate_schema  # noqa: E402
+    k_ok = {"reviewed_at": "2026-11-29", "read_back": True, "keuzes": [{"vraag": "O2-V3", "keuze": "B"}, {"vraag": "O2-V4", "keuze": "geen", "opmerking": "Te makkelijk."}]}
+    k_bad = {"reviewed_at": "2026-11-29", "read_back": True, "keuzes": [{"vraag": "O2-V4", "keuze": "geen"}]}
+    ok &= check("variant_choice: 'geen' needs a remark", not validate_schema(k_ok, "variant_choice.schema.json")
+                and validate_schema(k_bad, "variant_choice.schema.json"))
     return ok
+
+
+def intent_of_(vid, bp):
+    sys.path.insert(0, str(ROOT / "scripts" / "toets"))
+    from kcommon import intent_of  # noqa: E402
+    return intent_of(next(v for o in bp["opgaven"] for v in o["vragen"] if v["vraag_id"] == vid))
 
 
 def step5(tmp: Path, subj: Path, bank: Path, S: list[str]) -> bool:

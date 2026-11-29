@@ -41,6 +41,19 @@ Read first: `specs/33-toets-pipeline.md` §3 T3, `specs/34-toets-verification.md
 3. `cv.rules[cv_rule_index]` denies the wrong answer the point in CvTE form, concrete for this vraag: "Als de afschrijving is berekend over het factuurbedrag inclusief btw, het eerste scorepunt niet toekennen." (IT13). Never the word "misconcept" in any text. The model answer scores the correct reasoning; keep every alternative correct route the cv allows (a rule must not exclude a correct route — proef O3-V10).
 4. When the wrong route reaches the correct conclusion by chance (IT14 warning), the rule on the calculation is what catches it: say so in `writer_notes`.
 
+## Two variants (specs/38 §5.5; when the task prompt says "variants")
+Write the opgave twice on the same blueprint, context, storyline, actors, points, criteria, Bloom, patterns and knobs:
+- **A** → `33_varianten/<opgave>.A.json`: follows each vraag's planned `intent.mechanism`; set `variant_mechanism` to it.
+- **B** → `33_varianten/<opgave>.B.json`: per vraag **another vocabulary mechanism or angle for the same card** (works back from an outcome where A computes forward; makes the student choose the data; a fictional person's half-correct reasoning to judge; a changed condition). Set `variant_mechanism`; data, sources and intro may differ where the angle needs it, within the reading budget. Both variants follow the trap rules above.
+- Run the four checks on **both** with `--file <path>` (reports go to `33_checks/<opgave>.A.*` and `.B.*`); write nothing to `33_items/`.
+
+## Assemble mode (letter R, mode assemble; after pause V)
+Input: `33_varianten/keuze.json` (schema `variant_choice`: per vraag A, B or geen, with the teacher's remark, transcribed and read back), both variant files and the **current** blueprint (a replan after pause V wins for points, patterns, scorepunten, knobs and intent). Write `33_items/<opgave>.json`:
+1. Each vraag from its chosen variant. When A and B are mixed, make intro, sources, `data` and storyline **one consistent whole**: keep the data each chosen vraag needs, drop data no vraag uses unless it is planned noise, and check every calc again (later vragen build on earlier ones).
+2. Apply every teacher remark of your opgave literally (wording, uitwerkbijlage form, terms). A remark that knowingly defuses a trap (`defuses_trap: true`) → keep the sentence and set `trap.defused_by_teacher: true`.
+3. "geen" vragen and vragen a replan changed: write them new from the intent and the remark, with the trap rules.
+4. Reread the whole opgave (names, periods, numbers, "gebruik je antwoord op vraag n"); run the four checks on `33_items/<opgave>.json`. In `writer_notes` per vraag: the variant used, what you changed and why.
+
 ## Check before you finish
 Run, and fix until they pass: `python3 scripts/toets/items_check.py <run_dir> --opgave <id>`, `calc_check.py`, `figures.py`, `overlap_check.py` (same arguments). IT7 is a warning. IT8 (task form, length, number of tasks), IT11 (lead size), RB (reading budget) and IT10 errors must pass; fix every IT9 cue warning and IT10 warning unless the plan asks for it (they go to the verifier). Write only your own file; helper files only in the scratch directory.
 

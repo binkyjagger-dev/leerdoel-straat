@@ -85,6 +85,7 @@
           }
         },
         "noise_data": {"type": "array", "items": {"type": "string"}, "description": "data keys in this vraag's stem or opgave text that it does not need; only with noise = ja"},
+        "variant_mechanism": {"type": ["string", "null"], "description": "specs/38 §5.5: the vocabulary mechanism this variant uses (B differs from the blueprint's)"},
         "trap": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/trap"}],
                  "description": "specs/38 §5.3: how a student with the planned misconception answers, computed; required when the blueprint intent names a misconcept"},
         "new_concepts": {"type": "array", "items": {"type": "string"}},

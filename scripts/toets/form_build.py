@@ -223,13 +223,15 @@ TEMPLATE = r"""<!DOCTYPE html>
   <p><label>Toetsduur (minuten) <input type="number" id="duration" min="1" step="5"></label>
      <span class="ref" id="durref"></span></p>
   <div id="budget"></div>
+  <p><label><input type="checkbox" id="variants" checked> Twee varianten per vraag laten maken en zelf kiezen (pauze V)</label>
+     <span class="note">Kost ongeveer vier extra schrijvers en een extra pauze; uit = één versie.</span></p>
   <p><label>Sjabloon laden <select id="tplsel"><option value="">—</option></select></label>
      <label>of bestand <input type="file" id="tplfile" accept=".json,application/json"></label></p>
 </section>
 
 <section id="s-matrix">
   <h2>2. Toetsmatrijs <span class="muted" id="mtotal"></span></h2>
-  <p class="note">Punten per leerdoel. Klap een leerdoel open om criteria uit te sluiten. Leerdoelen zonder punten doen niet mee.</p>
+  <p class="note">Punten per leerdoel. Klap een leerdoel open om criteria uit te sluiten. Leerdoelen zonder punten doen niet mee. Onder elk leerdoel kun je een <b>focus</b> invullen: een misconcept dat in de toets gevangen moet worden (wordt een kenniskaartje).</p>
   <div id="matrix"></div>
 </section>
 
@@ -283,7 +285,7 @@ const APPLIES_NOTE = {direction: "telt alleen over uitleg- en rekenvragen", sche
 const HR = D.reference.house || null;   // specs/36 §3.1 house rules of the central exam
 const LEVEL_NL = {"4vwo": "4 VWO", "5vwo": "5 VWO", "6vwo": "6 VWO"};
 const S = {title: "", level: null, n_opgaven: null, n_vragen: null, duration: null, budgetMode: "ask", budget: 60, points: {}, exclude: {},
-           bloomMode: "ask", bloom: {}, knobs: {}, contexts: {}, avoid: "", reuse: {}, template: null};
+           bloomMode: "ask", bloom: {}, knobs: {}, contexts: {}, avoid: "", reuse: {}, template: null, focus: {}, variants: true};
 const STORE = "toetsformulier-" + D.subject;
 
 function el(tag, attrs, ...kids) {
@@ -376,6 +378,8 @@ function renderToets() {
     const i = document.getElementById(id); i.value = S[key] === null ? "" : S[key];
     i.oninput = () => { S[key] = i.type === "number" ? (i.value === "" ? null : parseInt(i.value, 10)) : i.value; changed(); if (key === "n_opgaven") renderContexts(); };
   }
+  const vb = document.getElementById("variants"); vb.checked = S.variants !== false;
+  vb.onchange = () => { S.variants = vb.checked; changed(); };
   const sel = document.getElementById("tplsel");
   sel.innerHTML = ""; sel.append(el("option", {value: ""}, "—"));
   D.templates.forEach((t, i) => sel.append(el("option", {value: i}, t.name)));
@@ -390,10 +394,11 @@ function applyTemplate(t, name) {
   if (t.subject && t.subject !== D.subject) { alert("Dit sjabloon is voor " + t.subject + "."); return; }
   if (t.level !== undefined) S.level = t.level;
   for (const k of ["n_opgaven", "n_vragen"]) if (t[k] !== undefined) S[k] = t[k];
+  if (typeof t.variants === "boolean") S.variants = t.variants;
   if (t.duration_minutes !== undefined) S.duration = t.duration_minutes;
   if (t.reading_budget_pct === null) S.budgetMode = "none";
   else if (typeof t.reading_budget_pct === "number") { S.budgetMode = "set"; S.budget = t.reading_budget_pct; }
-  if (t.matrix) { S.points = {}; for (const r of t.matrix) S.points[r.group_id] = r.points; }
+  if (t.matrix) { S.points = {}; S.focus = {}; for (const r of t.matrix) { S.points[r.group_id] = r.points; if (r.focus) S.focus[r.group_id] = r.focus; } }
   if (t.criteria_exclude) { S.exclude = {}; for (const c of t.criteria_exclude) S.exclude[c] = true; }
   if (t.bloom_mix === null) S.bloomMode = "none";
   else if (t.bloom_mix) { S.bloomMode = "set"; S.bloom = roundTo100(t.bloom_mix, D.mix_levels) || {}; }
@@ -427,8 +432,10 @@ function renderMatrix() {
           cb.onchange = () => { if (cb.checked) S.exclude[c.criterion_id] = true; else delete S.exclude[c.criterion_id]; changed(); };
           return el("li", {}, el("label", {}, cb, "uitsluiten"), " ", el("b", {}, c.bloom), " ", c.text, " ", el("span", {class: "muted"}, c.criterion_id));
         }));
+        const foc = el("input", {type: "text", value: S.focus[g.group_id] || "", placeholder: "focus (optioneel): een misconcept dat getoetst moet worden", style: "width:100%"});
+        foc.oninput = () => { const v = foc.value.trim(); if (v) S.focus[g.group_id] = v; else delete S.focus[g.group_id]; changed(); };
         tb.append(el("tr", {class: "grouprow"}, el("td", {}, inp),
-          el("td", {}, g.goal, el("details", {}, el("summary", {}, g.criteria.length + " criteria"), crit)),
+          el("td", {}, g.goal, el("details", {}, el("summary", {}, g.criteria.length + " criteria"), crit), foc),
           el("td", {class: "muted"}, g.group_id)));
       }
       box.append(tb);
@@ -557,7 +564,12 @@ function buildOrder(asTemplate) {
   if (asTemplate) o.name = document.getElementById("tplname").value.trim() || "sjabloon"; else o.title = S.title.trim() || null;
   o.criteria_run = D.criteria_run; o.n_opgaven = S.n_opgaven; o.n_vragen = S.n_vragen; o.duration_minutes = S.duration || null;
   if (S.budgetMode === "none") o.reading_budget_pct = null; else if (S.budgetMode === "set") o.reading_budget_pct = S.budget;
-  o.matrix = D.groups.filter(g => S.points[g.group_id] > 0).map(g => ({group_id: g.group_id, points: S.points[g.group_id]}));
+  o.matrix = D.groups.filter(g => S.points[g.group_id] > 0).map(g => {
+    const r = {group_id: g.group_id, points: S.points[g.group_id]};
+    if (!asTemplate && S.focus[g.group_id]) r.focus = S.focus[g.group_id];
+    return r;
+  });
+  o.variants = S.variants !== false;
   o.criteria_include = null;
   const ex = Object.keys(S.exclude).filter(c => S.exclude[c]); o.criteria_exclude = ex.length ? ex.sort() : null;
   if (S.bloomMode === "none") o.bloom_mix = null;

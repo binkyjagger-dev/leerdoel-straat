@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """T3 — checks IT1–IT7 on one opgave written by the toets-writer (specs/34 §3).
 
-Usage: items_check.py <run_dir> --opgave <id> [--subjects <dir>]
+Usage: items_check.py <run_dir> --opgave <id> [--file <items.json>] [--subjects <dir>]
+(--file: check a variant, e.g. 33_varianten/O1.B.json; reports go to 33_checks/<file stem>.json, specs/38 §5.5)
 
 IT1 schema toets_items; vraag ids, numbers and points = blueprint; scorepunten (seq, points, criterion) = blueprint
 IT2 cv: maximumscore = points; scorepunt points sum to it; every scorepunt has text
@@ -95,9 +96,10 @@ def main(argv: list[str]) -> None:
     R, oid = Path(argv[1]), opt(argv, "--opgave")
     rep = Report(f"items_check {oid}")
     run = ToetsRun(R, subjects_opt(argv))
-    out_json = str(R / "33_checks" / f"{oid}.json")
+    path, out_tag = run.items_file(oid, argv)
+    out_json = str(R / "33_checks" / f"{out_tag}.json")
     (R / "33_checks").mkdir(exist_ok=True)
-    it = load_json(R / "33_items" / f"{oid}.json")
+    it = load_json(path)
     errs = validate_schema(it, "toets_items.schema.json")
     for e in errs[:10]:
         rep.fail("IT1", e)
@@ -289,8 +291,9 @@ def main(argv: list[str]) -> None:
                     break
     # IT8–IT11, RB (specs/36 §6)
     gp = run.subjects / run.subject / "glossary.json"
-    measured = house_checks.check_opgave(rep, run, it, og, bv, load_json(gp) if gp.exists() else None, run.items())
-    save_measured(R, oid, measured)
+    all_items = {**run.items(), oid: it}  # a variant (--file) replaces its opgave in the toets-level budget
+    measured = house_checks.check_opgave(rep, run, it, og, bv, load_json(gp) if gp.exists() else None, all_items)
+    save_measured(R, out_tag, measured)
     rep.info("IT1", f"{oid}: {len(it['vragen'])} vragen, {len(data)} data values, {len(it['sources'])} sources checked")
     rep.print_and_exit(out_json)
 

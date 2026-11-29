@@ -105,7 +105,9 @@ def main(argv: list[str]) -> None:
     R, oid = Path(argv[1]), opt(argv, "--opgave")
     rep = Report(f"figures {oid}")
     run = ToetsRun(R, subjects_opt(argv))
-    it = load_json(R / "33_items" / f"{oid}.json")
+    path, out_tag = run.items_file(oid, argv)
+    it = load_json(path)
+    fig_dir = R / "figures" if out_tag == oid else R / "figures" / f"_{out_tag}"  # a variant renders apart (specs/38 §5.5)
     vals, errs = evaluate(it)
     allowed = [0.0] + list(it["data"].values()) + [v["value"] for v in vals.values()] + [v["raw"] for v in vals.values()]
     figs = {f["figure_id"]: f for f in it["figures"]}
@@ -136,12 +138,12 @@ def main(argv: list[str]) -> None:
             rep.warn("FG", f"{fid}: figure type '{typ}' is not built yet (rendered types: {', '.join(sorted(RENDERED))})")
             continue
         if "--no-render" not in argv and not rep.failed:
-            render(spec, None, R / "figures" / f"{fid}.png")
-            render(spec, ans, R / "figures" / f"{fid}-cv.png")
+            render(spec, None, fig_dir / f"{fid}.png")
+            render(spec, ans, fig_dir / f"{fid}-cv.png")
             rep.info("FG", f"{fid}: rendered figures/{fid}.png and {fid}-cv.png")
     if not figs:
         rep.info("FG", f"{oid}: no figures")
-    rep.print_and_exit(str(R / "33_checks" / f"{oid}.figures.json"))
+    rep.print_and_exit(str(R / "33_checks" / f"{out_tag}.figures.json"))
 
 
 if __name__ == "__main__":
