@@ -1,8 +1,194 @@
 {
   "exam": "vwo-2026-tv1",
   "in_bank": true,
-  "source": "proef 20261125-2236-proef-kennis-bedrijfseconomie",
+  "source": "proef 20261125-2236 + E8 20261129-0943-examen-bedrijfseconomie-mech",
   "cards": [
+    {
+      "vraag": 2,
+      "points": 2,
+      "group_ids": [
+        "G.32.1-01"
+      ],
+      "criteria": [
+        "G.32.1-01-b"
+      ],
+      "p_value": 0.6,
+      "rit": null,
+      "rir": 0.32,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "rechtstreekse toepassing (per soort vast actief een voorbeeld)",
+      "mechanism_also": [],
+      "move": "De leerling moet per categorie vaste activa (immaterieel, materieel, financieel) een passend voorbeeld kennen; de enige denkstap is het onderscheid tussen rechten zonder fysieke vorm, tastbare middelen en geldelijke belangen op lange termijn.",
+      "skeleton": "Gegeven: drie categorieen vaste activa. Gevraagd: van elke categorie een voorbeeld. Valkuil: een vlottend actief (voorraad, kortlopende belegging) of een immaterieel recht bij de verkeerde categorie noemen.",
+      "why_hard": "Een zwakke leerling noemt bij financiele vaste activa iets vlottends zoals liquide middelen of kortlopende effecten, of noemt een merk of software als materieel actief.",
+      "cv_signal": "Puntentelling per aantal juiste categorieen; een effect telt bij de financiele vaste activa alleen als het langer dan een jaar wordt aangehouden.",
+      "status": "randgeval",
+      "status_note": "Alleen de immateriele vaste activa vallen onder G.32.1-01-b; de materiele en financiele vaste activa (twee van de drie onderdelen) hebben geen eigen criterium in deze groep."
+    },
+    {
+      "vraag": 3,
+      "points": 2,
+      "group_ids": [
+        "G.32.4-01"
+      ],
+      "criteria": [
+        "G.32.4-01-a"
+      ],
+      "p_value": 0.76,
+      "rit": null,
+      "rir": 0.28,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "rechtstreekse toepassing (quick ratio voor twee balansdata)",
+      "mechanism_also": [],
+      "move": "De leerling berekent het kengetal voor twee opeenvolgende balansen en trekt een conclusie; de enige keuze is welke vlottende posten in de teller horen (de voorraden niet).",
+      "skeleton": "Gegeven: twee balansen naast elkaar met vlottende activa inclusief voorraden en kort vreemd vermogen. Gevraagd: het liquiditeitskengetal zonder voorraden per jaar en of de liquiditeit verslechterd is. Valkuil: de voorraden meetellen (current ratio) of de kolommen van de jaren verwisselen.",
+      "why_hard": "Een zwakke leerling berekent de current ratio in plaats van de quick ratio (voorraden in de teller), vergeet de effecten in de teller, of leest de kolom van het verkeerde jaar.",
+      "cv_signal": "Voor elke fout gaat 1 scorepunt af; de conclusie moet aansluiten bij de vergelijking van beide uitkomsten.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 4,
+      "points": 2,
+      "group_ids": [
+        "G.32.4-01"
+      ],
+      "criteria": [
+        "G.32.4-01-c"
+      ],
+      "p_value": 0.59,
+      "rit": null,
+      "rir": 0.38,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "effect van een balansmutatie op teller en noemer van een kengetal",
+      "mechanism_also": [
+        "kasstroom en resultaat onderscheiden"
+      ],
+      "move": "Per maatregel moet de leerling nagaan welke balansposten meeveranderen en of die in de teller (vlottende activa zonder voorraden) of de noemer (kort vreemd vermogen) van het kengetal zitten; een mutatie in vaste activa of lang vreemd vermogen raakt de noemer niet.",
+      "skeleton": "Gegeven: een liquiditeitskengetal en twee maatregelen, een herwaardering van vaste activa en het aantrekken van langlopend vreemd vermogen. Gevraagd: per maatregel of het kengetal verbetert, met het effect op teller en noemer. Valkuil: denken dat elke vermogensmutatie de liquiditeit raakt, of dat een nieuwe langlopende schuld de noemer verhoogt.",
+      "why_hard": "Een zwakke leerling denkt dat een hogere waardering van vaste activa de liquiditeit verbetert, of dat een nieuwe lening de liquiditeit verslechtert omdat de schulden stijgen, zonder te zien dat die schuld langlopend is en niet in de noemer staat.",
+      "cv_signal": "Een onjuiste toelichting op het teller- of noemereffect kost het punt van dat onderdeel, ook als de conclusie klopt.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 7,
+      "points": 1,
+      "group_ids": [
+        "F2.30.2-01"
+      ],
+      "criteria": [
+        "F2.30.2-01-a"
+      ],
+      "p_value": 0.63,
+      "rit": null,
+      "rir": 0.04,
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "mechanism_detail": "oorzaak van een ongelijke kostenverdeling verklaren",
+      "mechanism_also": [],
+      "move": "Een gegeven verdeelsleutel voor de constante kosten moet verklaard worden: de leerling moet de langere doorlooptijd van het ene product vertalen naar een groter beslag op capaciteit (ruimte, vermogen, personeel) die de constante kosten veroorzaakt.",
+      "skeleton": "Gegeven: twee diensten met verschillende doorlooptijd en een ongelijke toerekening van de constante kosten. Gevraagd: waarom het ene product het grootste deel krijgt. Valkuil: alleen het verschil in doorlooptijd noemen zonder het verband met het beslag op de capaciteit.",
+      "why_hard": "Een zwakke leerling herhaalt dat het ene product langer duurt of duurder is, maar legt niet uit dat het daardoor meer van de capaciteit gebruikt die de constante kosten veroorzaakt.",
+      "cv_signal": "Alleen het langere proces noemen is onvoldoende; het verband met het beslag op ruimte, kapitaal of personeel moet erbij.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 8,
+      "points": 3,
+      "group_ids": [
+        "F2.30.2-03",
+        "F2.31.1-02"
+      ],
+      "criteria": [
+        "F2.30.2-03-a",
+        "F2.31.1-02-c"
+      ],
+      "p_value": 0.68,
+      "rit": null,
+      "rir": 0.38,
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "mechanism_detail": "normale bezetting voor de kostprijs, werkelijke afzet voor het verkoopresultaat",
+      "mechanism_also": [
+        "grondslag kiezen"
+      ],
+      "move": "De constante kosten moeten eerst met een verdeelsleutel over twee producten worden verdeeld en per product door de normale bezetting worden gedeeld; voor het verkoopresultaat moet de leerling daarna overschakelen op de werkelijke afzet en de begrote kostprijs.",
+      "skeleton": "Gegeven: variabele kosten per eenheid, normale bezetting, tarieven en een verdeelsleutel van de constante kosten per product (begroting), plus werkelijke afzet en werkelijke kosten (nacalculatie). Gevraagd: de kostprijs per product en het verkoopresultaat. Valkuilen: de constante kosten door de werkelijke afzet delen, de verdeelsleutel negeren, of werkelijke variabele kosten in de kostprijs gebruiken.",
+      "why_hard": "Een zwakke leerling deelt de constante kosten door de werkelijke in plaats van de normale afzet, verdeelt ze gelijk over beide producten, of rekent het verkoopresultaat met de normale afzet of met de werkelijke variabele kosten.",
+      "cv_signal": "Bij de kostprijsberekening gaat per fout 1 scorepunt af.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 9,
+      "points": 1,
+      "group_ids": [
+        "C2.17.6-01"
+      ],
+      "criteria": [
+        "C2.17.6-01-c"
+      ],
+      "p_value": 0.68,
+      "rit": null,
+      "rir": 0.21,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "rechtstreekse toepassing (afwijken van de cao alleen ten gunste van de werknemer)",
+      "mechanism_also": [],
+      "move": "De leerling past de regel toe dat een individuele arbeidsovereenkomst van de cao mag afwijken zolang dat gunstiger is voor de werknemer, en herkent dat een extra uitkering zo'n gunstige afwijking is.",
+      "skeleton": "Gegeven: een werknemer onder een cao en een extra arbeidsvoorwaarde die alleen in zijn persoonlijke contract staat. Gevraagd: of die afwijking mag, met uitleg. Valkuil: denken dat de cao elke afwijking verbiedt.",
+      "why_hard": "Een zwakke leerling antwoordt dat afwijken van de cao nooit mag, of geeft geen voorwaarde (in het voordeel van de werknemer) bij het ja.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 10,
+      "points": 2,
+      "group_ids": [
+        "C2.17.8-02"
+      ],
+      "criteria": [
+        "C2.17.8-02-b"
+      ],
+      "p_value": 0.38,
+      "rit": null,
+      "rir": 0.24,
+      "mechanism": "tijdsafbakening",
+      "mechanism_detail": "loonkosten van een deelperiode opbouwen uit jaarloonbestanddelen",
+      "mechanism_also": [
+        "grondslag kiezen"
+      ],
+      "move": "De loonkosten over een halfjaar moeten worden opgebouwd uit het maandloon volgens de schaal die in die periode geldt, een toeslag als percentage, een vaste uitkering naar rato van de periode, en werkgeverslasten over het hele brutoloon in plaats van alleen het basisloon.",
+      "skeleton": "Gegeven: een salaristabel met twee ingangsdata en meerdere treden, een toeslagpercentage, een jaarlijkse uitkering die naar rato geldt en een percentage werkgeverslasten over het brutoloon. Gevraagd: de loonkosten over een deel van het jaar. Valkuilen: de verkeerde trede of ingangsdatum kiezen, de uitkering volledig meetellen, de lasten alleen over het basisloon berekenen.",
+      "why_hard": "Een zwakke leerling neemt het maandloon uit de verkeerde kolom of trede, telt de jaarlijkse uitkering helemaal mee in plaats van naar rato, of berekent de werkgeverslasten alleen over het basisloon zonder toeslag en uitkering.",
+      "cv_signal": "Werkgeverslasten alleen over het basisbrutoloon kost 1 scorepunt; verder gaat per fout 1 scorepunt af.",
+      "status": "randgeval",
+      "status_note": "C2.17.8-02-b gaat over loonkosten uit FTE maal loonkosten per FTE; de vraag gaat vooral over de opbouw van het brutoloon (schaal, toeslag, uitkering naar rato, werkgeverslasten)."
+    },
+    {
+      "vraag": 11,
+      "points": 4,
+      "group_ids": [
+        "F2.31.1-02"
+      ],
+      "criteria": [
+        "F2.31.1-02-b",
+        "F2.31.1-02-a",
+        "F2.31.1-02-c"
+      ],
+      "p_value": 0.71,
+      "rit": null,
+      "rir": 0.49,
+      "mechanism": "resultaat opbouwen uit deelresultaten",
+      "mechanism_detail": "budgetresultaat splitsen in bezettings- en prijsresultaten per product",
+      "mechanism_also": [],
+      "move": "Het totale budgetresultaat moet worden opgebouwd uit bezettingsresultaten per product (werkelijke min normale afzet maal constante kosten per eenheid) en prijsresultaten op constante en variabele kosten, waarbij de leerling per deelresultaat het teken bepaalt en eerder berekende bedragen hergebruikt.",
+      "skeleton": "Gegeven: normale en werkelijke afzet per product, begrote en werkelijke constante en variabele kosten, de kostprijsopbouw uit een eerdere vraag en een deels ingevuld schema. Gevraagd: elk deelresultaat met teken en het totaal. Valkuilen: het bezettingsresultaat met de hele kostprijs in plaats van alleen het constante deel berekenen, het teken omdraaien, een efficiencyresultaat verzinnen waar het nul is.",
+      "why_hard": "Een zwakke leerling vermenigvuldigt het afzetverschil met de integrale kostprijs, noemt onderbezetting voordelig, of zet het prijsresultaat op de variabele kosten met het verkeerde teken omdat hogere werkelijke kosten als positief worden gelezen.",
+      "cv_signal": "Elk scorepunt vraagt bedrag en teken samen; doorrekenen met uitkomsten van eerdere vragen wordt niet opnieuw bestraft.",
+      "status": "actief",
+      "status_note": null
+    },
     {
       "vraag": 12,
       "points": 3,
@@ -28,6 +214,101 @@
       "status_note": "Pauze K 2026-11-26: randgevallen (koppeling half passend) weggelaten op besluit docent; alleen status 'actief' gebruiken."
     },
     {
+      "vraag": 14,
+      "points": 2,
+      "group_ids": [
+        "E2.25.6-01"
+      ],
+      "criteria": [
+        "E2.25.6-01-a"
+      ],
+      "p_value": 0.86,
+      "rit": null,
+      "rir": 0.14,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "instrumenten van de marketingmix koppelen aan een kostenbesparing",
+      "mechanism_also": [],
+      "move": "De leerling moet uit de marketingmix twee instrumenten kiezen (het uitgesloten instrument niet) en per instrument laten zien waarom trouwe klanten minder uitgaven in dat instrument nodig maken.",
+      "skeleton": "Gegeven: een organisatie met trouwe klanten die op marketing wil besparen, met een uitgesloten instrument. Gevraagd: twee andere instrumenten met per instrument een toelichting van de besparing. Valkuil: het uitgesloten instrument toch noemen, of een instrument noemen zonder het verband met klantentrouw.",
+      "why_hard": "Een zwakke leerling noemt de instrumenten zonder toelichting, of geeft een toelichting die niet over minder uitgaven gaat maar over meer klanten werven.",
+      "cv_signal": "Een punt per instrument alleen met een bijbehorende toelichting.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 15,
+      "points": 3,
+      "group_ids": [
+        "F2.30.5-01",
+        "F2.30.5-02",
+        "G.32.2-04"
+      ],
+      "criteria": [
+        "F2.30.5-01-b",
+        "F2.30.5-02-b",
+        "G.32.2-04-c"
+      ],
+      "p_value": 0.6,
+      "rit": null,
+      "rir": 0.41,
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "mechanism_detail": "dividendrendement opbouwen uit belasting, uitkeringsratio en aantal geplaatste aandelen",
+      "mechanism_also": [
+        "grondslag kiezen"
+      ],
+      "move": "Het dividend per aandeel staat niet gegeven: de leerling moet eerst het resultaat na belasting met een schijventarief berekenen, daarvan het uitkeringspercentage nemen, het aantal aandelen afleiden uit het geplaatste kapitaal en de nominale waarde, en delen door de gemiddelde koers.",
+      "skeleton": "Gegeven: een tabel met resultaat voor belasting, maatschappelijk en geplaatst kapitaal, nominale waarde per aandeel, uitkeringsratio na belasting, een tarief met twee schijven en een begin- en eindkoers. Gevraagd: het verwachte dividendrendement. Valkuilen: het maatschappelijk in plaats van het geplaatst kapitaal gebruiken, de uitkeringsratio op het resultaat voor belasting toepassen, het hoge tarief over het hele resultaat nemen, alleen begin- of eindkoers gebruiken.",
+      "why_hard": "Een zwakke leerling deelt door het aantal aandelen volgens het maatschappelijk kapitaal, past het uitkeringspercentage toe op de winst voor belasting, of deelt het dividend door de nominale waarde of door een van beide koersen in plaats van het gemiddelde.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 16,
+      "points": 2,
+      "group_ids": [
+        "B1.11.2-04"
+      ],
+      "criteria": [
+        "B1.11.2-04-c",
+        "B1.11.2-04-a"
+      ],
+      "p_value": 0.89,
+      "rit": null,
+      "rir": 0.16,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "risico van twee beleggingsvormen naast elkaar uitleggen",
+      "mechanism_also": [],
+      "move": "De leerling moet het risico van aandelen (koersdaling, onzeker dividend) zetten tegenover de zekerheid van sparen (vaste rente, garantiestelsel, voorrang bij faillissement) en beide kanten noemen.",
+      "skeleton": "Gegeven: een vergelijking tussen beleggen in aandelen en sparen bij dezelfde instelling. Gevraagd: uitleggen waarom het ene riskanter is, met beide vormen in het antwoord. Valkuil: alleen de aandelenkant uitleggen.",
+      "why_hard": "Een zwakke leerling beschrijft alleen het risico van aandelen en zegt niets over waarom sparen veiliger is, of noemt een algemeen rendementsverschil zonder risico.",
+      "cv_signal": "Een punt voor de kant van de belegger en een punt voor de kant van de spaarder; beide moeten genoemd worden.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 17,
+      "points": 2,
+      "group_ids": [
+        "D2.21.10-01"
+      ],
+      "criteria": [
+        "D2.21.10-01-c"
+      ],
+      "p_value": 0.73,
+      "rit": null,
+      "rir": 0.08,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "kredietrichting per termijn bepalen uit de volgorde van levering en betaling",
+      "mechanism_also": [],
+      "move": "De leerling moet per betalingstermijn kijken wat eerst gebeurt, levering of betaling, en inzien dat een vooruitbetaling afnemerskrediet en een betaling achteraf leverancierskrediet is, zodat een contract beide vormen kan bevatten.",
+      "skeleton": "Gegeven: een leveringscontract met een deel van de betaling voor en een deel na de levering. Gevraagd: welke kredietvorm(en) er sprake van is, met motivering. Valkuil: alleen naar de grootste termijn kijken, of afnemers- en leverancierskrediet omdraaien.",
+      "why_hard": "Een zwakke leerling kiest alleen leverancierskrediet omdat het grootste deel achteraf betaald wordt, of verwart wie het krediet verstrekt en noemt de vooruitbetaling leverancierskrediet.",
+      "cv_signal": "Het motiveringspunt telt alleen als de juiste keuze gemaakt is.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
       "vraag": 18,
       "points": 2,
       "group_ids": [
@@ -46,6 +327,72 @@
       "skeleton": "Gegeven: totale jaaromzet excl. btw, het aandeel van een afnemer in een diagram, een betalingsschema in termijnpercentages en het btw-tarief. Gevraagd: het bedrag dat in een bepaalde termijn aan die afnemer gefactureerd wordt. Valkuil: btw vergeten omdat omzet als factuurbedrag wordt gelezen, of het percentage van de andere termijn nemen.",
       "why_hard": "Een zwakke leerling vermenigvuldigt omzet x aandeel x termijnpercentage en stopt daar (geen btw), of neemt het percentage van de eerste termijn in plaats van de tweede.",
       "cv_signal": "Voor elke fout 1 scorepunt in mindering (meerstapsberekening; de btw-stap telt als aparte fout).",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 19,
+      "points": 2,
+      "group_ids": [
+        "B3.13.1-04"
+      ],
+      "criteria": [
+        "B3.13.1-04-c"
+      ],
+      "p_value": 0.85,
+      "rit": null,
+      "rir": 0.16,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "gevolgen van een faillissement voor een leverancier noemen",
+      "mechanism_also": [],
+      "move": "De leerling vertaalt het faillissement van een grote afnemer naar concrete gevolgen voor de leverancier: een oninbare vordering, wegvallende omzet en kosten van inkrimping.",
+      "skeleton": "Gegeven: een leverancier met een grote afnemer die in betalingsproblemen raakt. Gevraagd: twee nadelige gevolgen van het faillissement voor de leverancier. Valkuil: gevolgen voor de afnemer zelf noemen, of twee keer hetzelfde gevolg.",
+      "why_hard": "Een zwakke leerling noemt gevolgen voor het failliete bedrijf of zijn werknemers in plaats van voor de leverancier, of geeft twee formuleringen van hetzelfde gevolg.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 20,
+      "points": 1,
+      "group_ids": [
+        "D2.21.7-01"
+      ],
+      "criteria": [
+        "D2.21.7-01-a"
+      ],
+      "p_value": 0.7,
+      "rit": null,
+      "rir": 0.09,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "voordeel van een financieringsvorm ten opzichte van een andere noemen",
+      "mechanism_also": [],
+      "move": "De leerling moet een voordeel noemen dat specifiek is voor de ene financieringsvorm ten opzichte van de andere, zoals naamsbekendheid of gunstiger voorwaarden, in plaats van een algemeen voordeel van lenen.",
+      "skeleton": "Gegeven: een kleine onderneming die tussen twee vormen van vreemd vermogen kiest. Gevraagd: een voordeel van de ene vorm ten opzichte van de andere. Valkuil: een voordeel noemen dat beide vormen hebben.",
+      "why_hard": "Een zwakke leerling noemt een kenmerk dat voor elke lening geldt, zoals dat je geld krijgt voor de investering, zonder vergelijking met de andere vorm.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 21,
+      "points": 1,
+      "group_ids": [
+        "D2.21.5-01"
+      ],
+      "criteria": [
+        "D2.21.5-01-b"
+      ],
+      "p_value": 0.33,
+      "rit": null,
+      "rir": 0.07,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "zekerheidsvorm koppelen aan de aard van het actief",
+      "mechanism_also": [],
+      "move": "De leerling moet herkennen dat een hypotheekrecht alleen op onroerende zaken kan rusten en dat het te financieren actief roerend is.",
+      "skeleton": "Gegeven: een investering in roerende bedrijfsmiddelen en een zekerheidsvorm die alleen voor een bepaald soort goederen bestaat. Gevraagd: waarom die zekerheid hier niet kan. Valkuil: een financiele reden geven (te weinig waarde, te hoog risico) in plaats van het soort goed.",
+      "why_hard": "Een zwakke leerling zegt dat de apparaten te weinig waard zijn of snel verouderen, zonder het onderscheid roerend en onroerend te noemen.",
+      "cv_signal": "Het punt vraagt dat onroerend goed expliciet genoemd wordt of met een voorbeeld.",
       "status": "actief",
       "status_note": null
     },
@@ -70,6 +417,50 @@
       "skeleton": "Gegeven: een beginbalans, een investering in een vast actief inclusief btw, een eigen bijdrage uit liquide middelen en een lening voor de rest inclusief btw. Gevraagd: de nieuwe balans na investering en financiering. Valkuilen: het actief inclusief btw activeren, de btw-vordering vergeten, de lening over het bedrag exclusief btw berekenen, of de liquide middelen niet verlagen.",
       "why_hard": "Een zwakke leerling zet het nieuwe actief tegen het bedrag inclusief btw op de balans (geen post te vorderen btw), of leent alleen het bedrag exclusief btw, waardoor de balans niet of verkeerd sluit.",
       "cv_signal": "Scorepunten per paar posten: actief excl. btw samen met de btw-vordering, en liquide middelen samen met lening en balanstotaal.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 23,
+      "points": 1,
+      "group_ids": [
+        "G.32.2-02"
+      ],
+      "criteria": [
+        "G.32.2-02-b"
+      ],
+      "p_value": 0.8,
+      "rit": null,
+      "rir": 0.2,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "solvabiliteitsratio uit een zelf opgestelde balans in een waarderingstabel plaatsen",
+      "mechanism_also": [],
+      "move": "De leerling berekent het aandeel vreemd vermogen in het totaal vermogen met de balans uit de vorige vraag (inclusief de nieuwe lening) en zoekt de uitkomst op in een waarderingstabel.",
+      "skeleton": "Gegeven: een balans na een nieuwe financiering (uit een eerdere vraag) en een tabel die bereiken van een solvabiliteitsratio aan een waardering koppelt. Gevraagd: de waardering met berekening. Valkuilen: de ratio met eigen vermogen in de teller berekenen, de nieuwe lening vergeten, of de balans van voor de financiering gebruiken.",
+      "why_hard": "Een zwakke leerling berekent EV/TV in plaats van VV/TV, laat de nieuwe lening weg, of gebruikt het balanstotaal van voor de investering, en komt zo in een andere waarderingsklasse.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 24,
+      "points": 2,
+      "group_ids": [
+        "B1.11.3-03"
+      ],
+      "criteria": [
+        "B1.11.3-03-c"
+      ],
+      "p_value": 0.84,
+      "rit": null,
+      "rir": 0.36,
+      "mechanism": "tijdsafbakening",
+      "mechanism_detail": "jaarlijkse interest en aflossing uit halfjaarlijkse annuiteiten",
+      "mechanism_also": [],
+      "move": "Bij een annuiteit per halfjaar moet de leerling de verdeling over interest en aflossing twee keer na elkaar maken, met de lagere schuld na de eerste aflossing, en beide halfjaren optellen tot het jaarbedrag.",
+      "skeleton": "Gegeven: een beginschuld, een vaste halfjaarlijkse annuiteit en een interestpercentage per halfjaar. Gevraagd: interest en aflossing over een heel jaar in een schema. Valkuilen: de interest voor beide halfjaren over de beginschuld berekenen, of een jaarpercentage toepassen.",
+      "why_hard": "Een zwakke leerling rekent de tweede halfjaarinterest over de oorspronkelijke schuld, of verdubbelt de eerste halfjaarverdeling, waardoor interest te hoog en aflossing te laag uitvalt.",
+      "cv_signal": null,
       "status": "actief",
       "status_note": null
     },
@@ -121,34 +512,83 @@
       "cv_signal": "Voor elke fout 1 scorepunt in mindering.",
       "status": "randgeval",
       "status_note": "Pauze K 2026-11-26: randgevallen (koppeling half passend) weggelaten op besluit docent; alleen status 'actief' gebruiken."
+    },
+    {
+      "vraag": 28,
+      "points": 3,
+      "group_ids": [
+        "B1.11.2-03",
+        "B1.11.4-02"
+      ],
+      "criteria": [
+        "B1.11.2-03-d",
+        "B1.11.4-02-a"
+      ],
+      "p_value": 0.28,
+      "rit": null,
+      "rir": 0.36,
+      "mechanism": "tijdsafbakening",
+      "mechanism_detail": "restschuld als contante waarde van de resterende termijnen",
+      "mechanism_also": [
+        "terugredeneren vanuit een uitkomst"
+      ],
+      "move": "De restschuld moet worden berekend als contante waarde van de nog niet betaalde annuiteiten; de leerling moet op de peildatum tellen hoeveel termijnen nog resten, die reeks met de somformule contant maken, en daarna de verdeelregel van de uitkoopsom toepassen.",
+      "skeleton": "Gegeven: een annuiteitenlening met looptijd, annuiteit, interestpercentage en betaaldatum, een peildatum midden in de looptijd, een marktwaarde en een verdeelregel. Gevraagd: het bedrag dat de vertrekkende partner ontvangt. Valkuilen: het aantal resterende termijnen verkeerd tellen, de reeks niet contant maken of de eindwaarde nemen, de hele marktwaarde in plaats van de helft gebruiken.",
+      "why_hard": "Een zwakke leerling telt een termijn te veel of te weinig, rekent de restschuld uit als oorspronkelijk bedrag min betaalde annuiteiten, of verwisselt aanvangsterm en reden in de somformule.",
+      "cv_signal": "Een restschuld op een andere manier dan via de contante waarde levert bij de eerste deelscore hoogstens 1 punt op; per fout gaat 1 punt af.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 29,
+      "points": 3,
+      "group_ids": [
+        "B1.11.2-03",
+        "B1.11.4-04"
+      ],
+      "criteria": [
+        "B1.11.2-03-d",
+        "B1.11.4-04-c",
+        "B1.11.4-04-d"
+      ],
+      "p_value": 0.62,
+      "rit": null,
+      "rir": 0.34,
+      "mechanism": "tijdsafbakening",
+      "mechanism_detail": "samengestelde maandrente over een deelperiode, daarna legaat, verdeling en schijventarief",
+      "mechanism_also": [
+        "grondslag kiezen"
+      ],
+      "move": "De leerling moet het vermogen op een peildatum bepalen met samengestelde interest per maand over het juiste aantal maanden, het legaat eraf halen voor de verdeling over de erfgenamen, en per erfgenaam de belasting berekenen over het deel boven de vrijstelling.",
+      "skeleton": "Gegeven: een beginbedrag uit een eerdere vraag, een maandrente, een begin- en overlijdensdatum, een vast legaat aan een goed doel, het aantal erfgenamen en een tabel met vrijstellingen en schijven per soort erfgenaam. Gevraagd: het netto erfdeel per erfgenaam. Valkuilen: verkeerd aantal maanden of enkelvoudige interest, het legaat na de verdeling aftrekken, het tarief over het hele erfdeel nemen of de kolom van de verkeerde verwantschap gebruiken.",
+      "why_hard": "Een zwakke leerling telt het aantal maanden verkeerd of rekent enkelvoudige interest, verdeelt eerst en trekt dan per kind het hele legaat af, of past het percentage toe op het volledige erfdeel zonder vrijstelling.",
+      "cv_signal": "Doorrekenen met een zelf gekozen beginbedrag mag; tussentijds naar beneden afronden op hele euro's wordt goedgerekend.",
+      "status": "actief",
+      "status_note": null
     }
   ],
   "skipped": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    13,
-    14,
-    15,
-    16,
-    17,
-    19,
-    20,
-    21,
-    23,
-    24,
-    27,
-    28,
-    29
+    {
+      "vraag": 1,
+      "reason": "Geen scorepunt gekoppeld: SWOT-analyse valt buiten de huidige syllabus (bedrijfsecon-042)."
+    },
+    {
+      "vraag": 5,
+      "reason": "Geen scorepunt gekoppeld: afnemersmacht uit het vijfkrachtenmodel van Porter valt buiten de huidige syllabus."
+    },
+    {
+      "vraag": 6,
+      "reason": "Geen scorepunt gekoppeld: risico's van een bedrijfsmodel staan in geen criterium."
+    },
+    {
+      "vraag": 13,
+      "reason": "Geen scorepunt gekoppeld in de examenbank (lagere kosten door betere kredietrisicoanalyse)."
+    },
+    {
+      "vraag": 27,
+      "reason": "Geen scorepunt gekoppeld in de examenbank (totaalscore van een eigen beoordelingsmodel, bedrijfsecon-043)."
+    }
   ],
   "proposed_mechanisms": [],
-  "notes": "Geen tia.json: alle p_value null. q12 telt via de alternatieve route (omzet min werkelijke kosten = F2.30.2-02-b / F2.31.1-01-b); de hoofdroute (verkoop- plus budgetresultaat) hoort bij F2.31.1-02 (buiten scope). q25 en q26 krijgen ook criteria uit criteria_exclude (F1.28.1-02-a, -d) maar tellen voor groep F1.28.1-02. q26 is een grensgeval: de examenbank-link heeft geen criterium; opgenomen omdat cashflow = resultaat + afschrijving precies het inzicht 'afschrijving verlaagt het resultaat zonder uitgave' van F1.28.1-02-d vraagt. Overgeslagen grensgevallen: q7 (toerekening constante kosten, F2.30.2-01), q8 en q11 (kostprijs, verkoopresultaat, budgetresultaat: F2.30.2-03 en F2.31.1-02), q24 (annuiteitsplitsing, B1.11.3-03). Geen vraag toetst winstopslag/winstmarge (F2.30.3-02) of break-even (F2.30.4-01); een informatiebron noemt wel tarief = kostprijs + winstmarge, maar dat wordt niet gevraagd. Focus-misconcept F1.28.1-02 (aanschafwaarde/restwaarde) raakt q25 deels: aanschafwaarde terugrekenen en exclusief btw, maar geen restwaarde of sloopkosten."
+  "notes": "Geen tia.json: alle p_value null. q12 telt via de alternatieve route (omzet min werkelijke kosten = F2.30.2-02-b / F2.31.1-01-b); de hoofdroute (verkoop- plus budgetresultaat) hoort bij F2.31.1-02 (buiten scope). q25 en q26 krijgen ook criteria uit criteria_exclude (F1.28.1-02-a, -d) maar tellen voor groep F1.28.1-02. q26 is een grensgeval: de examenbank-link heeft geen criterium; opgenomen omdat cashflow = resultaat + afschrijving precies het inzicht 'afschrijving verlaagt het resultaat zonder uitgave' van F1.28.1-02-d vraagt. Overgeslagen grensgevallen: q7 (toerekening constante kosten, F2.30.2-01), q8 en q11 (kostprijs, verkoopresultaat, budgetresultaat: F2.30.2-03 en F2.31.1-02), q24 (annuiteitsplitsing, B1.11.3-03). Geen vraag toetst winstopslag/winstmarge (F2.30.3-02) of break-even (F2.30.4-01); een informatiebron noemt wel tarief = kostprijs + winstmarge, maar dat wordt niet gevraagd. Focus-misconcept F1.28.1-02 (aanschafwaarde/restwaarde) raakt q25 deels: aanschafwaarde terugrekenen en exclusief btw, maar geen restwaarde of sloopkosten. Aanvulling E8 20261129-0943: 19 kaarten toegevoegd voor alle vragen met een gekoppeld criterium; de vijf kaarten uit de proef zijn ongewijzigd overgenomen (ook hun criteria, die bij q12 en q26 afwijken van de huidige links, en hun status). Nieuwe randgevallen: q2 (alleen de immateriele vaste activa vallen onder het criterium) en q10 (loonopbouw, niet loonkosten per FTE). q4 onderdeel a (herwaardering) valt buiten G.32.4-01-c, onderdeel b erbinnen; als actief gehouden. De vijf overgeslagen vragen hebben geen enkel gekoppeld scorepunt."
 }

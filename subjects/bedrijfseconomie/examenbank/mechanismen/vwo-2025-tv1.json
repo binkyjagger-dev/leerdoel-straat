@@ -1,134 +1,640 @@
 {
-  "exam": "vwo-2025-tv1",
-  "in_bank": true,
-  "source": "proef 20261125-2236-proef-kennis-bedrijfseconomie",
-  "cards": [
-    {
-      "vraag": 12,
-      "points": 4,
-      "group_ids": [
-        "F1.28.1-02"
-      ],
-      "criteria": [
-        "F1.28.1-02-b",
-        "F1.28.1-02-a"
-      ],
-      "p_value": 0.59,
-      "rit": null,
-      "rir": 0.47,
-      "mechanism": "grondslag kiezen",
-      "mechanism_detail": "afschrijvingsbasis samenstellen en tijdsafbakening van interest bij tussentijdse aflossing",
-      "mechanism_also": [
-        "tijdsafbakening"
-      ],
-      "move": "De leerling moet de aanschafwaarde zelf opbouwen uit aanschafprijs plus transport- en installatiekosten, de restwaarde aftrekken en alles exclusief btw nemen; bij de interest moet hij zien dat na de eerste halfjaarlijkse aflossing over een lagere schuld wordt gerekend.",
-      "skeleton": "Gegeven: een bron met aanschafprijs, bijkomende installatiekosten, restwaarde en levensduur (alle bedragen exclusief btw, btw-percentage wel vermeld), een aparte inventaris met eigen gegevens, en een lening met lineaire halfjaarlijkse aflossing en halfjaarlijkse interest. Gevraagd: de totale verwachte kosten over één jaar via een kostenoverzicht (afschrijving activum, afschrijving inventaris, interest, een gegeven en een eerder berekende kostenpost). Valkuilen: installatiekosten vergeten of restwaarde niet aftrekken, btw meenemen, interest over het hele jaar op het oorspronkelijke leenbedrag, aflossing als kosten opnemen.",
-      "why_hard": "Zwakke leerlingen schrijven af op alleen de aanschafprijs (zonder installatiekosten) of vergeten de restwaarde; anderen rekenen met bedragen inclusief btw. Bij de interest rekenen ze het jaarpercentage over het volledige leenbedrag voor het hele jaar, of tellen ze de aflossing mee als kosten.",
-      "cv_signal": "Per kostenpost één scorepunt; het afschrijvingsbedrag klopt alleen bij de juiste basis (aanschafprijs + installatie − restwaarde), de interest alleen met de lagere schuld na de eerste aflossing.",
-      "status": "actief",
-      "status_note": null
-    },
-    {
-      "vraag": 16,
-      "points": 2,
-      "group_ids": [
-        "F2.30.3-01"
-      ],
-      "criteria": [
-        "F2.30.3-01-a"
-      ],
-      "p_value": 0.39,
-      "rit": null,
-      "rir": 0.36,
-      "mechanism": "grondslag kiezen",
-      "mechanism_detail": "grondslag kiezen (debiteuren inclusief btw) en tijdsafbakening krediettermijn",
-      "mechanism_also": [
-        "tijdsafbakening"
-      ],
-      "move": "De leerling moet bepalen welke weken verkopen nog openstaan bij de verkorte krediettermijn, alleen het deel op rekening nemen en inzien dat een vordering op debiteuren inclusief btw op de balans staat, terwijl de verkopen exclusief btw gegeven zijn.",
-      "skeleton": "Gegeven: verkopen per week exclusief btw in een grafiek, het aandeel verkopen op rekening, een krediettermijn in weken die vanaf een bepaald moment korter wordt, en het btw-tarief in de opgave-intro. Gevraagd: de omvang van de balanspost debiteuren op een bepaald moment. Valkuilen: het verkeerde aantal openstaande weken nemen, alle verkopen in plaats van het deel op rekening, en de btw vergeten.",
-      "why_hard": "Zwakke leerlingen tellen de verkopen exclusief btw op (vergeten de btw-opslag), nemen ook de contante verkopen mee, of nemen het aantal weken van de oude krediettermijn.",
-      "cv_signal": "Per gemaakte fout 1 scorepunt in mindering; beide juiste routes vermenigvuldigen met het deel op rekening én met 1 + btw-tarief.",
-      "status": "actief",
-      "status_note": null
-    },
-    {
-      "vraag": 27,
-      "points": 3,
-      "group_ids": [
-        "F2.31.1-01"
-      ],
-      "criteria": [
-        "F2.31.1-01-a"
-      ],
-      "p_value": 0.32,
-      "rit": null,
-      "rir": 0.35,
-      "mechanism": "resultaat opbouwen uit deelresultaten",
-      "mechanism_detail": "verwacht resultaat opbouwen uit verkoopresultaat en bezettingsresultaat (eenheden omrekenen)",
-      "mechanism_also": [],
-      "move": "De leerling moet het begrote resultaat niet als omzet min kosten berekenen maar splitsen in een marge per eenheid maal de verwachte afzet en een bezettingsresultaat uit het verschil tussen verwachte en normale afzet; daarbij moet een afzet per dag worden omgerekend naar de hele periode.",
-      "skeleton": "Gegeven: voor twee productvarianten de constante en variabele kosten per eenheid, een prijs per abonnement en per eenheid, een normale en een verwachte afzet per dag, en het aantal eenheden per periode. Gevraagd: het verwachte resultaat over één periode via verkoopresultaat en bezettingsresultaat, met teken. Valkuilen: de abonnementsprijs in plaats van de prijs per eenheid gebruiken, de afzet per dag niet omrekenen naar de periode, het bezettingsresultaat met variabele kosten of met het verkeerde teken berekenen.",
-      "why_hard": "Zwakke leerlingen rekenen de marge per eenheid verkeerd (vergeten de constante kosten in de kostprijs), rekenen met de afzet per dag zonder de periode, of noemen een onderbezetting voordelig; ook komt omzet min totale kosten voor zonder de gevraagde splitsing.",
-      "cv_signal": "Twee punten op het verkoopresultaat, één op bezettingsresultaat plus totaal; telkens moet voordelig/nadelig worden aangegeven. Het hoofdcriterium is de splitsing in verkoop- en bezettingsresultaat (F2.31.1-02, buiten scope); de koppeling met F2.31.1-01-a loopt via het opstellen van het begrote resultaat.",
-      "status": "randgeval",
-      "status_note": "Pauze K 2026-11-26: randgevallen (koppeling half passend) weggelaten op besluit docent; alleen status 'actief' gebruiken."
-    },
-    {
-      "vraag": 29,
-      "points": 2,
-      "group_ids": [
-        "F2.30.4-01",
-        "F2.30.2-02"
-      ],
-      "criteria": [
-        "F2.30.4-01-a",
-        "F2.30.2-02-c"
-      ],
-      "p_value": 0.52,
-      "rit": null,
-      "rir": 0.31,
-      "mechanism": "irrelevante gegevens negeren",
-      "mechanism_detail": "irrelevante gegevens negeren (constante kosten op korte termijn) bij een veranderde prijs",
-      "mechanism_also": [
-        "veranderde voorwaarde doorrekenen"
-      ],
-      "move": "De leerling moet de prijs per eenheid zelf afleiden uit de nieuwe actieprijs per abonnement en inzien dat voor een kortetermijnbeslissing alleen de dekkingsbijdrage telt: de constante kosten per eenheid in de tabel horen er niet bij.",
-      "skeleton": "Gegeven: een eerdere tabel met constante en variabele kosten per eenheid en normale prijzen, plus een nieuwe actieprijs per abonnement voor twee varianten. Gevraagd: welke variant de voorkeur heeft voor het kortetermijnresultaat, onderbouwd met de dekkingsbijdrage per eenheid. Valkuilen: de oude prijs per eenheid gebruiken, de constante kosten aftrekken (winst per eenheid in plaats van dekkingsbijdrage), de actieprijs per abonnement niet delen door het aantal eenheden; één variant heeft een negatieve dekkingsbijdrage.",
-      "why_hard": "Zwakke leerlingen trekken ook de constante kosten per eenheid af en vergelijken dus nettowinst per eenheid, of rekenen met de normale prijs per eenheid in plaats van de actieprijs gedeeld door het aantal eenheden per abonnement.",
-      "cv_signal": "Eerste punt alleen voor beide juiste dekkingsbijdragen (actieprijs per eenheid min variabele kosten), tweede punt voor de keuze voor de variant met de hoogste dekkingsbijdrage.",
-      "status": "actief",
-      "status_note": null
-    }
-  ],
-  "skipped": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    13,
-    14,
-    15,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    28,
-    30
-  ],
-  "proposed_mechanisms": [],
-  "notes": "Geen tia.json gevonden: p_value overal null. Grensgevallen overgeslagen: v6 (omzet camping; tarieven exclusief btw gegeven, cv trekt 1 punt af als btw is meegerekend, maar er wordt geen btw-berekening gevraagd), v9 (financieringsbehoefte met aanschafwaarde incl. installatie en inventaris, btw niet meegefinancierd: raakt het focus-misconcept aanschafwaarde maar test financiering, niet afschrijving), v13 (bijdrage aan het resultaat = omzet + opbrengst eindschoonmaak min totale kosten uit v12; geen splitsing variabel/constant, dus niet F2.30.2-02; bestaande links gaven F1.28.3-03), v24 (interestopbrengst voor een belegger, niet interest op schulden van de onderneming). v27 is opgenomen via F2.31.1-01-a (also_touches in de bestaande links); het hoofdcriterium F2.31.1-02 valt buiten de scope, dus de orchestrator kan v27 schrappen als hij strenger wil zijn. v16: bestaande links koppelden aan F1.28.1-01-b; hier opgenomen vanwege de btw-stap (x 1,21) volgens de brief. v12 is de sterkste kaart voor het focus-misconcept van F1.28.1-02 (aanschafwaarde = aanschafprijs + installatiekosten, restwaarde aftrekken); het betreffende criterium F1.28.1-02-a (interest) staat in criteria_exclude maar telt mee voor de groep. Het cv van v13 noemt 2023 waar 2025 bedoeld is (ook op de uitwerkbijlage)."
+ "exam": "vwo-2025-tv1",
+ "in_bank": true,
+ "source": "proef 20261125-2236 + E8 20261129-0943-examen-bedrijfseconomie-mech",
+ "cards": [
+  {
+   "vraag": 1,
+   "points": 2,
+   "group_ids": [
+    "B4.14.2-01"
+   ],
+   "criteria": [
+    "B4.14.2-01-c"
+   ],
+   "p_value": 0.55,
+   "rit": null,
+   "rir": 0.22,
+   "mechanism": "rechtstreekse toepassing",
+   "mechanism_detail": "posten van een resultatenrekening vertalen naar maatschappelijke behoeften",
+   "mechanism_also": [
+    "zelf de relevante gegevens kiezen"
+   ],
+   "move": "De leerling moet een post uit een financieel overzicht lezen als spoor van een behoefte die de organisatie vervult (loonkosten wijzen op werk en inkomen, omzet op goederen, belasting op overheidsinkomsten).",
+   "skeleton": "Gegeven: een beknopte resultatenrekening van een grote onderneming. Gevraagd: meerdere verschillende maatschappelijke behoeften, elk gekoppeld aan een post uit het overzicht. Valkuil: een behoefte noemen zonder koppeling aan een post, of twee keer dezelfde behoefte in andere woorden.",
+   "why_hard": "Zwakke leerlingen noemen een algemene behoefte (mensen hebben eten nodig) zonder te verwijzen naar een post, of geven twee antwoorden die op dezelfde post en dezelfde behoefte neerkomen.",
+   "cv_signal": "Een punt alleen per behoefte die met een passende post is toegelicht.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 3,
+   "points": 2,
+   "group_ids": [
+    "G.32.2-04"
+   ],
+   "criteria": [
+    "G.32.2-04-a"
+   ],
+   "p_value": 0.19,
+   "rit": null,
+   "rir": 0.28,
+   "mechanism": "terugredeneren vanuit een uitkomst",
+   "mechanism_detail": "aantal aandelen terugrekenen en het effect van de inkoop isoleren van de resultaatgroei",
+   "mechanism_also": [
+    "veranderde voorwaarde doorrekenen"
+   ],
+   "move": "De leerling moet uit resultaat en resultaat per aandeel van het vorige jaar het aantal aandelen terugrekenen en dan het nieuwe resultaat over het oude aantal aandelen verdelen; alleen het verschil met het werkelijke resultaat per aandeel komt door de inkoop.",
+   "skeleton": "Gegeven: totaalresultaat en resultaat per aandeel over twee jaren, niet het aantal aandelen; tussen de jaren is een deel van de aandelen ingekocht en is ook het resultaat gestegen. Gevraagd: welk deel van de stijging per aandeel door de inkoop komt. Valkuil: de hele stijging per aandeel aan de inkoop toeschrijven.",
+   "why_hard": "Zwakke leerlingen trekken simpelweg de twee bedragen per aandeel van elkaar af en zien niet dat ook de resultaatgroei de stijging veroorzaakt; anderen rekenen het aantal aandelen niet terug.",
+   "cv_signal": "Het eenvoudige verschil van de twee bedragen per aandeel levert geen scorepunt op.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 4,
+   "points": 2,
+   "group_ids": [
+    "D2.20.2.4-01"
+   ],
+   "criteria": [
+    "D2.20.2.4-01-a"
+   ],
+   "p_value": 0.66,
+   "rit": null,
+   "rir": 0.34,
+   "mechanism": "rechtstreekse toepassing",
+   "mechanism_detail": "beleggersrendement splitsen in dividend- en koerscomponent en per component het effect uitleggen",
+   "mechanism_also": [],
+   "move": "De leerling moet het beleggersrendement uiteenleggen in dividend en koersresultaat en voor elk deel uitleggen hoe het inkopen van aandelen het verhoogt (minder aandelen om over te verdelen; meer vraag of minder aanbod op de beurs).",
+   "skeleton": "Gegeven: een onderneming die eigen aandelen inkoopt. Gevraagd: twee verschillende manieren waarop dit het rendement van de overige aandeelhouders kan verhogen. Valkuil: twee keer hetzelfde mechanisme in andere woorden, of een effect op de onderneming in plaats van op de belegger.",
+   "why_hard": "Zwakke leerlingen noemen alleen een hoger resultaat per aandeel zonder dit door te trekken naar dividend of koers, of geven vraag- en aanbodeffect als twee verschillende manieren terwijl het om dezelfde koersstijging gaat.",
+   "cv_signal": null,
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 5,
+   "points": 1,
+   "group_ids": [
+    "B3.13.1-01"
+   ],
+   "criteria": [
+    "B3.13.1-01-a"
+   ],
+   "p_value": 0.84,
+   "rit": null,
+   "rir": 0.13,
+   "mechanism": "rechtstreekse toepassing",
+   "mechanism_detail": "rechtsvorm afleiden uit twee kenmerken (geen rechtspersoon, meerdere eigenaren)",
+   "mechanism_also": [],
+   "move": "De leerling moet twee kenmerken combineren: zonder rechtspersoonlijkheid sluit bv en nv uit, en meerdere eigenaren met eigen inbreng sluit de eenmanszaak uit.",
+   "skeleton": "Gegeven: een korte beschrijving van een onderneming met het aantal eigenaren en of er rechtspersoonlijkheid is. Gevraagd: de rechtsvorm. Valkuil: alleen op één kenmerk letten.",
+   "why_hard": "Zwakke leerlingen noemen de eenmanszaak (alleen gelet op geen rechtspersoonlijkheid) of de bv (alleen gelet op meerdere eigenaren).",
+   "cv_signal": null,
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 6,
+   "points": 4,
+   "group_ids": [
+    "B4.14.1-01"
+   ],
+   "criteria": [
+    "B4.14.1-01-b"
+   ],
+   "p_value": 0.76,
+   "rit": null,
+   "rir": 0.31,
+   "mechanism": "grondslag kiezen",
+   "mechanism_detail": "omzet per segment en periode opbouwen en een korting alleen op het deel met korting toepassen, exclusief btw",
+   "mechanism_also": [
+    "zelf de relevante gegevens kiezen"
+   ],
+   "move": "De leerling moet de omzet per periode opbouwen uit twee boekingssoorten met eigen tarieven en aantallen, vermenigvuldigen met het aantal weken per periode, en de korting alleen laten gelden voor het aandeel klanten dat er recht op heeft; de tarieven blijven exclusief btw.",
+   "skeleton": "Gegeven: tarieven exclusief btw per periode en per soort boeking, het aantal boekingen per week en de duur van elke periode, plus een korting voor een deel van de klanten. Gevraagd: de jaaromzet. Valkuilen: korting over alle klanten, de btw meerekenen, de boekingssoorten niet apart vermenigvuldigen of het aantal weken per periode vergeten.",
+   "why_hard": "Zwakke leerlingen trekken de korting af over de hele omzet of over het verkeerde aandeel, tellen er btw bij op, of vermenigvuldigen dagboekingen met het weektarief.",
+   "cv_signal": "Wie btw meerekent, verliest een punt op het totaal.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 7,
+   "points": 1,
+   "group_ids": [
+    "B2.12.2-02"
+   ],
+   "criteria": [
+    "B2.12.2-02-a"
+   ],
+   "p_value": 0.68,
+   "rit": null,
+   "rir": 0.15,
+   "mechanism": "rechtstreekse toepassing",
+   "mechanism_detail": "een analyse-onderdeel plaatsen in het ondernemingsplan",
+   "mechanism_also": [],
+   "move": "De leerling moet weten in welk onderdeel van het ondernemingsplan een analyse van de concurrentie thuishoort.",
+   "skeleton": "Gegeven: een onderneming die een analyse van de markt of concurrentie maakt. Gevraagd: het onderdeel van het ondernemingsplan waar die analyse onder valt. Valkuil: het financiële plan noemen.",
+   "why_hard": "Zwakke leerlingen noemen het financieel plan of de exploitatiebegroting omdat de analyse over omzet gaat.",
+   "cv_signal": null,
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 8,
+   "points": 2,
+   "group_ids": [
+    "B1.11.3-02"
+   ],
+   "criteria": [
+    "B1.11.3-02-c"
+   ],
+   "p_value": 0.55,
+   "rit": null,
+   "rir": 0.26,
+   "mechanism": "rechtstreekse toepassing",
+   "mechanism_detail": "bijkomende kosten van een hypothecaire lening noemen",
+   "mechanism_also": [
+    "irrelevante gegevens negeren"
+   ],
+   "move": "De leerling moet de eenmalige kosten van het afsluiten van een hypotheek kennen (notaris, taxatie, advies) en interest buiten beschouwing laten omdat die bij beide leningen gelijk is.",
+   "skeleton": "Gegeven: twee leenvormen met dezelfde interest, waarvan één extra afsluitkosten heeft. Gevraagd: twee van die extra kosten. Valkuil: interest of aflossing noemen.",
+   "why_hard": "Zwakke leerlingen noemen interest of een hogere aflossing, terwijl de context juist zegt dat de interest gelijk is; anderen noemen een kostensoort zonder te zeggen wie of wat het is.",
+   "cv_signal": null,
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 9,
+   "points": 2,
+   "group_ids": [
+    "B2.12.2-03"
+   ],
+   "criteria": [
+    "B2.12.2-03-c"
+   ],
+   "p_value": 0.79,
+   "rit": null,
+   "rir": 0.33,
+   "mechanism": "grondslag kiezen",
+   "mechanism_detail": "financieringsbehoefte opbouwen uit aanschafprijs, bijkomende uitgaven en inventaris, exclusief btw, maal het leendeel",
+   "mechanism_also": [
+    "irrelevante gegevens negeren"
+   ],
+   "move": "De leerling moet eerst het aantal objecten afleiden uit een oppervlakteverhouding, dan per object aanschafprijs, installatie en inventaris optellen (zonder btw, zonder restwaarde aftrekken) en alleen het deel nemen dat met de lening wordt gefinancierd.",
+   "skeleton": "Gegeven: een terrein met een oppervlakte, de oppervlakte per nieuw object, de aanschafprijs, installatiekosten, restwaarde en inventaris per object exclusief btw, en de verdeling van de financiering over eigen middelen en een lening. Gevraagd: de hoogte van de lening. Valkuilen: het oude aantal plaatsen nemen, restwaarde aftrekken, btw meefinancieren of de hele investering lenen.",
+   "why_hard": "Zwakke leerlingen rekenen met het oude aantal plaatsen, trekken de restwaarde af alsof het om afschrijving gaat, vergeten de inventaris of de installatie, of nemen het totale bedrag in plaats van het leendeel.",
+   "cv_signal": "Per fout een punt aftrek.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 11,
+   "points": 2,
+   "group_ids": [
+    "C2.17.3-01"
+   ],
+   "criteria": [
+    "C2.17.3-01-b"
+   ],
+   "p_value": 0.78,
+   "rit": null,
+   "rir": 0.14,
+   "mechanism": "rechtstreekse toepassing",
+   "mechanism_detail": "voordelen van een flexibele arbeidsrelatie noemen",
+   "mechanism_also": [],
+   "move": "De leerling moet twee verschillende kostengevolgen van flexibele inhuur ten opzichte van vast personeel kennen (pieken opvangen, geen ontslagbescherming, geen doorbetaling bij ziekte).",
+   "skeleton": "Gegeven: een onderneming die kiest tussen flexibele inhuur en personeel in loondienst. Gevraagd: twee verschillende bedrijfseconomische voordelen van flexibele inhuur. Valkuil: twee keer hetzelfde voordeel of een voordeel voor de werkende.",
+   "why_hard": "Zwakke leerlingen schrijven alleen 'goedkoper' zonder reden, noemen twee keer flexibiliteit in andere woorden, of noemen een voordeel voor de zzp'er zelf.",
+   "cv_signal": null,
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 12,
+   "points": 4,
+   "group_ids": [
+    "F1.28.1-02"
+   ],
+   "criteria": [
+    "F1.28.1-02-b",
+    "F1.28.1-02-a"
+   ],
+   "p_value": 0.59,
+   "rit": null,
+   "rir": 0.47,
+   "mechanism": "grondslag kiezen",
+   "mechanism_detail": "afschrijvingsbasis samenstellen en tijdsafbakening van interest bij tussentijdse aflossing",
+   "mechanism_also": [
+    "tijdsafbakening"
+   ],
+   "move": "De leerling moet de aanschafwaarde zelf opbouwen uit aanschafprijs plus transport- en installatiekosten, de restwaarde aftrekken en alles exclusief btw nemen; bij de interest moet hij zien dat na de eerste halfjaarlijkse aflossing over een lagere schuld wordt gerekend.",
+   "skeleton": "Gegeven: een bron met aanschafprijs, bijkomende installatiekosten, restwaarde en levensduur (alle bedragen exclusief btw, btw-percentage wel vermeld), een aparte inventaris met eigen gegevens, en een lening met lineaire halfjaarlijkse aflossing en halfjaarlijkse interest. Gevraagd: de totale verwachte kosten over één jaar via een kostenoverzicht (afschrijving activum, afschrijving inventaris, interest, een gegeven en een eerder berekende kostenpost). Valkuilen: installatiekosten vergeten of restwaarde niet aftrekken, btw meenemen, interest over het hele jaar op het oorspronkelijke leenbedrag, aflossing als kosten opnemen.",
+   "why_hard": "Zwakke leerlingen schrijven af op alleen de aanschafprijs (zonder installatiekosten) of vergeten de restwaarde; anderen rekenen met bedragen inclusief btw. Bij de interest rekenen ze het jaarpercentage over het volledige leenbedrag voor het hele jaar, of tellen ze de aflossing mee als kosten.",
+   "cv_signal": "Per kostenpost één scorepunt; het afschrijvingsbedrag klopt alleen bij de juiste basis (aanschafprijs + installatie − restwaarde), de interest alleen met de lagere schuld na de eerste aflossing.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 13,
+   "points": 5,
+   "group_ids": [
+    "C2.17.2-04",
+    "F1.28.3-03"
+   ],
+   "criteria": [
+    "C2.17.2-04-a",
+    "F1.28.3-03-b",
+    "F1.28.3-03-c"
+   ],
+   "p_value": 0.63,
+   "rit": null,
+   "rir": 0.46,
+   "mechanism": "zelf de relevante gegevens kiezen",
+   "mechanism_detail": "besluit toetsen aan meerdere voorwaarden, deels uit eerdere antwoorden, met een eigen opbrengstberekening",
+   "mechanism_also": [
+    "grondslag kiezen"
+   ],
+   "move": "De leerling moet een besluitregel met meerdere voorwaarden afwerken: eerdere uitkomsten tegen een grens leggen en voor de laatste voorwaarde zelf de opbrengsten opbouwen (verhuur plus een aparte vergoeding per verhuurperiode), de eerder berekende kosten aftrekken en met een veelvoud van het alternatief vergelijken.",
+   "skeleton": "Gegeven: een besluitregel met meerdere voorwaarden, bronnen met capaciteit, bezettingsgraad, prijs per dag, gemiddelde verhuurduur en een aparte vergoeding per verhuurperiode, eerder berekende kosten en de bijdrage van het alternatief. Gevraagd: of het besluit doorgaat. Valkuilen: de aparte vergoeding vergeten, het aantal verhuurperiodes verkeerd afleiden, vergelijken met het alternatief zelf in plaats van met het veelvoud.",
+   "why_hard": "Zwakke leerlingen laten de aparte schoonmaakvergoeding weg omdat de dagprijs 'alles' lijkt te bevatten, delen niet door de verhuurduur om het aantal periodes te vinden, of trekken een conclusie zonder elke voorwaarde expliciet te toetsen.",
+   "cv_signal": "Per voorwaarde een punt; het laatste punt alleen voor de bijdrage samen met de eindconclusie over alle voorwaarden.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 15,
+   "points": 2,
+   "group_ids": [
+    "F1.28.1-01"
+   ],
+   "criteria": [
+    "F1.28.1-01-a"
+   ],
+   "p_value": 0.46,
+   "rit": null,
+   "rir": 0.32,
+   "mechanism": "terugredeneren vanuit een uitkomst",
+   "mechanism_detail": "inkopen terugrekenen uit voorraadverloop en inkoopwaarde van de omzet",
+   "mechanism_also": [
+    "grondslag kiezen"
+   ],
+   "move": "De leerling moet de inkopen afleiden uit de voorraadvergelijking: inkopen = eindvoorraad min beginvoorraad plus wat er door verkoop uit de voorraad ging, en dat laatste is de inkoopwaarde van de omzet, niet de omzet zelf.",
+   "skeleton": "Gegeven: grafieken met de voorraadstand per week en de omzet per week, en de inkoopwaarde als percentage van de omzet. Gevraagd: aantonen dat de inkopen in een latere week lager zijn dan in een eerdere. Valkuilen: alleen het voorraadverschil als inkoop nemen, of de omzet in plaats van de inkoopwaarde optellen.",
+   "why_hard": "Zwakke leerlingen nemen het verschil in voorraad als de inkoop en vergeten de verkochte goederen, of tellen de omzet tegen verkoopprijs bij de voorraad op.",
+   "cv_signal": "Per fout een punt aftrek.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 16,
+   "points": 2,
+   "group_ids": [
+    "F2.30.3-01"
+   ],
+   "criteria": [
+    "F2.30.3-01-a"
+   ],
+   "p_value": 0.39,
+   "rit": null,
+   "rir": 0.36,
+   "mechanism": "grondslag kiezen",
+   "mechanism_detail": "grondslag kiezen (debiteuren inclusief btw) en tijdsafbakening krediettermijn",
+   "mechanism_also": [
+    "tijdsafbakening"
+   ],
+   "move": "De leerling moet bepalen welke weken verkopen nog openstaan bij de verkorte krediettermijn, alleen het deel op rekening nemen en inzien dat een vordering op debiteuren inclusief btw op de balans staat, terwijl de verkopen exclusief btw gegeven zijn.",
+   "skeleton": "Gegeven: verkopen per week exclusief btw in een grafiek, het aandeel verkopen op rekening, een krediettermijn in weken die vanaf een bepaald moment korter wordt, en het btw-tarief in de opgave-intro. Gevraagd: de omvang van de balanspost debiteuren op een bepaald moment. Valkuilen: het verkeerde aantal openstaande weken nemen, alle verkopen in plaats van het deel op rekening, en de btw vergeten.",
+   "why_hard": "Zwakke leerlingen tellen de verkopen exclusief btw op (vergeten de btw-opslag), nemen ook de contante verkopen mee, of nemen het aantal weken van de oude krediettermijn.",
+   "cv_signal": "Per gemaakte fout 1 scorepunt in mindering; beide juiste routes vermenigvuldigen met het deel op rekening én met 1 + btw-tarief.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 17,
+   "points": 2,
+   "group_ids": [
+    "B1.11.4-04"
+   ],
+   "criteria": [
+    "B1.11.4-04-d"
+   ],
+   "p_value": 0.82,
+   "rit": null,
+   "rir": 0.21,
+   "mechanism": "zelf de relevante gegevens kiezen",
+   "mechanism_detail": "de juiste vrijstelling en tariefkolom kiezen en schijventarief toepassen",
+   "mechanism_also": [],
+   "move": "De leerling moet de verwantschap van de erfgenaam vertalen naar de juiste rij in de vrijstellingstabel en de juiste kolom in de tarieftabel, en het belastbare bedrag over twee schijven verdelen.",
+   "skeleton": "Gegeven: een erfenis, de relatie van de erfgenaam tot de overledene, een tabel met vrijstellingen per relatie en een tarieftabel met schijven per relatie. Gevraagd: het netto ontvangen bedrag. Valkuilen: verkeerde categorie, geen vrijstelling aftrekken, het hele bedrag tegen één tarief.",
+   "why_hard": "Zwakke leerlingen kiezen de categorie voor kinderen of kleinkinderen, vergeten de vrijstelling, of belasten alles tegen het hoogste of het laagste tarief.",
+   "cv_signal": "Per fout een punt aftrek; niet afronden wordt niet fout gerekend.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 18,
+   "points": 1,
+   "group_ids": [
+    "B1.11.2-04"
+   ],
+   "criteria": [
+    "B1.11.2-04-c"
+   ],
+   "p_value": 0.28,
+   "rit": null,
+   "rir": 0.08,
+   "mechanism": "rechtstreekse toepassing",
+   "mechanism_detail": "beleggingsvormen rangschikken naar risico met spreiding en hefboom",
+   "mechanism_also": [
+    "irrelevante gegevens negeren"
+   ],
+   "move": "De leerling moet twee principes combineren: spreiding maakt een fonds minder risicovol dan één aandeel, en de hefboom maakt een optie risicovoller dan het aandeel zelf; een gedeeltelijke garantie maakt sparen niet risicovoller dan beleggen.",
+   "skeleton": "Gegeven: een belegger met weinig risicobereidheid en vier alternatieven (sparen met een begrensde garantie, een spreidend fonds, één aandeel, een afgeleid product op dat aandeel). Gevraagd: de volgorde van minst naar meest risicovol. Valkuil: de garantiegrens laten meewegen of het afgeleide product onder het aandeel plaatsen.",
+   "why_hard": "Zwakke leerlingen zetten het fonds en het losse aandeel in de verkeerde volgorde, schatten de optie lager in dan het aandeel, of laten de garantiegrens het spaargeld risicovoller maken dan een belegging.",
+   "cv_signal": "Alleen de volledig juiste volgorde levert het punt op.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 19,
+   "points": 4,
+   "group_ids": [
+    "B1.11.2-03"
+   ],
+   "criteria": [
+    "B1.11.2-03-d"
+   ],
+   "p_value": 0.4,
+   "rit": null,
+   "rir": 0.31,
+   "mechanism": "tijdsafbakening",
+   "mechanism_detail": "beginkapitaal en reeks opnames naar één peildatum brengen met verschillende aantallen perioden",
+   "mechanism_also": [],
+   "move": "De leerling moet het beginkapitaal en de reeks opnames op hetzelfde moment waarderen: het kapitaal groeit over meer maanden dan er opnames zijn, de reeks start pas later, en pas daarna kan het saldo met de gewenste buffer worden vergeleken.",
+   "skeleton": "Gegeven: een spaarsaldo op een begindatum, een maandinterest, een reeks gelijke opnames die pas na een wachtperiode start en een gewenste eindbuffer. Gevraagd: of de buffer gehaald wordt, met berekening via de somformule. Valkuilen: voor kapitaal en reeks hetzelfde aantal perioden nemen, de wachtperiode vergeten, of een jaarinterest gebruiken.",
+   "why_hard": "Zwakke leerlingen laten het kapitaal alleen over de opnameperiode rente aangroeien, rekenen de reeks tegen een verkeerd aantal termen of zonder rente, of vergelijken bedragen op verschillende momenten.",
+   "cv_signal": "Twee punten voor de waarde van de reeks opnames met de somformule; de beide routes (eindwaarde of contante waarde) brengen alles naar één datum.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 20,
+   "points": 1,
+   "group_ids": [
+    "D2.22.2-01"
+   ],
+   "criteria": [
+    "D2.22.2-01-a"
+   ],
+   "p_value": 0.68,
+   "rit": null,
+   "rir": 0.26,
+   "mechanism": "rechtstreekse toepassing",
+   "mechanism_detail": "lager risico voor de verschaffer vertalen naar gunstigere leenvoorwaarden",
+   "mechanism_also": [],
+   "move": "De leerling moet inzien dat een garantie het risico voor de geldgever verlaagt, waardoor de lener goedkoper of onder betere voorwaarden kan lenen.",
+   "skeleton": "Gegeven: een derde die zich garant stelt voor leningen aan een onderneming. Gevraagd: een bedrijfseconomisch voordeel voor de onderneming. Valkuil: een voordeel voor de geldgever noemen.",
+   "why_hard": "Zwakke leerlingen noemen dat de bank zeker zijn geld terugkrijgt (voordeel voor de verschaffer) of dat de onderneming niet hoeft terug te betalen.",
+   "cv_signal": null,
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 22,
+   "points": 2,
+   "group_ids": [
+    "G.32.2-02"
+   ],
+   "criteria": [
+    "G.32.2-02-b",
+    "G.32.2-02-d"
+   ],
+   "p_value": 0.78,
+   "rit": null,
+   "rir": 0.23,
+   "mechanism": "rechtstreekse toepassing",
+   "mechanism_detail": "solvabiliteitsratio berekenen en interpreteren bij negatief eigen vermogen",
+   "mechanism_also": [
+    "zelf de relevante gegevens kiezen"
+   ],
+   "move": "De leerling moet een solvabiliteitsratio op twee balansdata berekenen uit een bron met veel deelposten en de richting juist duiden, ook als het eigen vermogen negatief is.",
+   "skeleton": "Gegeven: een balans op twee data met deelposten en een negatief eigen vermogen. Gevraagd: aantonen of de solvabiliteit is verbeterd. Valkuilen: het teken van het eigen vermogen negeren bij het totaal vermogen, of een daling van een ratio altijd als verslechtering lezen.",
+   "why_hard": "Zwakke leerlingen tellen het negatieve eigen vermogen als positief bij het totaal, of concluderen verkeerd omdat ze niet weten welke richting van de gekozen ratio gunstig is.",
+   "cv_signal": "Elke solvabiliteitsratio is goed, mits de conclusie past bij de richting van die ratio.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 23,
+   "points": 2,
+   "group_ids": [
+    "G.32.4-01"
+   ],
+   "criteria": [
+    "G.32.4-01-c"
+   ],
+   "p_value": 0.67,
+   "rit": null,
+   "rir": 0.38,
+   "mechanism": "twee tegengestelde effecten afwegen",
+   "mechanism_detail": "korte- en langetermijneffect van een converteerbare lening op de solvabiliteit uit elkaar houden",
+   "mechanism_also": [
+    "veranderde voorwaarde doorrekenen"
+   ],
+   "move": "De leerling moet het effect in twee momenten splitsen: bij uitgifte stijgt alleen het vreemd vermogen, bij latere conversie wordt vreemd vermogen eigen vermogen; dezelfde lening werkt dus eerst ongunstig en later gunstig.",
+   "skeleton": "Gegeven: een onderneming die een converteerbare lening uitgeeft met de verwachting dat de aandelenkoers op termijn stijgt. Gevraagd: uitleggen waarom de solvabiliteit eerst verslechtert en later kan verbeteren. Valkuil: alleen het eindeffect noemen of de voorwaarde voor conversie weglaten.",
+   "why_hard": "Zwakke leerlingen zien de uitgifte als vermogen in het algemeen en noemen geen verslechtering, of noemen conversie zonder de voorwaarde dat de koers boven de conversieprijs moet komen.",
+   "cv_signal": "Per termijn een punt, telkens met de verschuiving tussen eigen en vreemd vermogen.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 24,
+   "points": 2,
+   "group_ids": [
+    "B1.11.2-03"
+   ],
+   "criteria": [
+    "B1.11.2-03-c"
+   ],
+   "p_value": 0.43,
+   "rit": null,
+   "rir": 0.4,
+   "mechanism": "grondslag kiezen",
+   "mechanism_detail": "interest over het aandeel in de nominale waarde, met twee interestregimes over de looptijd",
+   "mechanism_also": [
+    "tijdsafbakening"
+   ],
+   "move": "De leerling moet de interest berekenen over het eigen aandeel in de nominale waarde (niet over de emissieopbrengst) en de looptijd splitsen in een periode met vaste interest en een periode met marktinterest plus een opslag in procentpunten.",
+   "skeleton": "Gegeven: een lening met nominale waarde en een afwijkende emissieopbrengst, een aandeel van één deelnemer, een vaste interest voor de eerste jaren en daarna marktinterest plus opslag. Gevraagd: de totale interestopbrengst voor die deelnemer. Valkuilen: rekenen over de opbrengst, de opslag als percentage van de marktinterest lezen, de hele looptijd tegen één tarief.",
+   "why_hard": "Zwakke leerlingen rekenen met de emissieopbrengst in plaats van de nominale waarde, nemen de hele lening in plaats van het aandeel, of rekenen alle jaren tegen het eerste tarief.",
+   "cv_signal": "Per fout een punt aftrek.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 25,
+   "points": 2,
+   "group_ids": [
+    "D2.21.6-01",
+    "D2.20.2.1-01"
+   ],
+   "criteria": [
+    "D2.21.6-01-b",
+    "D2.20.2.1-01-b"
+   ],
+   "p_value": 0.56,
+   "rit": null,
+   "rir": 0.3,
+   "mechanism": "veranderde voorwaarde doorrekenen",
+   "mechanism_detail": "redeneerketen van niet-deelnemen via verwatering of minder vermogen naar werkgelegenheid",
+   "mechanism_also": [],
+   "move": "De leerling moet een keten opbouwen: wie niet meedoet aan een converteerbare lening, ziet na conversie zijn belang en zeggenschap dalen (of de onderneming haalt minder vermogen op), en dat werkt door op investeringen en werkgelegenheid.",
+   "skeleton": "Gegeven: een grote aandeelhouder die niet deelneemt aan een converteerbare emissie, en een bewering dat dit de werkgelegenheid schaadt. Gevraagd: de bewering uitleggen. Valkuil: de tussenstap (belang, zeggenschap of vermogen) overslaan.",
+   "why_hard": "Zwakke leerlingen springen direct naar minder banen zonder de schakel via zeggenschap of investeringen, of zeggen dat de onderneming failliet gaat.",
+   "cv_signal": "Het eerste punt voor de schakel (belang of vermogen daalt), het tweede voor het gevolg voor werkgelegenheid.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 26,
+   "points": 1,
+   "group_ids": [
+    "D2.21.6-01"
+   ],
+   "criteria": [
+    "D2.21.6-01-c"
+   ],
+   "p_value": 0.57,
+   "rit": null,
+   "rir": 0.2,
+   "mechanism": "twee tegengestelde effecten afwegen",
+   "mechanism_detail": "rendement van blijven (interest) afwegen tegen rendement na conversie (dividend en koers)",
+   "mechanism_also": [],
+   "move": "De leerling moet inzien dat een koers boven de conversieprijs niet vanzelf conversie betekent: de belegger vergelijkt het verwachte rendement van de obligatie met dat van het aandeel.",
+   "skeleton": "Gegeven: een aandelenkoers boven de conversiekoers en beleggers die toch niet converteren. Gevraagd: een financiële reden. Valkuil: afwachten van een verdere koersstijging als reden geven.",
+   "why_hard": "Zwakke leerlingen zeggen dat beleggers wachten op een hogere koers, of noemen zekerheid zonder het te verbinden aan rendement.",
+   "cv_signal": "Afwachten van een verdere koersstijging levert geen punt op.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 27,
+   "points": 3,
+   "group_ids": [
+    "F2.31.1-01"
+   ],
+   "criteria": [
+    "F2.31.1-01-a"
+   ],
+   "p_value": 0.32,
+   "rit": null,
+   "rir": 0.35,
+   "mechanism": "resultaat opbouwen uit deelresultaten",
+   "mechanism_detail": "verwacht resultaat opbouwen uit verkoopresultaat en bezettingsresultaat (eenheden omrekenen)",
+   "mechanism_also": [],
+   "move": "De leerling moet het begrote resultaat niet als omzet min kosten berekenen maar splitsen in een marge per eenheid maal de verwachte afzet en een bezettingsresultaat uit het verschil tussen verwachte en normale afzet; daarbij moet een afzet per dag worden omgerekend naar de hele periode.",
+   "skeleton": "Gegeven: voor twee productvarianten de constante en variabele kosten per eenheid, een prijs per abonnement en per eenheid, een normale en een verwachte afzet per dag, en het aantal eenheden per periode. Gevraagd: het verwachte resultaat over één periode via verkoopresultaat en bezettingsresultaat, met teken. Valkuilen: de abonnementsprijs in plaats van de prijs per eenheid gebruiken, de afzet per dag niet omrekenen naar de periode, het bezettingsresultaat met variabele kosten of met het verkeerde teken berekenen.",
+   "why_hard": "Zwakke leerlingen rekenen de marge per eenheid verkeerd (vergeten de constante kosten in de kostprijs), rekenen met de afzet per dag zonder de periode, of noemen een onderbezetting voordelig; ook komt omzet min totale kosten voor zonder de gevraagde splitsing.",
+   "cv_signal": "Twee punten op het verkoopresultaat, één op bezettingsresultaat plus totaal; telkens moet voordelig/nadelig worden aangegeven. Het hoofdcriterium is de splitsing in verkoop- en bezettingsresultaat (F2.31.1-02, buiten scope); de koppeling met F2.31.1-01-a loopt via het opstellen van het begrote resultaat.",
+   "status": "randgeval",
+   "status_note": "Pauze K 2026-11-26: randgevallen (koppeling half passend) weggelaten op besluit docent; alleen status 'actief' gebruiken."
+  },
+  {
+   "vraag": 28,
+   "points": 2,
+   "group_ids": [
+    "E2.25.3-02"
+   ],
+   "criteria": [
+    "E2.25.3-02-d"
+   ],
+   "p_value": 0.88,
+   "rit": null,
+   "rir": 0.13,
+   "mechanism": "rechtstreekse toepassing",
+   "mechanism_detail": "voordelen van online promotie ten opzichte van traditionele media noemen",
+   "mechanism_also": [],
+   "move": "De leerling moet twee verschillende voordelen van social media als promotiekanaal kennen (kosten, persoonlijke benadering, doelgroepbereik).",
+   "skeleton": "Gegeven: een onderneming die nieuwe klanten via social media informeert. Gevraagd: twee voordelen ten opzichte van traditionele media. Valkuil: twee keer hetzelfde voordeel.",
+   "why_hard": "Zwakke leerlingen noemen 'iedereen zit op social media' en 'je bereikt veel mensen' als twee voordelen, terwijl het één voordeel is.",
+   "cv_signal": null,
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 29,
+   "points": 2,
+   "group_ids": [
+    "F2.30.4-01",
+    "F2.30.2-02"
+   ],
+   "criteria": [
+    "F2.30.4-01-a",
+    "F2.30.2-02-c"
+   ],
+   "p_value": 0.52,
+   "rit": null,
+   "rir": 0.31,
+   "mechanism": "irrelevante gegevens negeren",
+   "mechanism_detail": "irrelevante gegevens negeren (constante kosten op korte termijn) bij een veranderde prijs",
+   "mechanism_also": [
+    "veranderde voorwaarde doorrekenen"
+   ],
+   "move": "De leerling moet de prijs per eenheid zelf afleiden uit de nieuwe actieprijs per abonnement en inzien dat voor een kortetermijnbeslissing alleen de dekkingsbijdrage telt: de constante kosten per eenheid in de tabel horen er niet bij.",
+   "skeleton": "Gegeven: een eerdere tabel met constante en variabele kosten per eenheid en normale prijzen, plus een nieuwe actieprijs per abonnement voor twee varianten. Gevraagd: welke variant de voorkeur heeft voor het kortetermijnresultaat, onderbouwd met de dekkingsbijdrage per eenheid. Valkuilen: de oude prijs per eenheid gebruiken, de constante kosten aftrekken (winst per eenheid in plaats van dekkingsbijdrage), de actieprijs per abonnement niet delen door het aantal eenheden; één variant heeft een negatieve dekkingsbijdrage.",
+   "why_hard": "Zwakke leerlingen trekken ook de constante kosten per eenheid af en vergelijken dus nettowinst per eenheid, of rekenen met de normale prijs per eenheid in plaats van de actieprijs gedeeld door het aantal eenheden per abonnement.",
+   "cv_signal": "Eerste punt alleen voor beide juiste dekkingsbijdragen (actieprijs per eenheid min variabele kosten), tweede punt voor de keuze voor de variant met de hoogste dekkingsbijdrage.",
+   "status": "actief",
+   "status_note": null
+  },
+  {
+   "vraag": 30,
+   "points": 2,
+   "group_ids": [
+    "E2.25.3-01",
+    "E2.25.3-02"
+   ],
+   "criteria": [
+    "E2.25.3-01-a",
+    "E2.25.3-02-d"
+   ],
+   "p_value": 0.79,
+   "rit": null,
+   "rir": 0.15,
+   "mechanism": "rechtstreekse toepassing",
+   "mechanism_detail": "het passende instrument van de marketingmix kiezen en toelichten",
+   "mechanism_also": [
+    "irrelevante gegevens negeren"
+   ],
+   "move": "De leerling moet zien dat informeren over de reden van een prijsverhoging een communicatietaak is (promotie), ook al gaat het onderwerp over prijs.",
+   "skeleton": "Gegeven: een prijsverhoging met een maatschappelijke achtergrond die de klant moet begrijpen. Gevraagd: welk instrument van de marketingmix daarvoor dient, met uitleg. Valkuil: het prijsinstrument kiezen omdat de prijs verandert.",
+   "why_hard": "Zwakke leerlingen kiezen prijsbeleid omdat het om een prijsverhoging gaat, of noemen het juiste instrument zonder uit te leggen hoe het de klant informeert.",
+   "cv_signal": "Het uitlegpunt telt alleen als het instrument juist is.",
+   "status": "actief",
+   "status_note": null
+  }
+ ],
+ "skipped": [
+  {
+   "vraag": 2,
+   "reason": "geen scorepunt gekoppeld: resultaatmarge valt buiten de huidige criteria"
+  },
+  {
+   "vraag": 10,
+   "reason": "geen scorepunt gekoppeld: alleen rekenwerk (benodigde uren uit bezetting en schoonmaaktijd), geen criterium"
+  },
+  {
+   "vraag": 14,
+   "reason": "geen scorepunt gekoppeld: off-balance-financiering valt buiten de huidige criteria"
+  },
+  {
+   "vraag": 21,
+   "reason": "geen scorepunt gekoppeld: alleen rekenwerk (kwartaalresultaat als verschil van cumulatieve cijfers, domein A, bedrijfsecon-047)"
+  }
+ ],
+ "proposed_mechanisms": [],
+ "notes": "Aangevuld in E8 (--complete): de vier proefkaarten (v12, v16, v27, v29) zijn ongewijzigd overgenomen, ook hun status, p-waarde en criteria; 22 kaarten toegevoegd voor de overige gekoppelde vragen, p en rir uit de TIA. Let op: de proefkaarten volgen niet overal de huidige links: v16 staat bij F2.30.3-01 terwijl de links F1.28.1-01-b geven; v12 noemt F1.28.1-02-a/b, de links geven ook B1.11.3-03-b en F1.28.3-03-b; v27 is randgeval (hoofdcriterium F2.31.1-02 in de links, kaart op F2.31.1-01-a). De orchestrator kan deze kaarten opnieuw laten maken met de huidige links. Veel kennisvragen (noem/leg uit) zijn eerlijk als rechtstreekse toepassing gemarkeerd. v18 (rangschikken naar risico) heeft een lage p-waarde ondanks een kennisvraag. Het cv van v13 noemt 2023 waar 2025 bedoeld is."
 }

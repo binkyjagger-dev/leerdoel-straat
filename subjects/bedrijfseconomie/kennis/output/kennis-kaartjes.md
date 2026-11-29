@@ -1,6 +1,335 @@
 # Kenniskaartjes bedrijfseconomie
 
-Misconcepten: 12 goedgekeurd, 0 voorstel, 6 afgewezen, 0 vervallen. Mechanismekaartjes: 31 uit 6 examens.
+Misconcepten: 12 goedgekeurd, 0 voorstel, 6 afgewezen, 0 vervallen. Mechanismekaartjes: 72 uit 6 examens.
+
+## B1.11.2-03 — Ik kan bij lenen en sparen interest, aflossing en schuldrest, en contante waarde en eindwaarde berekenen met enkelvoudige en samengestelde interest.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 28 | 0,28 | tijdsafbakening | De restschuld moet worden berekend als contante waarde van de nog niet betaalde annuiteiten; de leerling moet op de peildatum tellen hoeveel termijnen nog resten, die reeks met de somformule contant maken, en daarna de verdeelregel van de uitkoopsom toepassen. |
+| vwo-2025-tv1 | 19 | 0,40 | tijdsafbakening | De leerling moet het beginkapitaal en de reeks opnames op hetzelfde moment waarderen: het kapitaal groeit over meer maanden dan er opnames zijn, de reeks start pas later, en pas daarna kan het saldo met de gewenste buffer worden vergeleken. |
+| vwo-2025-tv1 | 24 | 0,43 | grondslag kiezen | De leerling moet de interest berekenen over het eigen aandeel in de nominale waarde (niet over de emissieopbrengst) en de looptijd splitsen in een periode met vaste interest en een periode met marktinterest plus een opslag in procentpunten. |
+| vwo-2026-tv1 | 29 | 0,62 | tijdsafbakening | De leerling moet het vermogen op een peildatum bepalen met samengestelde interest per maand over het juiste aantal maanden, het legaat eraf halen voor de verdeling over de erfgenamen, en per erfgenaam de belasting berekenen over het deel boven de vrijstelling. |
+
+## B1.11.2-04 — Ik kan een financiële keuze tussen sparen en beleggen analyseren op rendement, risico en beschikbaarheid van het geld.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 18 | 0,28 | rechtstreekse toepassing | De leerling moet twee principes combineren: spreiding maakt een fonds minder risicovol dan één aandeel, en de hefboom maakt een optie risicovoller dan het aandeel zelf; een gedeeltelijke garantie maakt sparen niet risicovoller dan beleggen. |
+| vwo-2026-tv1 | 16 | 0,89 | rechtstreekse toepassing | De leerling moet het risico van aandelen (koersdaling, onzeker dividend) zetten tegenover de zekerheid van sparen (vaste rente, garantiestelsel, voorrang bij faillissement) en beide kanten noemen. |
+
+## B1.11.3-02 — Ik kan de functie van de verschillende partijen op de hypotheekmarkt noemen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 8 | 0,55 | rechtstreekse toepassing | De leerling moet de eenmalige kosten van het afsluiten van een hypotheek kennen (notaris, taxatie, advies) en interest buiten beschouwing laten omdat die bij beide leningen gelijk is. |
+
+## B1.11.3-03 — Ik kan de vormen van hypothecaire lening uitleggen en de interest en aflossing ervan voor de hypotheekgever berekenen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 24 | 0,84 | tijdsafbakening | Bij een annuiteit per halfjaar moet de leerling de verdeling over interest en aflossing twee keer na elkaar maken, met de lagere schuld na de eerste aflossing, en beide halfjaren optellen tot het jaarbedrag. |
+
+## B1.11.4-02 — Ik kan de financiële consequenties van scheiden noemen voor de scheidingsprocedure, partnerpensioenrechten en alimentatie, gegeven de inhoud van de wet.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 28 | 0,28 | tijdsafbakening | De restschuld moet worden berekend als contante waarde van de nog niet betaalde annuiteiten; de leerling moet op de peildatum tellen hoeveel termijnen nog resten, die reeks met de somformule contant maken, en daarna de verdeelregel van de uitkoopsom toepassen. |
+
+## B1.11.4-04 — Ik kan de wettelijke en fiscale consequenties van erven uitleggen en de erfdelen en de erfbelasting berekenen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 29 | 0,62 | tijdsafbakening | De leerling moet het vermogen op een peildatum bepalen met samengestelde interest per maand over het juiste aantal maanden, het legaat eraf halen voor de verdeling over de erfgenamen, en per erfgenaam de belasting berekenen over het deel boven de vrijstelling. |
+| vwo-2025-tv1 | 17 | 0,82 | zelf de relevante gegevens kiezen | De leerling moet de verwantschap van de erfgenaam vertalen naar de juiste rij in de vrijstellingstabel en de juiste kolom in de tarieftabel, en het belastbare bedrag over twee schijven verdelen. |
+
+## B2.12.2-02 — Ik kan in de rol van ondernemer een marketingplan voor mijn eigen eenmanszaak opstellen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 7 | 0,68 | rechtstreekse toepassing | De leerling moet weten in welk onderdeel van het ondernemingsplan een analyse van de concurrentie thuishoort. |
+
+## B2.12.2-03 — Ik kan als ondernemer een financieel plan voor mijn eigen eenmanszaak opstellen uit de begrotingen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 9 | 0,79 | grondslag kiezen | De leerling moet eerst het aantal objecten afleiden uit een oppervlakteverhouding, dan per object aanschafprijs, installatie en inventaris optellen (zonder btw, zonder restwaarde aftrekken) en alleen het deel nemen dat met de lening wordt gefinancierd. |
+
+## B3.13.1-01 — Ik kan de kenmerken van de rechtsvormen eenmanszaak, vennootschap onder firma, besloten vennootschap, naamloze vennootschap, stichting en vereniging noemen en het verschil tussen natuurlijk persoon en rechtspersoon uitleggen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 5 | 0,84 | rechtstreekse toepassing | De leerling moet twee kenmerken combineren: zonder rechtspersoonlijkheid sluit bv en nv uit, en meerdere eigenaren met eigen inbreng sluit de eenmanszaak uit. |
+
+## B3.13.1-04 — Ik kan de redenen om een organisatie te beëindigen en de gevolgen van een faillissement voor de stakeholders uitleggen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 19 | 0,85 | rechtstreekse toepassing | De leerling vertaalt het faillissement van een grote afnemer naar concrete gevolgen voor de leverancier: een oninbare vordering, wegvallende omzet en kosten van inkrimping. |
+
+## B4.14.1-01 — Ik kan de absolute omvang en de relatieve omvang van een organisatie uitleggen en berekenen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 6 | 0,76 | grondslag kiezen | De leerling moet de omzet per periode opbouwen uit twee boekingssoorten met eigen tarieven en aantallen, vermenigvuldigen met het aantal weken per periode, en de korting alleen laten gelden voor het aandeel klanten dat er recht op heeft; de tarieven blijven exclusief btw. |
+
+## B4.14.2-01 — Ik kan het bestaansrecht van een organisatie uitleggen vanuit de maatschappelijke behoeften waarin zij voorziet en wat zij de samenleving oplevert.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 1 | 0,55 | rechtstreekse toepassing | De leerling moet een post uit een financieel overzicht lezen als spoor van een behoefte die de organisatie vervult (loonkosten wijzen op werk en inkomen, omzet op goederen, belasting op overheidsinkomsten). |
+
+## C2.17.2-04 — Ik kan met een gegeven personeelsbehoefte onderbouwde keuzes maken in het personeelsbeleid van een organisatie.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 13 | 0,63 | zelf de relevante gegevens kiezen | De leerling moet een besluitregel met meerdere voorwaarden afwerken: eerdere uitkomsten tegen een grens leggen en voor de laatste voorwaarde zelf de opbrengsten opbouwen (verhuur plus een aparte vergoeding per verhuurperiode), de eerder berekende kosten aftrekken en met een veelvoud van het alternatief vergelijken. |
+
+## C2.17.3-01 — Ik kan de verschillende vormen van een arbeidsrelatie vanuit de organisatie uitleggen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 11 | 0,78 | rechtstreekse toepassing | De leerling moet twee verschillende kostengevolgen van flexibele inhuur ten opzichte van vast personeel kennen (pieken opvangen, geen ontslagbescherming, geen doorbetaling bij ziekte). |
+
+## C2.17.6-01 — Ik kan de verschillen tussen een cao en een individuele arbeidsovereenkomst noemen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 9 | 0,68 | rechtstreekse toepassing | De leerling past de regel toe dat een individuele arbeidsovereenkomst van de cao mag afwijken zolang dat gunstiger is voor de werknemer, en herkent dat een extra uitkering zo'n gunstige afwijking is. |
+
+## C2.17.8-02 — Ik kan de personeelsomvang in FTE berekenen en gebruiken om de loonkosten te berekenen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+- (geen)
+
+## D2.20.2.1-01 — Ik kan de verschillende financieringsmogelijkheden van een bv en nv uitleggen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 25 | 0,56 | veranderde voorwaarde doorrekenen | De leerling moet een keten opbouwen: wie niet meedoet aan een converteerbare lening, ziet na conversie zijn belang en zeggenschap dalen (of de onderneming haalt minder vermogen op), en dat werkt door op investeringen en werkgelegenheid. |
+
+## D2.20.2.4-01 — Ik kan het koersverloop en de koersbepalende factoren van aandelen uitleggen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 4 | 0,66 | rechtstreekse toepassing | De leerling moet het beleggersrendement uiteenleggen in dividend en koersresultaat en voor elk deel uitleggen hoe het inkopen van aandelen het verhoogt (minder aandelen om over te verdelen; meer vraag of minder aanbod op de beurs). |
+
+## D2.21.10-01 — Ik kan de verschillen tussen de vormen van kort vreemd vermogen noemen: rekening-courantkrediet, ontvangen leverancierskrediet en ontvangen afnemerskrediet.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 17 | 0,73 | rechtstreekse toepassing | De leerling moet per betalingstermijn kijken wat eerst gebeurt, levering of betaling, en inzien dat een vooruitbetaling afnemerskrediet en een betaling achteraf leverancierskrediet is, zodat een contract beide vormen kan bevatten. |
+
+## D2.21.5-01 — Ik kan de verschillen noemen tussen de vormen van lang vreemd vermogen: hypothecaire lening, gewone obligatielening, converteerbare obligatielening en onderhandse lening.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 21 | 0,33 | rechtstreekse toepassing | De leerling moet herkennen dat een hypotheekrecht alleen op onroerende zaken kan rusten en dat het te financieren actief roerend is. |
+
+## D2.21.6-01 — Ik kan de voor- en nadelen van een converteerbare obligatielening vergelijken met die van een gewone obligatielening, voor de onderneming en voor de belegger.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 25 | 0,56 | veranderde voorwaarde doorrekenen | De leerling moet een keten opbouwen: wie niet meedoet aan een converteerbare lening, ziet na conversie zijn belang en zeggenschap dalen (of de onderneming haalt minder vermogen op), en dat werkt door op investeringen en werkgelegenheid. |
+| vwo-2025-tv1 | 26 | 0,57 | twee tegengestelde effecten afwegen | De leerling moet inzien dat een koers boven de conversieprijs niet vanzelf conversie betekent: de belegger vergelijkt het verwachte rendement van de obligatie met dat van het aandeel. |
+
+## D2.21.7-01 — Ik kan de voor- en nadelen van de verschillende financieringsmogelijkheden uitleggen voor een organisatie die vermogen wil aantrekken, en de keuze voor een financieringsmogelijkheid analyseren.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 20 | 0,70 | rechtstreekse toepassing | De leerling moet een voordeel noemen dat specifiek is voor de ene financieringsvorm ten opzichte van de andere, zoals naamsbekendheid of gunstiger voorwaarden, in plaats van een algemeen voordeel van lenen. |
+
+## D2.22.2-01 — Ik kan de voorwaarden uitleggen die vermogensverschaffers stellen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 20 | 0,68 | rechtstreekse toepassing | De leerling moet inzien dat een garantie het risico voor de geldgever verlaagt, waardoor de lener goedkoper of onder betere voorwaarden kan lenen. |
+
+## E2.25.3-01 — Ik kan het productbeleid uitleggen als instrument van de aanbodgerichte 4P-marketingmix.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 30 | 0,79 | rechtstreekse toepassing | De leerling moet zien dat informeren over de reden van een prijsverhoging een communicatietaak is (promotie), ook al gaat het onderwerp over prijs. |
+
+## E2.25.3-02 — Ik kan het prijsbeleid, het plaatsbeleid en het promotiebeleid uitleggen als instrumenten van de aanbodgerichte 4P-marketingmix.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 30 | 0,79 | rechtstreekse toepassing | De leerling moet zien dat informeren over de reden van een prijsverhoging een communicatietaak is (promotie), ook al gaat het onderwerp over prijs. |
+| vwo-2025-tv1 | 28 | 0,88 | rechtstreekse toepassing | De leerling moet twee verschillende voordelen van social media als promotiekanaal kennen (kosten, persoonlijke benadering, doelgroepbereik). |
+
+## E2.25.6-01 — Ik kan het marketingbeleid van een organisatie uitleggen vanuit de samenhang tussen de marketinginstrumenten in relatie tot de beoogde marketingdoelstelling.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 14 | 0,86 | rechtstreekse toepassing | De leerling moet uit de marketingmix twee instrumenten kiezen (het uitgesloten instrument niet) en per instrument laten zien waarom trouwe klanten minder uitgaven in dat instrument nodig maken. |
+
+## F1.28.1-01 — Ik kan analyseren wat financiële feiten rond inkoop, verkoop, btw-verrekening en privéontvangsten en -uitgaven doen met de balans en de resultatenrekening, zonder journaalposten op te stellen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 15 | 0,46 | terugredeneren vanuit een uitkomst | De leerling moet de inkopen afleiden uit de voorraadvergelijking: inkopen = eindvoorraad min beginvoorraad plus wat er door verkoop uit de voorraad ging, en dat laatste is de inkoopwaarde van de omzet, niet de omzet zelf. |
 
 ## F1.28.1-02 — Ik kan analyseren wat financiële feiten rond schulden, afschrijving en overige ontvangsten en uitgaven per kas en bank doen met de balans en de resultatenrekening, zonder journaalposten op te stellen.
 
@@ -47,6 +376,30 @@ Misconcepten: 12 goedgekeurd, 0 voorstel, 6 afgewezen, 0 vervallen. Mechanismeka
 - VWO5_2526_regulier 5 (bereken, één getal, p 0,84): Aanschafprijs terugrekenen uit gegeven jaarlijkse afschrijving, restwaarde en gebruiksduur.
 - VWO5_2526_regulier 6 (bereken, één getal, p 0,47): Boekwaarde van een actief op een datum midden in een jaar berekenen.
 
+## F1.28.3-03 — Ik kan een exploitatiebegroting (begrote resultatenrekening) opstellen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 13 | 0,63 | zelf de relevante gegevens kiezen | De leerling moet een besluitregel met meerdere voorwaarden afwerken: eerdere uitkomsten tegen een grens leggen en voor de laatste voorwaarde zelf de opbrengsten opbouwen (verhuur plus een aparte vergoeding per verhuurperiode), de eerder berekende kosten aftrekken en met een veelvoud van het alternatief vergelijken. |
+
+## F2.30.2-01 — Ik kan het tarief van een dienstverlenende organisatie berekenen waarbij alleen de variabele kosten verbijzonderd worden en de constante kosten via een opslag per activiteit worden doorberekend.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 7 | 0,63 | terugredeneren vanuit een uitkomst | Een gegeven verdeelsleutel voor de constante kosten moet verklaard worden: de leerling moet de langere doorlooptijd van het ene product vertalen naar een groter beslag op capaciteit (ruimte, vermogen, personeel) die de constante kosten veroorzaakt. |
+
 ## F2.30.2-02 — Ik kan het resultaat van een dienstverlenende onderneming over een periode berekenen met de variabele kostencalculatiemethode.
 
 ### Misconcepten
@@ -74,6 +427,18 @@ Misconcepten: 12 goedgekeurd, 0 voorstel, 6 afgewezen, 0 vervallen. Mechanismeka
 ### Oude toetsen
 
 - VWO5_2324_regulier 3c (leg uit met berekening, p 0,43) — **goed voorbeeld**: Met een berekening onderbouwen waarom doorgaan met verlies op korte termijn beter is dan stoppen.
+
+## F2.30.2-03 — Ik kan de verschillen tussen de integrale kostprijs en de variabele kostprijs van een dienst uitleggen en berekenen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 8 | 0,68 | zelf de relevante gegevens kiezen | De constante kosten moeten eerst met een verdeelsleutel over twee producten worden verdeeld en per product door de normale bezetting worden gedeeld; voor het verkoopresultaat moet de leerling daarna overschakelen op de werkelijke afzet en de begrote kostprijs. |
 
 ## F2.30.3-01 — Ik kan de verkoopprijs inclusief btw berekenen als de verkoopprijs exclusief btw bekend is, en omgekeerd.
 
@@ -196,6 +561,30 @@ Misconcepten: 12 goedgekeurd, 0 voorstel, 6 afgewezen, 0 vervallen. Mechanismeka
 - VWO5_2526_regulier 11 (toon aan met berekening, p 0,61): Met een berekening van de break-evenafzet aantonen dat een verwachte afzet niet genoeg is; naar boven afronden.
 - VWO5_2526_regulier 15 (uitwerkbijlage invullen + conclusie, p 0,48): Berekenen of een onderneming na meerdere maatregelen winstgevend wordt door de resultaatverandering bij het oude resultaat te tellen.
 
+## F2.30.5-01 — Ik kan de resultaatverdeling opstellen, van het resultaat via het resultaat voor belasting tot de verdeling van het resultaat na belasting.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 15 | 0,60 | zelf de relevante gegevens kiezen | Het dividend per aandeel staat niet gegeven: de leerling moet eerst het resultaat na belasting met een schijventarief berekenen, daarvan het uitkeringspercentage nemen, het aantal aandelen afleiden uit het geplaatste kapitaal en de nominale waarde, en delen door de gemiddelde koers. |
+
+## F2.30.5-02 — Ik kan in de resultaatverdeling van een bv of nv het bruto en het netto dividend in euro's op gewone en preferente aandelen berekenen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 15 | 0,60 | zelf de relevante gegevens kiezen | Het dividend per aandeel staat niet gegeven: de leerling moet eerst het resultaat na belasting met een schijventarief berekenen, daarvan het uitkeringspercentage nemen, het aantal aandelen afleiden uit het geplaatste kapitaal en de nominale waarde, en delen door de gemiddelde koers. |
+
 ## F2.31.1-01 — Ik kan voor een niet-industriële organisatie de voorcalculatorische en de nacalculatorische resultatenrekening opstellen en het verschil tussen het voorcalculatorische en het gerealiseerde resultaat berekenen en uitleggen.
 
 ### Misconcepten
@@ -225,3 +614,66 @@ Misconcepten: 12 goedgekeurd, 0 voorstel, 6 afgewezen, 0 vervallen. Mechanismeka
 - VWO5_2425_regulier 6b (keuze uit drie, bereken verschil + verklaar, p 0,38) — **goed voorbeeld**: Voor één onderdeel van de resultatenrekening het verschil tussen begroot en gerealiseerd berekenen en verklaren.
 - VWO5_2526_regulier 3 (bereken, één getal + financieringsresultaat apart, p 0,35) — **goed voorbeeld**: Verwachte nettowinst berekenen met het financieringsresultaat apart, uit een prijs inclusief btw en een kostenlijst.
 - VWO5_2526_regulier 15 (uitwerkbijlage invullen + conclusie, p 0,48): Berekenen of een onderneming na meerdere maatregelen winstgevend wordt door de resultaatverandering bij het oude resultaat te tellen.
+
+## F2.31.1-02 — Ik kan de verschillenanalyse opstellen met verkoopresultaat en budgetresultaat (prijs-, efficiency- en bezettingsresultaat) en de deelresultaten uitleggen.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 8 | 0,68 | zelf de relevante gegevens kiezen | De constante kosten moeten eerst met een verdeelsleutel over twee producten worden verdeeld en per product door de normale bezetting worden gedeeld; voor het verkoopresultaat moet de leerling daarna overschakelen op de werkelijke afzet en de begrote kostprijs. |
+| vwo-2026-tv1 | 11 | 0,71 | resultaat opbouwen uit deelresultaten | Het totale budgetresultaat moet worden opgebouwd uit bezettingsresultaten per product (werkelijke min normale afzet maal constante kosten per eenheid) en prijsresultaten op constante en variabele kosten, waarbij de leerling per deelresultaat het teken bepaalt en eerder berekende bedragen hergebruikt. |
+
+## G.32.1-01 — Ik kan uitleggen wat de posten van de vaste activa op de balans van de jaarrekening inhouden.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+- (geen)
+
+## G.32.2-02 — Ik kan de solvabiliteitsratio's EV/TV, VV/TV en EV/VV berekenen uit een balans.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 22 | 0,78 | rechtstreekse toepassing | De leerling moet een solvabiliteitsratio op twee balansdata berekenen uit een bron met veel deelposten en de richting juist duiden, ook als het eigen vermogen negatief is. |
+| vwo-2026-tv1 | 23 | 0,80 | rechtstreekse toepassing | De leerling berekent het aandeel vreemd vermogen in het totaal vermogen met de balans uit de vorige vraag (inclusief de nieuwe lening) en zoekt de uitkomst op in een waarderingstabel. |
+
+## G.32.2-04 — Ik kan de kengetallen voor de belegger berekenen: resultaat per aandeel, cash flow per aandeel, dividendrendement en beleggersrendement.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2025-tv1 | 3 | 0,19 | terugredeneren vanuit een uitkomst | De leerling moet uit resultaat en resultaat per aandeel van het vorige jaar het aantal aandelen terugrekenen en dan het nieuwe resultaat over het oude aantal aandelen verdelen; alleen het verschil met het werkelijke resultaat per aandeel komt door de inkoop. |
+| vwo-2026-tv1 | 15 | 0,60 | zelf de relevante gegevens kiezen | Het dividend per aandeel staat niet gegeven: de leerling moet eerst het resultaat na belasting met een schijventarief berekenen, daarvan het uitkeringspercentage nemen, het aantal aandelen afleiden uit het geplaatste kapitaal en de nominale waarde, en delen door de gemiddelde koers. |
+
+## G.32.4-01 — Ik kan met kengetallen van twee opeenvolgende balansen de ontwikkeling van de liquiditeit en de solvabiliteit van een organisatie analyseren.
+
+### Misconcepten
+
+- (nog geen kaartjes)
+
+### Examenmechanismen
+
+| examen | vraag | p | mechanisme | denkstap |
+|---|---|---|---|---|
+| vwo-2026-tv1 | 4 | 0,59 | veranderde voorwaarde doorrekenen | Per maatregel moet de leerling nagaan welke balansposten meeveranderen en of die in de teller (vlottende activa zonder voorraden) of de noemer (kort vreemd vermogen) van het kengetal zitten; een mutatie in vaste activa of lang vreemd vermogen raakt de noemer niet. |
+| vwo-2025-tv1 | 23 | 0,67 | twee tegengestelde effecten afwegen | De leerling moet het effect in twee momenten splitsen: bij uitgifte stijgt alleen het vreemd vermogen, bij latere conversie wordt vreemd vermogen eigen vermogen; dezelfde lening werkt dus eerst ongunstig en later gunstig. |
+| vwo-2026-tv1 | 3 | 0,76 | rechtstreekse toepassing | De leerling berekent het kengetal voor twee opeenvolgende balansen en trekt een conclusie; de enige keuze is welke vlottende posten in de teller horen (de voorraden niet). |
