@@ -16,7 +16,7 @@
   ],
   "judge_batch": 6,
   "max_repair_rounds": 1,
-  "status": "running",
+  "status": "done",
   "started_at": "2026-11-29T12:16:51+01:00",
   "calc_raise_exempt": {
     "decision": "economie-088",
@@ -30,5 +30,6 @@
       "\\blaat\\b[^.?]*\\bberekening\\b[^.?]*\\bzien\\b",
       "\\barceer\\b"
     ]
-  }
+  },
+  "finished_at": "2026-11-29"
 }
