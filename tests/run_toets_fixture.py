@@ -424,6 +424,7 @@ def main():
     ok &= step5(tmp, subj, bank, S)
     ok &= step6(tmp, subj, bank, S)
     ok &= step_v2(tmp, subj, bank, S)
+    ok &= step_kennis(tmp, subj, bank, S)
     ok &= uitwerkbijlage(tmp)
     print("\nALL OK" if ok else "\nSOME CHECKS FAILED")
     sys.exit(0 if ok else 1)
@@ -617,6 +618,220 @@ def step_v2(tmp: Path, subj: Path, bank: Path, S: list[str]) -> bool:
     roles_d = load(ROOT / "schemas/decisions.schema.json")["properties"]["decisions"]["items"]["properties"]["applies_to"]["items"]["enum"]
     ok &= check("proposed_decision.applies_to enum = decisions.schema roles", roles_v == roles_d)
     return ok
+
+
+def step_kennis(tmp: Path, subj: Path, bank: Path, S: list[str]) -> bool:
+    """specs/38 step 4: intent objects and BP20-BP24 in blueprint_check; trap, IT13 (items_check) and IT14 (calc_check)."""
+    t, ok = "scripts/toets", True
+    print("# specs/38 step 4 - knowledge in the blueprint and the items")
+    R = pipeline_run(tmp, subj, bank, S, "toets_kennis")
+    voc = load(ROOT / "data/toets/mechanisms.json")["mechanisms"]
+    card = lambda cid, g: {"card_id": cid, "group_id": g, "criteria": [g + "-a"], "misconception": "De leerling rekent met de verkeerde grondslag.",
+                           "typical_wrong_answer": "aantal × variabele kosten", "catching_question": "Bereken-vraag met prijs en kosten per stuk.",
+                           "sources": [{"kind": "docent", "ref": "fixture"}], "evidence_strength": "matig", "levels": None,
+                           "status": "goedgekeurd", "criteria_version": "x", "proposed_in": "fx", "reviewed_at": "2026-11-29",
+                           "review": "r.json", "review_note": None, "replaces": None, "replaced_by": None, "used_in": []}
+    grp = lambda g, cards, mech: {"group_id": g, "goal": None, "points": 1, "focus": None, "focus_card": None, "cards": cards,
+                                  "rejected": [], "mechanisms": mech, "old_toets": [], "need": "none", "need_reasons": [], "last_review": None}
+    mech = {"exam": "vwo-2030-tv1", "vraag": 2, "points": 2, "group_ids": ["X1.2-01"], "criteria": ["X1.2-01-b"], "p_value": 0.8,
+            "mechanism": "twee tegengestelde effecten afwegen", "move": "x" * 12, "skeleton": "y" * 12, "why_hard": "z" * 12, "status": "actief"}
+    scope = {"subject": "fixturevak", "run_id": R.name, "built_at": "2026-11-29", "criteria_version": "x", "level": "5vwo",
+             "vocabulary": [{"name": m["name"], "description": m["description"], "layer": "base"} for m in voc],
+             "groups": [grp("X1.1-01", [card("X1.1-01-m1", "X1.1-01")], []), grp("X1.2-01", [card("X1.2-01-m1", "X1.2-01")], [mech])],
+             "pause_k": False}
+    (R / "30_kennis.json").write_text(json.dumps(scope, ensure_ascii=False), encoding="utf-8")
+    bp = load(R / "32_blueprint.json")
+    plan = {"O1-V1": ("X1.1-01-m1", "grondslag kiezen", None), "O1-V2": ("X1.1-01-m1", "veranderde voorwaarde doorrekenen", None),
+            "O2-V3": ("X1.1-01-m1", "rechtstreekse toepassing", None), "O2-V4": ("X1.2-01-m1", "twee tegengestelde effecten afwegen", "vwo-2030-tv1 v2")}
+    for o in bp["opgaven"]:
+        for v in o["vragen"]:
+            m, me, ex = plan[v["vraag_id"]]
+            v["intent"] = {"text": v["intent"], "misconcept": m, "mechanism": me, "mechanism_example": ex, "no_misconcept_reason": None}
+    (R / "32_blueprint.json").write_text(json.dumps(bp, ensure_ascii=False), encoding="utf-8")
+    ok &= run("blueprint_check with knowledge (intent objects)", f"{t}/blueprint_check.py", str(R), *S)
+    ok &= check("BP24 warns: O2-V4 is pittig (evalueren) with an example of p 0,80", "BP24 O2-V4" in run.last)
+    ok &= run("blueprint_report shows card and mechanism", f"{t}/blueprint_report.py", str(R), *S)
+    ok &= check("bouwplan.md: misconcept X1.2-01-m1; mechanisme (naar vwo-2030-tv1 v2)",
+                "misconcept X1.2-01-m1; mechanisme *twee tegengestelde effecten afwegen* (naar vwo-2030-tv1 v2)" in (R / "output/bouwplan.md").read_text(encoding="utf-8"))
+
+    def bp_broken(label, mut, code):
+        nonlocal ok
+        d = json.loads(json.dumps(bp)); mut(d)
+        f = R / f"32_blueprint.{code}.json"; f.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+        ok &= run(label, f"{t}/blueprint_check.py", str(R), *S, "--file", str(f), expect_fail=True)
+        ok &= check(f"{code} reported", code in run.last)
+    vq = lambda d, vid: next(v for o in d["opgaven"] for v in o["vragen"] if v["vraag_id"] == vid)
+    bp_broken("BP20: a card of another group", lambda d: vq(d, "O2-V3")["intent"].update({"misconcept": "X1.2-01-m1"}), "BP20")
+    bp_broken("BP21: no misconcept (4 vragen allow none)", lambda d: vq(d, "O1-V2")["intent"].update({"misconcept": None, "no_misconcept_reason": "openingsvraag"}), "BP21")
+    bp_broken("BP21: a legacy string intent in a knowledge run", lambda d: vq(d, "O1-V1").update({"intent": "tekst"}), "BP21")
+    bp_broken("BP22: a mechanism outside the vocabulary", lambda d: vq(d, "O1-V1")["intent"].update({"mechanism": "slim rekenen"}), "BP22")
+    order = load(R / "31_order.json")
+    keep = json.dumps(order)
+    order["matrix"][1]["focus"] = "Leerlingen vergeten de vaste kosten."
+    order["matrix"][1]["focus_card"] = "X1.2-01-m2"
+    (R / "31_order.json").write_text(json.dumps(order, ensure_ascii=False), encoding="utf-8")
+    ok &= run("BP23: the teacher's focus card is used by no vraag", f"{t}/blueprint_check.py", str(R), *S, expect_fail=True)
+    ok &= check("BP23 reported", "BP23" in run.last)
+    (R / "31_order.json").write_text(keep, encoding="utf-8")
+
+    it = load(R / "33_items/O2.json")
+    v3, v4 = it["vragen"]
+    v3["cv"]["rules"] = ["Als de omzet is berekend met de variabele kosten per brood, het scorepunt niet toekennen."]
+    v3["trap"] = {"card_id": "X1.1-01-m1", "calc": [{"name": "omzet_fout", "expr": "broden * vk_brood", "round": 0}],
+                  "wrong_shown": "€ 1.800", "wrong_conclusion": None, "correct_conclusion": None, "cv_rule_index": 0}
+    v4["cv"]["rules"].append("Als de vaste kosten niet zijn afgetrokken, het eerste scorepunt niet toekennen.")
+    v4["trap"] = {"card_id": "X1.2-01-m1", "calc": [{"name": "winst_fout", "expr": "omzet - vk_tot", "round": 0}],
+                  "wrong_shown": "€ 3.200", "wrong_conclusion": "Ja, de drempel wordt gehaald", "correct_conclusion": "ja de drempel wordt gehaald",
+                  "cv_rule_index": 1}
+    good = json.dumps(it, ensure_ascii=False)
+    (R / "33_items/O2.json").write_text(good, encoding="utf-8")
+    O = ["--opgave", "O2", *S]
+    ok &= run("items_check O2 with traps", f"{t}/items_check.py", str(R), *O)
+    ok &= run("calc_check O2 with traps (IT14)", f"{t}/calc_check.py", str(R), *O)
+    ok &= check("IT14: 2 traps recomputed; same conclusion by chance is a warning", "2 traps recomputed" in run.last
+                and "WARN  IT14 O2-V4" in run.last)
+    ok &= check("traps saved in 33_checks/O2.calc.json", load(R / "33_checks/O2.calc.json")["traps"]["O2-V3"]["wrong_value"] == 1800)
+
+    def it_broken(label, mut, script, code):
+        nonlocal ok
+        d = json.loads(good); mut(d)
+        (R / "33_items/O2.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+        ok &= run(label, f"{t}/{script}", str(R), *O, expect_fail=True)
+        ok &= check(f"{code} reported", f"FAIL  {code}" in run.last)
+    it_broken("IT14: the trap gives the correct answer", lambda d: d["vragen"][0]["trap"]["calc"][0].update({"expr": "broden * prijs"}), "calc_check.py", "IT14")
+    it_broken("IT14: wrong_shown differs from the computed trap", lambda d: d["vragen"][0]["trap"].update({"wrong_shown": "€ 1.900"}), "calc_check.py", "IT14")
+    it_broken("IT14: a trap name that is a data key", lambda d: d["vragen"][0]["trap"]["calc"][0].update({"name": "prijs"}), "calc_check.py", "IT14")
+    it_broken("IT13: planned misconcept but no trap", lambda d: d["vragen"][0].pop("trap"), "items_check.py", "IT13")
+    it_broken("IT13: trap of another card", lambda d: d["vragen"][0]["trap"].update({"card_id": "X1.2-01-m1"}), "items_check.py", "IT13")
+    it_broken("IT13: rule not in CvTE form", lambda d: d["vragen"][0]["cv"].update({"rules": ["Let op de variabele kosten."]}), "items_check.py", "IT13")
+    it_broken("IT13: the word misconcept in a rule", lambda d: d["vragen"][1]["cv"]["rules"].__setitem__(1, "Als het misconcept is gebruikt, het eerste scorepunt niet toekennen."), "items_check.py", "IT13")
+    (R / "33_items/O2.json").write_text(good, encoding="utf-8")
+
+    print("# specs/38 step 5 - misconception check, cv-only repair shortcut")
+    ok &= run("misconcept_cards", f"{t}/misconcept_cards.py", str(R))
+    mc = load(R / "34_misconcept_cards/O2.json")
+    ok &= check("cards file: per vraag only misconception and typical wrong answer",
+                [sorted(v) for v in mc["vragen"]] == [["card_id", "misconception", "typical_wrong_answer", "vraag"]] * 2)
+    ans = lambda n, nums: {"vraag": n, "answer_text": "…", "numbers": [{"label": "x", "value": x} for x in nums],
+                           "confidence": "medium", "ambiguity_notes": []}
+    def misc(answers):
+        (R / "34_misconcept").mkdir(exist_ok=True)
+        (R / "34_misconcept/O2.json").write_text(json.dumps({"opgave_id": "O2", "answers": answers}), encoding="utf-8")
+        run("misconcept_check", f"{t}/misconcept_check.py", str(R), "--opgave", "O2")
+        return {r["vraag_id"]: r for r in load(R / "34_misconcept_check.json")["opgaven"][0]["vragen"]}
+    m = misc([ans(3, [1800]), ans(4, [5000, 1800, 3200])])
+    ok &= check("V3 caught at the trap value; V4 deels (the trap reaches the correct conclusion by chance)",
+                m["O2-V3"]["catches"] == "ja" and m["O2-V3"]["trap_realised"] and m["O2-V4"]["catches"] == "deels")
+    m = misc([ans(3, [5000]), ans(4, [800])])
+    ok &= check("the misconception answer holds the correct value -> nee (warning)", m["O2-V3"]["catches"] == "nee"
+                and "not caught" in run.last and m["O2-V4"]["catches"] == "nee")
+    d = json.loads(good); d["vragen"][1]["trap"].update({"wrong_conclusion": "nee", "correct_conclusion": "ja"})
+    (R / "33_items/O2.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    m = misc([ans(3, [1800]), ans(4, [800])])
+    ok &= check("same number, other conclusion -> deels with a note", m["O2-V4"]["catches"] == "deels" and "conclusion" in m["O2-V4"]["note"])
+    m = misc([ans(3, [1800])])
+    ok &= check("no answer for V4 -> missing", m["O2-V4"]["status"] == "missing")
+    (R / "33_items/O2.json").write_text(good, encoding="utf-8")
+
+    SB = f"{t}/student_build.py"
+    run("student_build O2 (writes the scoring fingerprint)", SB, str(R), "--opgave", "O2")
+    ok &= run("check-unchanged after no change: exit 0", SB, str(R), "--opgave", "O2", "--check-unchanged")
+    d = json.loads(good); d["vragen"][0]["cv"]["rules"][0] = "Als de omzet is berekend zonder de prijs, het scorepunt niet toekennen."
+    d["vragen"][0]["cv"]["model_answer"] += " (Aangevuld.)"
+    (R / "33_items/O2.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    ok &= run("a cv-only repair: exit 0 (no full T4)", SB, str(R), "--opgave", "O2", "--check-unchanged")
+    d2 = json.loads(json.dumps(d)); sp = d2["vragen"][1]["cv"]["scorepunten"]; sp[0]["points"] += 1; sp[1]["points"] -= 1
+    (R / "33_items/O2.json").write_text(json.dumps(d2, ensure_ascii=False), encoding="utf-8")
+    ok &= run("scorepunt points moved: exit 1 (full T4)", SB, str(R), "--opgave", "O2", "--check-unchanged", expect_fail=True)
+    ok &= check("names the scoring structure", "scoring structure" in run.last)
+    d3 = json.loads(json.dumps(d)); d3["vragen"][0]["task"] = d3["vragen"][0].get("task", "") + " Rond af op hele euro's."
+    (R / "33_items/O2.json").write_text(json.dumps(d3, ensure_ascii=False), encoding="utf-8")
+    run("re-sync after the scorepunt test", SB, str(R), "--opgave", "O2")
+    (R / "33_items/O2.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    ok &= run("student text changed: exit 1 (full T4)", SB, str(R), "--opgave", "O2", "--check-unchanged", expect_fail=True)
+    ok &= check("names the student text", "student text" in run.last)
+    (R / "33_items/O2.json").write_text(good, encoding="utf-8")
+
+    print("# specs/38 step 6 - variants (--file on the checks, variants_report, keuze schema)")
+    VD = R / "33_varianten"; VD.mkdir(exist_ok=True)
+    A = json.loads(good)
+    for v in A["vragen"]:
+        v["variant_mechanism"] = intent_of_(v["vraag_id"], bp)["mechanism"]
+    B = json.loads(json.dumps(A))
+    B["vragen"][0]["variant_mechanism"] = "terugredeneren vanuit een uitkomst"
+    B["vragen"][0]["task"] = B["vragen"][0].get("task", "") + " Laat zien hoe je aan je antwoord komt."
+    (VD / "O2.A.json").write_text(json.dumps(A, ensure_ascii=False), encoding="utf-8")
+    (VD / "O2.B.json").write_text(json.dumps(B, ensure_ascii=False), encoding="utf-8")
+    before = (R / "33_items/O2.json").read_bytes()
+    for x in ("A", "B"):
+        F = ["--opgave", "O2", "--file", str(VD / f"O2.{x}.json"), *S]
+        ok &= run(f"items_check --file O2.{x}", f"{t}/items_check.py", str(R), *F)
+        ok &= run(f"calc_check --file O2.{x}", f"{t}/calc_check.py", str(R), *F)
+        ok &= run(f"figures --file O2.{x}", f"{t}/figures.py", str(R), *F)
+        ok &= run(f"overlap_check --file O2.{x}", f"{t}/overlap_check.py", str(R), *F)
+    ok &= check("variant reports under 33_checks/O2.A.* and O2.B.*; 33_items/O2.json untouched",
+                all((R / "33_checks" / f"O2.{x}{e}").exists() for x in "AB" for e in (".json", ".calc.json", ".figures.json", ".overlap.json"))
+                and (R / "33_items/O2.json").read_bytes() == before)
+    d = json.loads(json.dumps(bp))
+    d["opgaven"] = [o for o in d["opgaven"] if o["opgave_id"] == "O2"]
+    keep_bp = (R / "32_blueprint.json").read_text(encoding="utf-8")
+    (R / "32_blueprint.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    ok &= run("variants_report", f"{t}/variants_report.py", str(R))
+    vm = (R / "output/varianten.md").read_text(encoding="utf-8")
+    ok &= check("varianten.md: misconcept, A and B mechanisms, the trap's wrong value next to the correct one",
+                "*Misconcept X1.1-01-m1:*" in vm and "**Variant B** — mechanisme *terugredeneren vanuit een uitkomst*" in vm
+                and "*Fout antwoord van het misconcept:* € 1.800 (goed: € 5.000)" in vm and "dezelfde intro en bronnen" in vm)
+    (VD / "O2.B.json").unlink()
+    ok &= run("variants_report without a B file fails", f"{t}/variants_report.py", str(R), expect_fail=True)
+    (R / "32_blueprint.json").write_text(keep_bp, encoding="utf-8")
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from common import validate_schema  # noqa: E402
+    k_ok = {"reviewed_at": "2026-11-29", "read_back": True, "keuzes": [{"vraag": "O2-V3", "keuze": "B"}, {"vraag": "O2-V4", "keuze": "geen", "opmerking": "Te makkelijk."}]}
+    k_bad = {"reviewed_at": "2026-11-29", "read_back": True, "keuzes": [{"vraag": "O2-V4", "keuze": "geen"}]}
+    ok &= check("variant_choice: 'geen' needs a remark", not validate_schema(k_ok, "variant_choice.schema.json")
+                and validate_schema(k_bad, "variant_choice.schema.json"))
+
+    print("# specs/38 step 7 - kennis.py record-use, blind_compare.py")
+    kd = subj / "fixturevak/kennis"; kd.mkdir(parents=True, exist_ok=True)
+    (kd / "misconcepten.json").write_text(json.dumps({"subject": "fixturevak", "criteria_version": "x",
+        "cards": [scope["groups"][0]["cards"][0], scope["groups"][1]["cards"][0]]}, ensure_ascii=False), encoding="utf-8")
+    (R / "output").mkdir(exist_ok=True)
+    (R / "output/toets.json").write_text(json.dumps({"toets_id": "fx-toets"}), encoding="utf-8")
+    misc([ans(3, [1800]), ans(4, [5000, 1800, 3200])])
+    K = ["scripts/toets/kennis.py"]
+    ok &= run("record-use", *K, "record-use", "fixturevak", str(R), *S)
+    cards = {c["card_id"]: c for c in load(kd / "misconcepten.json")["cards"]}
+    ok &= check("used_in per vraag with the catch result", [(u["vraag_id"], u["catches"]) for u in cards["X1.1-01-m1"]["used_in"]]
+                == [("O1-V1", None), ("O1-V2", None), ("O2-V3", "ja")] and cards["X1.2-01-m1"]["used_in"][0]["catches"] == "deels")
+    tf = R / "teacher.json"
+    tf.write_text(json.dumps({"items": [{"vraag_id": "O2-V3", "oordeel": "weg", "opmerking": "te makkelijk"}]}), encoding="utf-8")
+    ok &= run("record-use --teacher (idempotent per toets and vraag)", *K, "record-use", "fixturevak", str(R), *S, "--teacher", str(tf))
+    u = [u for u in load(kd / "misconcepten.json")["cards"][0]["used_in"] if u["vraag_id"] == "O2-V3"]
+    ok &= check("one entry, teacher verdict added, catch kept", len(u) == 1 and u[0]["teacher"] == "weg" and u[0]["catches"] == "ja")
+
+    R2 = pipeline_run(tmp, subj, bank, S, "toets_kennis_oud")
+    ok &= run("blind_compare build", f"{t}/blind_compare.py", "build", str(R), "--against", str(R2))
+    key = load(R / "blind-sleutel.json")["items"]
+    bv = (R / "output/blind-vergelijking.md").read_text(encoding="utf-8")
+    ok &= check("8 vragen, 4 per origin; no origin and no cv rule in the teacher's file",
+                len(key) == 8 and sum(1 for k_ in key if k_["origin"] == "nieuw") == 4
+                and "nieuw" not in bv.lower().replace("nieuwe", "") and "niet toekennen" not in bv)
+    verdict = {"items": [{"nr": k_["nr"], "oordeel": "goed" if k_["origin"] == "nieuw" else "weg"} for k_ in key]}
+    (R / "oordeel.json").write_text(json.dumps(verdict), encoding="utf-8")
+    ok &= run("blind_compare tally", f"{t}/blind_compare.py", "tally", str(R), str(R / "oordeel.json"))
+    tel = (R / "output/blind-telling.md").read_text(encoding="utf-8")
+    ok &= check("tally per origin and the mechanisms of the good new vragen", "| nieuw | 4 | 0 | 0 | 4 |" in tel and "| oud | 0 | 0 | 4 | 4 |" in tel
+                and "grondslag kiezen: 1×" in tel)
+    verdict["items"] = verdict["items"][1:]
+    (R / "oordeel.json").write_text(json.dumps(verdict), encoding="utf-8")
+    ok &= run("tally refuses a missing verdict", f"{t}/blind_compare.py", "tally", str(R), str(R / "oordeel.json"), expect_fail=True)
+    return ok
+
+
+def intent_of_(vid, bp):
+    sys.path.insert(0, str(ROOT / "scripts" / "toets"))
+    from kcommon import intent_of  # noqa: E402
+    return intent_of(next(v for o in bp["opgaven"] for v in o["vragen"] if v["vraag_id"] == vid))
 
 
 def step5(tmp: Path, subj: Path, bank: Path, S: list[str]) -> bool:

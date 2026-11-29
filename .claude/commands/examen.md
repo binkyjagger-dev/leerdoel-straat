@@ -1,15 +1,15 @@
 ---
-description: Examen-straat — link central exams (CvTE opgaven + correctievoorschrift) per scorepunt to the success criteria of a /generate run and add them to the subject's cumulative exam bank: ingest → intake (one pause) → candidates → two judges per opgave → merge → verifier + one repair round → bank → export (points per criterion/leerdoel/domein, lookup index) → E7 pattern/knob labels and the reference profile (specs/26). `--label` labels exams already in the bank (E0 + E7 only).
-argument-hint: <exam-folder> [<exam-folder> ...] --subject <slug> [--from <generate-run-id>] [--replace] [--rebuild] [--run-id <id>]  |  --label --subject <slug> [--exam <exam_id> ...] [--fields <f1,f2>] [--replace]
+description: Examen-straat — link central exams (CvTE opgaven + correctievoorschrift) per scorepunt to the success criteria of a /generate run and add them to the subject's cumulative exam bank: ingest → intake (one pause) → candidates → two judges per opgave → merge → verifier + one repair round → bank → export (points per criterion/leerdoel/domein, lookup index) → E7 pattern/knob labels and the reference profile (specs/26) → E8 mechanism cards and Cito p-values (specs/38). `--label` labels exams already in the bank (E0 + E7 only); `--mechanisms` writes mechanism cards for exams already in the bank (E0 + E8 only).
+argument-hint: <exam-folder> [<exam-folder> ...] --subject <slug> [--from <generate-run-id>] [--replace] [--rebuild] [--run-id <id>]  |  --label --subject <slug> [--exam <exam_id> ...] [--fields <f1,f2>] [--replace]  |  --mechanisms --subject <slug> [--exam <exam_id> ...] [--complete] [--replace]
 allowed-tools: Bash, Read, Write, Glob, Agent, AskUserQuestion, TaskCreate, TaskUpdate
 ---
 
 You are the **orchestrator** of the examen-straat. You own control flow and files; you never judge links, write quotes or set points yourself. Follow `specs/23-examen-pipeline.md` and `specs/24-examen-verification.md`. Arguments: `$ARGUMENTS`. Python command: `python3` if `python3 --version` succeeds, else `python` (on Windows `python3` can be the Microsoft Store stub) — use that spelling everywhere and tell every subagent which one. Scratch directory for subagents' helper files: the session scratchpad if you have one, else `runs/<run_id>/_scratch/` — tell every subagent; nothing else is written into the run folder by agents.
 
-If a new agent type (`exam-ingest`, `exam-judge`, `item-labeller`) is not available in this session, launch a general-purpose agent whose prompt starts with "Act as the agent defined in `.claude/agents/<name>.md` (read it first)."
+If a new agent type (`exam-ingest`, `exam-judge`, `item-labeller`, `exam-mechanist`) is not available in this session, launch a general-purpose agent whose prompt starts with "Act as the agent defined in `.claude/agents/<name>.md` (read it first)."
 
 ## E0 Set up
-- With `--label`: follow the section *`--label`* at the end instead (E0 there, then E7 only).
+- With `--label`: follow the section *`--label`* at the end instead (E0 there, then E7 only). With `--mechanisms`: the section *`--mechanisms`* (E0 there, then E8 only).
 - Parse: one or more exam folders (a folder with `*-o.pdf` and `*-c.pdf`, or a parent folder with one subfolder per exam), `--subject`, optional `--from` (a `/generate` run id), `--replace`, `--rebuild`, `--run-id` (default `YYYYMMDD-HHMM-examen-<subject>`).
 - `python3 scripts/decisions.py init <subject>` (idempotent).
 - Bank `B = subjects/<subject>/examenbank`. Criteria version:
@@ -18,7 +18,7 @@ If a new agent type (`exam-ingest`, `exam-judge`, `item-labeller`) is not availa
   - `--rebuild --from <new>`: move `B` to `subjects/<subject>/examenbank.<old criteria_run>/` (ask the user first with AskUserQuestion; this is the one destructive step); the exam folders = the folders of every `files.o` in the old register, plus any given on the command line.
 - Exams already in the bank (exam id from the file name, `vw-0400-a-25-1-o.pdf` → `vwo-2025-tv1`): without `--replace`, ask the user once (AskUserQuestion) per batch: replace or skip them — before any agent runs.
 - Create `R = runs/<run_id>/` with `text/`. Criteria: copy `runs/<criteria_run>/04_groups_student.json` → `R/20_criteria.json` and `runs/<criteria_run>/01_source_units.json` → `R/20_source_units.json`; when the run folder is gone and the bank exists, copy `B/criteria.json` and `B/source_units.json` instead. Write `run.json`: `{run_id, subject, criteria_run, exams: [], judge_batch: 4, max_repair_rounds: 1, status: "running", started_at}`.
-- Task list E1–E7.
+- Task list E1–E8.
 
 After each step run its validator; on failure re-launch the same agent once with the output; on a second failure set `status: "aborted"` and stop.
 
@@ -54,6 +54,14 @@ For every opgave launch agent `exam-judge` twice — letter `A` and letter `B` �
 6. `python3 scripts/exam/exam_metrics.py <subject> --exam <each exam of the run>` → `B/metrics/<exam_id>.json` (text counts for the house rules, specs/36 §3.1). An EM4 failure (the parse does not reproduce the exam's vragen/points) → report it; the exam then has no metrics. When `B/metrics/_proposed_decisions.json` exists (duration not on the cover): `python3 scripts/decisions.py add S B/metrics/_proposed_decisions.json --run <run_id>`; after the answer `exam_metrics.py <subject> --duration <exam_id>=<min> --decision <id>`.
 7. `python3 scripts/exam/profile_build.py <subject>` → `B/profiel/referentieprofiel.json`, `referentieprofiel.md`, `patronen_stats.json` (rebuilt from all labels and metrics of the bank, with the `house_rules` block; fails on a conservation error — then report, do not edit the profile). A PB3 warning "labelled before specs/36" means route and direction of that exam are *onbekend* until `--label --fields route,direction`.
 
+
+## E8 Mechanism cards (specs/38 §4)
+1. **TIA** (tijdvak-1 exams only; Cito publishes none for tijdvak 2). Per exam without `B/tia/<exam_id>.json`: ask the teacher once for all of them (AskUserQuestion) for the Excel *Booklet Tia* of cito.nl (centrale examens vo > voor docenten > examengegevens > <niveau> <jaar> tijdvak 1), or *zonder p-waarden verder*. Then `python3 scripts/exam/tia_import.py <subject> <exam_id> <xlsx> --source <url or file name>`. A refusal (question numbers or max scores differ from the bank) → report it; never pass `--force` without the teacher.
+2. Per exam without `B/mechanismen/<exam_id>.json` (with `--replace`: also those with one; with `--complete`: those with one get `--complete <file>` in the prompt): one agent `exam-mechanist`, all exams **in the same message** (separate Agent calls). Prompt: R, subject, exam id, output path `B/mechanismen/<exam_id>.json`, Python command, scratch directory, "answered decisions only (`R/decisions_snapshot.json`, `effective_answer`)".
+3. `python3 scripts/exam/check_mechanisms.py <subject> <exam_id> --texts R/text` per exam. A failure → relaunch that mechanist once with the report lines; a second failure → report it and leave the file out (move it to `R/27_mechanismen.failed/<exam_id>.json`).
+4. Proposed mechanisms (`proposed_mechanisms` in any file): `python3 scripts/decisions.py add <subject> <file> --run <run_id>` after mapping each proposal to a question `{question, context, options: ["opnemen als vakmechanisme", "onder <bestaande naam>", "niet opnemen"], proposed, impact: "low", key, applies_to: ["mechanisms"]}` (write that file to `R/27_proposed_mechanisms.json`). After the teacher's answer: `python3 scripts/toets/kennis.py mechanism-add <subject> <decision_id> <entries.json>`. Never add a mechanism yourself.
+5. `python3 scripts/toets/kennis.py merge <subject>`, `kennis.py validate <subject> --texts R/text` (must pass) and `kennis.py report <subject>` → `subjects/<subject>/kennis/output/kennis-kaartjes.md`.
+
 Set `status: "done"`, `finished_at`.
 
 ## `--label` — label exams already in the bank (E0 + E7 only)
@@ -65,8 +73,15 @@ Set `status: "done"`, `finished_at`.
 - Then E7 steps 1–7. The links come from the bank (`label_merge.py` reads `B/links/` when `R` has no `24_mappings.json`); `bank_labels_add.py` checks that every question's points equal its scorepunten in the bank.
 - Report: per exam questions labelled, field confidence split, disputes left, new-pattern proposals, the profile's label and path `B/profiel/referentieprofiel.md`.
 
+## `--mechanisms` — mechanism cards for exams already in the bank (E0 + E8 only)
+`/examen --mechanisms --subject <s> [--exam <exam_id> …] [--complete] [--replace]`:
+- Bank `B` must exist. Exams = the `--exam` ids, default every exam in `B/register.json` without `B/mechanismen/<exam_id>.json`. `--complete`: exams whose file covers fewer vragen than the links say (`check_mechanisms.py` MC2 warnings, e.g. the proef files of 2026-11, which cover only six leerdoelen); the mechanist keeps the existing cards and adds the missing ones. `--replace`: write the named exams anew.
+- Create `R` with `text/` (run id default `YYYYMMDD-HHMM-examen-<subject>-mech`); `run.json` with `mechanisms_only: true`; `decisions.py snapshot S R`; re-extract the text with `exam_text.py` and `validate_exam.py` as in *`--label`*.
+- Then E8 steps 1–5.
+- Report: per exam cards, skipped, mechanisms used, p-values (yes/no), NIEUW proposals; path `subjects/<s>/kennis/output/kennis-kaartjes.md`.
+
 ## Report (≤ 10 lines)
-Per exam: scorepunten, points linked / *buiten huidige syllabus* (of max), confidence split, Bloom split, *examen boven/onder criterium*, disputes left. Labels: questions labelled, disputed fields left, new-pattern proposals. Bank: number of exams (labelled), criteria never tested, the reference profile's label. New open decisions. Paths: `B/output/opzoekindex.csv`, `punten_per_leerdoel.csv`, `examenbank.xlsx`, `overzicht.md`, `bevindingen.md`, `B/profiel/referentieprofiel.md`.
+Per exam: scorepunten, points linked / *buiten huidige syllabus* (of max), confidence split, Bloom split, *examen boven/onder criterium*, disputes left. Labels: questions labelled, disputed fields left, new-pattern proposals. Mechanisms: cards per exam, NIEUW proposals. Bank: number of exams (labelled), criteria never tested, the reference profile's label. New open decisions. Paths: `B/output/opzoekindex.csv`, `punten_per_leerdoel.csv`, `examenbank.xlsx`, `overzicht.md`, `bevindingen.md`, `B/profiel/referentieprofiel.md`.
 
 ## Rules
 - Paths not contents in prompts. Never write a link, quote, Bloom level, point or label yourself. Never answer a decision yourself. Never edit `B/profiel/` by hand.

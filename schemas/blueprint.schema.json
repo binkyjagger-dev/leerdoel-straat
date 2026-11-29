@@ -318,7 +318,16 @@
           }
         },
         "intent": {
-          "type": "string"
+          "oneOf": [
+            {"type": "string", "description": "legacy (before specs/38)"},
+            {"type": "object", "required": ["text", "misconcept", "mechanism"],
+             "properties": {"text": {"type": "string"},
+                            "misconcept": {"type": ["string", "null"], "description": "approved misconception card id (specs/38 §5.2)"},
+                            "mechanism": {"type": ["string", "null"], "description": "vocabulary name"},
+                            "mechanism_example": {"type": ["string", "null"], "description": "'<exam> v<n>', a mechanism card of R/30_kennis.json"},
+                            "no_misconcept_reason": {"type": ["string", "null"]}},
+             "additionalProperties": false}
+          ]
         },
         "example_refs": {
           "type": "array",

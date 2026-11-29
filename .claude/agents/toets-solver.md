@@ -22,6 +22,13 @@ Read **only**: `<run_dir>/34_student/<opgave_id>.md`, the figure PNGs it refers 
 - `ambiguity_notes`: every place where a reasonable student could read the vraag differently, data that are missing or contradictory, a period or unit that is unclear, an uitwerkbijlage that does not fit. Empty when there is none.
 - Answer vragen that build on an earlier vraag with your own earlier answer.
 
+## Mode `misconcept` (specs/38 §6)
+The task prompt says "mode misconcept" and gives `R/34_misconcept_cards/<opgave>.json`. You then answer **as a VWO student who holds the misconception on each vraag's card** — not as a strong student. Read only `34_student/<opgave>.md`, its figures and that cards file (never the cv, the items, the blueprint or the other solver's answers).
+- For each vraag with a card: apply the card's `misconception` consistently, the way its `typical_wrong_answer` shows, also where it carries over to a later vraag of the opgave. Everything the card does not touch you do correctly.
+- Name every number you compute (as in the normal mode). In `ambiguity_notes` write first `misconcept <card_id>: <where you applied it>`, then any real ambiguity of the vraag.
+- Vragen without a card: answer them correctly (their results may be used later).
+- Output `R/34_misconcept/<opgave>.json` with the same schema (`solver_answers`). `misconcept_check.py` compares it with the cv.
+
 ## Output
 `{"opgave_id": "<id>", "answers": [{"vraag", "answer_text", "numbers", "confidence", "ambiguity_notes"}], "exam_example_errors": []}` — `vraag` is the vraag number as printed ("**2p 3**" → 3). Validate: `python3 -c "import sys; sys.path.insert(0,'scripts'); from common import *; d=load_json('<out>'); print(validate_schema(d,'solver_answers.schema.json') or 'valid')"`. Helper files only in the scratch directory.
 

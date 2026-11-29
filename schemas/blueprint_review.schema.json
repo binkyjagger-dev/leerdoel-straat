@@ -10,7 +10,7 @@
     "entries": {"type": "array", "items": {"oneOf": [
       {"type": "object", "required": ["target", "field", "value"],
        "properties": {"target": {"type": "string", "pattern": "^O[0-9]+(-V[0-9]+)?$"},
-                      "field": {"type": "string", "pattern": "^(context|title|pattern|points|intent|knobs\\.[a-z_]+|scorepunten|builds_on_vragen)$"},
+                      "field": {"type": "string", "pattern": "^(context|title|pattern|points|intent|intent\\.(misconcept|mechanism|mechanism_example|no_misconcept_reason)|knobs\\.[a-z_]+|scorepunten|builds_on_vragen)$"},
                       "value": {},
                       "note": {"type": ["string", "null"]},
                       "accept_deviation": {"type": "boolean"}},

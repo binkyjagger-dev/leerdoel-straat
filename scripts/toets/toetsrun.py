@@ -48,6 +48,12 @@ class ToetsRun:
     def blueprint(self) -> dict:
         return load_json(self.R / "32_blueprint.json")
 
+    def items_file(self, oid: str, argv: list[str]) -> tuple[Path, str]:
+        """The items file a check reads and the tag its reports use: 33_items/<oid>.json and <oid>, or with
+        --file <path> (a variant, specs/38 §5.5) that path and its stem (e.g. 'O1.B')."""
+        f = opt(argv, "--file")
+        return (Path(f), Path(f).stem) if f else (self.R / "33_items" / f"{oid}.json", oid)
+
     def items(self, opgave: str | None = None) -> dict[str, dict]:
         out = {}
         for f in sorted(glob.glob(str(self.R / "33_items" / "*.json"))):

@@ -1,0 +1,231 @@
+{
+  "exam": "vwo-2024-tv1",
+  "in_bank": false,
+  "source": "proef 20261125-2236-proef-kennis-bedrijfseconomie",
+  "cards": [
+    {
+      "vraag": 18,
+      "points": 2,
+      "group_ids": [
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F2.30.4-01-a"
+      ],
+      "p_value": 0.58,
+      "rit": null,
+      "rir": 0.35,
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "mechanism_detail": "eenheidsgrootheden uit een grafiek terugrekenen",
+      "mechanism_also": [],
+      "move": "De verkoopprijs en de variabele kosten per stuk staan niet gegeven, maar moeten uit de lijnen van totale opbrengsten en totale kosten bij één afzetpunt worden teruggerekend; bij de kostenlijn moet eerst het constante deel eraf voordat je deelt.",
+      "skeleton": "Gegeven: een grafiek met de lijnen totale opbrengsten, totale kosten en constante kosten, met waarden bij één afzetniveau, plus elders in de tekst de werkelijk verkochte afzet. Gevraagd: de dekkingsbijdrage per stuk. Valkuil: de totale kosten zonder aftrek van de constante kosten delen, of delen door de werkelijke afzet in plaats van het afzetniveau van het grafiekpunt.",
+      "why_hard": "Een zwakke leerling deelt de totale kosten bij het grafiekpunt door de afzet (integrale kosten per stuk) en trekt dat van de prijs af, of deelt door de werkelijk verkochte aantallen omdat dat getal in de tekst staat; soms wordt de prijs nog door het btw-tarief gedeeld terwijl de grafiek al exclusief btw is.",
+      "cv_signal": "",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 19,
+      "points": 1,
+      "group_ids": [
+        "F2.30.2-02"
+      ],
+      "criteria": [
+        "F2.30.2-02-b"
+      ],
+      "p_value": 0.59,
+      "rit": null,
+      "rir": 0.32,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "rechtstreekse toepassing (werkelijke afzet in plaats van grafiekpunt)",
+      "mechanism_also": [],
+      "move": "Resultaat = werkelijke afzet maal dekkingsbijdrage per stuk min de constante kosten van de periode; het enige punt van aandacht is dat de werkelijke afzet een ander getal is dan het afzetniveau waarop de grafiek is afgelezen.",
+      "skeleton": "Gegeven: de dekkingsbijdrage per stuk (uit de vorige vraag), de constante kosten van de periode en de werkelijke afzet. Gevraagd: het resultaat van de periode met teken. Valkuil: het afzetniveau uit de grafiek gebruiken of het teken vergeten.",
+      "why_hard": "De leerling leest het resultaat bij het grafiekpunt af in plaats van het met de werkelijke afzet te berekenen, of vermeldt niet of het resultaat positief of negatief is.",
+      "cv_signal": "Het teken (voordelig/positief) hoort bij het antwoord.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 20,
+      "points": 4,
+      "group_ids": [
+        "F2.30.3-01",
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F2.30.3-01-a",
+        "F1.28.1-02-c",
+        "F1.28.1-02-d"
+      ],
+      "p_value": 0.49,
+      "rit": null,
+      "rir": 0.33,
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "mechanism_detail": "terugrekenen vanuit een vermogensratio-eis",
+      "mechanism_also": [
+        "grondslag kiezen"
+      ],
+      "move": "Eerst het totale investeringsbedrag bepalen (aanschafprijs plus installatie, inclusief btw omdat die betaald moet worden), dan inzien dat het balanstotaal alleen stijgt met het deel dat niet uit eigen liquide middelen komt; vervolgens vanuit de minimale ratio op het nieuwe balanstotaal terugrekenen naar het benodigde eigen vermogen.",
+      "skeleton": "Gegeven: een beginbalans, de aanschafprijs en bijkomende kosten per stuk exclusief btw, het aantal stuks, het btw-tarief, een deel van de betaling uit bestaande liquide middelen en een minimale solvabiliteit (EV/TV) na de transactie. Gevraagd: de vereiste nieuwe inbreng van eigen vermogen. Valkuil: het balanstotaal met het volle investeringsbedrag laten stijgen of de btw/bijkomende kosten weglaten.",
+      "why_hard": "De leerling vergeet de btw of de installatiekosten in het te financieren bedrag, telt het gebruik van eigen liquide middelen niet als daling van de activa (balanstotaal te hoog), of neemt de ratio alleen over het investeringsbedrag in plaats van over het hele nieuwe balanstotaal.",
+      "cv_signal": "Het vergeten van het aantal stuks kost over de reeks vragen samen slechts één keer een punt; een alternatieve route rekent rechtstreeks het vereiste eigen-vermogensdeel van het nieuwe totaal uit.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 21,
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-01",
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F2.30.3-01-a",
+        "F2.30.3-01-d",
+        "F1.28.1-02-c"
+      ],
+      "p_value": 0.25,
+      "rit": null,
+      "rir": 0.26,
+      "mechanism": "twee tegengestelde effecten afwegen",
+      "mechanism_detail": "twee tegengestelde effecten afwegen (btw als vordering)",
+      "mechanism_also": [
+        "grondslag kiezen"
+      ],
+      "move": "De betaalde btw op een investering is geen deel van het vaste actief maar een vordering op de fiscus en komt dus bij de vlottende activa; tegelijk dalen de liquide middelen met het eigen deel van de betaling, zodat het saldo van beide effecten wordt gevraagd.",
+      "skeleton": "Gegeven: een investering exclusief btw met een btw-tarief, betaling deels uit bestaande liquide middelen en deels met nieuw vermogen dat direct wordt doorbetaald. Gevraagd: de netto verandering van de vlottende activa inclusief liquide middelen. Valkuil: de te vorderen btw over het hoofd zien of het nieuw aangetrokken vermogen als blijvende toename van de liquide middelen tellen.",
+      "why_hard": "De leerling antwoordt alleen met de daling van de liquide middelen, of telt de hele investering inclusief btw als daling, of laat de lening en de inbreng de liquide middelen verhogen alsof ze niet meteen worden uitgegeven.",
+      "cv_signal": "",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 22,
+      "points": 3,
+      "group_ids": [
+        "F1.28.1-02",
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F1.28.1-02-b",
+        "F1.28.1-02-a",
+        "F2.30.4-01-b"
+      ],
+      "p_value": 0.2,
+      "rit": null,
+      "rir": 0.45,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "veranderde voorwaarde doorrekenen (nieuwe constante kosten met tijdsafbakening en resultaatdoel)",
+      "mechanism_also": [
+        "tijdsafbakening"
+      ],
+      "move": "De constante kosten veranderen alleen door de investering en financiering: afschrijving per maand op basis van aanschafwaarde (prijs plus installatie, exclusief btw) min restwaarde, plus de interest van de maand, maar niet de aflossing. Daarna is de benodigde afzet (constante kosten plus gewenst resultaat) gedeeld door de nieuwe dekkingsbijdrage, waarbij het gewenste resultaat een toename is op een eerder berekend resultaat.",
+      "skeleton": "Gegeven: constante kosten van een vorige periode, een investering (aanschafprijs, installatiekosten, restwaarde, levensduur in maanden), een lening met maandelijkse aflossing en interest per maand, een nieuwe dekkingsbijdrage en een resultaatdoel als toename op een eerder resultaat. Gevraagd: de vereiste afzet in één maand. Valkuilen: aflossing als kosten, btw in de afschrijvingsbasis, jaar- in plaats van maandafschrijving, restwaarde vergeten, alleen de toename als doel nemen.",
+      "why_hard": "De leerling telt de aflossing bij de kosten, schrijft af over de prijs inclusief btw of zonder installatiekosten, vergeet de restwaarde, rekent met een jaarbedrag, of deelt alleen (constante kosten plus de toename) door de dekkingsbijdrage zonder het eerdere resultaat mee te nemen; soms wordt ook de oude dekkingsbijdrage gebruikt.",
+      "cv_signal": "Twee punten voor de nieuwe constante kosten (afschrijving en interest), één voor de afzet; het vergeten van het aantal stuks kost slechts één keer een punt over de reeks vragen.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 25,
+      "points": 4,
+      "group_ids": [
+        "F2.30.3-01",
+        "F2.30.3-02"
+      ],
+      "criteria": [
+        "F2.30.3-01-b",
+        "F2.30.3-02-a",
+        "F2.30.3-02-b"
+      ],
+      "p_value": 0.7,
+      "rit": null,
+      "rir": 0.46,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "grondslag kiezen (marge op verkoopprijs, prijzen incl./excl. btw)",
+      "mechanism_also": [],
+      "move": "De winst is gegeven als percentage van de verkoopprijs, dus de kostprijs is het complement daarvan en de verkoopprijs volgt door te delen, niet door een opslag op de kostprijs te zetten. Daarnaast moet per inkoopgegeven worden gezien of het al exclusief btw is of nog van btw ontdaan moet worden.",
+      "skeleton": "Gegeven: constante kosten per jaar met een normale en een verwachte afzet, variabele inkoopposten in partijen (deels exclusief, deels inclusief btw, met verschillende tarieven), en een winstmarge als percentage van de verkoopprijs exclusief btw. Gevraagd: de verkoopprijs exclusief btw per eenheid. Valkuilen: marge als opslag op de kostprijs behandelen, btw verkeerd verwijderen, constante kosten over de verkeerde afzet verdelen.",
+      "why_hard": "De leerling vermenigvuldigt de kostprijs met (1 + margepercentage) in plaats van te delen door (1 - margepercentage), haalt btw ook van een bedrag dat al exclusief btw is of laat de btw in een inclusief-bedrag zitten, en verdeelt de constante kosten over de verwachte in plaats van de normale afzet.",
+      "cv_signal": "Elk deel van de kostprijs (constant, inkoop plus energie, verpakking) en de marge levert een apart punt op.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 26,
+      "points": 2,
+      "group_ids": [
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.31.1-01-a"
+      ],
+      "p_value": 0.51,
+      "rit": null,
+      "rir": 0.39,
+      "mechanism": "resultaat opbouwen uit deelresultaten",
+      "mechanism_detail": "begroot resultaat splitsen in verkoop- en bezettingsresultaat",
+      "mechanism_also": [],
+      "move": "Het verwachte resultaat wordt opgebouwd uit winst per eenheid maal de verwachte afzet plus een correctie omdat de verwachte afzet afwijkt van de normale afzet waarop de constante kosten per eenheid zijn gebaseerd; die correctie is hier nadelig.",
+      "skeleton": "Gegeven: kostprijs met constante kosten per eenheid op basis van een normale afzet, winst per eenheid, en een verwachte afzet die lager is dan de normale. Gevraagd: het verwachte resultaat via verkoopresultaat en bezettingsresultaat, elk met teken. Valkuil: het verkoopresultaat met de normale afzet berekenen of het bezettingsresultaat met het verkeerde teken verwerken.",
+      "why_hard": "De leerling rekent het verkoopresultaat met de normale afzet, vergeet het bezettingsresultaat (en komt te hoog uit), of telt het bezettingsresultaat op in plaats van af te trekken omdat het teken van (verwacht - normaal) niet wordt doorzien.",
+      "cv_signal": "Bij elk deelresultaat moet het teken (positief/negatief) worden vermeld.",
+      "status": "randgeval",
+      "status_note": "Pauze K 2026-11-26: randgevallen (koppeling half passend) weggelaten op besluit docent; alleen status 'actief' gebruiken."
+    },
+    {
+      "vraag": 27,
+      "points": 5,
+      "group_ids": [
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.31.1-01-b",
+        "F2.31.1-01-c"
+      ],
+      "p_value": 0.36,
+      "rit": null,
+      "rir": 0.53,
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "mechanism_detail": "zelf de relevante gegevens kiezen (verschillen toewijzen aan de juiste oorzaak)",
+      "mechanism_also": [
+        "resultaat opbouwen uit deelresultaten"
+      ],
+      "move": "Uit een gedeeltelijk nacalculatorisch overzicht en een toelichting moet per kostenpost worden bepaald of het verschil met de voorcalculatie door de prijs, het verbruik of de bezetting komt, telkens gerekend met de werkelijke afzet als maatstaf; het totaal moet aansluiten op het gerealiseerde resultaat.",
+      "skeleton": "Gegeven: de voorcalculatorische kostprijsopbouw (uit eerdere vragen), een deels ingevuld nacalculatorisch resultaat, en een toelichting met werkelijke afzet, werkelijke verkoopprijs en werkelijke inkoop per post; een deel van de verschillenanalyse staat al ingevuld. Gevraagd: de overige deelresultaten en het totaal. Valkuilen: toegestane kosten op de begrote in plaats van de werkelijke afzet baseren, een prijsverschil als efficiencyverschil boeken (of omgekeerd), tekens omdraaien.",
+      "why_hard": "De leerling vergelijkt werkelijke kosten met de begrote totale kosten (begrote afzet) in plaats van met de toegestane kosten bij de werkelijke afzet, verwisselt prijs- en efficiencyresultaat bij een post waarvan de inkoopprijs gelijk bleef, of rekent het verkoopresultaat met de oorspronkelijke verkoopprijs.",
+      "cv_signal": "Elk deelresultaat levert apart een punt op; het laatste punt vraagt ook een sluitend totaal.",
+      "status": "randgeval",
+      "status_note": "Pauze K 2026-11-26: randgevallen (koppeling half passend) weggelaten op besluit docent; alleen status 'actief' gebruiken."
+    }
+  ],
+  "skipped": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    23,
+    24,
+    28,
+    29,
+    30,
+    31
+  ],
+  "proposed_mechanisms": [],
+  "notes": "p-waarden uit kennis/tia.json (Cito Tia, vwo-2024-tv1). cv-aanvulling verwerkt (v4 puntverdeling 1+1, v11 route met enkelvoudige interest toegestaan, v28 als voorbeeldantwoord); alle drie vallen buiten scope en zijn overgeslagen. Grensgevallen opgenomen: v27 test vooral F2.31.1-02 (prijs-/efficiencyresultaat; buiten scope), opgenomen onder F2.31.1-01 omdat het geheel het gerealiseerde resultaat opbouwt en het verschil met de voorcalculatie verklaart; v26 gebruikt de methode van F2.31.1-02 (verkoop- plus bezettingsresultaat), maar het product is het voorcalculatorische resultaat (F2.31.1-01-a). Grensgevallen overgeslagen: v13 (toevoeging aan voorziening, effect op solvabiliteit) valt niet onder de schulden/afschrijving/kas-bank-feiten van F1.28.1-02; v15 (balans eenmanszaak) is F1.28.3-01; v24 (constant vs variabel) is F2.30.1-02; v5 (emissie uit balansverschillen) is vermogensstructuur. In v25 komen de constante kosten per eenheid op normale afzet uit F2.30.2-03 (buiten scope). v20 en v22 sluiten aan bij het focus-misconcept van F1.28.1-02 (aanschafwaarde = aanschafprijs + installatiekosten, exclusief btw voor de afschrijving; sloopkosten komen in dit examen niet voor); v25 sluit aan bij het focus-misconcept van F2.30.3-02 (winst al in de verkoopprijs opgenomen). v21 en v22 hebben ca. 10% missing en lage p (0,25 / 0,20)."
+}

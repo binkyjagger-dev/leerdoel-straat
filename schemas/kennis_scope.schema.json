@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KennisScope",
+  "description": "R/30_kennis.json — the subject knowledge a toets run may use, written by `kennis.py scope` (specs/38 §5.1): per matrix group the approved misconception cards (filtered by level), the active mechanism cards, the old-toets notes and whether new proposals are needed (pause K). Read by misconcept-proposer, toets-planner and toets-writer; never edited.",
+  "type": "object",
+  "required": ["subject", "run_id", "built_at", "criteria_version", "level", "vocabulary", "groups"],
+  "properties": {
+    "subject": {"type": "string"},
+    "run_id": {"type": "string"},
+    "built_at": {"type": "string"},
+    "criteria_version": {"type": "string"},
+    "level": {"type": ["string", "null"]},
+    "vocabulary": {"type": "array", "items": {"type": "object", "required": ["name", "description", "layer"],
+                   "properties": {"name": {"type": "string"}, "description": {"type": "string"}, "layer": {"type": "string"},
+                                  "example_skeleton": {"type": "string"}}, "additionalProperties": true}},
+    "groups": {"type": "array", "items": {"$ref": "#/$defs/group"}},
+    "pause_k": {"type": "boolean", "description": "true when at least one group needs proposals"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "group": {
+      "type": "object",
+      "required": ["group_id", "points", "focus", "focus_card", "cards", "mechanisms", "old_toets", "need", "need_reasons", "last_review"],
+      "properties": {
+        "group_id": {"type": "string"},
+        "goal": {"type": ["string", "null"]},
+        "points": {"type": "integer"},
+        "focus": {"type": ["string", "null"]},
+        "focus_card": {"type": ["string", "null"]},
+        "cards": {"type": "array", "items": {"type": "object"}, "description": "approved cards of the group (misconceptionCards#/$defs/card)"},
+        "rejected": {"type": "array", "items": {"type": "object", "required": ["card_id", "misconception"],
+                     "properties": {"card_id": {"type": "string"}, "misconception": {"type": "string"}, "status": {"type": "string"}},
+                     "additionalProperties": false}, "description": "afgewezen/vervallen cards: the proposer must not propose them again"},
+        "mechanisms": {"type": "array", "items": {"type": "object"}, "description": "active mechanism cards of the group (mechanismCards#/$defs/card with exam)"},
+        "old_toets": {"type": "array", "items": {"type": "object"}},
+        "need": {"enum": ["none", "propose"]},
+        "need_reasons": {"type": "array", "items": {"type": "string"}},
+        "last_review": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    }
+  }
+}

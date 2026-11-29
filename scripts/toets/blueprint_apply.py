@@ -6,7 +6,8 @@ Usage: blueprint_apply.py <run_dir>
 Reads 32_blueprint_review.json (schema blueprint_review) and 32_blueprint.json. The current blueprint is kept as
 32_blueprint.round<N>.json first. Field entries `{target: "O2" | "O2-V3", field, value, note, accept_deviation}`:
   opgave fields: context (clears context_tags: the planner then fills only the tags), title, context_tags
-  vraag fields:  pattern, points, intent, knobs.<knob>, scorepunten, builds_on_vragen
+  vraag fields:  pattern, points, intent, knobs.<knob>, scorepunten, builds_on_vragen,
+                 intent.misconcept|mechanism|mechanism_example|no_misconcept_reason (specs/38)
 An entry with accept_deviation: true is recorded in `accepted_deviations`; blueprint_check.py then reports the
 BP5–BP9 failure it causes as a warning, and the deviation goes to the verantwoording.
 An entry {action: "replan", note} applies nothing: exit code 3, the orchestrator relaunches the planner with the
@@ -18,10 +19,12 @@ import shutil
 import sys
 from pathlib import Path
 
+from kcommon import intent_of
 from tcommon import LABEL_KNOBS, Report, load_json, save_json, validate_schema
 
 OPGAVE_FIELDS = {"context", "title", "context_tags"}
-VRAAG_FIELDS = {"pattern", "points", "intent", "scorepunten", "builds_on_vragen"} | {f"knobs.{k}" for k in LABEL_KNOBS}
+VRAAG_FIELDS = ({"pattern", "points", "intent", "scorepunten", "builds_on_vragen"} | {f"knobs.{k}" for k in LABEL_KNOBS}
+                | {"intent.misconcept", "intent.mechanism", "intent.mechanism_example", "intent.no_misconcept_reason"})
 
 
 def main(argv: list[str]) -> None:
@@ -65,6 +68,10 @@ def main(argv: list[str]) -> None:
                 continue
             if f.startswith("knobs."):
                 vs[t]["knobs"][f.split(".", 1)[1]] = val
+            elif f.startswith("intent.") or (f == "intent" and isinstance(vs[t].get("intent"), dict) and isinstance(val, str)):
+                it = intent_of(vs[t])  # specs/38: a teacher's intent text keeps the planned card and mechanism
+                it["text" if f == "intent" else f.split(".", 1)[1]] = val
+                vs[t]["intent"] = it
             else:
                 vs[t][f] = val
         else:

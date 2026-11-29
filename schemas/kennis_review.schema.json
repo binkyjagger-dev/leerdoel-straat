@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KennisReview",
+  "description": "subjects/<vak>/kennis/reviews/<date>[-n].json — a transcribed teacher review of misconception cards (pause K, T1 focus, specs/38 §5.1/§5.4). Applied only by `kennis.py review` (D1). The orchestrator reads the entries back to the teacher before applying them (read_back: true).",
+  "type": "object",
+  "required": [
+    "subject",
+    "reviewed_at",
+    "occasion",
+    "read_back",
+    "entries"
+  ],
+  "properties": {
+    "subject": {
+      "type": "string"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "occasion": {
+      "type": "string",
+      "description": "e.g. 'pauze K run 20261125-2236-…', 'T1 focus run …'"
+    },
+    "run_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "proposals_file": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "path (repo-relative) of the proposals the entries refer to"
+    },
+    "read_back": {
+      "const": true
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "groups_reviewed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "groups the teacher reviewed at this pause even without an entry (e.g. no new proposals were found)"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": [
+        "action"
+      ],
+      "properties": {
+        "action": {
+          "enum": [
+            "approve",
+            "reject",
+            "edit",
+            "add",
+            "retire"
+          ],
+          "description": "approve/reject: a voorstel card or a proposal; edit: an approved card → new id, old one vervallen; add: a teacher card (status goedgekeurd); retire: an approved card → vervallen"
+        },
+        "card_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "existing card (approve, reject, edit, retire)"
+        },
+        "proposal_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "proposal in `proposals_file` (approve, reject, edit)"
+        },
+        "changes": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "edit: the fields that change (misconception, typical_wrong_answer, catching_question, criteria, levels, evidence_strength)"
+        },
+        "card": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "add: the card body (misconceptionCards#/$defs/card_body)"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "the teacher's words, Dutch"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -60,7 +60,9 @@ def main(argv: list[str]) -> None:
     R, oid = Path(argv[1]), opt(argv, "--opgave")
     rep = Report(f"overlap_check {oid}")
     run = ToetsRun(R, subjects_opt(argv))
-    it = load_json(R / "33_items" / f"{oid}.json")
+    path = Path(opt(argv, "--file")) if opt(argv, "--file") else R / "33_items" / f"{oid}.json"
+    out_tag = path.stem if opt(argv, "--file") else oid
+    it = load_json(path)
     allow = [tokens(p) for p in run.allowlist() if p.strip()]
     parts = [("intro", it["intro"])]
     for v in it["vragen"]:
@@ -83,7 +85,7 @@ def main(argv: list[str]) -> None:
             rep.fail("OV", f"{mine[sh]}: shares '{' '.join(sh)}' with {Path(f).parent.name}/{Path(f).name}")
     rep.info("OV", f"{len(mine)} shingles of {oid} compared with {len(exam_files)} exam files; {hits} shared; "
                    f"{len(allow)} allowlist phrases")
-    rep.print_and_exit(str(R / "33_checks" / f"{oid}.overlap.json"))
+    rep.print_and_exit(str(R / "33_checks" / f"{out_tag}.overlap.json"))
 
 
 if __name__ == "__main__":

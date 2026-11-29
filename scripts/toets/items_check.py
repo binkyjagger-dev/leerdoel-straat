@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """T3 — checks IT1–IT7 on one opgave written by the toets-writer (specs/34 §3).
 
-Usage: items_check.py <run_dir> --opgave <id> [--subjects <dir>]
+Usage: items_check.py <run_dir> --opgave <id> [--file <items.json>] [--subjects <dir>]
+(--file: check a variant, e.g. 33_varianten/O1.B.json; reports go to 33_checks/<file stem>.json, specs/38 §5.5)
 
 IT1 schema toets_items; vraag ids, numbers and points = blueprint; scorepunten (seq, points, criterion) = blueprint
 IT2 cv: maximumscore = points; scorepunt points sum to it; every scorepunt has text
@@ -20,6 +21,9 @@ IT6 conventions: "€ " with a space; btw value = the order's / conventions.md d
     another rate); a stem names "informatiebron n" for every source whose data its calcs use; a schema vraag
     mentions the uitwerkbijlage
 IT7 the task's asking verb fits the pattern's stem_forms (warning, like MB2)
+IT13 (specs/38 §5.3, only with R/30_kennis.json) a vraag whose blueprint intent names a misconcept has a trap with that
+    card_id, a cv rule at cv_rule_index in CvTE form ("Als …, het … scorepunt niet toekennen."), and a calculation or a
+    wrong conclusion; the word "misconcept" appears nowhere in rules, model answer or vraag text
 specs/36 §6 (house_checks.py; CE limits from the reference profile's house_rules, info without them):
 IT8 form: `task` present, starts with an asking verb or is a question, ≤ CE words_task p90; n_tasks = planned and
     ≤ the pattern's max_tasks
@@ -39,6 +43,7 @@ import sys
 from pathlib import Path
 
 import house_checks
+from kcommon import cv_rule_ok, intent_of, kennis_scope
 from nlnum import REF_RE, close, names_in, scan_numbers, shown_value
 from tcommon import Report, kinds_of, lead_task, load_json, pattern_codes, validate_schema, vraag_text
 from toetsrun import ToetsRun, opt, subjects_opt
@@ -91,9 +96,10 @@ def main(argv: list[str]) -> None:
     R, oid = Path(argv[1]), opt(argv, "--opgave")
     rep = Report(f"items_check {oid}")
     run = ToetsRun(R, subjects_opt(argv))
-    out_json = str(R / "33_checks" / f"{oid}.json")
+    path, out_tag = run.items_file(oid, argv)
+    out_json = str(R / "33_checks" / f"{out_tag}.json")
     (R / "33_checks").mkdir(exist_ok=True)
-    it = load_json(R / "33_items" / f"{oid}.json")
+    it = load_json(path)
     errs = validate_schema(it, "toets_items.schema.json")
     for e in errs[:10]:
         rep.fail("IT1", e)
@@ -253,10 +259,41 @@ def main(argv: list[str]) -> None:
                  for f in run.pidx[c]["stem_forms"] if f.split() and f.split()[0][0].isupper()}
         if verbs and not any(re.search(rf"\b{re.escape(x)}\b", lead_task(v)[1].lower()) for x in verbs):
             rep.warn("IT7", f"{vid}: task has none of the asking verbs of {b['pattern']} ({', '.join(sorted(verbs))})")
+    # IT13 trap and cv rule (specs/38 §5.3; only in a run with R/30_kennis.json)
+    if kennis_scope(R) is not None:
+        for vid, v in iv.items():
+            b = bv.get(vid)
+            if not b:
+                continue
+            it_ = intent_of(b)
+            trap = v.get("trap")
+            if it_["misconcept"]:
+                if not trap:
+                    rep.fail("IT13", f"{vid}: the blueprint plans misconcept {it_['misconcept']} but the vraag has no trap")
+                    continue
+                if trap["card_id"] != it_["misconcept"]:
+                    rep.fail("IT13", f"{vid}: trap.card_id {trap['card_id']} != planned misconcept {it_['misconcept']}")
+                rules = v["cv"]["rules"]
+                i = trap["cv_rule_index"]
+                if i >= len(rules):
+                    rep.fail("IT13", f"{vid}: cv_rule_index {i}, but the cv has {len(rules)} rules")
+                elif not cv_rule_ok(rules[i]):
+                    rep.fail("IT13", f"{vid}: rule {i} is not in CvTE form ('Als …, het … scorepunt niet toekennen.'): {rules[i][:80]}")
+                if not trap["calc"] and not trap.get("wrong_conclusion"):
+                    rep.fail("IT13", f"{vid}: the trap has neither a calculation nor a wrong conclusion")
+                if trap.get("defused_by_teacher"):
+                    rep.info("IT13", f"{vid}: the teacher knowingly defused the trap (pause V); shown in the verantwoording")
+            elif trap:
+                rep.warn("IT13", f"{vid}: a trap, but the blueprint plans no misconcept")
+            for t in [*v["cv"]["rules"], v["cv"]["model_answer"], *lead_task(v)]:
+                if re.search(r"misconcept", t, re.I):
+                    rep.fail("IT13", f"{vid}: the word 'misconcept' in a cv rule, model answer or vraag text")
+                    break
     # IT8–IT11, RB (specs/36 §6)
     gp = run.subjects / run.subject / "glossary.json"
-    measured = house_checks.check_opgave(rep, run, it, og, bv, load_json(gp) if gp.exists() else None, run.items())
-    save_measured(R, oid, measured)
+    all_items = {**run.items(), oid: it}  # a variant (--file) replaces its opgave in the toets-level budget
+    measured = house_checks.check_opgave(rep, run, it, og, bv, load_json(gp) if gp.exists() else None, all_items)
+    save_measured(R, out_tag, measured)
     rep.info("IT1", f"{oid}: {len(it['vragen'])} vragen, {len(data)} data values, {len(it['sources'])} sources checked")
     rep.print_and_exit(out_json)
 

@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MechanismVocabulary",
+  "description": "data/toets/mechanisms.json (base vocabulary, specs/38 D2). The subject layer subjects/<vak>/kennis/mechanismen_vak.json validates against #/$defs/subject_layer and is written only by `kennis.py mechanism-add` against an answered decision.",
+  "type": "object",
+  "required": [
+    "layer",
+    "version",
+    "mechanisms"
+  ],
+  "properties": {
+    "layer": {
+      "const": "base"
+    },
+    "version": {
+      "type": "string"
+    },
+    "mechanisms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/mechanism"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "mechanism": {
+      "type": "object",
+      "required": [
+        "name",
+        "description",
+        "example_skeleton",
+        "status"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 3,
+          "pattern": "^[a-zà-ÿ0-9 ,()/'-]+$",
+          "description": "Dutch, lower case, the thinking move (not the asking verb)"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 10
+        },
+        "example_skeleton": {
+          "type": "string",
+          "minLength": 10
+        },
+        "status": {
+          "enum": [
+            "active",
+            "retired"
+          ]
+        },
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "subject_entry": {
+      "type": "object",
+      "required": [
+        "name",
+        "description",
+        "example_skeleton",
+        "status",
+        "decision",
+        "added_at"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 3,
+          "pattern": "^[a-zà-ÿ0-9 ,()/'-]+$",
+          "description": "Dutch, lower case, the thinking move (not the asking verb)"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 10
+        },
+        "example_skeleton": {
+          "type": "string",
+          "minLength": 10
+        },
+        "status": {
+          "enum": [
+            "active",
+            "retired"
+          ]
+        },
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decision": {
+          "type": "string"
+        },
+        "added_at": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "subject_layer": {
+      "type": "object",
+      "required": [
+        "subject",
+        "entries"
+      ],
+      "properties": {
+        "subject": {
+          "type": "string"
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/subject_entry"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
