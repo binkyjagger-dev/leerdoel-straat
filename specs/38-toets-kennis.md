@@ -166,11 +166,11 @@ Extra input: `R/30_kennis.json`. Per vraag `intent` becomes an object:
 
 | Id | Rule |
 |---|---|
-| BP10 | Error: `misconcept` is not an approved card of a group that one of the vraag's scorepunten belongs to. |
-| BP11 | Error: `misconcept` is null without a reason, or more than ⌊n_vragen/6⌋ vragen have no misconcept. |
-| BP12 | Error: `mechanism` is not in the vocabulary. Warning: a mechanism is used more than 3× in the toets. |
-| BP13 | Error: a matrix `focus` card (§5.4) has no vraag. |
-| BP14 | Warning: a pittige vraag (Bloom ≥ analyseren or steps ≥ 3) has a mechanism whose example has p ≥ 0.7. |
+| BP20 | Error: `misconcept` is not an approved card of a group that one of the vraag's scorepunten belongs to. |
+| BP21 | Error: `misconcept` is null without a reason, or more than ⌊n_vragen/6⌋ vragen have no misconcept. |
+| BP22 | Error: `mechanism` is not in the vocabulary. Warning: a mechanism is used more than 3× in the toets. |
+| BP23 | Error: a matrix `focus` card (§5.4) has no vraag. |
+| BP24 | Warning: a pittige vraag (Bloom ≥ analyseren or steps ≥ 3) has a mechanism whose example has p ≥ 0.7. |
 
 `bouwplan.md` shows per vraag the card (short text) and the mechanism.
 
@@ -201,7 +201,7 @@ form only). New in the items schema, per vraag:
 A matrix row may carry `focus` (Dutch teacher text). The form gets a text field per leerdoel. In T1 the orchestrator
 reads it back and makes it a card `{source: docent, status: goedgekeurd}` through `kennis.py review` (with the T1
 transcript as the review file). If an approved card already says the same, the teacher picks that card instead.
-BP13 enforces it.
+BP23 enforces it.
 
 ### 5.5 Variants and pause V (T3b, when `order.variants` is true; default true)
 
@@ -277,7 +277,7 @@ structure: a changed number of scorepunten → full T4 after all; the script che
 | `schemas/blueprint` | `intent` object (§5.2). Old blueprints keep a string; `blueprint_check` reads both. |
 | `schemas/toets_items` | `trap` per vraag |
 | `schemas/toets_order` / form | `variants`, `focus` per matrix row |
-| `blueprint_check.py` | BP10–BP14 |
+| `blueprint_check.py` | BP20–BP24 (BP10–BP12 are taken by coverage and specs/36) |
 | `items_check.py`, `calc_check.py` | IT13, IT14 |
 | `items_check`/`calc_check`/`figures`/`overlap_check` | `--file <path>` for variants. `overlap_check` also reads `text/oudetoets-*.txt` |
 | `student_build.py` | `--check-unchanged` |
@@ -296,7 +296,7 @@ Variants off: ≈ 28.
    per exam, TIA → `B/tia/`). Fixture.
 2. E8: `tia_import.py`, `exam-mechanist`, `check_mechanisms.py`, `/examen --mechanisms`.
 3. T1b: `kennis.py scope`, `misconcept-proposer`, pause K in `/toets`.
-4. Planner intent object + BP10–BP14; writer `trap` + IT13/IT14.
+4. Planner intent object + BP20–BP24; writer `trap` + IT13/IT14.
 5. Misconception check (solver mode, `misconcept_cards.py`, `misconcept_check.py`, V13); cv-only shortcut.
 6. Variants: `--file` on the checks, `variants_report.py`, pause V, assemble mode.
 7. Export, toetsbank, `blind_compare.py`; HANDLEIDING-toets.md (a section on knowledge cards and pause K).

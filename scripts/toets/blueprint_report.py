@@ -15,6 +15,7 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
+from kcommon import intent_of
 from shares import (BLOOM_TOL, KNOB_TOL, as_shares, blueprint_records, group_points, margin_report, ordered_levels, point_shares,
                     tolerance_report)
 from tcommon import LABEL_KNOBS, MIX_LEVELS, load_json
@@ -29,6 +30,19 @@ def pct(x) -> str:
 
 def knob_cell(v) -> str:
     return "–" if v is None else str(v)
+
+
+def intent_cell(v: dict) -> str:
+    """Intent text, plus the misconception card and mechanism when planned (specs/38 §5.2)."""
+    it = intent_of(v)
+    extra = []
+    if it["misconcept"]:
+        extra.append(f"misconcept {it['misconcept']}")
+    elif it["no_misconcept_reason"]:
+        extra.append(f"geen misconcept: {it['no_misconcept_reason']}")
+    if it["mechanism"]:
+        extra.append(f"mechanisme *{it['mechanism']}*" + (f" (naar {it['mechanism_example']})" if it["mechanism_example"] else ""))
+    return it["text"] + (" — " + "; ".join(extra) if extra else "")
 
 
 def main(argv: list[str]) -> None:
@@ -81,7 +95,7 @@ def main(argv: list[str]) -> None:
             L.append(f"| {v['number']} | {v['points']} | {pat} | {crit} | {knob_cell(v.get('n_tasks'))} | {knob_cell(k.get('solo'))} | "
                      f"{knob_cell(k.get('route'))} | {knob_cell(k.get('direction'))} | "
                      f"{knob_cell(k.get('steps'))} | {knob_cell(k.get('sources'))} | {knob_cell(k.get('noise'))} | {knob_cell(k.get('claim'))} | "
-                     f"{knob_cell(k.get('new_concept'))} | {knob_cell(k.get('schema'))} | {bo} | {v['intent']} |")
+                     f"{knob_cell(k.get('new_concept'))} | {knob_cell(k.get('schema'))} | {bo} | {intent_cell(v)} |")
         L.append("")
     # matrix
     gp = group_points(recs, run.crit)

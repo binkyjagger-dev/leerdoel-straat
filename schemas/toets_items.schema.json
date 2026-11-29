@@ -39,6 +39,23 @@
         "shown": {"type": "string"}
       }
     },
+    "trap": {
+      "type": "object", "required": ["card_id", "calc", "wrong_shown", "wrong_conclusion", "cv_rule_index"],
+      "properties": {
+        "card_id": {"type": "string"},
+        "calc": {"type": "array", "items": {"type": "object", "required": ["name", "expr"],
+                 "properties": {"name": {"type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_]*$"}, "expr": {"type": "string"},
+                                "round": {"type": ["integer", "null"]}, "rounding": {"enum": ["half_up", "up", "down", null]}},
+                 "additionalProperties": false},
+                 "description": "the wrong route over data and earlier calc names; [] for an explanation vraag"},
+        "wrong_shown": {"type": ["string", "null"], "description": "the wrong final value in Dutch notation (as a cv would print it); null when calc is []"},
+        "wrong_conclusion": {"type": ["string", "null"], "description": "the conclusion the misconception leads to (short), when the vraag asks one"},
+        "correct_conclusion": {"type": ["string", "null"], "description": "the model answer's conclusion in the same short form"},
+        "cv_rule_index": {"type": "integer", "minimum": 0, "description": "index in cv.rules of the rule that denies the point"},
+        "defused_by_teacher": {"type": "boolean", "description": "a teacher remark at pause V knowingly added a sentence that defuses the trap"}
+      },
+      "additionalProperties": false
+    },
     "vraag": {
       "type": "object",
       "required": ["vraag_id", "number", "points", "cv", "new_concepts", "builds_on_vragen"],
@@ -68,6 +85,8 @@
           }
         },
         "noise_data": {"type": "array", "items": {"type": "string"}, "description": "data keys in this vraag's stem or opgave text that it does not need; only with noise = ja"},
+        "trap": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/trap"}],
+                 "description": "specs/38 §5.3: how a student with the planned misconception answers, computed; required when the blueprint intent names a misconcept"},
         "new_concepts": {"type": "array", "items": {"type": "string"}},
         "builds_on_vragen": {"type": "array", "items": {"type": "integer"}}
       }

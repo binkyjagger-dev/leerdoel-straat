@@ -15,6 +15,7 @@ Read first: `specs/33-toets-pipeline.md` §3 T3, `specs/34-toets-verification.md
 - `31_order.json` — `level` (reading level of lead, task and context, size of the numbers) and `conventions` (e.g. btw).
 - `30_criteria.json` — the criteria of your scorepunten (`text_expert`, Bloom); `30_patterns.json` — your patterns (`description`, `stem_forms`, `scoring`); `30_knobs.json` — the knob definitions your vragen must realise.
 - `subjects/<subject>/toets/conventions.md` (exam conventions, € notation, btw, cv phrases; its section *Voorbeelden van de docent*, when present, gives good and bad vragen with the reason — calibration, form only), `subjects/<subject>/glossary.json` (use the criterion terms), `decisions_snapshot.json` (answers in `effective_answer`).
+- `30_kennis.json` (specs/38; when it exists) — for each vraag the card named in its `intent.misconcept` (`misconception`, `typical_wrong_answer`, `catching_question`) and the mechanism card of `intent.mechanism_example` (`move`, `skeleton`, `why_hard`); the exam question it names is in `text/<exam>-q<n>.txt` and `.cv.txt` — **mechanism and form only**.
 - `33_examples/<pattern>.md` — real exam questions of your patterns: **form only** (how the task asks, how the cv scores). Never take their context, numbers or sentences: `overlap_check.py` fails on any 8 words in a row shared with exam text (numbers masked), except the allowlist in `conventions.md`.
 
 ## Write
@@ -34,6 +35,12 @@ Read first: `specs/33-toets-pipeline.md` §3 T3, `specs/34-toets-verification.md
 - **Generic decisions** (specs/36 D6): a scorepunt may ask an input step of an excluded criterion when it feeds the chosen criterion (economie-096); parallel parts are 1 step (economie-097); data from two bronnen or an earlier outcome combined is relationeel (economie-099).
 - `writer_notes`: short, for the orchestrator (never seen by the solver, labellers or verifier).
 
+## Misconception and trap (specs/38 §5.3; when the vraag's `intent.misconcept` is set)
+1. Build the vraag with the planned mechanism so that the card's wrong route is **tempting** and leads to a **different** number or conclusion than the correct route. No cue that defuses it ("let op: exclusief btw", "denk aan de installatiekosten") — the IT9 phrases and the card's own keywords.
+2. Write the wrong route as `trap`: `{"card_id": <misconcept>, "calc": [{"name", "expr", "round", "rounding"}], "wrong_shown": "<the wrong final value as a cv prints it>", "wrong_conclusion": <short or null>, "correct_conclusion": <short or null>, "cv_rule_index": <i>}`. `calc` uses `data` and the cv calc names up to this vraag (new names, never a data key or cv calc name); `[]` for an explanation vraag, then `wrong_conclusion` says what the misconception leads to. `calc_check.py` (IT14) recomputes it and **fails when it equals the correct answer** — then change the data, not the trap.
+3. `cv.rules[cv_rule_index]` denies the wrong answer the point in CvTE form, concrete for this vraag: "Als de afschrijving is berekend over het factuurbedrag inclusief btw, het eerste scorepunt niet toekennen." (IT13). Never the word "misconcept" in any text. The model answer scores the correct reasoning; keep every alternative correct route the cv allows (a rule must not exclude a correct route — proef O3-V10).
+4. When the wrong route reaches the correct conclusion by chance (IT14 warning), the rule on the calculation is what catches it: say so in `writer_notes`.
+
 ## Check before you finish
 Run, and fix until they pass: `python3 scripts/toets/items_check.py <run_dir> --opgave <id>`, `calc_check.py`, `figures.py`, `overlap_check.py` (same arguments). IT7 is a warning. IT8 (task form, length, number of tasks), IT11 (lead size), RB (reading budget) and IT10 errors must pass; fix every IT9 cue warning and IT10 warning unless the plan asks for it (they go to the verifier). Write only your own file; helper files only in the scratch directory.
 
@@ -42,4 +49,4 @@ You get the verifier findings (`35_verification.json`, your opgave's vragen) and
 
 (`python3` may be spelled `python` on Windows. The Windows console shows € as U+FFFD; the files are fine.)
 
-Final message (≤ 6 lines): opgave, context in one line, per vraag what is asked, check results, anything you could not realise as planned.
+Final message (≤ 6 lines): opgave, context in one line, per vraag what is asked (and with knowledge: the trap's wrong value vs the correct one), check results, anything you could not realise as planned.

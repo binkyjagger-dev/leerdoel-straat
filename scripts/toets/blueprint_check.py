@@ -25,6 +25,11 @@ BP11 (specs/36 §5.3, §6) every opgave that is not reused has a storyline and e
      not allow it); leerdoelen per opgave <= the CE maximum. Without house rules the CE limits are info (§11 B14)
 BP12 warning: a planned share within tolerance but >= 5 pp (knobs) / >= 3 pp (Bloom) from the order, or kept in only
      by the slack rule ("weinig marge" in bouwplan.md)
+BP20-BP24 (specs/38 §5.2; only when R/30_kennis.json exists): BP20 misconcept is an approved card of a group of the
+     vraag's scorepunten · BP21 intent is an object; no misconcept only with a reason and for at most 1 in 6 vragen ·
+     BP22 mechanism in the vocabulary, mechanism_example '<exam> v<n>' (warning: not a card of its groups; a mechanism
+     more than 3×) · BP23 every matrix focus has a focus_card that a vraag uses · BP24 warning: a pittige vraag
+     (Bloom >= analyseren or steps >= 3) whose example has p >= 0,7. These are never accepted at pause 2.
 A teacher change accepted at pause 2 (`accept_deviation` in 32_blueprint_review.json, recorded by
 blueprint_apply.py in `accepted_deviations`) turns the BP5–BP9 or BP11 failure it causes into a warning; BP1–BP4 and a
 scorepunt Bloom above criterion + 1 are never accepted (specs/33 T2b, bouwvraag 13).
@@ -36,6 +41,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+from kcommon import intent_of, kennis_scope, parse_example
 from shares import as_shares, blueprint_records, group_points, margin_report, ordered_levels, point_shares, tolerance_report
 from tcommon import LABEL_KNOBS, Report, bloom_rank, kinds_of, knob_applies, load_json, pattern_codes, save_json, validate_schema
 from toetsrun import ToetsRun, opt, subjects_opt
@@ -289,6 +295,68 @@ def main(argv: list[str]) -> None:
             elif mt is not None and nt > mt:
                 C.fail("BP11", f"{v['vraag_id']}: n_tasks {nt} > max_tasks {mt} of {v['pattern']} in the central exam "
                                f"(split the vraag)", v["vraag_id"], "n_tasks")
+
+    # BP20-BP24 knowledge (specs/38 §5.2): only in a run with R/30_kennis.json (T1b ran)
+    scope = kennis_scope(R)
+    if scope is None:
+        rep.info("BP20", "no 30_kennis.json: misconception and mechanism rules not checked (run before specs/38)")
+    else:
+        cards = {c["card_id"]: g["group_id"] for g in scope["groups"] for c in g["cards"]}
+        voc = {m["name"] for m in scope["vocabulary"]}
+        mech_p = {(m["exam"], m["vraag"]): m.get("p_value") for g in scope["groups"] for m in g["mechanisms"]}
+        no_mis, mech_use, used_cards = [], defaultdict(list), set()
+        n_vragen = sum(len(o["vragen"]) for o in bp["opgaven"])
+        for o in bp["opgaven"]:
+            if o.get("reused_from"):
+                continue
+            for v in o["vragen"]:
+                vid = v["vraag_id"]
+                if not isinstance(v.get("intent"), dict):
+                    rep.fail("BP21", f"{vid}: intent must be an object with text, misconcept and mechanism (specs/38 §5.2)")
+                    continue
+                it = intent_of(v)
+                groups = {run.crit[s_["criterion_id"]]["group_id"] for s_ in v["scorepunten"] if s_["criterion_id"] in run.crit}
+                if it["misconcept"]:
+                    used_cards.add(it["misconcept"])
+                    if it["misconcept"] not in cards:
+                        rep.fail("BP20", f"{vid}: misconcept {it['misconcept']} is not an approved card in 30_kennis.json")
+                    elif cards[it["misconcept"]] not in groups:
+                        rep.fail("BP20", f"{vid}: misconcept {it['misconcept']} belongs to {cards[it['misconcept']]}, "
+                                         f"not to a group of its scorepunten ({', '.join(sorted(groups))})")
+                else:
+                    no_mis.append(vid)
+                    if not (it["no_misconcept_reason"] or "").strip():
+                        rep.fail("BP21", f"{vid}: no misconcept and no no_misconcept_reason")
+                m = it["mechanism"]
+                if not m:
+                    rep.fail("BP22", f"{vid}: no mechanism")
+                elif m not in voc:
+                    rep.fail("BP22", f"{vid}: mechanism '{m}' is not in the vocabulary")
+                else:
+                    mech_use[m].append(vid)
+                ex = parse_example(it["mechanism_example"])
+                if it["mechanism_example"] and ex is None:
+                    rep.fail("BP22", f"{vid}: mechanism_example '{it['mechanism_example']}' is not '<exam> v<n>'")
+                elif ex and ex not in mech_p:
+                    rep.warn("BP22", f"{vid}: mechanism_example {it['mechanism_example']} is not a mechanism card of its groups")
+                pittig = any(bloom_rank(s_["bloom"]) >= bloom_rank("analyseren") for s_ in v["scorepunten"]) or \
+                    (v.get("knobs") or {}).get("steps") in ("3", "4+")
+                if pittig and ex and (mech_p.get(ex) or 0) >= 0.7:
+                    rep.warn("BP24", f"{vid}: a pittige vraag with an easy example ({it['mechanism_example']}, p {mech_p[ex]:.2f})")
+        allowed = n_vragen // 6
+        if len(no_mis) > allowed:
+            rep.fail("BP21", f"{len(no_mis)} vragen without misconcept ({', '.join(no_mis)}); at most {allowed} of {n_vragen} (1 in 6)")
+        for m, vids in sorted(mech_use.items()):
+            if len(vids) > 3:
+                rep.warn("BP22", f"mechanism '{m}' used {len(vids)}× ({', '.join(vids)}); at most 3")
+        for row in order.get("matrix", []):
+            fc = row.get("focus_card")
+            if row.get("focus") and not fc:
+                rep.fail("BP23", f"{row['group_id']}: focus without focus_card (T1b not finished)")
+            elif fc and fc not in used_cards:
+                rep.fail("BP23", f"{row['group_id']}: the teacher's focus ({fc}) is tested by no vraag")
+        rep.info("BP20", f"{n_vragen - len(no_mis)} of {n_vragen} vragen with a misconcept; mechanisms "
+                         + ", ".join(f"{m} {len(v_)}" for m, v_ in sorted(mech_use.items())))
 
     # BP12 little margin (specs/36 §6): within tolerance, but close to its edge
     for d in margin_report(order, shares):
