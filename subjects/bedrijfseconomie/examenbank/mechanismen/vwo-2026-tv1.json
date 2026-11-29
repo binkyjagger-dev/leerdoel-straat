@@ -1,0 +1,154 @@
+{
+  "exam": "vwo-2026-tv1",
+  "in_bank": true,
+  "source": "proef 20261125-2236-proef-kennis-bedrijfseconomie",
+  "cards": [
+    {
+      "vraag": 12,
+      "points": 3,
+      "group_ids": [
+        "F2.30.2-02",
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.30.2-02-b",
+        "F2.31.1-01-b"
+      ],
+      "p_value": 0.6,
+      "rit": null,
+      "rir": 0.47,
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "mechanism_detail": "terugredeneren uit een reeks procentuele veranderingen",
+      "mechanism_also": [],
+      "move": "Het werkelijke resultaat van de dienstverlener (omzet min werkelijke variabele en constante kosten, of verkoopresultaat plus budgetresultaat) moet vergeleken worden met een referentieresultaat dat niet gegeven is, maar opgebouwd moet worden door een beginbedrag stap voor stap met opeenvolgende procentuele mutaties te vermenigvuldigen. Pas daarna kan de procentuele daling aan een norm getoetst worden.",
+      "skeleton": "Gegeven: werkelijke afzet per dienstsoort, tarieven, werkelijke variabele kosten per eenheid en werkelijke constante kosten (deels uit eerdere vragen); een startresultaat en een reeks periodieke procentuele veranderingen in een grafiek; een acceptatienorm als maximaal dalingspercentage. Gevraagd: aantonen of het werkelijke resultaat binnen de norm blijft. Valkuilen: de procenten optellen in plaats van vermenigvuldigen, de verkeerde periode als referentie nemen, met normale in plaats van werkelijke afzet of kosten rekenen.",
+      "why_hard": "Een zwakke leerling telt de procentuele veranderingen op (of neemt alleen de laatste) in plaats van ze als factoren te vermenigvuldigen, of berekent het resultaat met begrote afzet en kosten in plaats van de werkelijke cijfers; ook wordt de daling vaak ten opzichte van het nieuwe in plaats van het oude resultaat berekend.",
+      "cv_signal": "Twee gelijkwaardige routes voor het werkelijke resultaat (verkoop- plus budgetresultaat, of omzet min kosten); de conclusie mag als procentuele daling of als vergelijking met 90% van het referentieresultaat.",
+      "status": "randgeval",
+      "status_note": "Pauze K 2026-11-26: randgevallen (koppeling half passend) weggelaten op besluit docent; alleen status 'actief' gebruiken."
+    },
+    {
+      "vraag": 18,
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F2.30.3-01-a"
+      ],
+      "p_value": 0.79,
+      "rit": null,
+      "rir": 0.18,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "grondslag kiezen (factuurbedrag incl. btw uit omzet excl. btw)",
+      "mechanism_also": [],
+      "move": "De leerling moet inzien dat een gefactureerd bedrag inclusief btw is, terwijl de gegeven omzet exclusief btw is, en dat eerst het juiste deel (aandeel van de afnemer, percentage van de termijn) geselecteerd moet worden.",
+      "skeleton": "Gegeven: totale jaaromzet excl. btw, het aandeel van een afnemer in een diagram, een betalingsschema in termijnpercentages en het btw-tarief. Gevraagd: het bedrag dat in een bepaalde termijn aan die afnemer gefactureerd wordt. Valkuil: btw vergeten omdat omzet als factuurbedrag wordt gelezen, of het percentage van de andere termijn nemen.",
+      "why_hard": "Een zwakke leerling vermenigvuldigt omzet x aandeel x termijnpercentage en stopt daar (geen btw), of neemt het percentage van de eerste termijn in plaats van de tweede.",
+      "cv_signal": "Voor elke fout 1 scorepunt in mindering (meerstapsberekening; de btw-stap telt als aparte fout).",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 22,
+      "points": 2,
+      "group_ids": [
+        "F1.28.1-02",
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F1.28.1-02-c",
+        "F2.30.3-01-b"
+      ],
+      "p_value": 0.86,
+      "rit": null,
+      "rir": 0.33,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "grondslag kiezen (investering excl. btw activeren, btw als vordering)",
+      "mechanism_also": [],
+      "move": "De leerling moet een investeringsbedrag inclusief btw splitsen: het actief komt exclusief btw op de balans, de btw is een te vorderen post, terwijl de financiering het bedrag inclusief btw moet dekken. Daarnaast verlaagt de eigen bijdrage de liquide middelen en bepaalt die het te lenen bedrag.",
+      "skeleton": "Gegeven: een beginbalans, een investering in een vast actief inclusief btw, een eigen bijdrage uit liquide middelen en een lening voor de rest inclusief btw. Gevraagd: de nieuwe balans na investering en financiering. Valkuilen: het actief inclusief btw activeren, de btw-vordering vergeten, de lening over het bedrag exclusief btw berekenen, of de liquide middelen niet verlagen.",
+      "why_hard": "Een zwakke leerling zet het nieuwe actief tegen het bedrag inclusief btw op de balans (geen post te vorderen btw), of leent alleen het bedrag exclusief btw, waardoor de balans niet of verkeerd sluit.",
+      "cv_signal": "Scorepunten per paar posten: actief excl. btw samen met de btw-vordering, en liquide middelen samen met lening en balanstotaal.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 25,
+      "points": 4,
+      "group_ids": [
+        "F1.28.1-02",
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F1.28.1-02-b",
+        "F1.28.1-02-a",
+        "F2.30.3-01-b"
+      ],
+      "p_value": 0.55,
+      "rit": null,
+      "rir": 0.51,
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "mechanism_detail": "terugredeneren van boekwaarde naar aanschafwaarde + tijdsafbakening van interest",
+      "mechanism_also": [
+        "tijdsafbakening"
+      ],
+      "move": "De afschrijving is een percentage van de aanschafwaarde, maar van het bestaande actief is alleen de boekwaarde na enkele jaren gegeven: de leerling moet de aanschafwaarde terugrekenen via het nog niet afgeschreven deel, en voor het nieuwe actief de grondslag exclusief btw nemen. Bij de nieuwe lening met halfjaarlijkse lineaire aflossing moet de interest per halfjaar over de dan resterende schuld berekend worden.",
+      "skeleton": "Gegeven: een gedeeltelijk ingevulde begroting, de boekwaarde van bestaande activa met aanschafdatum, een vast afschrijvingspercentage van de aanschafwaarde, een nieuwe investering inclusief btw, en een nieuwe lening met looptijd, aflossingsschema en jaarinterestpercentage met halfjaarlijkse betaling. Gevraagd: de ontbrekende kostenposten, totale kosten en resultaat. Valkuilen: afschrijven op de boekwaarde in plaats van de aanschafwaarde, de nieuwe investering inclusief btw nemen, interest over het hele jaar op de beginschuld berekenen.",
+      "why_hard": "Een zwakke leerling neemt het percentage van de boekwaarde (zonder eerst de aanschafwaarde terug te rekenen), schrijft het nieuwe actief af over het bedrag inclusief btw, of rekent de interest als jaarpercentage maal oorspronkelijke hoofdsom zonder rekening te houden met de aflossing halverwege het jaar.",
+      "cv_signal": "De afschrijving is 2 punten waard met 1 punt aftrek per fout; elke juiste manier van afronden wordt goedgekeurd.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 26,
+      "points": 2,
+      "group_ids": [
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F1.28.1-02-d"
+      ],
+      "p_value": 0.59,
+      "rit": null,
+      "rir": 0.48,
+      "mechanism": "kasstroom en resultaat onderscheiden",
+      "mechanism_detail": "kasstroom en resultaat onderscheiden (afschrijving terugtellen, aflossing is geen kosten)",
+      "mechanism_also": [],
+      "move": "De leerling moet een cashflow opbouwen als resultaat plus afschrijving, omdat afschrijving het resultaat verlaagt zonder uitgave, en de aflossingen (geen kosten) van twee leningen uit verschillende eerdere berekeningen bij elkaar zoeken.",
+      "skeleton": "Gegeven: een kengetal gedefinieerd als aflossingen gedeeld door cashflow, een begroot resultaat en afschrijving uit een eerdere vraag, een annuiteitenaflossing uit een eerdere vraag en een lineair aflossingsschema van een nieuwe lening, plus een waarderingstabel. Gevraagd: de waardering via een berekening. Valkuilen: resultaat als cashflow nemen, interest bij de aflossing optellen, de aflossing van de nieuwe lening voor een halfjaar in plaats van het hele jaar nemen.",
+      "why_hard": "Een zwakke leerling gebruikt het resultaat als cashflow (afschrijving niet teruggeteld) of neemt hele annuiteiten in plaats van alleen het aflossingsdeel, waardoor het percentage in een verkeerde waarderingsklasse valt.",
+      "cv_signal": "Voor elke fout 1 scorepunt in mindering.",
+      "status": "randgeval",
+      "status_note": "Pauze K 2026-11-26: randgevallen (koppeling half passend) weggelaten op besluit docent; alleen status 'actief' gebruiken."
+    }
+  ],
+  "skipped": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    23,
+    24,
+    27,
+    28,
+    29
+  ],
+  "proposed_mechanisms": [],
+  "notes": "Geen tia.json: alle p_value null. q12 telt via de alternatieve route (omzet min werkelijke kosten = F2.30.2-02-b / F2.31.1-01-b); de hoofdroute (verkoop- plus budgetresultaat) hoort bij F2.31.1-02 (buiten scope). q25 en q26 krijgen ook criteria uit criteria_exclude (F1.28.1-02-a, -d) maar tellen voor groep F1.28.1-02. q26 is een grensgeval: de examenbank-link heeft geen criterium; opgenomen omdat cashflow = resultaat + afschrijving precies het inzicht 'afschrijving verlaagt het resultaat zonder uitgave' van F1.28.1-02-d vraagt. Overgeslagen grensgevallen: q7 (toerekening constante kosten, F2.30.2-01), q8 en q11 (kostprijs, verkoopresultaat, budgetresultaat: F2.30.2-03 en F2.31.1-02), q24 (annuiteitsplitsing, B1.11.3-03). Geen vraag toetst winstopslag/winstmarge (F2.30.3-02) of break-even (F2.30.4-01); een informatiebron noemt wel tarief = kostprijs + winstmarge, maar dat wordt niet gevraagd. Focus-misconcept F1.28.1-02 (aanschafwaarde/restwaarde) raakt q25 deels: aanschafwaarde terugrekenen en exclusief btw, maar geen restwaarde of sloopkosten."
+}

@@ -25,6 +25,7 @@ data/toets/       knobs.json patterns_base.json (toets-straat rule files; seed 2
 subjects/<vak>/toets/  patterns.json (subject layer) conventions.md contexten.md (human) seed_profile.json sjablonen/ — see specs/31
 subjects/<vak>/examenbank/labels/ + profiel/  (E7) pattern/knob labels per exam question + reference profile — specs/26
 subjects/<vak>/toetsbank/  (toets-straat) register.json toetsen/ contexts.json output/ — specs/35
+subjects/<vak>/kennis/  (specs/38) misconcepten.json mechanismen.json (merged) mechanismen_vak.json oude_toetsen.json reviews/ output/ — written only by scripts/toets/kennis.py; examenbank/mechanismen/<exam>.json (E8) + examenbank/tia/<exam>.json
 schemas/          JSON schemas per artefact
 data/             rule files (Bloom verbs, student-language rules)
 scripts/          validate.py bloom_check.py student_language_check.py coverage.py merge_groups.py apply_verdicts.py export.py decisions.py verb_table.py glossary.py
@@ -36,7 +37,7 @@ docs/             HANDLEIDING.md (one-page tutorial, Dutch) · HANDLEIDING-toets
 .claude/agents/   exam-ingest exam-judge   (examen-straat; intake exam mode, mapping-verifier exam mode) · item-labeller (E7 exam mode, /toets T4 toets mode) · toets-planner toets-writer toets-solver toets-verifier (toets-straat)
 scripts/mapping/  ocr_pdf ocr_images docx_text validate_method candidates gradation check_mappings export_mappings compare_baseline · part B: ex_candidates ex_merge check_ex_mappings export_exercises · koppel_extend (/koppel --extend, specs/13 §5)
 scripts/exam/     exam_text validate_exam exam_candidates exam_merge check_exam_mappings bank_add bank_export exam_sample (ecommon = shared helpers, reuses scripts/mapping) · E7: label_merge (--fields) check_labels bank_labels_add profile_build (lcommon) · specs/36: exam_metrics (B/metrics/) house_rules
-scripts/toets/    patterns (catalogue) form_build validate_toets (order|blueprint|items|verification) · T2: blueprint_check blueprint_report blueprint_apply · T3: exam_examples items_check calc_check figures overlap_check · T4: student_build solver_compare realized · T6: export_toets (docmodel: md + python-docx) toetsbank_add (+ --history) · reuse_copy · specs/36: tasks (shared with exam_metrics) house_checks (IT8–IT11, RB, --budget) (tcommon toetsrun shares nlnum = shared helpers)
+scripts/toets/    kennis (specs/38: validate review merge report vocabulary mechanism-add) · patterns (catalogue) form_build validate_toets (order|blueprint|items|verification) · T2: blueprint_check blueprint_report blueprint_apply · T3: exam_examples items_check calc_check figures overlap_check · T4: student_build solver_compare realized · T6: export_toets (docmodel: md + python-docx) toetsbank_add (+ --history) · reuse_copy · specs/36: tasks (shared with exam_metrics) house_checks (IT8–IT11, RB, --budget) (tcommon toetsrun shares nlnum = shared helpers)
 subjects/<vak>/examenbank/  (examen-straat) register.json + links/<exam>.json + output/ — bound to one criteria run; see specs/25
 input/examens-<vak>/<jaar TVn>/  CvTE exam PDFs (-o opgaven, -c correctievoorschrift, -b bijlage); not committed
 subjects/<vak>/methodes/<methode-id>/profile.md   (human) — book order, structure, terms
@@ -53,6 +54,7 @@ python3 tests/run_fixture.py                         # exercise all /generate sc
 python3 tests/run_koppel_fixture.py                  # exercise all /koppel scripts on the koppel fixture
 python3 tests/run_examen_fixture.py                  # exercise all /examen scripts (builds small exam PDFs itself)
 python3 tests/run_toets_fixture.py                   # exercise toets-straat steps 1–6 (catalogue, E7, order, form, blueprint, items checks, solver, realised, export, toetsbank)
+python3 tests/run_kennis_fixture.py                  # exercise the specs/38 knowledge scripts (kennis.py)
 /koppel input/<m>/boek.pdf --subject economie --method <id> --from <generate-run> --chapters 1,2 --baseline nulmeting.csv
 ```
 

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VariantChoice",
+  "description": "R/33_varianten/keuze.json — the teacher's choice per vraag at pause V (specs/38 §5.5), transcribed and read back by the orchestrator. Input of toets-writer letter R in mode assemble.",
+  "type": "object",
+  "required": ["reviewed_at", "read_back", "keuzes"],
+  "properties": {
+    "reviewed_at": {"type": "string"},
+    "read_back": {"const": true},
+    "note": {"type": ["string", "null"]},
+    "keuzes": {"type": "array", "minItems": 1, "items": {
+      "type": "object",
+      "required": ["vraag", "keuze"],
+      "properties": {
+        "vraag": {"type": "string", "description": "vraag_id of the blueprint"},
+        "keuze": {"enum": ["A", "B", "geen"]},
+        "opmerking": {"type": ["string", "null"], "description": "the teacher's words; required when keuze is 'geen'"},
+        "defuses_trap": {"type": "boolean", "description": "the remark knowingly adds a sentence that defuses the trap (trap.defused_by_teacher)"}
+      },
+      "allOf": [{"if": {"properties": {"keuze": {"const": "geen"}}}, "then": {"required": ["opmerking"], "properties": {"opmerking": {"type": "string", "minLength": 3}}}}],
+      "additionalProperties": false}}
+  },
+  "additionalProperties": false
+}

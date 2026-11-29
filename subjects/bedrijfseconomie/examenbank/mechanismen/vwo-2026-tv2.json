@@ -1,0 +1,105 @@
+{
+  "exam": "vwo-2026-tv2",
+  "in_bank": false,
+  "source": "proef 20261125-2236-proef-kennis-bedrijfseconomie",
+  "cards": [
+    {
+      "vraag": 7,
+      "points": 4,
+      "group_ids": [
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.31.1-01-b",
+        "F2.31.1-01-c"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "resultaat opbouwen uit deelresultaten",
+      "mechanism_detail": "voor- en nacalculatie naast elkaar leggen (gerealiseerd resultaat via deelresultaten)",
+      "mechanism_also": [],
+      "move": "De leerling moet per kostensoort de begrote norm (uit de voorcalculatie) tegenover de werkelijke gegevens zetten en elk verschil als voordelig of nadelig benoemen; het totale gerealiseerde resultaat volgt uit de som van die deelresultaten, die moet kloppen met werkelijke opbrengst min werkelijke kosten.",
+      "skeleton": "Gegeven: een voorcalculatie (tarief, normale bezetting, constante kosten, variabele kosten per eenheid, kostprijs) in een eerdere bron en werkelijke afzet, werkelijke constante kosten en werkelijke variabele kosten per eenheid in een tweede bron. Gevraagd: de deelresultaten in een voorgedrukt schema plus het totaal, elk met teken. Valkuil: welke grootheid (begroot of werkelijk) bij welk deelresultaat hoort, en een regel waarop het resultaat nul is.",
+      "why_hard": "Zwakke leerlingen rekenen het verkoopresultaat met de begrote in plaats van de werkelijke afzet, vermenigvuldigen het bezettingsverschil met de integrale kostprijs in plaats van met de constante kosten per eenheid, of zetten het teken van een prijsverschil op de variabele kosten verkeerd om; het totaal klopt dan niet met werkelijke omzet min werkelijke kosten.",
+      "cv_signal": "Het teken mag ook op een andere manier duidelijk gemaakt worden; het laatste scorepunt vraagt zowel het laatste deelresultaat als het juiste totaal. Het hoofdcriterium is de verschillenanalyse (F2.31.1-02, buiten scope); alleen het totale gerealiseerde resultaat valt onder F2.31.1-01.",
+      "status": "randgeval",
+      "status_note": "Pauze K 2026-11-26: randgevallen (koppeling half passend) weggelaten op besluit docent; alleen status 'actief' gebruiken."
+    },
+    {
+      "vraag": 18,
+      "points": 2,
+      "group_ids": [
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F2.30.4-01-a",
+        "F2.30.4-01-c"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "mechanism_detail": "zelf de relevante gegevens kiezen (kosten splitsen in variabel en constant uit een resultatentabel)",
+      "mechanism_also": [],
+      "move": "De variabele kosten staan niet als aparte post in de tabel: de leerling moet afleiden dat de inkoopkosten van de ene onderneming gelijk zijn aan de omzet van de toeleverende zusteronderneming, en dat alle overige kosten (ook interest en afschrijving onder de EBITDA-regel) constant zijn.",
+      "skeleton": "Gegeven: een resultatentabel van meerdere verbonden ondernemingen met omzet, een verzamelpost kosten, en onder een tussenresultaat nog interest en afschrijving; een voetnoot zegt dat de verzamelpost deels uit variabele inkoop bij de toeleverancier bestaat en verder constant is. Gevraagd: variabele kosten in procenten van de omzet en daarna de break-evenomzet. Valkuil: de constante kosten zijn verspreid over meerdere regels.",
+      "why_hard": "Zwakke leerlingen nemen de hele verzamelpost als variabel of als constant, vergeten interest en afschrijving bij de constante kosten op te tellen, of delen de constante kosten door het percentage variabele kosten in plaats van door de dekkingsbijdrage in perunage (1 min dat percentage).",
+      "cv_signal": "Eerste scorepunt alleen voor het percentage variabele kosten via de omzet van de toeleverancier; tweede voor constante kosten inclusief interest en afschrijving gedeeld door (1 – percentage).",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 19,
+      "points": 3,
+      "group_ids": [
+        "F2.30.2-02"
+      ],
+      "criteria": [
+        "F2.30.2-02-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "veranderde voorwaarde doorrekenen (variabel meeschalen, constant met eigen percentage; interne leveringen vallen weg)",
+      "mechanism_also": [],
+      "move": "De leerling moet zien dat variabele kosten met de omzet meegroeien en constante kosten met een eigen percentage, en dat de onderlinge leveringen binnen het concern tegen elkaar wegvallen, zodat de stijging van het concernresultaat alleen afhangt van de groei van de externe omzet min de stijging van de constante kosten.",
+      "skeleton": "Gegeven: resultatentabel van meerdere verbonden ondernemingen die aan elkaar leveren (kolom per onderneming), splitsing van de kosten in variabel (inkoop bij de zusteronderneming) en constant, een verwachte procentuele omzetgroei en een procentuele stijging van de constante kosten. Gevraagd: stijging van het totale resultaat voor belasting. Valkuil: omzet en inkoop tussen de onderdelen dubbel tellen of de verkeerde kosten laten meestijgen.",
+      "why_hard": "Zwakke leerlingen laten alle kosten met het percentage van de constante kosten stijgen (ook de inkoop), laten de variabele kosten niet meestijgen met de omzet, vergeten interest en afschrijving als constante kosten, nemen de groei van de som van alle omzetten zonder de interne inkoop mee te laten groeien, of rekenen met het resultaat na belasting.",
+      "cv_signal": "Bij de eerste deelscore voor elke fout een punt aftrekken: de kostensplitsing is de foutgevoelige stap. Koppeling aan F2.30.2-02-b is analoog (handels/productieketen in plaats van dienstverlening).",
+      "status": "actief",
+      "status_note": null
+    }
+  ],
+  "skipped": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "proposed_mechanisms": [],
+  "notes": "Opgave 4 zegt dat btw buiten beschouwing blijft; geen enkele vraag toetst btw (F2.30.3-01) of winstopslag (F2.30.3-02) en geen vraag toetst afschrijving of balansmutaties (F1.28.1-02). Grensgevallen overgeslagen: v5 (integrale kostprijs C/N + V, F2.30.2-01/-03), v6 (lijnen in grafiek van voorcalculatorische deelresultaten herkennen, F2.31.1-02/F2.30.4-02), v4 (constante kosten, F2.30.1-02), v27/v28 (interest en aflossing op een hypotheek: persoonlijke financiering, niet de balansmutaties van F1.28.1-02-a), v22/v24/v26 (kengetallen). v7 is opgenomen alleen vanwege het totale gerealiseerde resultaat; de deelresultaten horen bij F2.31.1-02 (buiten scope), zoals ook in de links van vwo-2026-tv1 v11/v12. v19 koppelt aan F2.30.2-02-b analoog (resultaat = omzet – variabele kosten – constante kosten), geen dienstverlener. Geen tia.json: p_value overal null."
+}

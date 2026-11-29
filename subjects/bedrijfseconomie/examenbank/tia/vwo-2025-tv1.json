@@ -1,0 +1,312 @@
+{
+  "exam": "vwo-2025-tv1",
+  "source": "https://cito.nl/media/uqvfmixb/booklet_tia_25122.xlsx",
+  "imported_at": "2026-11-26",
+  "ne_code": "25122",
+  "n_kandidaten": 6332,
+  "max_score": 63,
+  "p_toets": 0.6,
+  "betrouwbaarheid": 0.78,
+  "vragen": [
+    {
+      "vraag": 1,
+      "max": 2,
+      "p": 0.55,
+      "rit": null,
+      "rir": 0.22,
+      "gem_score": 1.1,
+      "perc_missing": 5.4,
+      "cito_label": "01#"
+    },
+    {
+      "vraag": 2,
+      "max": 1,
+      "p": 0.91,
+      "rit": null,
+      "rir": 0.11,
+      "gem_score": 0.9,
+      "perc_missing": 0.4,
+      "cito_label": "02"
+    },
+    {
+      "vraag": 3,
+      "max": 2,
+      "p": 0.19,
+      "rit": null,
+      "rir": 0.28,
+      "gem_score": 0.4,
+      "perc_missing": 3.7,
+      "cito_label": "03"
+    },
+    {
+      "vraag": 4,
+      "max": 2,
+      "p": 0.66,
+      "rit": null,
+      "rir": 0.34,
+      "gem_score": 1.3,
+      "perc_missing": 1,
+      "cito_label": "04"
+    },
+    {
+      "vraag": 5,
+      "max": 1,
+      "p": 0.84,
+      "rit": null,
+      "rir": 0.13,
+      "gem_score": 0.8,
+      "perc_missing": 0.3,
+      "cito_label": "05#"
+    },
+    {
+      "vraag": 6,
+      "max": 4,
+      "p": 0.76,
+      "rit": null,
+      "rir": 0.31,
+      "gem_score": 3,
+      "perc_missing": 0.2,
+      "cito_label": "06"
+    },
+    {
+      "vraag": 7,
+      "max": 1,
+      "p": 0.68,
+      "rit": null,
+      "rir": 0.15,
+      "gem_score": 0.7,
+      "perc_missing": 3,
+      "cito_label": "07"
+    },
+    {
+      "vraag": 8,
+      "max": 2,
+      "p": 0.55,
+      "rit": null,
+      "rir": 0.26,
+      "gem_score": 1.1,
+      "perc_missing": 2.1,
+      "cito_label": "08"
+    },
+    {
+      "vraag": 9,
+      "max": 2,
+      "p": 0.79,
+      "rit": null,
+      "rir": 0.33,
+      "gem_score": 1.6,
+      "perc_missing": 0.8,
+      "cito_label": "09"
+    },
+    {
+      "vraag": 10,
+      "max": 2,
+      "p": 0.67,
+      "rit": null,
+      "rir": 0.41,
+      "gem_score": 1.4,
+      "perc_missing": 0.8,
+      "cito_label": "10"
+    },
+    {
+      "vraag": 11,
+      "max": 2,
+      "p": 0.78,
+      "rit": null,
+      "rir": 0.14,
+      "gem_score": 1.6,
+      "perc_missing": 0.1,
+      "cito_label": "11"
+    },
+    {
+      "vraag": 12,
+      "max": 4,
+      "p": 0.59,
+      "rit": null,
+      "rir": 0.47,
+      "gem_score": 2.4,
+      "perc_missing": 0.9,
+      "cito_label": "12"
+    },
+    {
+      "vraag": 13,
+      "max": 5,
+      "p": 0.63,
+      "rit": null,
+      "rir": 0.46,
+      "gem_score": 3.2,
+      "perc_missing": 0.8,
+      "cito_label": "13"
+    },
+    {
+      "vraag": 14,
+      "max": 1,
+      "p": 0.42,
+      "rit": null,
+      "rir": 0.23,
+      "gem_score": 0.4,
+      "perc_missing": 5.6,
+      "cito_label": "14#"
+    },
+    {
+      "vraag": 15,
+      "max": 2,
+      "p": 0.46,
+      "rit": null,
+      "rir": 0.32,
+      "gem_score": 0.9,
+      "perc_missing": 3.1,
+      "cito_label": "15"
+    },
+    {
+      "vraag": 16,
+      "max": 2,
+      "p": 0.39,
+      "rit": null,
+      "rir": 0.36,
+      "gem_score": 0.8,
+      "perc_missing": 6.3,
+      "cito_label": "16"
+    },
+    {
+      "vraag": 17,
+      "max": 2,
+      "p": 0.82,
+      "rit": null,
+      "rir": 0.21,
+      "gem_score": 1.6,
+      "perc_missing": 0.1,
+      "cito_label": "17#"
+    },
+    {
+      "vraag": 18,
+      "max": 1,
+      "p": 0.28,
+      "rit": null,
+      "rir": 0.08,
+      "gem_score": 0.3,
+      "perc_missing": 0,
+      "cito_label": "18"
+    },
+    {
+      "vraag": 19,
+      "max": 4,
+      "p": 0.4,
+      "rit": null,
+      "rir": 0.31,
+      "gem_score": 1.6,
+      "perc_missing": 1.8,
+      "cito_label": "19"
+    },
+    {
+      "vraag": 20,
+      "max": 1,
+      "p": 0.68,
+      "rit": null,
+      "rir": 0.26,
+      "gem_score": 0.7,
+      "perc_missing": 0.7,
+      "cito_label": "20#"
+    },
+    {
+      "vraag": 21,
+      "max": 2,
+      "p": 0.73,
+      "rit": null,
+      "rir": 0.26,
+      "gem_score": 1.5,
+      "perc_missing": 2,
+      "cito_label": "21"
+    },
+    {
+      "vraag": 22,
+      "max": 2,
+      "p": 0.78,
+      "rit": null,
+      "rir": 0.23,
+      "gem_score": 1.6,
+      "perc_missing": 2.3,
+      "cito_label": "22"
+    },
+    {
+      "vraag": 23,
+      "max": 2,
+      "p": 0.67,
+      "rit": null,
+      "rir": 0.38,
+      "gem_score": 1.3,
+      "perc_missing": 2.7,
+      "cito_label": "23"
+    },
+    {
+      "vraag": 24,
+      "max": 2,
+      "p": 0.43,
+      "rit": null,
+      "rir": 0.4,
+      "gem_score": 0.9,
+      "perc_missing": 11.6,
+      "cito_label": "24"
+    },
+    {
+      "vraag": 25,
+      "max": 2,
+      "p": 0.56,
+      "rit": null,
+      "rir": 0.3,
+      "gem_score": 1.1,
+      "perc_missing": 6.7,
+      "cito_label": "25"
+    },
+    {
+      "vraag": 26,
+      "max": 1,
+      "p": 0.57,
+      "rit": null,
+      "rir": 0.2,
+      "gem_score": 0.6,
+      "perc_missing": 2.5,
+      "cito_label": "26"
+    },
+    {
+      "vraag": 27,
+      "max": 3,
+      "p": 0.32,
+      "rit": null,
+      "rir": 0.35,
+      "gem_score": 1,
+      "perc_missing": 7.4,
+      "cito_label": "27#"
+    },
+    {
+      "vraag": 28,
+      "max": 2,
+      "p": 0.88,
+      "rit": null,
+      "rir": 0.13,
+      "gem_score": 1.8,
+      "perc_missing": 1,
+      "cito_label": "28"
+    },
+    {
+      "vraag": 29,
+      "max": 2,
+      "p": 0.52,
+      "rit": null,
+      "rir": 0.31,
+      "gem_score": 1,
+      "perc_missing": 7.4,
+      "cito_label": "29"
+    },
+    {
+      "vraag": 30,
+      "max": 2,
+      "p": 0.79,
+      "rit": null,
+      "rir": 0.15,
+      "gem_score": 1.6,
+      "perc_missing": 2.4,
+      "cito_label": "30"
+    }
+  ]
+}

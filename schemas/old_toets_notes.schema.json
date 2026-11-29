@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OldToetsNotes",
+  "description": "subjects/<vak>/kennis/oude_toetsen.json — notes per vraag of the teacher's old school toetsen (specs/38 §3.1): leerdoel, form, mechanism, trap and school p-values. No toets text: the texts stay under input/ and in a run's text/ (git-ignored). Checked by `kennis.py validate` (KN3: no 8-word shingle with the old-toets texts when they are present).",
+  "type": "object",
+  "required": ["subject", "toetsen", "vragen"],
+  "properties": {
+    "subject": {"type": "string"},
+    "toetsen": {"type": "array", "items": {"type": "object", "required": ["toets", "level"],
+                "properties": {"toets": {"type": "string"}, "level": {"type": ["string", "null"]},
+                               "p_source": {"type": ["string", "null"]}, "note": {"type": ["string", "null"]}},
+                "additionalProperties": false}},
+    "vragen": {"type": "array", "items": {
+      "type": "object",
+      "required": ["toets", "vraag", "points", "group_ids", "criteria", "form", "mechanism", "what_it_asks", "trap"],
+      "properties": {
+        "toets": {"type": "string"},
+        "vraag": {"type": "string"},
+        "points": {"type": ["integer", "null"]},
+        "group_ids": {"type": "array", "items": {"type": "string"}},
+        "criteria": {"type": "array", "items": {"type": "string"}},
+        "form": {"type": "string"},
+        "mechanism": {"type": "string", "description": "free text (old toetsen are not bound to the vocabulary)"},
+        "what_it_asks": {"type": "string"},
+        "trap": {"type": ["string", "null"]},
+        "score_p": {"type": ["number", "null"]},
+        "rit": {"type": ["number", "null"]},
+        "docent_oordeel": {"enum": ["goed voorbeeld", "zwak", null]}
+      },
+      "additionalProperties": false}},
+    "notes": {"type": ["string", "null"]},
+    "review": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}

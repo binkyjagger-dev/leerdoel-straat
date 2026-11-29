@@ -1,0 +1,922 @@
+{
+  "subject": "bedrijfseconomie",
+  "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+  "cards": [
+    {
+      "card_id": "F1.28.1-02-m1",
+      "group_id": "F1.28.1-02",
+      "criteria": [
+        "F1.28.1-02-b"
+      ],
+      "misconception": "De leerling denkt dat de afschrijving berekend wordt over de kale aanschafprijs (eventueel inclusief btw) en de genoemde restwaarde, en ziet niet dat de aanschafwaarde de aanschafprijs exclusief btw plus installatiekosten is en dat sloopkosten van de restwaarde af gaan.",
+      "typical_wrong_answer": "(aanschafprijs incl. btw − restwaarde) / gebruiksduur, of (aanschafprijs − restwaarde) / n zonder installatiekosten, of (aanschafwaarde − (restwaarde + sloopkosten)) / n in plaats van (aanschafprijs excl. btw + installatiekosten − (restwaarde − sloopkosten)) / n.",
+      "catching_question": "Bereken-vraag naar de afschrijvingskosten per jaar (of per maand) waarbij de bron een factuur geeft met de aanschafprijs inclusief btw, een apart bedrag installatiekosten, een verwachte opbrengst bij verkoop aan het einde en de sloop-/afvoerkosten die de onderneming dan betaalt. De verleidelijke route is de factuurprijs en de genoemde opbrengst rechtstreeks in (A − R)/n zetten; scorepunten apart voor de aanschafwaarde en voor de netto restwaarde.",
+      "sources": [
+        {
+          "kind": "docent",
+          "ref": "docent (focus F1.28.1-02)",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv1 v22 (p 0,20; valkuil: afschrijven over prijs incl. btw of zonder installatiekosten, restwaarde vergeten)",
+          "p_value": 0.2,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2025-tv1 v12 (p 0,59), cv: afschrijvingsbedrag alleen goed bij basis aanschafprijs + installatie − restwaarde",
+          "p_value": 0.59,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv2 v6, cv: eerste scorepunt alleen (aanschaf excl. btw − restwaarde)/levensduur",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2425 1c (p 0,45; notabedrag incl. btw, installatiekosten weggelaten)",
+          "p_value": 0.45,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 1a (p 0,84) en 2526 v1 (p 0,78; verwijderingskosten niet van de restwaarde af of erbij opgeteld)",
+          "p_value": 0.84,
+          "note": null
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O1-V1",
+          "catches": "ja",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        },
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O1-V4",
+          "catches": "deels",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    },
+    {
+      "card_id": "F1.28.1-02-m2",
+      "group_id": "F1.28.1-02",
+      "criteria": [
+        "F1.28.1-02-b"
+      ],
+      "misconception": "De leerling denkt dat een vast actief in elk boekjaar een volle jaarafschrijving krijgt, ook als het in de loop van het jaar is gekocht of als de boekwaarde op een datum midden in het jaar wordt gevraagd.",
+      "typical_wrong_answer": "Afschrijving eerste jaar = (A − R)/n in plaats van (A − R)/n × maanden in gebruik/12; boekwaarde op een tussendatum = A − hele aantal jaren × jaarafschrijving.",
+      "catching_question": "Bereken-vraag naar de totale afschrijvingskosten over een jaar (of de boekwaarde op 31 december) voor een bestaand actief en een actief dat op bijvoorbeeld 1 mei of 1 oktober is aangeschaft; de aanschafdatum staat in de bron en de jaarafschrijving van het bestaande actief is eenvoudig, zodat dezelfde berekening voor het nieuwe actief verleidt.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2526 v6 (p 0,47; telt één of twee hele jaren af in plaats van het juiste aantal maanden)",
+          "p_value": 0.47,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2425 1c (p 0,45; nieuw actief een heel jaar afgeschreven) en 1d (p 0,62)",
+          "p_value": 0.45,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2425 1a (p 0,72; geen half jaar in het eerste jaar)",
+          "p_value": 0.72,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2025-tv2 v7, cv: voor elke fout 1 scorepunt aftrekken (maanden geteld vanaf begin boekjaar in plaats van vanaf de aanschafdatum)",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O1-V2",
+          "catches": "deels",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        },
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O1-V3",
+          "catches": "ja",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    },
+    {
+      "card_id": "F1.28.1-02-m3",
+      "group_id": "F1.28.1-02",
+      "criteria": [
+        "F1.28.1-02-b",
+        "F1.28.1-02-a",
+        "F1.28.1-02-d"
+      ],
+      "misconception": "De leerling denkt dat elke betaling aan de bank kosten is, en telt daarom de aflossing (naast of in plaats van de afschrijving) als kosten op de resultatenrekening, terwijl aflossing alleen de liquide middelen en de schuld verlaagt.",
+      "typical_wrong_answer": "Constante kosten = afschrijving + interest + aflossing (of investeringsbedrag/aflossing in plaats van afschrijving); resultaat daalt met de aflossing; cashflow = resultaat zonder de afschrijving terug te tellen.",
+      "catching_question": "Vraag waarin een investering met een lening wordt gefinancierd en de leerling de extra kosten per jaar (of het resultaat, of de break-evenafzet) moet berekenen; de bron noemt naast de afschrijvingsgegevens het leenbedrag, het interestpercentage én een jaarlijkse aflossing in een tabel 'betalingen aan de bank'. Variant (begrijpen, -d als stap): leg uit waarom de aflossing het resultaat niet verlaagt maar de afschrijving wel.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv1 v22 (p 0,20; valkuil: aflossing bij de kosten tellen), cv: twee punten voor de nieuwe constante kosten (afschrijving en interest)",
+          "p_value": 0.2,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2025-tv1 v12 (p 0,59; aflossing meegeteld als kosten)",
+          "p_value": 0.59,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv1 v26 (p 0,59; resultaat gebruikt als cashflow, hele annuïteiten in plaats van aflossingsdeel)",
+          "p_value": 0.59,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2526 v4 (p 0,42; gevolg van een lagere restwaarde voor het resultaat niet via de afschrijving beredeneerd)",
+          "p_value": 0.42,
+          "note": null
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "afgewezen",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": []
+    },
+    {
+      "card_id": "F2.30.2-02-m1",
+      "group_id": "F2.30.2-02",
+      "criteria": [
+        "F2.30.2-02-c",
+        "F2.30.2-02-b"
+      ],
+      "misconception": "De leerling denkt dat de constante kosten verdwijnen of meedalen als er minder diensten worden verleend, en concludeert daarom dat een dienst met een verkoopprijs onder de integrale kostprijs het resultaat altijd verlaagt.",
+      "typical_wrong_answer": "Effect van een extra (of vervallen) dienst = prijs − integrale kostprijs per dienst in plaats van prijs − variabele kosten; bij stoppen 'resultaat wordt 0' in plaats van resultaat = − totale constante kosten.",
+      "catching_question": "Leg-uit-met-berekening-vraag: een dienstverlener draait met een dienst verlies (gegeven: prijs, variabele kosten per dienst en constante kosten per periode, plus een 'kostprijs per dienst' die de constante kosten bevat); gevraagd is of het resultaat stijgt of daalt als de onderneming de dienst stopt, of een extra opdracht onder de kostprijs aanneemt. De gegeven integrale kostprijs maakt de verkeerde route verleidelijk.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 3c (p 0,43; berekent alleen het verlies en concludeert stoppen, ziet niet dat de constante kosten bij stoppen blijven)",
+          "p_value": 0.43,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2025-tv1 v29 (p 0,52; trekt ook de constante kosten per eenheid af), cv: eerste punt alleen voor de juiste dekkingsbijdragen",
+          "p_value": 0.52,
+          "note": null
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O3-V12",
+          "catches": "ja",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    },
+    {
+      "card_id": "F2.30.2-02-m2",
+      "group_id": "F2.30.2-02",
+      "criteria": [
+        "F2.30.2-02-a",
+        "F2.30.2-02-b"
+      ],
+      "misconception": "De leerling denkt dat bij een verandering van het aantal diensten alle kosten in dezelfde verhouding meeveranderen (of juist alle kosten gelijk blijven), in plaats van alleen de variabele kosten.",
+      "typical_wrong_answer": "Nieuw resultaat = oud resultaat × (nieuwe afzet / oude afzet), of nieuwe totale kosten = oude totale kosten × groeipercentage; of variabele kosten niet aangepast bij een nieuwe afzet.",
+      "catching_question": "Bereken-vraag naar het resultaat bij een gewijzigd aantal verleende diensten, waarbij de bron het resultaat van vorig jaar als één totaal (omzet, totale kosten, resultaat) geeft en apart vermeldt welk deel van de kosten variabel is; het gegeven 'aantal diensten stijgt met x%' verleidt tot het ophogen van alle kosten of van het resultaat.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv2 v19 (valkuil: alle kosten laten stijgen, variabele kosten niet laten meestijgen), cv: voor elke fout een punt aftrekken, de kostensplitsing is de foutgevoelige stap",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 3e (p 0,76; afzetdaling niet toegepast op de variabele kosten)",
+          "p_value": 0.76,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O3-V13",
+          "catches": "deels",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        },
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O4-V17",
+          "catches": "ja",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    },
+    {
+      "card_id": "F2.30.2-02-m3",
+      "group_id": "F2.30.2-02",
+      "criteria": [
+        "F2.30.2-02-b"
+      ],
+      "misconception": "De leerling denkt dat het resultaat over een periode met de begrote of normale afzet wordt berekend (of uit een begrote grafiek kan worden afgelezen), ook als het werkelijke aantal verleende diensten gegeven is.",
+      "typical_wrong_answer": "Resultaat = begrote afzet × (p − v) − C, of het resultaat afgelezen bij het begrote punt van de grafiek, in plaats van werkelijke afzet × (p − v) − C.",
+      "catching_question": "Bereken-vraag naar het resultaat over een kwartaal waarbij de bron eerst de begroting (verwacht aantal diensten, tarief, kosten) geeft en een latere bron het werkelijke aantal verleende diensten; ook een tabel of grafiek met begrote waarden staat erbij, zodat aflezen of de begrote afzet gebruiken verleidt.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv1 v19 (p 0,59; leest het resultaat bij het grafiekpunt af in plaats van te rekenen met de werkelijke afzet), cv: het teken hoort bij het antwoord",
+          "p_value": 0.59,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv1 v12 (p 0,60; resultaat met begrote afzet en kosten in plaats van werkelijke cijfers)",
+          "p_value": 0.6,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "afgewezen",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": []
+    },
+    {
+      "card_id": "F2.30.3-01-m1",
+      "group_id": "F2.30.3-01",
+      "criteria": [
+        "F2.30.3-01-b",
+        "F2.30.3-01-c"
+      ],
+      "misconception": "De leerling denkt dat de btw in een bedrag inclusief btw gelijk is aan het btw-tarief maal dat inclusief-bedrag, en haalt de btw eruit door het tarief van het inclusief-bedrag af te trekken.",
+      "typical_wrong_answer": "Prijs excl. btw = prijs incl. × (1 − 0,21) in plaats van prijs incl. / 1,21; btw = 0,21 × bedrag incl. btw in plaats van bedrag incl. × 21/121.",
+      "catching_question": "Bereken-vraag naar de af te dragen btw (of de omzet exclusief btw) over een periode waarin de verkopen alleen inclusief btw zijn gegeven (bijvoorbeeld de kassa-ontvangsten) en de inkopen exclusief btw; het naast elkaar staan van inclusief- en exclusief-bedragen maakt '21% van alles' verleidelijk.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 5d (p 0,65), 2425 4b (p 0,79) en 2526 v8 (p 0,78), valkuil telkens: neemt het percentage van een bedrag inclusief btw",
+          "p_value": 0.65,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2025-tv2 v16, cv: per fout 1 punt aftrekken (deelt niet door 1 plus tarief)",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O2-V7",
+          "catches": "ja",
+          "teacher": "aanpassen",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    },
+    {
+      "card_id": "F2.30.3-01-m2",
+      "group_id": "F2.30.3-01",
+      "criteria": [
+        "F2.30.3-01-d",
+        "F2.30.3-01-b"
+      ],
+      "misconception": "De leerling denkt dat btw voor de ondernemer kosten en opbrengst is, en rekent daarom omzet, kosten of de waarde van een gekocht actief inclusief btw, of verwacht dat een hoger btw-tarief direct de kosten of de opbrengst verhoogt.",
+      "typical_wrong_answer": "Omzet = afzet × verkoopprijs incl. btw; nieuw actief op de balans tegen het bedrag incl. btw zonder post te vorderen btw; 'btw stijgt, dus kosten stijgen, dus resultaat daalt'.",
+      "catching_question": "Twee vormen: (1) bereken-vraag naar de omzet of het resultaat waarbij de bron alleen consumentenprijzen inclusief btw noemt; (2) leg-uit-vraag (begrijpen): wat gebeurt er met het resultaat van de ondernemer als het btw-tarief stijgt en de prijs exclusief btw gelijk blijft? Het eerste vraagt het terugrekenen, het tweede de redenering 'btw wordt doorgeschoven en afgedragen'.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2526 v3 (p 0,35; omzet gerekend met de prijs inclusief btw)",
+          "p_value": 0.35,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 5e (p 0,58; denkt dat hogere btw direct hogere kosten of opbrengsten geeft)",
+          "p_value": 0.58,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv1 v21 (p 0,25; hele investering incl. btw als daling liquide middelen; cv eerste scorepunt is de te vorderen btw)",
+          "p_value": 0.25,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv1 v22 (p 0,86), cv: scorepunt voor actief excl. btw samen met de btw-vordering",
+          "p_value": 0.86,
+          "note": null
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O2-V8",
+          "catches": "deels",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    },
+    {
+      "card_id": "F2.30.3-01-m3",
+      "group_id": "F2.30.3-01",
+      "criteria": [
+        "F2.30.3-01-c"
+      ],
+      "misconception": "De leerling denkt dat de te vorderen btw berekend wordt over de inkoopwaarde van de verkochte goederen, in plaats van over de inkopen van de periode.",
+      "typical_wrong_answer": "Af te dragen btw = btw over de omzet − 0,21 × inkoopwaarde van de omzet, in plaats van btw over de omzet − 0,21 × inkopen in de periode.",
+      "catching_question": "Bereken-vraag naar de af te dragen of terug te vorderen btw over een kwartaal waarin de bron zowel de inkopen exclusief btw als (voor een eerdere brutowinstvraag) de inkoopwaarde van de omzet geeft, met een voorraadtoename zodat beide bedragen verschillen.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 5d (p 0,65), 2425 4b (p 0,79) en 2526 v8 (p 0,78), valkuil telkens: rekent btw over de inkoopwaarde in plaats van over de inkopen",
+          "p_value": 0.65,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 5c, 2425 4a, 2526 v7 (omgekeerde valkuil bij de brutowinst: inkopen in plaats van inkoopwaarde van de omzet)",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "afgewezen",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": []
+    },
+    {
+      "card_id": "F2.30.3-02-m1",
+      "group_id": "F2.30.3-02",
+      "criteria": [
+        "F2.30.3-02-a",
+        "F2.30.3-02-b"
+      ],
+      "misconception": "De leerling denkt dat de winstopslag altijd een percentage is van het bedrag dat gegeven is, en berekent hem daarom ook als percentage van de verkoopprijs wanneer de opslag al in die verkoopprijs zit (opslag op de kostprijs).",
+      "typical_wrong_answer": "Winst = opslag% × verkoopprijs en kostprijs = verkoopprijs × (1 − opslag%), in plaats van kostprijs = verkoopprijs / (1 + opslag%) en winst = verkoopprijs − kostprijs.",
+      "catching_question": "Bereken-vraag naar de kostprijs (inkoopwaarde) of het winstbedrag terwijl alleen de verkoopprijs exclusief btw en een 'winstopslag van x% op de kostprijs' gegeven zijn; liefst een tweede vraag in dezelfde opgave waarin de opslag wél vooruit (kostprijs → verkoopprijs) moet, zodat het verschil in richting zichtbaar wordt.",
+      "sources": [
+        {
+          "kind": "docent",
+          "ref": "docent (focus F2.30.3-02)",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv2 v5 (valkuil: winst als opslagpercentage maal de verkoopprijs, voorraad met de verkoopprijs laten dalen), cv: aparte scorepunten voor de voorraadafname en de terugrekening",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2425 3b (p 0,56; neemt het percentage van het eindbedrag in plaats van van het bedrag vóór de opslag)",
+          "p_value": 0.56,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv1 v25 (p 0,70; winst al in de verkoopprijs opgenomen)",
+          "p_value": 0.7,
+          "note": null
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O2-V6",
+          "catches": "ja",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    },
+    {
+      "card_id": "F2.30.3-02-m2",
+      "group_id": "F2.30.3-02",
+      "criteria": [
+        "F2.30.3-02-b",
+        "F2.30.3-02-c"
+      ],
+      "misconception": "De leerling denkt dat winstopslag en winstmarge hetzelfde percentage zijn, en rekent met een marge in procenten van de verkoopprijs alsof het een opslag op de kostprijs is.",
+      "typical_wrong_answer": "Verkoopprijs = kostprijs × (1 + marge%) in plaats van kostprijs / (1 − marge%); marge% = opslag% (bijvoorbeeld opslag 25% → marge 25% in plaats van 20%).",
+      "catching_question": "Bereken-vraag naar de verkoopprijs (exclusief of inclusief btw) uit een kostprijs en een winstmarge van x% van de verkoopprijs, of naar de winstmarge bij een gegeven opslag; plus een leg-uit-vraag (-c) waarom het opslagpercentage hoger is dan het margepercentage. Het woord 'winst' met een percentage en een kostprijs naast elkaar maakt kostprijs × (1 + x%) verleidelijk.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2526 v9 (p 0,46; telt het percentage op bij de inkoopprijs in plaats van door het complement te delen)",
+          "p_value": 0.46,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv1 v25 (p 0,70; kostprijs × (1 + margepercentage) in plaats van delen door (1 − margepercentage))",
+          "p_value": 0.7,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 5b (valkuil: deelt door één plus het percentage alsof de opslag op de inkoopprijs zit; geen p-waarde)",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "afgewezen",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": []
+    },
+    {
+      "card_id": "F2.30.3-02-m3",
+      "group_id": "F2.30.3-02",
+      "criteria": [
+        "F2.30.3-02-a"
+      ],
+      "misconception": "De leerling denkt dat opeenvolgende percentages (winstopslag en btw, of twee opslagen) bij elkaar opgeteld mogen worden, of dat de btw over de kostprijs gaat.",
+      "typical_wrong_answer": "Verkoopprijs incl. btw = kostprijs × (1 + opslag% + 21%) in plaats van kostprijs × (1 + opslag%) × 1,21; of kostprijs × 1,21 + opslag% × kostprijs.",
+      "catching_question": "Bereken-vraag naar de verkoopprijs inclusief btw uit een kostprijs, een winstopslag op de kostprijs en het btw-tarief, eventueel met een tweede opslag (bijvoorbeeld een opslag op materiaal) die vóór de winstopslag komt; de twee percentages staan in één zin in de bron.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2425 3a (p 0,64; telt de opslagpercentages op in plaats van ze na elkaar toe te passen)",
+          "p_value": 0.64,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 5a (p 0,77; rekent de btw over de inkoopprijs in plaats van over de verkoopprijs exclusief btw)",
+          "p_value": 0.77,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv1 v12 (p 0,60; telt procentuele veranderingen op in plaats van ze als factoren te vermenigvuldigen)",
+          "p_value": 0.6,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O2-V5",
+          "catches": "ja",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    },
+    {
+      "card_id": "F2.30.4-01-m1",
+      "group_id": "F2.30.4-01",
+      "criteria": [
+        "F2.30.4-01-a",
+        "F2.30.4-01-b"
+      ],
+      "misconception": "De leerling denkt dat de dekkingsbijdrage per product de verkoopprijs min alle kosten per product is, en trekt dus ook constante kosten per product (zoals loon of huur omgeslagen per stuk) af.",
+      "typical_wrong_answer": "Dekkingsbijdrage = p − integrale kostprijs (of p − v − C/afzet); break-evenafzet = C / (p − v − C/N).",
+      "catching_question": "Bereken-vraag naar de dekkingsbijdrage per product en daarna de break-evenafzet, waarbij de bron per product een kostenoverzicht geeft met inkoopprijs, een variabele post (verpakking, provisie) én een omgeslagen constante post (loon of huur per product bij normale afzet); de omgeslagen post staat in dezelfde tabel en lijkt variabel.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2025-tv1 v29 (p 0,52; trekt ook de constante kosten per eenheid af), cv: eerste punt alleen voor beide juiste dekkingsbijdragen",
+          "p_value": 0.52,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv1 v18 (p 0,58; deelt totale kosten door de afzet en trekt dat van de prijs af)",
+          "p_value": 0.58,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2025-tv2 v22 (trekt ook de loonkosten per product af), cv: per gemaakte fout 1 scorepunt in mindering",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2526 v10 (p 0,79; trekt alleen de inkoopprijs af en vergeet overige variabele kosten)",
+          "p_value": 0.79,
+          "note": null
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O3-V9",
+          "catches": "ja",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    },
+    {
+      "card_id": "F2.30.4-01-m2",
+      "group_id": "F2.30.4-01",
+      "criteria": [
+        "F2.30.4-01-c"
+      ],
+      "misconception": "De leerling denkt dat de break-evenomzet de constante kosten gedeeld door het percentage variabele kosten is (of door de dekkingsbijdrage in euro's), in plaats van door de dekkingsbijdrage in perunage van de omzet.",
+      "typical_wrong_answer": "Break-evenomzet = C / 0,40 (variabele kosten 40% van de omzet) in plaats van C / (1 − 0,40); of C / (p − v) en dat bedrag als omzet in euro's presenteren.",
+      "catching_question": "Bereken-vraag naar de break-evenomzet voor een handels- of dienstverlenende organisatie waarbij de bron geen prijs en afzet per eenheid geeft, maar de omzet en de variabele kosten als totaal (of 'de inkoopwaarde is 40% van de omzet'); het gegeven percentage nodigt uit om er rechtstreeks door te delen.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv2 v18 (valkuil: delen door het percentage variabele kosten in plaats van door 1 min dat percentage), cv: tweede scorepunt alleen voor constante kosten gedeeld door (1 − percentage)",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2025-tv2 v22 (dekkingsbijdrage in euro in plaats van als percentage), cv: per fout 1 punt aftrekken",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 4c (p 0,31; werkt via de break-evenafzet in plaats van de dekkingsbijdrage)",
+          "p_value": 0.31,
+          "note": null
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O3-V10",
+          "catches": "deels",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        },
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O3-V11",
+          "catches": "ja",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    },
+    {
+      "card_id": "F2.30.4-01-m3",
+      "group_id": "F2.30.4-01",
+      "criteria": [
+        "F2.30.4-01-b",
+        "F2.30.4-01-c"
+      ],
+      "misconception": "De leerling denkt dat alleen kosten waarvoor in de periode betaald wordt constante kosten zijn, en laat afschrijving en interest weg bij de constante kosten in de break-evenberekening.",
+      "typical_wrong_answer": "Break-evenafzet = (huur + loon + overige vaste uitgaven) / dekkingsbijdrage, zonder afschrijvingskosten en interestkosten in de teller.",
+      "catching_question": "Bereken-vraag naar de break-evenafzet (of -omzet) na een investering: de bron geeft een lijst met vaste maand- of jaaruitgaven (huur, loon, verzekering) en elders, bij de investering, de aanschafwaarde, restwaarde, gebruiksduur en het leenbedrag met interestpercentage; de leerling moet afschrijving en interest zelf berekenen en bij de constante kosten tellen (F1.28.1-02-b als stap).",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv2 v18 (valkuil: vergeten interest en afschrijving bij de constante kosten op te tellen), cv: tweede scorepunt vraagt constante kosten inclusief interest en afschrijving",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv2 v19 (zelfde valkuil bij het resultaat)",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv1 v22 (p 0,20; nieuwe constante kosten = afschrijving en interest, twee scorepunten)",
+          "p_value": 0.2,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "afgewezen",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": []
+    },
+    {
+      "card_id": "F2.31.1-01-m1",
+      "group_id": "F2.31.1-01",
+      "criteria": [
+        "F2.31.1-01-b",
+        "F2.31.1-01-c"
+      ],
+      "misconception": "De leerling denkt dat je in de nacalculatorische resultatenrekening begrote en werkelijke gegevens mag mengen, en neemt bijvoorbeeld de begrote afzet of verkoopprijs (of begrote kostenposten) over waar de werkelijke cijfers gegeven zijn.",
+      "typical_wrong_answer": "Gerealiseerde omzet = begrote afzet × werkelijke prijs, of werkelijke afzet × begrote prijs; gerealiseerde variabele kosten = begrote afzet × werkelijke variabele kosten per stuk; verschil = gerealiseerd resultaat op die basis − begroot resultaat.",
+      "catching_question": "Uitwerkbijlage-vraag: vul de nacalculatorische resultatenrekening in, waarbij de begroting al in een eerdere vraag of bron staat (begrote afzet, prijs, kosten) en een tweede bron per post alleen de afwijkingen noemt ('de afzet was 8% lager', 'de inkoopprijs steeg met € 0,50', 'de huur bleef gelijk'). De leerling moet per post kiezen tussen begroot en werkelijk; daarna het verschil met voordelig/nadelig.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 v2 (p 0,60; neemt begrote in plaats van gerealiseerde gegevens, rekent maand- of jaarbedragen niet om)",
+          "p_value": 0.6,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2425 6a (p 0,63; haalt werkelijke en begrote bedragen door elkaar)",
+          "p_value": 0.63,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv1 v27 (p 0,36; vergelijkt werkelijke kosten met begrote totale kosten bij begrote afzet), cv: elk deelresultaat apart een punt, laatste punt vraagt een sluitend totaal",
+          "p_value": 0.36,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv2 v7 (verkoopresultaat met begrote in plaats van werkelijke afzet)",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv1 v12 (p 0,60)",
+          "p_value": 0.6,
+          "note": null
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O4-V14",
+          "catches": "deels",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        },
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O4-V15",
+          "catches": "ja",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    },
+    {
+      "card_id": "F2.31.1-01-m2",
+      "group_id": "F2.31.1-01",
+      "criteria": [
+        "F2.31.1-01-d"
+      ],
+      "misconception": "De leerling denkt dat een lagere (of hogere) afzet alleen de omzet verandert, en ziet niet dat de variabele kosten in dezelfde mate meeveranderen; daardoor wijst hij het hele omzetverschil aan als oorzaak van het resultaatverschil.",
+      "typical_wrong_answer": "Verklaring resultaatverschil: 'omzet was € X lager, dus resultaat € X lager', in plaats van afzetverschil × (p − v); of alleen de grootste post noemen terwijl ook andere posten bijdragen.",
+      "catching_question": "Leg-uit-vraag (begrijpen) bij een gegeven begrote en nacalculatorische resultatenrekening: welke posten verklaren het verschil in resultaat, en hoeveel komt door de lagere afzet? Kies gegevens waarbij de afzet daalt maar de prijs per stuk hoger was, zodat het omzetverschil klein is en het kostenverschil groot.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2425 6b (p 0,38; berekent het verschil zonder oorzaak of noemt alleen de grootste post)",
+          "p_value": 0.38,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "oude toets 2324 3e (p 0,76; vergeet de afzetdaling toe te passen op de variabele kosten)",
+          "p_value": 0.76,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv2 v19 (variabele kosten niet laten meestijgen met de omzet)",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "afgewezen",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": []
+    },
+    {
+      "card_id": "F2.31.1-01-m3",
+      "group_id": "F2.31.1-01",
+      "criteria": [
+        "F2.31.1-01-c"
+      ],
+      "misconception": "De leerling denkt dat een positief verschil (werkelijk hoger dan begroot) altijd voordelig is, ook bij een kostenpost, en draait daardoor het teken van een kostenverschil om.",
+      "typical_wrong_answer": "Werkelijke kosten € 5.000 hoger dan begroot → '€ 5.000 voordelig'; of het verschil in resultaat zonder aanduiding voordelig/nadelig.",
+      "catching_question": "Bereken-vraag naar het verschil tussen het begrote en het gerealiseerde resultaat per post (in een tabel met kolommen begroot, werkelijk, verschil, voordelig/nadelig), met minstens één kostenpost die hoger uitvalt en één opbrengstpost die lager uitvalt, zodat 'werkelijk min begroot' bij kosten en opbrengsten een tegengesteld teken geeft. Geen splitsing in prijs- en efficiencyresultaat (F2.31.1-02 buiten afbakening, bedrijfsecon-051).",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2025-tv1 v27 (p 0,32; noemt een onderbezetting voordelig), cv: telkens moet voordelig/nadelig worden aangegeven",
+          "p_value": 0.32,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv2 v8, cv: per deelresultaat een scorepunt inclusief de aanduiding voordelig/nadelig",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2026-tv2 v7 (teken van een prijsverschil op de variabele kosten verkeerd om)",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "examen vwo-2024-tv1 v19 en v26, cv: het teken hoort bij het antwoord",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+      "proposed_in": "20261125-2236-proef-kennis-bedrijfseconomie",
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef.json",
+      "review_note": null,
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [
+        {
+          "toets_id": "20261125-2236-proef-kennis-bedrijfseconomie",
+          "vraag_id": "O4-V16",
+          "catches": "ja",
+          "teacher": "goed",
+          "note": "blinde vergelijking 2026-11-27"
+        }
+      ]
+    }
+  ]
+}

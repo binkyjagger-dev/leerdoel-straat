@@ -1,0 +1,909 @@
+{
+  "subject": "bedrijfseconomie",
+  "toetsen": [
+    {
+      "toets": "VWO5_2324_regulier",
+      "level": "5vwo",
+      "p_source": "Woots vraaginzichten",
+      "note": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "level": "5vwo",
+      "p_source": "Woots vraaginzichten",
+      "note": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "level": "5vwo",
+      "p_source": "Woots vraaginzichten",
+      "note": null
+    }
+  ],
+  "vragen": [
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "1a",
+      "points": 2,
+      "group_ids": [
+        "F1.28.1-02",
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F1.28.1-02-b",
+        "F2.30.3-01-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "grondslag kiezen (excl. btw; aanschafwaarde incl. installatie, restwaarde min sloopkosten) + tijdsafbakening (per maand)",
+      "what_it_asks": "Lineaire afschrijving per maand berekenen uit aanschafgegevens inclusief btw, bijkomende kosten, restwaarde en sloopkosten.",
+      "trap": "Rekent met bedragen inclusief btw, vergeet installatiekosten of trekt de sloopkosten niet van de restwaarde af; deelt niet door twaalf.",
+      "score_p": 0.84,
+      "rit": 0.38,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "1b",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "bereken, één getal",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Interestkosten berekenen over het gemiddeld geïnvesteerd vermogen.",
+      "trap": "Neemt de aanschafwaarde in plaats van het gemiddelde van aanschafwaarde en restwaarde; doorwerkfout uit vorige vraag.",
+      "score_p": 0.85,
+      "rit": 0.17,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "1c",
+      "points": 1,
+      "group_ids": [],
+      "criteria": [],
+      "form": "bereken, één getal",
+      "mechanism": "rechtstreekse toepassing (herhaald toepassen)",
+      "what_it_asks": "Boekwaarde na enkele jaren bepalen bij afschrijving met een vast percentage van de boekwaarde.",
+      "trap": "Neemt het percentage van de aanschafwaarde (lineair) of telt het aantal jaren verkeerd.",
+      "score_p": 0.43,
+      "rit": 0.47,
+      "docent_oordeel": "goed voorbeeld"
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "1d",
+      "points": 1,
+      "group_ids": [
+        "F1.28.1-02",
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F1.28.1-02-c",
+        "F2.30.3-01-b"
+      ],
+      "form": "bereken, één getal + voordelig/nadelig",
+      "mechanism": "grondslag kiezen (verkoopopbrengst excl. btw)",
+      "what_it_asks": "Boekresultaat bij verkoop van een vast actief berekenen en als voordelig of nadelig benoemen.",
+      "trap": "Vergelijkt de verkoopprijs inclusief btw met de boekwaarde; doorwerkfout uit de boekwaardevraag.",
+      "score_p": 0.49,
+      "rit": 0.4,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "2",
+      "points": 6,
+      "group_ids": [
+        "F1.28.1-02",
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.31.1-01-b",
+        "F1.28.1-02-b"
+      ],
+      "form": "uitwerkbijlage invullen (nacalculatorische resultatenrekening)",
+      "mechanism": "zelf de relevante gegevens kiezen (gerealiseerd i.p.v. begroot) + tijdsafbakening (kwartaal uit maand-, week- en jaargegevens)",
+      "what_it_asks": "Gerealiseerd resultaat over een kwartaal opbouwen uit werkelijke opbrengsten en kostenposten verspreid over bronnen.",
+      "trap": "Neemt begrote in plaats van gerealiseerde gegevens, rekent maand-, week- of jaarbedragen niet om naar het kwartaal, vergeet vakantiegeld of sociale lasten op de juiste grondslag.",
+      "score_p": 0.6,
+      "rit": 0.6,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "3a",
+      "points": 2,
+      "group_ids": [
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F2.30.4-01-a",
+        "F2.30.4-01-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "what_it_asks": "Totale constante kosten afleiden uit een gegeven break-evenafzet, prijs en variabele kosten per stuk.",
+      "trap": "Weet de BEA-formule niet om te keren; berekent eerst de verkoopprijs niet uit omzet en afzet.",
+      "score_p": 0.89,
+      "rit": 0.36,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "3b",
+      "points": 1,
+      "group_ids": [
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F2.30.4-01-c"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Break-evenomzet berekenen uit de break-evenafzet en de verkoopprijs.",
+      "trap": null,
+      "score_p": 0.93,
+      "rit": 0.28,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "3c",
+      "points": 2,
+      "group_ids": [
+        "F2.30.2-02",
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F2.30.4-01-a",
+        "F2.30.2-02-b"
+      ],
+      "form": "leg uit met berekening",
+      "mechanism": "twee tegengestelde effecten afwegen (verlies bij doorgaan tegen constante kosten bij stoppen)",
+      "what_it_asks": "Met een berekening onderbouwen waarom doorgaan met verlies op korte termijn beter is dan stoppen.",
+      "trap": "Berekent alleen het verlies en concludeert stoppen; ziet niet dat de constante kosten bij stoppen blijven.",
+      "score_p": 0.43,
+      "rit": 0.43,
+      "docent_oordeel": "goed voorbeeld"
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "3d",
+      "points": 2,
+      "group_ids": [
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.31.1-01-a"
+      ],
+      "form": "bereken, één getal + financieringsresultaat apart",
+      "mechanism": "irrelevante gegevens negeren (inkopen en inkoopwaarde naast inkoopprijs) + interest als financieringsresultaat apart zetten",
+      "what_it_asks": "Verwachte nettowinst berekenen met het financieringsresultaat als aparte post, uit een lijst met overbodige gegevens.",
+      "trap": "Neemt inkopen of de gegeven inkoopwaarde in plaats van inkoopprijs maal afzet; telt interest bij de kosten of vergeet het teken.",
+      "score_p": 0.58,
+      "rit": 0.4,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "3e",
+      "points": 3,
+      "group_ids": [
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.31.1-01-a"
+      ],
+      "form": "bereken + conclusie",
+      "mechanism": "veranderde voorwaarde doorrekenen (prijs, afzet en kosten tegelijk gewijzigd, vergelijken met een doelstelling)",
+      "what_it_asks": "Nieuwe verwachte nettowinst na meerdere maatregelen berekenen en toetsen aan een procentuele winstdoelstelling.",
+      "trap": "Vergeet de afzetdaling bij de prijsverhoging toe te passen op de variabele kosten, of vergelijkt met de oude winst in plaats van de doelstelling.",
+      "score_p": 0.76,
+      "rit": 0.47,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "4a",
+      "points": 1,
+      "group_ids": [],
+      "criteria": [],
+      "form": "bereken, één getal (aflezen uit grafiek)",
+      "mechanism": "rechtstreekse toepassing (helling uit grafiek)",
+      "what_it_asks": "Variabele kosten per eenheid bepalen uit de totale-kostenlijn in een grafiek.",
+      "trap": "Deelt totale kosten door het aantal uren in plaats van het verschil in kosten door het verschil in uren.",
+      "score_p": 0.79,
+      "rit": 0.4,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "4b",
+      "points": 1,
+      "group_ids": [],
+      "criteria": [],
+      "form": "bereken, één getal",
+      "mechanism": "terugredeneren vanuit een uitkomst (lijn doortrekken naar nul)",
+      "what_it_asks": "Totale constante kosten berekenen uit één punt van de kostenlijn en de variabele kosten per eenheid.",
+      "trap": "Leest de laagste waarde op de as af als constante kosten (de as is onderbroken).",
+      "score_p": 0.79,
+      "rit": 0.46,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "4c",
+      "points": 3,
+      "group_ids": [
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F2.30.4-01-a",
+        "F2.30.4-01-c"
+      ],
+      "form": "bereken + conclusie (met dekkingsbijdrage)",
+      "mechanism": "zelf de relevante gegevens kiezen (tarief uit omzet en uren) + vergelijken met een norm",
+      "what_it_asks": "Met de dekkingsbijdrage de break-evenomzet berekenen en toetsen of de verwachte omzet een veelvoud daarvan haalt.",
+      "trap": "Werkt via de break-evenafzet in uren in plaats van de dekkingsbijdrage (kost een punt); vergeet eerst het tarief per uur te berekenen.",
+      "score_p": 0.31,
+      "rit": 0.58,
+      "docent_oordeel": "goed voorbeeld"
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "5a",
+      "points": 1,
+      "group_ids": [
+        "F2.30.3-01",
+        "F2.30.3-02"
+      ],
+      "criteria": [
+        "F2.30.3-02-a",
+        "F2.30.3-01-a"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "rechtstreekse toepassing (opslag op inkoopprijs, daarna btw)",
+      "what_it_asks": "Verkoopprijs inclusief btw berekenen uit inkoopprijs en een opslagpercentage op de inkoopprijs.",
+      "trap": "Rekent de btw over de inkoopprijs in plaats van over de verkoopprijs exclusief btw, of vergeet de btw.",
+      "score_p": 0.77,
+      "rit": 0.13,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "5b",
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-01",
+        "F2.30.3-02"
+      ],
+      "criteria": [
+        "F2.30.3-02-b",
+        "F2.30.3-01-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "grondslag kiezen (opslag als percentage van de verkoopprijs; incl./excl. btw) + terugredeneren vanuit een uitkomst",
+      "what_it_asks": "Inkoopprijs inclusief btw terugrekenen uit een verkoopprijs inclusief btw en een opslag op de verkoopprijs.",
+      "trap": "Deelt door één plus het percentage alsof de opslag op de inkoopprijs zit; haalt de btw er niet eerst af.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "5c",
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F2.30.3-01-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "irrelevante gegevens negeren (inkopen naast inkoopwaarde) + grondslag kiezen (omzet excl. btw, twee tarieven)",
+      "what_it_asks": "Brutowinst over een periode berekenen uit verkopen inclusief btw met twee tarieven en de inkoopwaarde van de omzet.",
+      "trap": "Gebruikt inkopen in plaats van inkoopwaarde van de omzet, of laat de btw in de omzet zitten.",
+      "score_p": 0.74,
+      "rit": 0.54,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "5d",
+      "points": 3,
+      "group_ids": [
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F2.30.3-01-c"
+      ],
+      "form": "bereken, één getal + afdragen/terugvorderen",
+      "mechanism": "grondslag kiezen (btw uit bedragen incl. en excl. btw, twee tarieven)",
+      "what_it_asks": "Af te dragen of terug te vorderen btw over een periode berekenen bij twee tarieven.",
+      "trap": "Rekent btw over de inkoopwaarde in plaats van over de inkopen, of neemt percentage van een bedrag inclusief btw.",
+      "score_p": 0.65,
+      "rit": 0.52,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2324_regulier",
+      "vraag": "5e",
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F2.30.3-01-d"
+      ],
+      "form": "stijgt/daalt/gelijk + verklaar",
+      "mechanism": "een veranderde voorwaarde beoordelen (btw-verhoging en winst)",
+      "what_it_asks": "Beredeneren wat een verhoging van het btw-tarief doet met de nettowinst.",
+      "trap": "Denkt dat hogere btw direct hogere kosten of opbrengsten geeft; het model rekent ook een afzetredenering goed.",
+      "score_p": 0.58,
+      "rit": 0.51,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "1a",
+      "points": 2,
+      "group_ids": [
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F1.28.1-02-b"
+      ],
+      "form": "bereken, één getal (percentage)",
+      "mechanism": "terugredeneren vanuit een uitkomst + tijdsafbakening (deel van een jaar)",
+      "what_it_asks": "Afschrijvingspercentage van de aanschafwaarde afleiden uit de boekwaarde na een niet-heel aantal jaren.",
+      "trap": "Telt het aantal jaren verkeerd (geen half jaar in het eerste jaar) of drukt het percentage uit op de boekwaarde.",
+      "score_p": 0.72,
+      "rit": 0.56,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "1b",
+      "points": 1,
+      "group_ids": [
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F1.28.1-02-b"
+      ],
+      "form": "noem, één begrip",
+      "mechanism": "een redenering aanvullen (ontbrekend gegeven herkennen)",
+      "what_it_asks": "Benoemen welk gegeven nodig is om uit een afschrijvingspercentage de gebruiksduur te bepalen.",
+      "trap": "Denkt dat het percentage alleen genoeg is en vergeet de restwaarde.",
+      "score_p": 0.54,
+      "rit": 0.39,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "1c",
+      "points": 2,
+      "group_ids": [
+        "F1.28.1-02",
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F1.28.1-02-b",
+        "F2.30.3-01-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "tijdsafbakening (deel van een jaar) + grondslag kiezen (aanschafwaarde excl. btw, incl. installatie)",
+      "what_it_asks": "Totale afschrijvingskosten over een jaar berekenen voor bestaande activa en een in de loop van het jaar gekocht actief.",
+      "trap": "Neemt het notabedrag inclusief btw, laat installatiekosten weg of schrijft het nieuwe actief een heel jaar af.",
+      "score_p": 0.45,
+      "rit": 0.57,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "1d",
+      "points": 2,
+      "group_ids": [
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F1.28.1-02-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "tijdsafbakening (deel van een jaar) + optellen van twee activa",
+      "what_it_asks": "Boekwaarde van alle activa aan het einde van het jaar berekenen, oud en nieuw apart.",
+      "trap": "Trekt de afschrijving van het nieuwe actief over een heel jaar af of vergeet het oude actief; doorwerkfout uit vorige vragen.",
+      "score_p": 0.62,
+      "rit": 0.52,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "2a",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "noem, twee voorbeelden",
+      "mechanism": "rechtstreekse toepassing (begrip)",
+      "what_it_asks": "Twee voorbeelden geven van complementaire kosten van een duurzaam productiemiddel.",
+      "trap": "Noemt afschrijvings- of interestkosten, die juist geen complementaire kosten zijn.",
+      "score_p": 0.61,
+      "rit": 0.44,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "2b",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "bereken, één getal",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Interestkosten berekenen over het gemiddeld geïnvesteerd vermogen.",
+      "trap": "Neemt de aanschafwaarde in plaats van het gemiddelde van aanschafwaarde en restwaarde.",
+      "score_p": 0.84,
+      "rit": 0.23,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "2c",
+      "points": 2,
+      "group_ids": [
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F1.28.1-02-b"
+      ],
+      "form": "bereken, één getal (per product)",
+      "mechanism": "tijdsafbakening (kosten van een bepaald jaar) + optellen van kostensoorten",
+      "what_it_asks": "Totale kosten van een duurzaam productiemiddel per product in een bepaald jaar berekenen.",
+      "trap": "Neemt de complementaire kosten van het eerste jaar in plaats van het gevraagde jaar; vergeet de restwaarde bij de afschrijving.",
+      "score_p": 0.53,
+      "rit": 0.57,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "3a",
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-01",
+        "F2.30.3-02"
+      ],
+      "criteria": [
+        "F2.30.3-02-a",
+        "F2.30.3-01-a"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "grondslag kiezen (opslag op opslag, twee btw-tarieven voor materiaal en arbeid)",
+      "what_it_asks": "Offertebedrag inclusief btw opstellen met opeenvolgende opslagen op materiaal en verschillende btw-tarieven.",
+      "trap": "Telt de opslagpercentages op in plaats van ze na elkaar toe te passen, of rekent één btw-tarief over het geheel.",
+      "score_p": 0.64,
+      "rit": 0.23,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "3b",
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-02"
+      ],
+      "criteria": [
+        "F2.30.3-02-a"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "terugredeneren vanuit een uitkomst (winstopslag zit al in de prijs)",
+      "what_it_asks": "Totaal bedrag aan winstopslag uit een offerte halen waar de opslag al in de prijzen is verwerkt.",
+      "trap": "Neemt het percentage van het eindbedrag in plaats van van het bedrag vóór de opslag; vergeet de opslag in het uurtarief.",
+      "score_p": 0.56,
+      "rit": 0.35,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "4a",
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F2.30.3-01-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "irrelevante gegevens negeren (inkopen naast inkoopwaarde) + grondslag kiezen (omzet excl. btw, twee tarieven)",
+      "what_it_asks": "Brutowinst over een periode berekenen uit verkopen inclusief btw met twee tarieven en de inkoopwaarde van de omzet.",
+      "trap": "Gebruikt de inkopen in plaats van de inkoopwaarde van de verkochte goederen, of laat btw in de omzet.",
+      "score_p": 0.86,
+      "rit": 0.46,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "4b",
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F2.30.3-01-c"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "grondslag kiezen (btw uit bedragen incl. en excl. btw, twee tarieven)",
+      "what_it_asks": "Af te dragen btw over een periode berekenen bij twee tarieven uit verkopen inclusief en inkopen exclusief btw.",
+      "trap": "Rekent het btw-percentage over een bedrag inclusief btw, of neemt btw over de inkoopwaarde in plaats van de inkopen.",
+      "score_p": 0.79,
+      "rit": 0.4,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "5a",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "bereken, één getal",
+      "mechanism": "zelf de relevante gegevens kiezen (verschilmethode uit een tabel)",
+      "what_it_asks": "Variabele kosten per eenheid afleiden uit totale kosten bij verschillende afzetten in een tabel.",
+      "trap": "Deelt totale kosten door de afzet in plaats van het kostenverschil door het afzetverschil.",
+      "score_p": 0.73,
+      "rit": 0.55,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "5b",
+      "points": 2,
+      "group_ids": [
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F2.30.4-01-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "terugredeneren vanuit een uitkomst (constante kosten uit totale kosten)",
+      "what_it_asks": "Break-evenafzet berekenen na eerst de constante kosten uit totale kosten te hebben afgeleid.",
+      "trap": "Neemt totale kosten als constante kosten; doorwerkfout uit de variabele kosten per eenheid.",
+      "score_p": 0.71,
+      "rit": 0.55,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "5c",
+      "points": 2,
+      "group_ids": [
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F2.30.4-01-a"
+      ],
+      "form": "tekenen in grafiek (uitwerkbijlage)",
+      "mechanism": "veranderde voorwaarde doorrekenen (vast bedrag plus lager tarief per eenheid)",
+      "what_it_asks": "Lijnen van totale dekkingsbijdrage en totale constante kosten tekenen na een gewijzigde prijsopbouw.",
+      "trap": "Verwerkt het vaste bedrag per opdrachtgever niet of op de verkeerde lijn; tekent de dekkingsbijdrage met het oude tarief.",
+      "score_p": 0.51,
+      "rit": 0.47,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "5d",
+      "points": 1,
+      "group_ids": [
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F2.30.4-01-b"
+      ],
+      "form": "arceren in grafiek (uitwerkbijlage)",
+      "mechanism": "een grafiek interpreteren (winstgebied tussen twee lijnen)",
+      "what_it_asks": "In een grafiek van dekkingsbijdrage en constante kosten het gebied met winst aangeven.",
+      "trap": "Arceert het gebied onder de dekkingsbijdragelijn of links van het snijpunt.",
+      "score_p": 0.71,
+      "rit": 0.41,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "6a",
+      "points": 3,
+      "group_ids": [
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.31.1-01-a"
+      ],
+      "form": "uitwerkbijlage invullen (voorcalculatorische resultatenrekening)",
+      "mechanism": "zelf de relevante gegevens kiezen (begrote uit een gemengde lijst van begrote en werkelijke gegevens)",
+      "what_it_asks": "Verwachte nettowinst opstellen met bruto-omzetresultaat, netto-omzetresultaat en financieringsresultaat.",
+      "trap": "Haalt werkelijke en begrote bedragen door elkaar, rekent met werkelijke afzet of zet interestopbrengst bij de kosten.",
+      "score_p": 0.63,
+      "rit": 0.61,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2425_regulier",
+      "vraag": "6b",
+      "points": 2,
+      "group_ids": [
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.31.1-01-b",
+        "F2.31.1-01-c",
+        "F2.31.1-01-d"
+      ],
+      "form": "keuze uit drie, bereken verschil + verklaar",
+      "mechanism": "voor- en nacalculatie naast elkaar leggen (verschil per onderdeel verklaren)",
+      "what_it_asks": "Voor één onderdeel van de resultatenrekening het verschil tussen begroot en gerealiseerd berekenen en verklaren.",
+      "trap": "Berekent het verschil zonder oorzaak, of noemt alleen de grootste post zonder te zien dat meer posten meetellen.",
+      "score_p": 0.38,
+      "rit": 0.57,
+      "docent_oordeel": "goed voorbeeld"
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "1",
+      "points": 2,
+      "group_ids": [
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F1.28.1-02-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "grondslag kiezen (restwaarde min verwijderingskosten) + aantal activa",
+      "what_it_asks": "Jaarlijkse afschrijvingskosten berekenen voor meerdere gelijke activa met restwaarde en afvoerkosten.",
+      "trap": "Trekt de verwijderingskosten niet af van de restwaarde (of telt ze op) of rekent voor één actief.",
+      "score_p": 0.78,
+      "rit": 0.37,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "2",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "bereken, één getal",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Interestkosten berekenen over het gemiddeld geïnvesteerd vermogen van meerdere activa.",
+      "trap": "Neemt alleen de aanschafwaarde of de restwaarde niet netto; rekent voor één actief.",
+      "score_p": 0.69,
+      "rit": 0.25,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "3",
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-01",
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.31.1-01-a",
+        "F2.30.3-01-b"
+      ],
+      "form": "bereken, één getal + financieringsresultaat apart",
+      "mechanism": "grondslag kiezen (omzet excl. btw) + irrelevante gegevens negeren (inkopen naast inkoopprijs)",
+      "what_it_asks": "Verwachte nettowinst berekenen met het financieringsresultaat apart, uit een prijs inclusief btw en een kostenlijst.",
+      "trap": "Rekent de omzet met de prijs inclusief btw, neemt inkopen in plaats van inkoopprijs maal afzet, of zet interest bij de bedrijfskosten.",
+      "score_p": 0.35,
+      "rit": 0.41,
+      "docent_oordeel": "goed voorbeeld"
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "4",
+      "points": 2,
+      "group_ids": [
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F1.28.1-02-b"
+      ],
+      "form": "gevolg + motiveer",
+      "mechanism": "een veranderde voorwaarde doorredeneren (lagere restwaarde → hogere afschrijving → lager resultaat)",
+      "what_it_asks": "Beredeneren wat een zo laag mogelijke restwaarde doet met het resultaat in het eerste jaar.",
+      "trap": "Denkt dat een lagere restwaarde het resultaat verhoogt, of noemt het effect zonder de afschrijving als schakel.",
+      "score_p": 0.42,
+      "rit": 0.41,
+      "docent_oordeel": "goed voorbeeld"
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "5",
+      "points": 1,
+      "group_ids": [
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F1.28.1-02-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "what_it_asks": "Aanschafprijs terugrekenen uit gegeven jaarlijkse afschrijving, restwaarde en gebruiksduur.",
+      "trap": "Vergeet de restwaarde op te tellen bij het terugrekenen; telt btw erbij (wordt niet fout gerekend).",
+      "score_p": 0.84,
+      "rit": 0.19,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "6",
+      "points": 2,
+      "group_ids": [
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F1.28.1-02-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "tijdsafbakening (deel van een jaar) + grondslag kiezen (aanschafwaarde incl. bijkomende uitgaven)",
+      "what_it_asks": "Boekwaarde van een actief op een datum midden in een jaar berekenen.",
+      "trap": "Telt maar één of juist twee hele jaren af in plaats van het juiste aantal maanden; vergeet de bijkomende uitgaven in de aanschafwaarde.",
+      "score_p": 0.47,
+      "rit": 0.47,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "7",
+      "points": 1,
+      "group_ids": [
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F2.30.3-01-b"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "irrelevante gegevens negeren (inkopen en overige kosten naast inkoopwaarde) + grondslag kiezen (omzet excl. btw)",
+      "what_it_asks": "Brutowinst over een periode berekenen uit verkopen inclusief btw en de inkoopwaarde van de omzet.",
+      "trap": "Gebruikt inkopen in plaats van inkoopwaarde van de omzet, trekt de overige kosten af, of laat btw in de omzet.",
+      "score_p": 0.79,
+      "rit": 0.23,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "8",
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F2.30.3-01-c"
+      ],
+      "form": "bereken, één getal + afdragen/terugvorderen",
+      "mechanism": "grondslag kiezen (btw uit bedrag incl. btw en uit bedrag excl. btw)",
+      "what_it_asks": "Af te dragen of terug te vorderen btw over een periode berekenen en benoemen.",
+      "trap": "Neemt het percentage van het bedrag inclusief btw of rekent btw over de inkoopwaarde in plaats van de inkopen.",
+      "score_p": 0.78,
+      "rit": 0.33,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "9",
+      "points": 1,
+      "group_ids": [
+        "F2.30.3-01",
+        "F2.30.3-02"
+      ],
+      "criteria": [
+        "F2.30.3-02-b",
+        "F2.30.3-01-a"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "grondslag kiezen (marge als percentage van de verkoopprijs, niet van de inkoopprijs)",
+      "what_it_asks": "Verkoopprijs inclusief btw berekenen uit inkoopprijs en een brutowinstmarge in procenten van de verkoopprijs.",
+      "trap": "Telt het percentage op bij de inkoopprijs (opslag op inkoopprijs) in plaats van door het complement te delen.",
+      "score_p": 0.46,
+      "rit": 0.39,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "10",
+      "points": 1,
+      "group_ids": [
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F2.30.4-01-a"
+      ],
+      "form": "bereken, één getal",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Dekkingsbijdrage per eenheid berekenen uit verkoopprijs en twee soorten variabele kosten.",
+      "trap": "Trekt alleen de inkoopprijs af en vergeet de overige variabele kosten.",
+      "score_p": 0.79,
+      "rit": 0.17,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "11",
+      "points": 3,
+      "group_ids": [
+        "F2.30.4-01"
+      ],
+      "criteria": [
+        "F2.30.4-01-b"
+      ],
+      "form": "toon aan met berekening",
+      "mechanism": "tijdsafbakening (weekbedragen naar jaar) + zelf de relevante gegevens kiezen (personeelskosten als constante kosten)",
+      "what_it_asks": "Met een berekening van de break-evenafzet aantonen dat een verwachte afzet niet genoeg is; naar boven afronden.",
+      "trap": "Rekent constante kosten per week niet om naar het jaar of vergeet de loonkosten per fte te vermenigvuldigen; rondt af naar beneden.",
+      "score_p": 0.61,
+      "rit": 0.66,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "12",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "bereken, één getal (één decimaal)",
+      "mechanism": "zelf de relevante gegevens kiezen (capaciteit uit werkweken en uren per eenheid) + een extra voorwaarde verwerken",
+      "what_it_asks": "Berekenen hoeveel personeel kan vertrekken bij een lagere afzet, met een capaciteitsnorm en reservebezetting.",
+      "trap": "Rekent met betaalde in plaats van gewerkte weken, vergeet de extra reservebezetting of rondt verkeerd af.",
+      "score_p": 0.37,
+      "rit": 0.26,
+      "docent_oordeel": "goed voorbeeld"
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "13",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "bereken, één getal",
+      "mechanism": "zelf de relevante gegevens kiezen (staffelprijs en verzendbijdrage per bestelgrootte)",
+      "what_it_asks": "Verwachte omzet berekenen uit bestellingen van verschillende grootte met staffelprijs en verzendbijdrage.",
+      "trap": "Rekent alles met de prijs per stuk, vergeet de verzendbijdrage voor kleine bestellingen of telt bestellingen als stuks.",
+      "score_p": 0.6,
+      "rit": 0.41,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "14",
+      "points": 1,
+      "group_ids": [],
+      "criteria": [],
+      "form": "leg uit",
+      "mechanism": "twee tegengestelde effecten afwegen (kosten nu, opbrengst later)",
+      "what_it_asks": "Uitleggen hoe een gratis weggegeven product op lange termijn de winst kan verhogen.",
+      "trap": "Ziet alleen de extra kosten nu en mist de toekomstige verkopen.",
+      "score_p": 0.9,
+      "rit": 0.4,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "VWO5_2526_regulier",
+      "vraag": "15",
+      "points": 5,
+      "group_ids": [
+        "F2.30.4-01",
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.31.1-01-a",
+        "F2.30.4-01-a"
+      ],
+      "form": "uitwerkbijlage invullen + conclusie",
+      "mechanism": "veranderde voorwaarde doorrekenen (extra opbrengsten, extra kosten en besparing optellen bij het oude resultaat)",
+      "what_it_asks": "Berekenen of een onderneming na meerdere maatregelen winstgevend wordt door de resultaatverandering bij het oude resultaat te tellen.",
+      "trap": "Vergeet eenmalige kosten of de besparing, telt bestellingen als zakken, of vergelijkt niet met het oude (negatieve) resultaat.",
+      "score_p": 0.48,
+      "rit": 0.62,
+      "docent_oordeel": null
+    }
+  ],
+  "notes": "Vier toetsen beschreven (herkansing 2526 niet gebruikt). VWO5_2526_inhaal is inhoudelijk identiek aan VWO5_2425_regulier (zelfde zes opgaven, zelfde vragen en beoordelingsmodel; Woots-titel van 2425 luidt '2324-2'); de inhaaltoets heeft geen p-waarden. p-waarden: 2324 regulier 17 van 18 deelvragen gekoppeld op volgorde en vraagtekst; vraag 5b (inkoopprijs type B uit verkoopprijs met opslag op de verkoopprijs) ontbreekt in de Woots-export. 2425 regulier 17 van 17, 2526 regulier 15 van 15 (op vraagnummer). Totaal 49 gekoppeld. Vraagnummering: 2324 en 2425/inhaal gebruiken opgavenummer + letter; 2526 regulier nummert doorlopend 1–15 (het beoordelingsmodel verwijst nog naar 'vraag 23' en 'vraag 25', overblijfsel van een bronexamen). Vragen zonder scopegroep: interestkosten over gemiddeld geïnvesteerd vermogen, degressieve afschrijving op boekwaarde (2324 1c; afschrijvingssystemen vallen buiten F1.28.1-02-b), splitsen van kosten in variabel/constant (2324 4a/4b, 2425 5a), complementaire kosten, personeelsplanning (2526 v12), omzet met staffel (v13) en de leg-uitvraag over weggeven (v14). Stapvragen (afschrijving binnen een kostenoptelling, omzet exclusief btw binnen brutowinst/nettowinst) zijn wel aan de groep gekoppeld. 2324 3c staat in een productiecontext; gekoppeld aan F2.30.4-01-a en F2.30.2-02-b omdat het resultaat via dekkingsbijdrage min constante kosten loopt. Opvallend in het beoordelingsmodel: 2425 vraag 4a vraagt naar 'het laatste kwartaal van 2014' terwijl de gegevens over okt–dec 2020 gaan; 2425 2c vraagt het derde jaar maar het model labelt de som 'jaar 1' (bedragen kloppen voor jaar 3); 2526 v8 noemt de handelaar uit de oude toets i.p.v. die uit de nieuwe context; 2324 5b geeft drie rekenstappen maar 2 punten; 2324 5e rekent ook 'nettowinst daalt via afzet' goed. Focus-misconcepten van de docent komen terug in 2324 1a en 2526 v1/v6 (aanschafwaarde incl. bijkomende kosten, restwaarde min sloop-/verwijderingskosten; p 0,84/0,78/0,47) en in 2324 5b en 2526 v9 (opslag/marge op de verkoopprijs; v9 p 0,46). Moeilijkste vragen (p < 0,45): 2324 1c, 3c, 4c (0,31); 2526 v3 (0,35), v4, v12; 2425 6b (0,38). Figuren en tabellen zijn bekeken op gerenderde pagina's van de pluscorr-PDF's. | Docent 2026-11-26: VWO5_2526_inhaal is dezelfde toets als VWO5_2425_regulier; één keer geteld (inhaal weggelaten).",
+  "review": "Pauze K 2026-11-26: docent: de moeilijkste vragen (2324 1c, 3c, 4c; 2526 v3, v4, v12; 2425 6b) zijn goede voorbeelden."
+}

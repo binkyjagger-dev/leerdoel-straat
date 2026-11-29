@@ -1,0 +1,134 @@
+{
+  "exam": "vwo-2025-tv1",
+  "in_bank": true,
+  "source": "proef 20261125-2236-proef-kennis-bedrijfseconomie",
+  "cards": [
+    {
+      "vraag": 12,
+      "points": 4,
+      "group_ids": [
+        "F1.28.1-02"
+      ],
+      "criteria": [
+        "F1.28.1-02-b",
+        "F1.28.1-02-a"
+      ],
+      "p_value": 0.59,
+      "rit": null,
+      "rir": 0.47,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "afschrijvingsbasis samenstellen en tijdsafbakening van interest bij tussentijdse aflossing",
+      "mechanism_also": [
+        "tijdsafbakening"
+      ],
+      "move": "De leerling moet de aanschafwaarde zelf opbouwen uit aanschafprijs plus transport- en installatiekosten, de restwaarde aftrekken en alles exclusief btw nemen; bij de interest moet hij zien dat na de eerste halfjaarlijkse aflossing over een lagere schuld wordt gerekend.",
+      "skeleton": "Gegeven: een bron met aanschafprijs, bijkomende installatiekosten, restwaarde en levensduur (alle bedragen exclusief btw, btw-percentage wel vermeld), een aparte inventaris met eigen gegevens, en een lening met lineaire halfjaarlijkse aflossing en halfjaarlijkse interest. Gevraagd: de totale verwachte kosten over één jaar via een kostenoverzicht (afschrijving activum, afschrijving inventaris, interest, een gegeven en een eerder berekende kostenpost). Valkuilen: installatiekosten vergeten of restwaarde niet aftrekken, btw meenemen, interest over het hele jaar op het oorspronkelijke leenbedrag, aflossing als kosten opnemen.",
+      "why_hard": "Zwakke leerlingen schrijven af op alleen de aanschafprijs (zonder installatiekosten) of vergeten de restwaarde; anderen rekenen met bedragen inclusief btw. Bij de interest rekenen ze het jaarpercentage over het volledige leenbedrag voor het hele jaar, of tellen ze de aflossing mee als kosten.",
+      "cv_signal": "Per kostenpost één scorepunt; het afschrijvingsbedrag klopt alleen bij de juiste basis (aanschafprijs + installatie − restwaarde), de interest alleen met de lagere schuld na de eerste aflossing.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 16,
+      "points": 2,
+      "group_ids": [
+        "F2.30.3-01"
+      ],
+      "criteria": [
+        "F2.30.3-01-a"
+      ],
+      "p_value": 0.39,
+      "rit": null,
+      "rir": 0.36,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "grondslag kiezen (debiteuren inclusief btw) en tijdsafbakening krediettermijn",
+      "mechanism_also": [
+        "tijdsafbakening"
+      ],
+      "move": "De leerling moet bepalen welke weken verkopen nog openstaan bij de verkorte krediettermijn, alleen het deel op rekening nemen en inzien dat een vordering op debiteuren inclusief btw op de balans staat, terwijl de verkopen exclusief btw gegeven zijn.",
+      "skeleton": "Gegeven: verkopen per week exclusief btw in een grafiek, het aandeel verkopen op rekening, een krediettermijn in weken die vanaf een bepaald moment korter wordt, en het btw-tarief in de opgave-intro. Gevraagd: de omvang van de balanspost debiteuren op een bepaald moment. Valkuilen: het verkeerde aantal openstaande weken nemen, alle verkopen in plaats van het deel op rekening, en de btw vergeten.",
+      "why_hard": "Zwakke leerlingen tellen de verkopen exclusief btw op (vergeten de btw-opslag), nemen ook de contante verkopen mee, of nemen het aantal weken van de oude krediettermijn.",
+      "cv_signal": "Per gemaakte fout 1 scorepunt in mindering; beide juiste routes vermenigvuldigen met het deel op rekening én met 1 + btw-tarief.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 27,
+      "points": 3,
+      "group_ids": [
+        "F2.31.1-01"
+      ],
+      "criteria": [
+        "F2.31.1-01-a"
+      ],
+      "p_value": 0.32,
+      "rit": null,
+      "rir": 0.35,
+      "mechanism": "resultaat opbouwen uit deelresultaten",
+      "mechanism_detail": "verwacht resultaat opbouwen uit verkoopresultaat en bezettingsresultaat (eenheden omrekenen)",
+      "mechanism_also": [],
+      "move": "De leerling moet het begrote resultaat niet als omzet min kosten berekenen maar splitsen in een marge per eenheid maal de verwachte afzet en een bezettingsresultaat uit het verschil tussen verwachte en normale afzet; daarbij moet een afzet per dag worden omgerekend naar de hele periode.",
+      "skeleton": "Gegeven: voor twee productvarianten de constante en variabele kosten per eenheid, een prijs per abonnement en per eenheid, een normale en een verwachte afzet per dag, en het aantal eenheden per periode. Gevraagd: het verwachte resultaat over één periode via verkoopresultaat en bezettingsresultaat, met teken. Valkuilen: de abonnementsprijs in plaats van de prijs per eenheid gebruiken, de afzet per dag niet omrekenen naar de periode, het bezettingsresultaat met variabele kosten of met het verkeerde teken berekenen.",
+      "why_hard": "Zwakke leerlingen rekenen de marge per eenheid verkeerd (vergeten de constante kosten in de kostprijs), rekenen met de afzet per dag zonder de periode, of noemen een onderbezetting voordelig; ook komt omzet min totale kosten voor zonder de gevraagde splitsing.",
+      "cv_signal": "Twee punten op het verkoopresultaat, één op bezettingsresultaat plus totaal; telkens moet voordelig/nadelig worden aangegeven. Het hoofdcriterium is de splitsing in verkoop- en bezettingsresultaat (F2.31.1-02, buiten scope); de koppeling met F2.31.1-01-a loopt via het opstellen van het begrote resultaat.",
+      "status": "randgeval",
+      "status_note": "Pauze K 2026-11-26: randgevallen (koppeling half passend) weggelaten op besluit docent; alleen status 'actief' gebruiken."
+    },
+    {
+      "vraag": 29,
+      "points": 2,
+      "group_ids": [
+        "F2.30.4-01",
+        "F2.30.2-02"
+      ],
+      "criteria": [
+        "F2.30.4-01-a",
+        "F2.30.2-02-c"
+      ],
+      "p_value": 0.52,
+      "rit": null,
+      "rir": 0.31,
+      "mechanism": "irrelevante gegevens negeren",
+      "mechanism_detail": "irrelevante gegevens negeren (constante kosten op korte termijn) bij een veranderde prijs",
+      "mechanism_also": [
+        "veranderde voorwaarde doorrekenen"
+      ],
+      "move": "De leerling moet de prijs per eenheid zelf afleiden uit de nieuwe actieprijs per abonnement en inzien dat voor een kortetermijnbeslissing alleen de dekkingsbijdrage telt: de constante kosten per eenheid in de tabel horen er niet bij.",
+      "skeleton": "Gegeven: een eerdere tabel met constante en variabele kosten per eenheid en normale prijzen, plus een nieuwe actieprijs per abonnement voor twee varianten. Gevraagd: welke variant de voorkeur heeft voor het kortetermijnresultaat, onderbouwd met de dekkingsbijdrage per eenheid. Valkuilen: de oude prijs per eenheid gebruiken, de constante kosten aftrekken (winst per eenheid in plaats van dekkingsbijdrage), de actieprijs per abonnement niet delen door het aantal eenheden; één variant heeft een negatieve dekkingsbijdrage.",
+      "why_hard": "Zwakke leerlingen trekken ook de constante kosten per eenheid af en vergelijken dus nettowinst per eenheid, of rekenen met de normale prijs per eenheid in plaats van de actieprijs gedeeld door het aantal eenheden per abonnement.",
+      "cv_signal": "Eerste punt alleen voor beide juiste dekkingsbijdragen (actieprijs per eenheid min variabele kosten), tweede punt voor de keuze voor de variant met de hoogste dekkingsbijdrage.",
+      "status": "actief",
+      "status_note": null
+    }
+  ],
+  "skipped": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    30
+  ],
+  "proposed_mechanisms": [],
+  "notes": "Geen tia.json gevonden: p_value overal null. Grensgevallen overgeslagen: v6 (omzet camping; tarieven exclusief btw gegeven, cv trekt 1 punt af als btw is meegerekend, maar er wordt geen btw-berekening gevraagd), v9 (financieringsbehoefte met aanschafwaarde incl. installatie en inventaris, btw niet meegefinancierd: raakt het focus-misconcept aanschafwaarde maar test financiering, niet afschrijving), v13 (bijdrage aan het resultaat = omzet + opbrengst eindschoonmaak min totale kosten uit v12; geen splitsing variabel/constant, dus niet F2.30.2-02; bestaande links gaven F1.28.3-03), v24 (interestopbrengst voor een belegger, niet interest op schulden van de onderneming). v27 is opgenomen via F2.31.1-01-a (also_touches in de bestaande links); het hoofdcriterium F2.31.1-02 valt buiten de scope, dus de orchestrator kan v27 schrappen als hij strenger wil zijn. v16: bestaande links koppelden aan F1.28.1-01-b; hier opgenomen vanwege de btw-stap (x 1,21) volgens de brief. v12 is de sterkste kaart voor het focus-misconcept van F1.28.1-02 (aanschafwaarde = aanschafprijs + installatiekosten, restwaarde aftrekken); het betreffende criterium F1.28.1-02-a (interest) staat in criteria_exclude maar telt mee voor de groep. Het cv van v13 noemt 2023 waar 2025 bedoeld is (ook op de uitwerkbijlage)."
+}
