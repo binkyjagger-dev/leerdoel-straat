@@ -13,6 +13,15 @@ Usage:
   kennis.py report <subject> [--run <run_dir>]
         -> kennis/output/kennis-kaartjes.md (with --run: R/output/kennis-kaartjes.md, scoped to the run's matrix,
            with the proposals of R/30_kennis.proposals.json)
+  kennis.py scope <subject> <run_dir>
+        -> R/30_kennis.json (schema kennis_scope): per matrix group the approved cards (level-filtered), active
+           mechanism cards, old-toets notes and need none|propose (< 2 cards, or a new exam since the group's last
+           review, or a matrix focus without focus_card); refuses a focus_card that is not an approved card of its group
+  kennis.py set-focus <subject> <run_dir>
+        after pause K: set focus_card in R/31_order.json from the approved card of a for_focus proposal (D10)
+  kennis.py check-proposals <subject> <run_dir>
+        check R/30_kennis.proposals.json (misconcept-proposer output): KP1 schema, KP2 ids and run, KP3 groups and
+        criteria, KP4 retire targets an approved card and no repeat of an existing card, KP5 groups without proposals
   kennis.py vocabulary <subject>     list the mechanism vocabulary (base + subject layer)
   kennis.py mechanism-add <subject> <decision_id> <entries.json>
         add subject mechanisms (schema mechanisms#/$defs/mechanism records) against an *answered* decision (D2)
@@ -320,7 +329,7 @@ def _next_id(cards: list[dict], group_id: str) -> str:
 
 
 def _new_card(body: dict, cards: list[dict], status: str, crit_version: str, proposed_in: str,
-              review_name: str, reviewed_at: str, note: str | None) -> dict:
+              review_name: str, reviewed_at: str, note: str | None, from_proposal: str | None = None) -> dict:
     c = {"card_id": _next_id(cards, body["group_id"])}
     for f in BODY_FIELDS:
         if f in body:
@@ -329,6 +338,8 @@ def _new_card(body: dict, cards: list[dict], status: str, crit_version: str, pro
     c.update({"status": status, "criteria_version": crit_version, "proposed_in": proposed_in,
               "reviewed_at": reviewed_at, "review": review_name, "review_note": note,
               "replaces": None, "replaced_by": None, "used_in": []})
+    if from_proposal:
+        c["from_proposal"] = from_proposal
     return c
 
 
@@ -342,8 +353,11 @@ def cmd_review(k: Kennis, review_path: str) -> None:
     name = Path(review_path).name
     doc = k.cards_doc()
     cards = doc["cards"]
-    if any(c.get("review") == name for c in cards):
+    rg = doc.setdefault("reviewed_groups", {})
+    if any(c.get("review") == name for c in cards) or any(v.get("review") == name for v in rg.values()):
         sys.exit(f"[kennis review] {name} was already applied; write a new review file")
+    if not rv["entries"] and not rv.get("groups_reviewed"):
+        sys.exit("[kennis review] the review has no entries and no groups_reviewed")
     by_id = {c["card_id"]: c for c in cards}
     props = {}
     if rv.get("proposals_file"):
@@ -363,8 +377,12 @@ def cmd_review(k: Kennis, review_path: str) -> None:
     def mark(c: dict, status: str, note: str | None):
         c.update({"status": status, "reviewed_at": at, "review": name, "review_note": note})
 
+    touched = set(rv.get("groups_reviewed") or [])
     for i, e in enumerate(rv["entries"], 1):
         a, cid, pid, note = e["action"], e.get("card_id"), e.get("proposal_id"), e.get("note")
+        g = (by_id.get(cid) or {}).get("group_id") or (props.get(pid) or {}).get("group_id") or (e.get("card") or {}).get("group_id")
+        if g:
+            touched.add(g)
         tag = f"entry {i} ({a} {cid or pid or ''})"
         if (cid is None) == (pid is None) and a != "add":
             problems.append(f"{tag}: give exactly one of card_id or proposal_id")
@@ -406,7 +424,7 @@ def cmd_review(k: Kennis, review_path: str) -> None:
                 else:
                     log.append(f"keep {old['card_id']} (retire proposal {pid} rejected)")
             else:
-                new = _new_card(p, cards, target, cv, run_id, name, at, note)
+                new = _new_card(p, cards, target, cv, run_id, name, at, note, f"{run_id}:{pid}")
                 cards.append(new)
                 by_id[new["card_id"]] = new
                 log.append(f"{a} {pid} -> {new['card_id']}")
@@ -417,7 +435,7 @@ def cmd_review(k: Kennis, review_path: str) -> None:
                 problems.append(f"{tag}: changes must be a non-empty subset of {sorted(EDITABLE)} (got {sorted(bad) or 'none'})")
                 continue
             if p is not None:
-                new = _new_card({**p, **ch}, cards, "goedgekeurd", cv, run_id, name, at, note)
+                new = _new_card({**p, **ch}, cards, "goedgekeurd", cv, run_id, name, at, note, f"{run_id}:{pid}")
                 cards.append(new)
                 by_id[new["card_id"]] = new
                 log.append(f"edit+approve {pid} -> {new['card_id']}")
@@ -448,6 +466,11 @@ def cmd_review(k: Kennis, review_path: str) -> None:
     errs = validate_schema(doc, "misconception_cards.schema.json")
     if errs:
         sys.exit("[kennis review] refusing to write invalid misconcepten.json:\n  " + "\n  ".join(errs[:20]))
+    if touched:
+        merged = load_json(k.merged_path) if k.merged_path.exists() else {"cards": []}
+        for g in sorted(touched):
+            rg[g] = {"reviewed_at": at, "review": name,
+                     "exams_seen": sorted({c["exam"] for c in merged["cards"] if g in c["group_ids"]})}
     save_json(k.cards_path, doc)
     keep = k.reviews / name
     if Path(review_path).resolve() != keep.resolve():
@@ -457,6 +480,157 @@ def cmd_review(k: Kennis, review_path: str) -> None:
           + ", ".join(f"{s} {st[s]}" for s in STATUSES if st[s]))
     for line in log:
         print(f"  {line}")
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# scope (T1b) and proposals check
+# ---------------------------------------------------------------------------------------------------------------
+
+def _applies(card: dict, level: str | None) -> bool:
+    return not card.get("levels") or level is None or level in card["levels"]
+
+
+def build_scope(k: Kennis, run_dir: Path) -> tuple[dict, list[str]]:
+    order = load_json(run_dir / "31_order.json")
+    level = order.get("level")
+    groups = k.criteria()
+    doc = k.cards_doc()
+    merged = load_json(k.merged_path) if k.merged_path.exists() else {"cards": []}
+    old = load_json(k.old_path) if k.old_path.exists() else {"vragen": []}
+    rg = doc.get("reviewed_groups", {})
+    errors, out = [], []
+    by_id = {c["card_id"]: c for c in doc["cards"]}
+    for row in order["matrix"]:
+        gid = row["group_id"]
+        cards = [c for c in doc["cards"] if c["group_id"] == gid and c["status"] == "goedgekeurd" and _applies(c, level)]
+        mech = [c for c in merged["cards"] if gid in c["group_ids"] and c["status"] == "actief"]
+        reasons = []
+        if len(cards) < 2:
+            reasons.append(f"{len(cards)} goedgekeurde kaartjes (minder dan 2)")
+        if gid in rg:
+            new_exams = sorted({c["exam"] for c in mech} - set(rg[gid].get("exams_seen", [])))
+            if new_exams:
+                reasons.append("nieuwe examens sinds de laatste review: " + ", ".join(new_exams))
+        focus, fcard = row.get("focus"), row.get("focus_card")
+        if focus and not fcard:
+            reasons.append("focus van de docent zonder kaartje")
+        if fcard:
+            fc = by_id.get(fcard)
+            if fc is None or fc["status"] != "goedgekeurd" or fc["group_id"] != gid:
+                errors.append(f"{gid}: focus_card {fcard} is not an approved card of this group")
+        out.append({"group_id": gid, "goal": (groups.get(gid) or {}).get("goal", {}).get("text_student"),
+                    "points": row["points"], "focus": focus, "focus_card": fcard, "cards": cards,
+                    "rejected": [{"card_id": c["card_id"], "misconception": c["misconception"], "status": c["status"]}
+                                 for c in doc["cards"] if c["group_id"] == gid and c["status"] in ("afgewezen", "vervallen")],
+                    "mechanisms": mech,
+                    "old_toets": [v for v in old["vragen"] if gid in v["group_ids"]],
+                    "need": "propose" if reasons else "none", "need_reasons": reasons,
+                    "last_review": (rg.get(gid) or {}).get("reviewed_at")})
+    voc = [{"name": n, "description": m["description"], "layer": m["layer"], "example_skeleton": m["example_skeleton"]}
+           for n, m in vocabulary(k).items()]
+    scope = {"subject": k.subject, "run_id": run_dir.name, "built_at": today(), "criteria_version": doc["criteria_version"],
+             "level": level, "vocabulary": voc, "groups": out, "pause_k": any(g["need"] == "propose" for g in out)}
+    return scope, errors
+
+
+def cmd_scope(k: Kennis, run_dir: Path) -> None:
+    scope, errors = build_scope(k, run_dir)
+    errs = validate_schema(scope, "kennis_scope.schema.json")
+    if errs:
+        sys.exit("[kennis scope] invalid result:" + "".join("\n  " + e for e in errs[:10]))
+    if errors:
+        sys.exit("[kennis scope] refusing:" + "".join("\n  " + e for e in errors))
+    save_json(run_dir / "30_kennis.json", scope)
+    print(f"[kennis scope] {len(scope['groups'])} leerdoelen -> {run_dir / '30_kennis.json'}; pauze K "
+          + ("nodig" if scope["pause_k"] else "niet nodig"))
+    for g in scope["groups"]:
+        print(f"  {g['group_id']}: {len(g['cards'])} kaartjes, {len(g['mechanisms'])} mechanismen, need {g['need']}"
+              + (f" ({'; '.join(g['need_reasons'])})" if g["need_reasons"] else ""))
+
+
+def cmd_set_focus(k: Kennis, run_dir: Path) -> None:
+    """After pause K: put the approved card made from a for_focus proposal of this run into the matrix row (D10)."""
+    op = run_dir / "31_order.json"
+    order = load_json(op)
+    pp = run_dir / "30_kennis.proposals.json"
+    focus_props = {}
+    if pp.exists():
+        for p in load_json(pp)["proposals"]:
+            if p.get("for_focus"):
+                focus_props.setdefault(p["group_id"], []).append(f"{run_dir.name}:{p['proposal_id']}")
+    cards = k.cards_doc()["cards"]
+    changed, open_rows = [], []
+    for row in order["matrix"]:
+        if not row.get("focus") or row.get("focus_card"):
+            continue
+        refs = focus_props.get(row["group_id"], [])
+        hit = [c for c in cards if c.get("from_proposal") in refs and c["status"] == "goedgekeurd"]
+        if len(hit) == 1:
+            row["focus_card"] = hit[0]["card_id"]
+            changed.append(f"{row['group_id']} -> {hit[0]['card_id']}")
+        else:
+            open_rows.append(f"{row['group_id']}: {len(hit)} approved focus cards from this run")
+    if changed:
+        save_json(op, order)
+    for c in changed:
+        print(f"  focus_card {c}")
+    if open_rows:
+        sys.exit("[kennis set-focus] focus without a card (ask the teacher which approved card carries it):"
+                 + "".join("\n  " + x for x in open_rows))
+    print(f"[kennis set-focus] {len(changed)} focus rows set in {op}")
+
+
+def cmd_check_proposals(k: Kennis, run_dir: Path) -> None:
+    r = Report("kennis check-proposals")
+    pp = run_dir / "30_kennis.proposals.json"
+    sp = run_dir / "30_kennis.json"
+    if not pp.exists() or not sp.exists():
+        r.fail("KP1", f"missing {pp.name if not pp.exists() else sp.name}")
+        r.print_and_exit()
+    d = load_json(pp)
+    for e in validate_def(d, "misconception_cards.schema.json", "proposals")[:10]:
+        r.fail("KP1", e)
+    if r.failed:
+        r.print_and_exit()
+    scope = {g["group_id"]: g for g in load_json(sp)["groups"]}
+    groups = k.criteria()
+    ids = [p["proposal_id"] for p in d["proposals"]]
+    for x in sorted({i for i in ids if ids.count(i) > 1}):
+        r.fail("KP2", f"proposal id {x} occurs more than once")
+    if d["run_id"] != run_dir.name:
+        r.fail("KP2", f"run_id {d['run_id']} differs from the run {run_dir.name}")
+
+    def norm(t: str) -> str:
+        return " ".join(t.lower().split())
+
+    for p in d["proposals"]:
+        w, gid = p["proposal_id"], p["group_id"]
+        g = scope.get(gid)
+        if g is None:
+            r.fail("KP3", f"{w}: group {gid} is not in the matrix")
+            continue
+        if g["need"] != "propose":
+            r.warn("KP3", f"{w}: group {gid} did not need proposals")
+        own = {x["criterion_id"] for x in (groups.get(gid) or {}).get("criteria", [])}
+        for c in p["criteria"]:
+            if own and c not in own:
+                r.fail("KP3", f"{w}: criterion {c} is not a criterion of {gid}")
+        if p.get("for_focus") and not g.get("focus"):
+            r.fail("KP3", f"{w}: for_focus, but {gid} has no focus in the matrix")
+        if p.get("retire"):
+            if p["retire"] not in {c["card_id"] for c in g["cards"]}:
+                r.fail("KP4", f"{w}: retire {p['retire']} is not an approved card of {gid}")
+        else:
+            for c in g["cards"] + g.get("rejected", []):
+                if norm(c["misconception"]) == norm(p["misconception"]):
+                    r.fail("KP4", f"{w}: repeats card {c['card_id']}")
+    for gid, g in scope.items():
+        if g.get("focus") and not g.get("focus_card") and not any(p["group_id"] == gid and p.get("for_focus") for p in d["proposals"]):
+            r.fail("KP5", f"{gid}: the teacher's focus has no card and no for_focus proposal")
+        if g["need"] == "propose" and not any(p["group_id"] == gid for p in d["proposals"]):
+            r.info("KP5", f"{gid} needed proposals but got none (record it in the review as groups_reviewed)")
+    r.info("KP5", f"{len(d['proposals'])} proposals for {len({p['group_id'] for p in d['proposals']})} groups")
+    r.print_and_exit()
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -616,8 +790,14 @@ def main(argv: list[str]) -> None:
         cmd_vocabulary(k)
     elif cmd == "mechanism-add" and len(pos) >= 2:
         cmd_mechanism_add(k, pos[0], pos[1])
-    elif cmd in ("scope", "rebind"):
-        sys.exit(f"kennis.py {cmd}: not built yet (specs/38 §10 step 3)")
+    elif cmd == "scope" and pos:
+        cmd_scope(k, Path(pos[0]))
+    elif cmd == "set-focus" and pos:
+        cmd_set_focus(k, Path(pos[0]))
+    elif cmd == "check-proposals" and pos:
+        cmd_check_proposals(k, Path(pos[0]))
+    elif cmd == "rebind":
+        sys.exit("kennis.py rebind: not built yet (needed only when the bank moves to another criteria run)")
     else:
         print(__doc__)
         sys.exit(2)

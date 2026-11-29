@@ -9,7 +9,10 @@ differs from the TIA); mechanism-add (open decision refused, base clash refused,
 name then valid); report (subject and --run scoped).
 Step 2: tia_import.py (header-based columns, Totaal rows, bank points, tijdvak 2 / other subject / changed values /
 max score refused, --force) and check_mechanisms.py (MC2 missing card, MC3 NIEUW with and without a proposal, MC4 copied
-exam text, MC5 p and criteria). The real subjects/ are only read: validate on bedrijfseconomie.
+exam text, MC5 p and criteria).
+Step 3: kennis.py scope (need propose: < 2 cards, focus without card, new exam since the group's review; level filter;
+focus_card of another group refused), check-proposals (KP3 for_focus/criterion, KP4 repeat/retire, KP5 focus without
+proposal), review with groups_reviewed (exams_seen), set-focus. The real subjects/ are only read: validate on bedrijfseconomie.
 Everything else runs in a temp dir.
 """
 from __future__ import annotations
@@ -254,6 +257,67 @@ def main():
         rmd = (tmp / "run-fx2/output/kennis-kaartjes.md").read_text(encoding="utf-8")
         check("run report has only G2.1-01 and the retire proposal", "## G2.1-01" in rmd and "## G1.1-01" not in rmd
               and "laat G2.1-01-m1 vervallen" in rmd)
+
+        print("# step 3 - kennis.py scope, check-proposals, set-focus (T1b, pause K)")
+        R = tmp / "run-fx3"
+        save(R / "31_order.json", {"level": "5vwo", "matrix": [
+            {"group_id": "G1.1-01", "points": 4, "focus": "Leerlingen vergeten de installatiekosten.", "focus_card": None},
+            {"group_id": "G2.1-01", "points": 3}]})
+        run("scope: both groups need proposals", K, "scope", "fixturevak", str(R), *S)
+        sc = {g["group_id"]: g for g in load(R / "30_kennis.json")["groups"]}
+        check("G1.1-01: 1 approved card, focus without card -> propose",
+              sc["G1.1-01"]["need"] == "propose" and len(sc["G1.1-01"]["cards"]) == 1
+              and any("focus" in x for x in sc["G1.1-01"]["need_reasons"]))
+        check("G2.1-01: 0 cards -> propose; rejected/vervallen listed for the proposer",
+              sc["G2.1-01"]["need"] == "propose" and sc["G2.1-01"]["cards"] == [] and sc["G2.1-01"]["rejected"])
+        check("pause_k true; mechanisms only actief (randgeval left out)", load(R / "30_kennis.json")["pause_k"]
+              and [m["vraag"] for m in sc["G2.1-01"]["mechanisms"]] == [4])
+        good = {"subject": "fixturevak", "run_id": "run-fx3", "proposals": [
+            {"proposal_id": "P1", **{**BODY, "misconception": "Leerlingen vergeten de installatiekosten bij de aanschafwaarde."}, "for_focus": True},
+            {"proposal_id": "P2", **{**BODY, "group_id": "G2.1-01", "criteria": ["G2.1-01-a"],
+                                     "misconception": "De leerling trekt de btw op de inkopen niet af van de btw op de omzet."}}]}
+        save(R / "30_kennis.proposals.json", good)
+        run("check-proposals passes", K, "check-proposals", "fixturevak", str(R), *S)
+
+        def bad_props(mut, label):
+            d = json.loads(json.dumps(good)); mut(d); save(R / "30_kennis.proposals.json", d)
+            run(label, K, "check-proposals", "fixturevak", str(R), *S, expect_fail=True)
+        bad_props(lambda d: d["proposals"].append({"proposal_id": "P3", **{**BODY, "misconception": "De leerling telt de sloopkosten bij de restwaarde op."}}),
+                  "KP4: a proposal repeats a rejected card")
+        check("KP4 reported", "KP4" in run.last)
+        bad_props(lambda d: d["proposals"][1].update({"for_focus": True}), "KP3: for_focus on a group without focus")
+        bad_props(lambda d: d["proposals"][0].update({"for_focus": False}), "KP5: the focus has no for_focus proposal")
+        bad_props(lambda d: d["proposals"][1].update({"criteria": ["G1.1-01-a"]}), "KP3: criterion of another group")
+        bad_props(lambda d: d["proposals"][1].update({"retire": "G2.1-01-m1"}), "KP4: retire of a card that is not approved")
+        save(R / "30_kennis.proposals.json", good)
+        save(R / "31_order.backup.json", load(R / "31_order.json"))
+        run("set-focus before the review: no approved focus card", K, "set-focus", "fixturevak", str(R), *S, expect_fail=True)
+        rk = review(tmp, "rk.json", [{"action": "approve", "proposal_id": "P1"}, {"action": "approve", "proposal_id": "P2"}],
+                    proposals_file=R / "30_kennis.proposals.json")
+        d = load(rk); d["groups_reviewed"] = ["G1.1-01", "G2.1-01"]; d["run_id"] = "run-fx3"; save(rk, d)
+        run("pause K review: approve both proposals", K, "review", "fixturevak", rk, *S)
+        cards = {c["card_id"]: c for c in load(kdir / "misconcepten.json")["cards"]}
+        check("cards remember their proposal", cards["G1.1-01-m5"].get("from_proposal") == "run-fx3:P1")
+        rgs = load(kdir / "misconcepten.json")["reviewed_groups"]
+        check("reviewed_groups records the exams seen", rgs["G1.1-01"]["exams_seen"] == ["vwo-2030-tv1"] and rgs["G1.1-01"]["review"] == "rk.json")
+        run("set-focus", K, "set-focus", "fixturevak", str(R), *S)
+        check("focus_card set in 31_order.json", load(R / "31_order.json")["matrix"][0]["focus_card"] == "G1.1-01-m5")
+        run("scope after pause K", K, "scope", "fixturevak", str(R), *S)
+        sc = {g["group_id"]: g for g in load(R / "30_kennis.json")["groups"]}
+        check("G1.1-01 none (2 cards, no new exam); G2.1-01 still propose (1 card)",
+              sc["G1.1-01"]["need"] == "none" and sc["G2.1-01"]["need"] == "propose")
+        o = load(R / "31_order.json"); o["matrix"][0]["focus_card"] = "G2.1-01-m2"; save(R / "31_order.json", o)
+        run("scope refuses a focus_card of another group", K, "scope", "fixturevak", str(R), *S, expect_fail=True)
+        o["matrix"][0]["focus_card"] = "G1.1-01-m5"; o["level"] = "6vwo"; save(R / "31_order.json", o)
+        r6 = review(tmp, "r6.json", [{"action": "add", "card": {**BODY, "misconception": "Alleen in 5 vwo: de leerling deelt door het verkeerde aantal jaren.",
+                                                               "levels": ["5vwo"]}}])
+        run("a level-bound teacher card", K, "review", "fixturevak", r6, *S)
+        run("scope for 6vwo leaves the 5vwo card out", K, "scope", "fixturevak", str(R), *S)
+        sc = {g["group_id"]: g for g in load(R / "30_kennis.json")["groups"]}
+        check("level filter", all(c.get("levels") in (None, []) or "6vwo" in c["levels"] for c in sc["G1.1-01"]["cards"])
+              and len(sc["G1.1-01"]["cards"]) == 2)
+        r7 = review(tmp, "r7.json", [])
+        run("an empty review without groups_reviewed is refused", K, "review", "fixturevak", r7, *S, expect_fail=True)
 
         print("# step 2 - tia_import.py, check_mechanisms.py (E8)")
         TI, CM = str(ROOT / "scripts/exam/tia_import.py"), str(ROOT / "scripts/exam/check_mechanisms.py")

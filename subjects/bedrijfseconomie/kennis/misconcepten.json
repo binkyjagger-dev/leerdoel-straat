@@ -918,5 +918,70 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_groups": {
+    "F1.28.1-02": {
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef-groepen.json",
+      "exams_seen": [
+        "vwo-2024-tv1",
+        "vwo-2024-tv2",
+        "vwo-2025-tv1",
+        "vwo-2025-tv2",
+        "vwo-2026-tv1"
+      ]
+    },
+    "F2.30.2-02": {
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef-groepen.json",
+      "exams_seen": [
+        "vwo-2024-tv1",
+        "vwo-2025-tv1",
+        "vwo-2025-tv2",
+        "vwo-2026-tv1",
+        "vwo-2026-tv2"
+      ]
+    },
+    "F2.30.3-01": {
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef-groepen.json",
+      "exams_seen": [
+        "vwo-2024-tv1",
+        "vwo-2024-tv2",
+        "vwo-2025-tv1",
+        "vwo-2025-tv2",
+        "vwo-2026-tv1"
+      ]
+    },
+    "F2.30.3-02": {
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef-groepen.json",
+      "exams_seen": [
+        "vwo-2024-tv1",
+        "vwo-2024-tv2"
+      ]
+    },
+    "F2.30.4-01": {
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef-groepen.json",
+      "exams_seen": [
+        "vwo-2024-tv1",
+        "vwo-2025-tv1",
+        "vwo-2025-tv2",
+        "vwo-2026-tv2"
+      ]
+    },
+    "F2.31.1-01": {
+      "reviewed_at": "2026-11-26",
+      "review": "2026-11-26-proef-groepen.json",
+      "exams_seen": [
+        "vwo-2024-tv1",
+        "vwo-2024-tv2",
+        "vwo-2025-tv1",
+        "vwo-2025-tv2",
+        "vwo-2026-tv1",
+        "vwo-2026-tv2"
+      ]
+    }
+  }
 }
