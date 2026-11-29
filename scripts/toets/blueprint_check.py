@@ -346,9 +346,9 @@ def main(argv: list[str]) -> None:
         allowed = n_vragen // 6
         if len(no_mis) > allowed:
             rep.fail("BP21", f"{len(no_mis)} vragen without misconcept ({', '.join(no_mis)}); at most {allowed} of {n_vragen} (1 in 6)")
-        for m, vids in sorted(mech_use.items()):
-            if len(vids) > 3:
-                rep.warn("BP22", f"mechanism '{m}' used {len(vids)}× ({', '.join(vids)}); at most 3")
+        for m, used_by in sorted(mech_use.items()):
+            if len(used_by) > 3:
+                rep.warn("BP22", f"mechanism '{m}' used {len(used_by)}× ({', '.join(used_by)}); at most 3")
         for row in order.get("matrix", []):
             fc = row.get("focus_card")
             if row.get("focus") and not fc:

@@ -2497,6 +2497,64 @@
       "raised_by": "verifier",
       "supersedes": null,
       "scope": null
+    },
+    {
+      "id": "bedrijfsecon-081",
+      "question": "Telt een noem-vraag naar soorten variabele kosten in de context (stroom, onderhoud per rit) als toetsing van F2.30.2-02-a op niveau onthouden, nu dat criterium het berekenen van de variabele kosten vraagt?",
+      "context": "O3-V11 (2 p, P16, onthouden) is zo gepland en bij pauze 2 goedgekeurd. Vergelijkbaar met bedrijfsecon-073 (oorzaken van waardedaling bij F1.28.1-02-b).",
+      "options": [
+        "Ja, zoals bedrijfsecon-073: koppelen en in de verantwoording markeren als voorkennis buiten de criteria",
+        "Nee: de planner koppelt zo'n noem-vraag alleen aan een criterium dat kostensoorten indelen noemt, of plant een andere vraag",
+        "Ja, zonder markering"
+      ],
+      "proposed": "Ja, zoals bedrijfsecon-073: koppelen en in de verantwoording markeren als voorkennis buiten de criteria",
+      "impact": "low",
+      "applies_to": [
+        "planner",
+        "verifier"
+      ],
+      "affects_units": [
+        "O3-V11"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261129-0948-toets-bedrijfseconomie",
+      "raised_by": "verifier",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "bedrijfsecon-082",
+      "question": "Is een begrip dat alleen als gegevenslabel in een tabel of intro staat (variabele kosten per rit, constante kosten, winstopslag van 40%) een term giveaway voor een reken- of uitlegvraag van dezelfde opgave?",
+      "context": "IT10 gaf 14 waarschuwingen in O2 en O3 (O2-V6, O2-V7, O3-V12, O3-V13, O3-V14), allemaal labels bij gegevens die de vraag nodig heeft; geen definitie in de stam. De verifier gaf ze als should.",
+      "options": [
+        "Nee: gegevenslabels zijn geen giveaway; IT10 slaat labels van tabelrijen en gegevensregels over",
+        "Alleen bij onthouden-scorepunten een giveaway",
+        "Ja, altijd melden (huidige regel)"
+      ],
+      "proposed": "Nee: gegevenslabels zijn geen giveaway; IT10 slaat labels van tabelrijen en gegevensregels over",
+      "impact": "medium",
+      "applies_to": [
+        "verifier",
+        "catalogue"
+      ],
+      "affects_units": [
+        "O2-V6",
+        "O2-V7",
+        "O3-V12",
+        "O3-V13",
+        "O3-V14"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261129-0948-toets-bedrijfseconomie",
+      "raised_by": "verifier",
+      "supersedes": null,
+      "scope": null
     }
   ]
 }
