@@ -77,7 +77,7 @@
                 "exam-ingest",
                 "exam-judge",
                 "item-labeller",
-                "catalogue"
+                "catalogue", "mechanisms", "kennis", "exam-mechanist"
               ]
             }
           },

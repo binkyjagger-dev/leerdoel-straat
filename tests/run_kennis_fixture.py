@@ -6,7 +6,10 @@ teacher card, edit an approved card → new id + vervallen, retire, approve a re
 and a review with a bad entry (both refused, nothing written); merge (p-values from the TIA); validate catching KN2
 (criterion of another group), KN3 (8-word overlap with a text), KN5 (unknown mechanism), KN6 (stale merge), KN7 (p
 differs from the TIA); mechanism-add (open decision refused, base clash refused, answered decision accepted, the new
-name then valid); report (subject and --run scoped). The real subjects/ are only read: validate on bedrijfseconomie.
+name then valid); report (subject and --run scoped).
+Step 2: tia_import.py (header-based columns, Totaal rows, bank points, tijdvak 2 / other subject / changed values /
+max score refused, --force) and check_mechanisms.py (MC2 missing card, MC3 NIEUW with and without a proposal, MC4 copied
+exam text, MC5 p and criteria). The real subjects/ are only read: validate on bedrijfseconomie.
 Everything else runs in a temp dir.
 """
 from __future__ import annotations
@@ -53,6 +56,24 @@ def save(p, d):
     p.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def make_xlsx(path, vak, items):
+    """A minimal Cito 'Booklet Tia': toets_info + item_info with a Totaal row per question and a Populatie row."""
+    import openpyxl
+    wb = openpyxl.Workbook()
+    ti = wb.active; ti.title = "toets_info"
+    ti.append(["ne-code", "vaknaam", "schoolsoort", "versie", "tijdvak", "categorie", "soort", "omschrijving", "max. score",
+               "aantal items", "aantal kandidaten", "p-waarde", "gem. score", "sd score", "SEM", "betrouwbaarheid"])
+    ti.append(["99122", vak, "VWO", "regulier", 1, "Totaal", "Alle kandidaten", "Hele examen", 6, 3, 1234, 0.5, 3, 1, 1, 0.7])
+    ti.append(["99122", vak, "VWO", "regulier", 1, "Populatie", "geslacht", "M", 6, 3, 600, 0.52, 3.1, 1, 1, 0.7])
+    it = wb.create_sheet("item_info")
+    it.append(["ne-code", "vaknaam", "schoolsoort", "versie", "tijdvak", "categorie", "soort", "omschrijving", "vraagnummer",
+               "aantal kandidaten", "max. score", "perc. missing", "p-waarde", "rir-waarde", "gem. score"])
+    for label, mx, p, rir in items:
+        it.append(["99122", vak, "VWO", "regulier", 1, "Totaal", "Alle kandidaten", "Hele examen", label, 1234, mx, 1.0, p, rir, p * mx])
+        it.append(["99122", vak, "VWO", "regulier", 1, "Populatie", "geslacht", "M", label, 600, mx, 1.0, 0.99, 0.1, mx])
+    wb.save(path)
+
+
 def subject(tmp: Path) -> Path:
     subj = tmp / "subjects"
     v = subj / "fixturevak"
@@ -63,20 +84,26 @@ def subject(tmp: Path) -> Path:
          "criteria": [{"criterion_id": "G2.1-01-a"}]}]}
     save(v / "examenbank/criteria.json", crit)
     save(v / "examenbank/register.json", {"subject": "fixturevak", "criteria_run": "crit-run-1",
-                                          "exams": [{"exam_id": "vwo-2030-tv1"}]})
+                                          "exams": [{"exam_id": "vwo-2030-tv1"}, {"exam_id": "vwo-2032-tv1"}]})
+    save(v / "examenbank/labels/vwo-2032-tv1.json", {"exam_id": "vwo-2032-tv1", "questions": [
+        {"question_number": 1, "points": 2}, {"question_number": 2, "points": 1}, {"question_number": 3, "points": 3}]})
     save(v / "decisions.json", {"subject": "fixturevak", "decisions": [
         {"id": "fixturevak-001", "status": "open"}, {"id": "fixturevak-002", "status": "answered"}]})
     save(v / "examenbank/tia/vwo-2030-tv1.json", {
         "exam": "vwo-2030-tv1", "source": "booklet_tia_fixture.xlsx", "imported_at": "2026-11-29",
         "vragen": [{"vraag": 1, "max": 2, "p": 0.31, "rit": None, "rir": 0.4}, {"vraag": 2, "max": 1, "p": 0.8}]})
+    pv = {1: 0.31, 2: 0.8}
     card = lambda n, g, m, st="actief": {
-        "vraag": n, "points": 2, "group_ids": [g], "criteria": [g + "-a"], "p_value": None, "mechanism": m,
+        "vraag": n, "points": 2 if n != 2 else 1, "group_ids": [g], "criteria": [g + "-a"], "p_value": pv.get(n), "mechanism": m,
         "move": "De leerling moet eerst de grondslag bepalen.", "skeleton": "Gegeven: een bedrag inclusief btw. Gevraagd: de afschrijving.",
         "why_hard": "Een zwakke leerling rekent met het bedrag inclusief btw.", "status": st}
     save(v / "examenbank/mechanismen/vwo-2030-tv1.json", {
         "exam": "vwo-2030-tv1", "in_bank": True, "source": "fixture", "cards": [card(1, "G1.1-01", "grondslag kiezen"),
                                                                               card(2, "G2.1-01", "tijdsafbakening", "randgeval")],
         "skipped": [3], "proposed_mechanisms": [], "notes": None})
+    sp = lambda q, s_, pts, crit: {"scorepunt_id": f"vwo-2030-tv1-q{q}-s{s_}", "question_number": q, "points": pts, "criterion_id": crit}
+    save(v / "examenbank/links/vwo-2030-tv1.json", {"exam_id": "vwo-2030-tv1", "criteria_run": "crit-run-1", "run_id": "fx",
+        "scorepunten": [sp(1, 1, 1, "G1.1-01-a"), sp(1, 2, 1, None), sp(2, 1, 1, "G2.1-01-a"), sp(3, 1, 1, None)]})
     save(v / "examenbank/mechanismen/vwo-2031-tv2.json", {
         "exam": "vwo-2031-tv2", "in_bank": False, "source": "fixture", "cards": [card(4, "G2.1-01", "terugredeneren vanuit een uitkomst")],
         "skipped": [], "proposed_mechanisms": [], "notes": None})
@@ -227,6 +254,64 @@ def main():
         rmd = (tmp / "run-fx2/output/kennis-kaartjes.md").read_text(encoding="utf-8")
         check("run report has only G2.1-01 and the retire proposal", "## G2.1-01" in rmd and "## G1.1-01" not in rmd
               and "laat G2.1-01-m1 vervallen" in rmd)
+
+        print("# step 2 - tia_import.py, check_mechanisms.py (E8)")
+        TI, CM = str(ROOT / "scripts/exam/tia_import.py"), str(ROOT / "scripts/exam/check_mechanisms.py")
+        xlsx = tmp / "booklet_tia_fx.xlsx"
+        make_xlsx(xlsx, "bedrijfseconomie", [("1#", 2, 0.42, 0.31), ("2", 1, 0.9, 0.12), ("03", 3, 0.25, 0.44)])
+        tsubj = tmp / "subjects_tia"; shutil.copytree(subj, tsubj)
+        (tsubj / "fixturevak").rename(tsubj / "bedrijfseconomie")
+        T = ["--subjects", str(tsubj)]
+        run("tia_import of a tijdvak-2 exam is refused", TI, "bedrijfseconomie", "vwo-2032-tv2", str(xlsx), *T, expect_fail=True)
+        run("tia_import (header-based columns, Totaal rows only, bank points checked)", TI, "bedrijfseconomie", "vwo-2032-tv1", str(xlsx), "--source", "https://cito.example/tia.xlsx", *T)
+        t = load(tsubj / "bedrijfseconomie/examenbank/tia/vwo-2032-tv1.json")
+        check("vragen, p, rir, cito_label and stats read", [(v["vraag"], v["max"], v["p"], v["rir"], v["cito_label"]) for v in t["vragen"]]
+              == [(1, 2, 0.42, 0.31, "1#"), (2, 1, 0.9, 0.12, "2"), (3, 3, 0.25, 0.44, "03")] and t["p_toets"] == 0.5 and t["n_kandidaten"] == 1234
+              and t["vragen"][0]["rit"] is None and t["source"] == "https://cito.example/tia.xlsx")
+        run("tia_import again: unchanged", TI, "bedrijfseconomie", "vwo-2032-tv1", str(xlsx), *T)
+        make_xlsx(xlsx, "bedrijfseconomie", [("1", 2, 0.5, 0.3), ("2", 1, 0.9, 0.12), ("3", 3, 0.25, 0.44)])
+        run("tia_import with other values refuses to overwrite", TI, "bedrijfseconomie", "vwo-2032-tv1", str(xlsx), *T, expect_fail=True)
+        make_xlsx(xlsx, "bedrijfseconomie", [("1", 2, 0.5, 0.3), ("2", 2, 0.9, 0.12), ("3", 3, 0.25, 0.44)])
+        run("tia_import with a max score that differs from the bank is refused", TI, "bedrijfseconomie", "vwo-2034-tv1", str(xlsx), *T, expect_fail=False)
+        ts2 = tmp / "subjects_tia2"; shutil.copytree(tsubj, ts2)
+        lab = ts2 / "bedrijfseconomie/examenbank/labels/vwo-2032-tv1.json"
+        run("tia_import: max score differs from the bank -> refused", TI, "bedrijfseconomie", "vwo-2032-tv1", str(xlsx), "--subjects", str(ts2), expect_fail=True)
+        check("refusal names v2", "v2: TIA max 2, bank 1" in run.last)
+        run("... --force overrides and warns", TI, "bedrijfseconomie", "vwo-2032-tv1", str(xlsx), "--subjects", str(ts2), "--force")
+        check("--force warns", "WARN" in run.last)
+        make_xlsx(xlsx, "economie", [("1", 2, 0.5, 0.3)])
+        run("tia_import of another subject's file is refused", TI, "bedrijfseconomie", "vwo-2033-tv1", str(xlsx), *T, expect_fail=True)
+
+        texts2 = tmp / "text2"; texts2.mkdir()
+        (texts2 / "vwo-2030-tv1-q1.txt").write_text("Bereken de afschrijvingskosten van de machine over het eerste jaar van gebruik.", encoding="utf-8")
+        run("check_mechanisms passes on the fixture exam", CM, "fixturevak", "vwo-2030-tv1", "--texts", str(texts2), *S)
+
+        def cm_broken(name, mut):
+            d = load(kdir.parent / "examenbank/mechanismen/vwo-2030-tv1.json"); mut(d)
+            f = tmp / f"cm_{name}.json"; save(f, d); return ["--file", str(f)]
+
+        def no_card(d): d["cards"] = [c for c in d["cards"] if c["vraag"] != 2]
+        run("MC2: a linked vraag without a card", CM, "fixturevak", "vwo-2030-tv1", *cm_broken("mc2", no_card), *S, expect_fail=True)
+        check("MC2 names v2", "MC2" in run.last and "v2 tests a criterion" in run.last)
+
+        def nieuw(d): d["cards"][0]["mechanism"] = "NIEUW"
+        run("MC3: NIEUW without a proposal", CM, "fixturevak", "vwo-2030-tv1", *cm_broken("mc3", nieuw), *S, expect_fail=True)
+
+        def nieuw_ok(d):
+            d["cards"][0].update({"mechanism": "NIEUW", "mechanism_detail": "een verhouding omkeren"})
+            d["proposed_mechanisms"] = [{"name": "een verhouding omkeren", "description": "x" * 12, "example_skeleton": "y" * 12, "vragen": [1]}]
+        run("MC3: NIEUW with a proposal is fine", CM, "fixturevak", "vwo-2030-tv1", *cm_broken("mc3ok", nieuw_ok), *S)
+
+        def leak(d): d["cards"][0]["skeleton"] = "Bereken de afschrijvingskosten van de machine over het eerste jaar."
+        run("MC4: skeleton copies the exam text", CM, "fixturevak", "vwo-2030-tv1", *cm_broken("mc4", leak), "--texts", str(texts2), *S, expect_fail=True)
+
+        def p_off(d): d["cards"][0]["p_value"] = None
+        run("MC5: p_value missing although the TIA has it", CM, "fixturevak", "vwo-2030-tv1", *cm_broken("mc5", p_off), *S, expect_fail=True)
+
+        def crit_off(d): d["cards"][0]["criteria"] = ["G2.1-01-a"]
+        run("MC5: criterion outside the card's groups", CM, "fixturevak", "vwo-2030-tv1", *cm_broken("mc5b", crit_off), *S, expect_fail=True)
+        run("check_mechanisms on a tijdvak-2 exam without links: scope info, p must be null", CM, "fixturevak", "vwo-2031-tv2", *S)
+        check("no-links info", "scope not checked" in run.last)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     n_ok = sum(RESULTS)
