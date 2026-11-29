@@ -1,0 +1,1839 @@
+{
+  "subject": "economie",
+  "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+  "cards": [
+    {
+      "card_id": "E1.2-01-m1",
+      "group_id": "E1.2-01",
+      "criteria": [
+        "E1.2-01-a",
+        "E1.2-01-b"
+      ],
+      "misconception": "De leerling denkt dat ruilen over de tijd alleen het nu-deel is: lenen = nu geld krijgen, pensioensparen = premie betalen. De keerzijde (later minder bestedingsruimte door aflossing en rente, of nu minder bestedingen voor meer bestedingen later) ziet hij niet als deel van de ruil.",
+      "typical_wrong_answer": "'Door de lening kan zij nu de auto kopen.' / 'Hij betaalt elke maand premie voor zijn pensioen.' Geen tweede helft (nu minder besteden of later minder ruimte) → 0 of 1 van de 2 punten.",
+      "catching_question": "Uitlegvraag in een context (hypotheek, studieschuld of bedrijfspensioen): leg uit waarom dit ruilen over de tijd is. Het cv vraagt beide richtingen (nu en later) met het woord bestedingen; de context beschrijft vooral het nu-moment (de aankoop, de premie-inleg), zodat het halve antwoord voor de hand ligt.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v5",
+          "p_value": 0.49,
+          "note": "nakijkafspraak: bestedingen missen kost een punt; veel onvolledige antwoorden"
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v16",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-inhaal v9",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v7",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2022-tv1 v6",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2023-tv1 v1",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P1"
+    },
+    {
+      "card_id": "E1.2-01-m2",
+      "group_id": "E1.2-01",
+      "criteria": [
+        "E1.2-01-c"
+      ],
+      "misconception": "De leerling denkt dat je over meerdere jaren één keer met de rente rekent of de rente per jaar optelt, in plaats van samengestelde interest (oprenten of verdisconteren met de rentefactor tot de macht n).",
+      "typical_wrong_answer": "Eindbedrag = 10.000 × (1 + 5 × 0,04) = 12.000 in plaats van 10.000 × 1,04^5 ≈ 12.167; of contante waarde = 50.000 / 1,04 in plaats van 50.000 / 1,04^10.",
+      "catching_question": "Rekenvraag met een spaarbedrag of een toekomstig benodigd bedrag over minstens 5 jaar en een rente van 3 à 5 %, zodat enkelvoudig en samengesteld duidelijk verschillende uitkomsten geven; gevraagd de extra bestedingsruimte later of de benodigde inleg nu.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2025-tv1 v11",
+          "p_value": 0.32,
+          "note": "why_hard: deelt het toekomstige bedrag zonder over de jaren te verdisconteren; lange vraag"
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2022-tv1 v21",
+          "p_value": null,
+          "note": "why_hard: oprenten en verdisconteren door elkaar"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P2"
+    },
+    {
+      "card_id": "E1.2-01-m3",
+      "group_id": "E1.2-01",
+      "criteria": [
+        "E1.2-01-c",
+        "E1.2-01-a"
+      ],
+      "misconception": "De leerling denkt dat een lagere rente altijd gunstig is (hij redeneert vanuit de lener) en ziet niet dat een spaarder of fonds bij een lagere rente juist meer moet inleggen om later hetzelfde bedrag te hebben.",
+      "typical_wrong_answer": "'De rente daalt, dus geld is goedkoper en de inleg kan omlaag.' Correct: lagere rente → minder rendement → de inleg moet omhoog (20.000 / 1,03^10 ≈ 14.882 > 20.000 / 1,05^10 ≈ 12.278).",
+      "catching_question": "Gegeven een spaarder of pensioenfonds dat over n jaar een vast bedrag nodig heeft en een rentedaling; gevraagd: moet de inleg nu omhoog of omlaag, met uitleg of berekening. Een zin over goedkoop lenen in de context maakt de leners-redenering aantrekkelijk.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2021-tv1 v14",
+          "p_value": null,
+          "note": "why_hard: redeneert vanuit lenen (lage rente gunstig)"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P3"
+    },
+    {
+      "card_id": "E1.6-01-m1",
+      "group_id": "E1.6-01",
+      "criteria": [
+        "E1.6-01-c",
+        "E1.6-01-d"
+      ],
+      "misconception": "De leerling denkt dat je een reëel indexcijfer of een reële verandering krijgt door het prijsindexcijfer (of de prijsstijging) van het nominale indexcijfer af te trekken in plaats van te delen.",
+      "typical_wrong_answer": "Reëel indexcijfer = 150 − 125 + 100 = 125 (of reële groei = 50 % − 25 % = 25 %) in plaats van 150 / 125 × 100 = 120 (20 %).",
+      "catching_question": "Rekenvraag met een nominaal indexcijfer en een prijsindexcijfer die beide ver van 100 liggen (bijv. 150 en 125), zodat aftrekken en delen een duidelijk ander antwoord geven; gevraagd de reële verandering in procenten.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v2",
+          "p_value": 0.51,
+          "note": "nakijkafspraak: indexcijfers aftrekken levert hooguit 1 punt"
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v7",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-inhaal v12",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2026-tv1 v27",
+          "p_value": 0.28,
+          "note": "why_hard: trekt indexen af in plaats van te delen"
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P4"
+    },
+    {
+      "card_id": "E1.6-01-m2",
+      "group_id": "E1.6-01",
+      "criteria": [
+        "E1.6-01-c"
+      ],
+      "misconception": "De leerling denkt dat het reële indexcijfer van één jaar (ten opzichte van het basisjaar) al de reële groei van dat jaar is.",
+      "typical_wrong_answer": "Reëel indexcijfer jaar 2 = 103,9 → 'de koopkracht steeg met 3,9 %', terwijl het reële indexcijfer van jaar 1 104,9 was en de verandering dus ongeveer −1,0 % is.",
+      "catching_question": "Tabel met nominale indexcijfers en prijsindexcijfers voor twee opeenvolgende jaren, met een basisjaar dat eerder ligt; gevraagd de procentuele koopkrachtverandering tussen die twee jaren. Beide reële indexcijfers liggen boven 100, terwijl de verandering negatief is.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v2",
+          "p_value": 0.51,
+          "note": "nakijkopmerking: veel leerlingen lezen het reële indexcijfer van één jaar als groei"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P5"
+    },
+    {
+      "card_id": "E1.6-01-m3",
+      "group_id": "E1.6-01",
+      "criteria": [
+        "E1.6-01-c",
+        "E1.6-01-d"
+      ],
+      "misconception": "De leerling denkt dat je groeipercentages van opeenvolgende jaren mag optellen om de groei over de hele periode te krijgen, in plaats van de groeifactoren te vermenigvuldigen.",
+      "typical_wrong_answer": "Groei over 3 jaar bij 10 %, 8 % en 12 % = 30 % in plaats van 1,10 × 1,08 × 1,12 − 1 ≈ 33,1 %.",
+      "catching_question": "Gegeven reële groeipercentages of prijsstijgingen per jaar over 3 à 4 jaar, liefst ruim boven 5 %; gevraagd de totale reële groei of de totale prijsstijging over de periode, eventueel om een nominale verandering te ontleden.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2026-tv1 v27",
+          "p_value": 0.28,
+          "note": "why_hard: telt groeicijfers op in plaats van te vermenigvuldigen; lange vraag"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P6"
+    },
+    {
+      "card_id": "E1.8-01-m1",
+      "group_id": "E1.8-01",
+      "criteria": [
+        "E1.8-01-a",
+        "E1.8-01-b"
+      ],
+      "misconception": "De leerling denkt dat een grootheid een stroom is omdat er regelmatig iets mee gebeurt of omdat er een opbrengst uit voortkomt (vermogen levert rente op, een tegoed krijgt rente bij), in plaats van te kijken of de grootheid op een tijdstip of over een periode wordt gemeten.",
+      "typical_wrong_answer": "'Vermogen is een stroomgrootheid, want het levert elk jaar rendement op.' / 'Het spaartegoed is een stroom, want er komt rente bij.' Correct: voorraad, gemeten op een tijdstip.",
+      "catching_question": "Classificatievraag met motivering waarin bij een voorraad (vermogen, spaartegoed, schuld) een periodieke opbrengst of verandering staat; het cv eist het meetmoment (op een tijdstip / over een periode) in de motivering.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2026-tv1 v8",
+          "p_value": 0.52,
+          "note": "why_hard: noemt het een stroom omdat er inkomsten uit voortkomen"
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v3",
+          "p_value": 0.53,
+          "note": "nakijkafspraak: 'eens in de zoveel tijd' is geen goede motivering"
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v5",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v1",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P7"
+    },
+    {
+      "card_id": "E1.8-01-m2",
+      "group_id": "E1.8-01",
+      "criteria": [
+        "E1.8-01-b"
+      ],
+      "misconception": "De leerling denkt dat een stroom die op één moment binnenkomt (rente die eens per jaar wordt bijgeschreven, een vast percentage) een voorraad is.",
+      "typical_wrong_answer": "'De rente is een voorraadgrootheid, want ze wordt op 31 december bijgeschreven.' Correct: stroom, de rente is opgebouwd over het jaar.",
+      "catching_question": "Indeelvraag met een post die op een vaste datum wordt geboekt (rentebijschrijving, jaarlijkse toelage) naast een echte voorraad; gevraagd de soort grootheid met motivering.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v1",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v3",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P8"
+    },
+    {
+      "card_id": "E1.8-01-m3",
+      "group_id": "E1.8-01",
+      "criteria": [
+        "E1.8-01-d",
+        "E1.8-01-c"
+      ],
+      "misconception": "De leerling denkt dat een voorraad weer stijgt zodra de uitstroom kleiner wordt, ook als de uitstroom groter blijft dan de instroom (bijv. vermogen stijgt als het ontsparen afneemt).",
+      "typical_wrong_answer": "Ontsparen per jaar 8.000, 5.000, 2.000 → 'het vermogen neemt vanaf jaar 2 weer toe'. Correct: het vermogen blijft dalen (met 15.000 in totaal), alleen minder snel.",
+      "catching_question": "Gegeven een beginvoorraad en een reeks dalende negatieve stromen (ontsparen of netto-desinvesteringen); gevraagd hoe de voorraad zich ontwikkelt en de eindvoorraad. Een figuur met de stroom (niet de voorraad) maakt de verwarring aantrekkelijk. Zwak: alleen uit het criterium, geen examen- of toetsgegevens.",
+      "sources": [
+        {
+          "kind": "overig",
+          "ref": "criterium E1.8-01-d",
+          "p_value": null,
+          "note": "geen bron met fouten gevonden"
+        }
+      ],
+      "evidence_strength": "zwak",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P9"
+    },
+    {
+      "card_id": "E2.1-01-m1",
+      "group_id": "E2.1-01",
+      "criteria": [
+        "E2.1-01-a",
+        "E2.1-01-c"
+      ],
+      "misconception": "De leerling verwart waardevast en welvaartsvast: hij denkt dat welvaartsvast indexeren met de prijsstijging gaat (of waardevast met de loonstijging).",
+      "typical_wrong_answer": "Welvaartsvast pensioen 1.000 bij loonstijging 4 % en inflatie 2 %: 1.000 × 1,02 = 1.020 in plaats van 1.000 × 1,04 = 1.040; of bij een redenering de cao-lonen kiezen voor een waardevast pensioen.",
+      "catching_question": "Gegeven zowel een loonstijging als een prijsstijging die duidelijk verschillen; gevraagd de hoogte van een waardevast én een welvaartsvast pensioen, of een redenering aanvullen met lonen of prijzen.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-inhaal v8",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-inhaal v12",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v10",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2025-tv2 v8",
+          "p_value": null,
+          "note": "why_hard: verwart welvaartsvast met waardevast"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P10"
+    },
+    {
+      "card_id": "E2.1-01-m2",
+      "group_id": "E2.1-01",
+      "criteria": [
+        "E2.1-01-a",
+        "E2.1-01-b"
+      ],
+      "misconception": "De leerling denkt dat waardevast indexeren altijd goedkoper (en welvaartsvast altijd duurder) is, omdat lonen altijd harder stijgen dan prijzen.",
+      "typical_wrong_answer": "Bij inflatie 6 % en loonstijging 3 %: 'overstappen op waardevast verbetert de dekkingsgraad'. Correct: waardevast kost dan meer en de dekkingsgraad verslechtert.",
+      "catching_question": "Situatie waarin de inflatie hoger is dan de loonstijging (bijv. na een energieschok); gevraagd of overstappen tussen waardevast en welvaartsvast de kosten of de dekkingsgraad verbetert of verslechtert.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v14",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v10",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P11"
+    },
+    {
+      "card_id": "E2.1-02-m1",
+      "group_id": "E2.1-02",
+      "criteria": [
+        "E2.1-02-b",
+        "E2.1-02-c"
+      ],
+      "misconception": "De leerling denkt dat vergrijzing (meer gepensioneerden per werkende) elk pensioenstelsel in de problemen brengt, ook kapitaaldekking; hij ziet niet dat bij kapitaaldekking alleen een langere uitkeringsduur het eigen gespaarde vermogen onder druk zet.",
+      "typical_wrong_answer": "'Bij kapitaaldekking moeten de werkenden meer premie betalen omdat er meer ouderen komen.' Correct: bij kapitaaldekking betaalt ieder voor zich; de verhouding ouderen/werkenden telt alleen in het omslagstelsel.",
+      "catching_question": "Gegeven een kapitaaldekkingsstelsel en twee demografische ontwikkelingen (meer ouderen ten opzichte van werkenden; langer leven); gevraagd per ontwikkeling of er een financieringsprobleem ontstaat, met uitleg.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2021-tv3 v6",
+          "p_value": null,
+          "note": "why_hard: noemt de verhouding gepensioneerden/werkenden als probleem"
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v8",
+          "p_value": 0.56,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v11",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P12"
+    },
+    {
+      "card_id": "E2.1-02-m2",
+      "group_id": "E2.1-02",
+      "criteria": [
+        "E2.1-02-d"
+      ],
+      "misconception": "De leerling denkt dat je de omslagpremie per werkende krijgt door de totale uitkeringen te delen door de hele (beroeps)bevolking, of rekent met de aantallen of uitkering van het beginjaar, in plaats van door het aantal premiebetalers in dat jaar.",
+      "typical_wrong_answer": "Premie = (3,5 mln × 15.000) / 9 mln beroepsbevolking = 5.833 in plaats van / (9 mln × 0,8 premieplichtig) = 7.292; of de uitkering van het beginjaar gebruiken in een later jaar.",
+      "catching_question": "Rekenvraag met aantallen ouderen, een uitkering per oudere en een premieplichtig aandeel dat afwijkt van 100 %, voor een later jaar met andere aantallen; gevraagd de gemiddelde premie per premiebetaler.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v13",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v13",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-inhaal v16",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P13"
+    },
+    {
+      "card_id": "E2.1-02-m3",
+      "group_id": "E2.1-02",
+      "criteria": [
+        "E2.1-02-d"
+      ],
+      "misconception": "De leerling denkt dat een hogere uitkering (bijv. koppeling aan de lonen) in een omslagstelsel altijd een hoger premiepercentage geeft; hij kijkt alleen naar de teller en ziet niet dat de premiegrondslag (het loon) evenredig meestijgt.",
+      "typical_wrong_answer": "'De uitkeringen stijgen mee met de lonen, dus het premiepercentage moet omhoog.' Correct: bij gelijke verhouding ouderen/werkenden blijft het percentage gelijk (beide stijgen met hetzelfde %).",
+      "catching_question": "Gegeven de breuk premiepercentage = (aantal ouderen × uitkering) / (aantal werkenden × loon) en een loonstijging waaraan de uitkering gekoppeld is, bij gelijke aantallen; gevraagd of het percentage stijgt, met berekening of uitleg.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2021-tv3 v10",
+          "p_value": null,
+          "note": "why_hard: kijkt alleen naar de teller"
+        },
+        {
+          "kind": "cv",
+          "ref": "vwo-2021-tv3 v10",
+          "p_value": null,
+          "note": "alles-of-niets: een half verhaal levert 0 punten"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P14"
+    },
+    {
+      "card_id": "G2.2-01-m1",
+      "group_id": "G2.2-01",
+      "criteria": [
+        "G2.2-01-a",
+        "G2.2-01-b"
+      ],
+      "misconception": "De leerling denkt dat informatieasymmetrie hetzelfde is als dat beide partijen weinig weten (onvolledige informatie), in plaats van dat de ene partij meer weet dan de andere.",
+      "typical_wrong_answer": "Voorbeeld: 'Koper en verkoper weten allebei niet hoe lang de oogst goed blijft.' → geen informatieasymmetrie, 0 punten.",
+      "catching_question": "Vraag om een eigen voorbeeld of om te kiezen uit situaties, waarbij één situatie onzekerheid voor beide partijen beschrijft en een andere een verschil in kennis; gevraagd in welke situatie informatieasymmetrie is en wie de voorsprong heeft.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v17",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P15"
+    },
+    {
+      "card_id": "G2.2-01-m2",
+      "group_id": "G2.2-01",
+      "criteria": [
+        "G2.2-01-b",
+        "G2.2-01-c"
+      ],
+      "misconception": "De leerling denkt dat een keuze van de klant (bijv. een hoger eigen risico) alleen het gedrag na het afsluiten verandert, en ziet niet dat die keuze de partij met de achterstand informatie geeft over het risico van de klant.",
+      "typical_wrong_answer": "'Met een hoger eigen risico gaat de verzekerde voorzichtiger rijden.' (gedrag, moral hazard) in plaats van 'wie een hoog eigen risico kiest, laat zien dat hij weinig schade verwacht; zo leert de verzekeraar het risico kennen'.",
+      "catching_question": "Gegeven een verzekeraar of verkoper die klanten laat kiezen tussen twee contracten; gevraagd hoe die keuze de informatieachterstand van de aanbieder verkleint. Het woord 'risico' in de context maakt de gedragsredenering aantrekkelijk.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v9",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P16"
+    },
+    {
+      "card_id": "G4.4-01-m1",
+      "group_id": "G4.4-01",
+      "criteria": [
+        "G4.4-01-a"
+      ],
+      "misconception": "De leerling verwart averechtse selectie met moral hazard: hij legt uit dat verzekerden zich na het afsluiten anders gedragen, in plaats van wie zich wel of niet verzekert bij een gemiddelde premie.",
+      "typical_wrong_answer": "'Door deze voorwaarde gaan verzekerden voorzichtiger met hun spullen om, dus minder averechtse selectie.' Correct: lage risico's blijven verzekerd, de pool wordt niet slechter.",
+      "catching_question": "Gegeven een polisvoorwaarde of premiedifferentiatie die zowel gedrag als deelname kan raken; gevraagd uit te leggen waarom averechtse selectie afneemt. Het cv eist de schakel 'lage risico's blijven / haken niet af'.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2023-tv1 v14",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2024-tv1 v14",
+          "p_value": 0.77,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2024-tv2 v24",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v15",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P17"
+    },
+    {
+      "card_id": "G4.4-01-m2",
+      "group_id": "G4.4-01",
+      "criteria": [
+        "G4.4-01-c",
+        "G4.4-01-d"
+      ],
+      "misconception": "De leerling denkt dat averechtse selectie optreedt zodra er informatieasymmetrie is, ook bij een verplichte of collectieve verzekering waar lage risico's niet kunnen afhaken.",
+      "typical_wrong_answer": "Standaardverhaal 'de verzekeraar kent het risico niet, dus lage risico's haken af en de premie stijgt' bij een verplichte of collectieve verzekering → conclusie 'ja, averechtse selectie', terwijl het juiste antwoord 'nee' is.",
+      "catching_question": "Gegeven een verzekering die verplicht is of via de werkgever voor iedereen geldt, met een duidelijke informatieachterstand van de verzekeraar; gevraagd of averechtse selectie optreedt, met uitleg. De verplichting staat in één bijzin.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2025-tv1 v2",
+          "p_value": 0.61,
+          "note": "why_hard: ziet de verplichting over het hoofd"
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2026-tv1 v28",
+          "p_value": 0.76,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v12",
+          "p_value": 0.36,
+          "note": "nakijkopmerking: vraag verwarrend, slecht gemaakt"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P18"
+    },
+    {
+      "card_id": "G4.4-01-m3",
+      "group_id": "G4.4-01",
+      "criteria": [
+        "G4.4-01-a",
+        "G4.4-01-b"
+      ],
+      "misconception": "De leerling denkt dat de premie daalt of gelijk blijft als lage risico's zich niet meer verzekeren, omdat er minder verzekerden en minder schade in totaal zijn; hij ziet niet dat de gemiddelde schade per verzekerde stijgt.",
+      "typical_wrong_answer": "Twee groepen (600 laag à 100, 400 hoog à 600 schade): oude premie 300; na afhaken 'premie blijft 300' of 'daalt' in plaats van 600.",
+      "catching_question": "Rekenvraag met twee risicogroepen (aantallen en verwachte schade per persoon) en de gemiddelde premie; gevraagd de nieuwe kostendekkende premie als de lage groep afhaakt, en of de premie stijgt of daalt.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v8",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P19"
+    },
+    {
+      "card_id": "G5.2-01-m1",
+      "group_id": "G5.2-01",
+      "criteria": [
+        "G5.2-01-c"
+      ],
+      "misconception": "De leerling denkt dat je het rendement berekent ten opzichte van de nominale waarde of de nieuwe koers, in plaats van ten opzichte van de aankoopkoers.",
+      "typical_wrong_answer": "Obligatie nominaal 100, gekocht voor 90, coupon 4, koers na een jaar 95: (4 + 5) / 95 ≈ 9,5 % of 4 / 100 = 4 % in plaats van (4 + 5) / 90 = 10 %.",
+      "catching_question": "Rekenvraag met een aankoopkoers die duidelijk afwijkt van de nominale waarde én van de koers aan het eind, plus rente of dividend; gevraagd het rendement in procenten.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2021-tv2 v23",
+          "p_value": null,
+          "note": "why_hard: deelt het verschil door de nieuwe prijs (andere context)"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P20"
+    },
+    {
+      "card_id": "G5.2-01-m2",
+      "group_id": "G5.2-01",
+      "criteria": [
+        "G5.2-01-d",
+        "G5.2-01-b"
+      ],
+      "misconception": "De leerling denkt dat de keuze tussen aandelen en obligaties alleen van de risicohouding afhangt en ziet niet dat een lange beleggingshorizon het risico van aandelen aanvaardbaar maakt (tijd om tegenvallers goed te maken).",
+      "typical_wrong_answer": "'Hij moet obligaties kiezen, want aandelen zijn riskant.' bij een jonge belegger met 30 jaar horizon; of alleen kenmerken opsommen zonder de rol van de resterende looptijd.",
+      "catching_question": "Gegeven een belegger die eerst vooral aandelen en vlak voor zijn doeldatum vooral obligaties houdt; gevraagd waarom die verschuiving een hoog verwacht rendement combineert met een laag risico aan het eind.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2021-tv1 v12",
+          "p_value": null,
+          "note": "why_hard: legt de rol van de resterende tijd niet uit"
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2022-tv3 v10",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "cv",
+          "ref": "vwo-2022-tv3 v10",
+          "p_value": null,
+          "note": "hooguit één punt als het toegenomen risico niet genoemd wordt"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P21"
+    },
+    {
+      "card_id": "H4.1-01-m1",
+      "group_id": "H4.1-01",
+      "criteria": [
+        "H4.1-01-c"
+      ],
+      "misconception": "De leerling denkt dat een hoge Gini-coëfficiënt betekent dat de ongelijkheid is toegenomen; hij verwart het niveau met de verandering.",
+      "typical_wrong_answer": "Tabel met Gini 0,30 → 0,33 (land A) en 0,42 → 0,40 (land B), gevraagd waar de ongelijkheid toenam: kiest B (hoogste waarde) in plaats van A.",
+      "catching_question": "Tabel met Gini-coëfficiënten van meerdere landen in twee jaren, waarbij het land met de hoogste waarde juist een daling heeft; gevraagd in welke landen denivellering optrad.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v14",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-inhaal v14",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P22"
+    },
+    {
+      "card_id": "H4.1-01-m2",
+      "group_id": "H4.1-01",
+      "criteria": [
+        "H4.1-01-a"
+      ],
+      "misconception": "De leerling denkt dat je de punten van een Lorenzcurve vanaf de rijkste groep cumuleert, in plaats van vanaf de armste huishoudens.",
+      "typical_wrong_answer": "De rijkste 1 % heeft 48 % van het vermogen → punt (1; 48) in plaats van (99; 52).",
+      "catching_question": "Gegeven het aandeel van de rijkste groep (en eventueel andere groepen) en een deels getekende Lorenzcurve; gevraagd het ontbrekende punt te bepalen of in te tekenen.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v9",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P23"
+    },
+    {
+      "card_id": "H4.1-01-m3",
+      "group_id": "H4.1-01",
+      "criteria": [
+        "H4.1-01-c"
+      ],
+      "misconception": "De leerling denkt dat een Lorenzcurve verder van de gelijkheidslijn (of een stijgende Gini) op een gelijkere verdeling wijst; hij draait de betekenis van de afstand om.",
+      "typical_wrong_answer": "'De Gini steeg van 0,28 naar 0,31, dus de inkomens zijn gelijker verdeeld (nivellering).' Correct: ongelijker (denivellering).",
+      "catching_question": "Gegeven twee Lorenzcurven of een stijgende Gini-coëfficiënt; gevraagd welke verdeling gelijker is of of er nivellering optrad, met uitleg.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v8",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2021-tv2 v25",
+          "p_value": null,
+          "note": "why_hard: interpreteert een stijgende Gini als nivellering"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P24"
+    },
+    {
+      "card_id": "H4.1-02-m1",
+      "group_id": "H4.1-02",
+      "criteria": [
+        "H4.1-02-b"
+      ],
+      "misconception": "De leerling denkt dat je de inkomensverhouding tussen hoge en lage groep berekent met de cumulatieve percentages uit de tabel, in plaats van met het eigen inkomensaandeel van elke groep.",
+      "typical_wrong_answer": "Cumulatief: armste 20 % = 8 %, tot 80 % = 62 %, tot 100 % = 100 %: ratio = 100 / 8 = 12,5 in plaats van (100 − 62) / 8 = 4,75.",
+      "catching_question": "Gegeven een tabel of Lorenzcurve met cumulatieve inkomensaandelen per vijfde of tiende; gevraagd te toetsen of de rijkste groep ongeveer x keer zoveel verdient als de armste.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v12",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-inhaal v13",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v16",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "overig",
+          "ref": "besluit economie-062",
+          "p_value": null,
+          "note": "verhouding van inkomensaandelen telt als percentielenratio"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P25"
+    },
+    {
+      "card_id": "H4.1-02-m2",
+      "group_id": "H4.1-02",
+      "criteria": [
+        "H4.1-02-d",
+        "H4.1-02-c"
+      ],
+      "misconception": "De leerling denkt dat een percentielenratio net als de Gini-coëfficiënt verandert als de allerhoogste of allerlaagste inkomens verschuiven.",
+      "typical_wrong_answer": "'De topinkomens (boven P99) stijgen sterk, dus de P90/P10-ratio stijgt.' Correct: P90 en P10 veranderen niet, de ratio blijft gelijk.",
+      "catching_question": "Gegeven een verdeling met P10, P50 en P90 en een verandering die alleen de bovenste 1 % raakt; gevraagd wat er met de P90/P10-ratio en met de Gini gebeurt. Zwak: alleen uit het criterium, geen examen- of toetsgegevens.",
+      "sources": [
+        {
+          "kind": "overig",
+          "ref": "criterium H4.1-02-d",
+          "p_value": null,
+          "note": "geen bron met fouten gevonden"
+        }
+      ],
+      "evidence_strength": "zwak",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P26"
+    },
+    {
+      "card_id": "H4.3-01-m1",
+      "group_id": "H4.3-01",
+      "criteria": [
+        "H4.3-01-a"
+      ],
+      "misconception": "De leerling denkt dat vermogen een inkomen of een spaarstroom is, en omschrijft negatief vermogen met inkomen en uitgaven in plaats van met bezittingen en schulden.",
+      "typical_wrong_answer": "'Negatief vermogen: je geeft meer uit dan je verdient.' Correct: de schulden zijn groter dan de bezittingen.",
+      "catching_question": "Gegeven een huishouden met een laag inkomen en een woning met een hypotheek hoger dan de waarde; gevraagd of het vermogen negatief is, met omschrijving.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v15",
+          "p_value": 0.74,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P27"
+    },
+    {
+      "card_id": "H4.3-01-m2",
+      "group_id": "H4.3-01",
+      "criteria": [
+        "H4.3-01-c"
+      ],
+      "misconception": "De leerling denkt dat je het gemiddelde vermogen van de rijkste groep krijgt door hun vermogen te delen door alle huishoudens, of neemt het cumulatieve aandeel in plaats van het eigen aandeel.",
+      "typical_wrong_answer": "Totaal vermogen 2.000 mld, rijkste 10 % heeft 60 %, 8 mln huishoudens: 1.200 mld / 8 mln = 150.000 in plaats van 1.200 mld / 0,8 mln = 1,5 mln.",
+      "catching_question": "Gegeven het totale vermogen, het aantal huishoudens en een figuur met inkomens- en vermogenscurve; gevraagd het gemiddelde vermogen per huishouden in de rijkste groep.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v16",
+          "p_value": 0.5,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P28"
+    },
+    {
+      "card_id": "H4.3-01-m3",
+      "group_id": "H4.3-01",
+      "criteria": [
+        "H4.3-01-b"
+      ],
+      "misconception": "De leerling denkt dat vermogen alleen uit gespaard inkomen ontstaat en ziet niet dat vermogen zelf inkomen (rente, dividend, huur) oplevert, waardoor een scheve vermogensverdeling de inkomensverdeling schever maakt.",
+      "typical_wrong_answer": "'Rijke mensen hebben meer vermogen omdat ze meer verdienen.' zonder de schakel 'vermogen levert inkomen op' → mist het punt voor de keten.",
+      "catching_question": "Gegeven een scheve vermogensverdeling en een inkomensverdeling; gevraagd uit te leggen hoe de eerste bijdraagt aan de tweede of waarom vermogen ongelijker verdeeld is dan inkomen.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v10",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2023-tv2 v8",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P29"
+    },
+    {
+      "card_id": "H4.4-01-m1",
+      "group_id": "H4.4-01",
+      "criteria": [
+        "H4.4-01-b",
+        "H4.4-01-d"
+      ],
+      "misconception": "De leerling denkt dat een gelijk bedrag voor iedereen (zelfde euro's erbij of eraf) de inkomensverdeling niet verandert, omdat de absolute verschillen gelijk blijven.",
+      "typical_wrong_answer": "Heffingskorting + 500 voor iedereen: 'geen nivellering en geen denivellering'. Correct: +500 op 20.000 = 2,5 %, op 80.000 ≈ 0,6 % → nivellering.",
+      "catching_question": "Gegeven een vaste verhoging (of verlaging) van een bedrag per huishouden en twee of meer inkomens; gevraagd of de maatregel nivelleert, denivelleert of geen van beide, met berekening of uitleg.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v13",
+          "p_value": 0.46,
+          "note": "nakijkopmerking: het deelpunt 'relatief meer voor lage inkomens' wordt vaak gemist"
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v5",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v13",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2022-tv2 v2",
+          "p_value": null,
+          "note": "why_hard: gelijk bedrag gelezen als gelijke verdeling"
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P30"
+    },
+    {
+      "card_id": "H4.4-01-m2",
+      "group_id": "H4.4-01",
+      "criteria": [
+        "H4.4-01-d"
+      ],
+      "misconception": "De leerling denkt dat een gelijk belastingtarief voor iedereen (vlak tarief) nivelleert of tot gelijke inkomens leidt.",
+      "typical_wrong_answer": "'Na de invoering betaalt iedereen 37 %, dus de verschillen worden kleiner.' Correct: vervangt het vlakke tarief een progressief stelsel, dan stijgt het netto van hoge inkomens relatief → denivellering.",
+      "catching_question": "Gegeven een progressief stelsel dat wordt vervangen door één tarief gelijk aan het oude gemiddelde, met twee inkomens; gevraagd of de maatregel nivelleert of denivelleert.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2026-tv1 v11",
+          "p_value": 0.61,
+          "note": "why_hard: gelijk tarief = nivellering"
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2021-tv1 v25",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P31"
+    },
+    {
+      "card_id": "H4.4-01-m3",
+      "group_id": "H4.4-01",
+      "criteria": [
+        "H4.4-01-d"
+      ],
+      "misconception": "De leerling denkt dat een tarieventabel met hogere tarieven sterker nivelleert, in plaats van te kijken hoe sterk de tarieven van schijf tot schijf oplopen.",
+      "typical_wrong_answer": "Tabel A 30/40/50 %, tabel B 40/42/44 %: kiest B (hogere tarieven) in plaats van A (sterkere stijging, dus sterker nivellerend).",
+      "catching_question": "Gegeven twee schijventabellen (bijv. voor twee leeftijdsgroepen), waarvan de ene hogere maar vlakkere tarieven heeft; gevraagd welke sterker nivelleert, met uitleg.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-inhaal v15",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P32"
+    },
+    {
+      "card_id": "H4.6-01-m1",
+      "group_id": "H4.6-01",
+      "criteria": [
+        "H4.6-01-b",
+        "H4.6-01-c"
+      ],
+      "misconception": "De leerling denkt dat een belasting met één vast tarief altijd proportioneel is; hij kijkt naar het marginale tarief en ziet niet dat een vrijstelling of vaste heffingskorting het gemiddeld tarief met het inkomen laat stijgen.",
+      "typical_wrong_answer": "Tarief 30 % met een vrijstelling van 10.000: 'proportioneel'. Correct: gemiddeld tarief bij 20.000 = 15 %, bij 40.000 = 22,5 % → progressief.",
+      "catching_question": "Gegeven één tarief met een vrijgesteld bedrag of een vaste korting; gevraagd of de belasting progressief, proportioneel of degressief is, met berekening van het gemiddeld tarief bij twee inkomens.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2021-tv2 v21",
+          "p_value": null,
+          "note": "why_hard: noemt de belasting proportioneel omdat het tarief vast is"
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v7",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "cv",
+          "ref": "vwo-2021-tv1 v25",
+          "p_value": null,
+          "note": "juiste argumenten met de verkeerde keuze leveren hooguit de helft"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P33"
+    },
+    {
+      "card_id": "H4.6-01-m2",
+      "group_id": "H4.6-01",
+      "criteria": [
+        "H4.6-01-a"
+      ],
+      "misconception": "De leerling denkt dat het gemiddeld tarief de belasting gedeeld door het belaste deel is (na vrijstelling) of het gemiddelde van de schijftarieven, in plaats van de belasting gedeeld door het totale inkomen.",
+      "typical_wrong_answer": "Inkomen 50.000, vrijstelling 10.000, belasting 12.000: 12.000 / 40.000 = 30 % in plaats van 12.000 / 50.000 = 24 %; of (35 + 49) / 2 = 42 %.",
+      "catching_question": "Rekenvraag met een tarieftabel van twee schijven en een vrijstelling of heffingsvrij deel; gevraagd het gemiddeld en het marginaal tarief bij één inkomen.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2025-tv2 v29",
+          "p_value": null,
+          "note": "why_hard: deelt door het verbruik na vrijstelling"
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v6",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P34"
+    },
+    {
+      "card_id": "H4.6-01-m3",
+      "group_id": "H4.6-01",
+      "criteria": [
+        "H4.6-01-b"
+      ],
+      "misconception": "De leerling denkt dat de vrijstelling niet meetelt bij het bepalen van het bedrag waarboven een belasting met een maximum degressief wordt (hij rekent alleen maximum / tarief).",
+      "typical_wrong_answer": "Maximum 4.000, tarief 0,5 %, vrijstelling 50.000: grens = 4.000 / 0,005 = 800.000 in plaats van 800.000 + 50.000 = 850.000.",
+      "catching_question": "Gegeven een belasting met een tarief, een vrijstelling en een maximumbedrag; gevraagd vanaf welk bedrag de belasting degressief wordt, met berekening (een omgekeerde controle met een gekozen bedrag telt niet).",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v17",
+          "p_value": 0.38,
+          "note": "nakijkopmerking: omgekeerde berekening zonder herkomst niet goed gerekend"
+        }
+      ],
+      "evidence_strength": "sterk",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P35"
+    },
+    {
+      "card_id": "H4.6-02-m1",
+      "group_id": "H4.6-02",
+      "criteria": [
+        "H4.6-02-a",
+        "H4.6-02-b"
+      ],
+      "misconception": "De leerling verwisselt aftrekpost en heffingskorting: hij trekt de heffingskorting van het inkomen af en/of de aftrekpost van de te betalen belasting.",
+      "typical_wrong_answer": "Inkomen 40.000, tarief 37 %, korting 3.000: (40.000 − 3.000) × 0,37 = 13.690 in plaats van 40.000 × 0,37 − 3.000 = 11.800.",
+      "catching_question": "Rekenvraag met bruto-inkomen, een aftrekpost, een bijtelling, een tarieftabel en een heffingskorting van vergelijkbare grootte; gevraagd de te betalen belasting of het nettoloon.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v4",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v5",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v4",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P36"
+    },
+    {
+      "card_id": "H4.6-02-m2",
+      "group_id": "H4.6-02",
+      "criteria": [
+        "H4.6-02-b"
+      ],
+      "misconception": "De leerling denkt dat het tarief van de hoogste bereikte schijf over het hele (belastbaar) inkomen geldt.",
+      "typical_wrong_answer": "Schijven 37 % tot 38.000 en 49 % daarboven, inkomen 50.000: 50.000 × 0,49 = 24.500 in plaats van 38.000 × 0,37 + 12.000 × 0,49 = 19.940.",
+      "catching_question": "Rekenvraag met een schijventabel waarin het inkomen ruim in de tweede schijf valt en de tarieven duidelijk verschillen; gevraagd de te betalen belasting of het verschil tussen twee stelsels.",
+      "sources": [
+        {
+          "kind": "examen",
+          "ref": "vwo-2022-tv3 v25",
+          "p_value": null,
+          "note": "why_hard: past het tarief van de hoogste schijf op het hele inkomen toe"
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2025-tv2 v28",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P37"
+    },
+    {
+      "card_id": "H4.6-02-m3",
+      "group_id": "H4.6-02",
+      "criteria": [
+        "H4.6-02-d"
+      ],
+      "misconception": "De leerling denkt dat een aftrekpost evenveel belasting bespaart als zijn eigen bedrag (of rekent met het gemiddeld tarief of de eerste schijf), in plaats van bedrag × marginaal tarief.",
+      "typical_wrong_answer": "Hypotheekrente 6.000, marginaal 49 %: voordeel = 6.000 of 6.000 × 0,37 = 2.220 in plaats van 6.000 × 0,49 = 2.940; en daardoor 'aftrekpost en heffingskorting zijn even veel waard'.",
+      "catching_question": "Gegeven een aftrekpost voor iemand in de hoogste schijf en een heffingskorting van hetzelfde bedrag; gevraagd het belastingvoordeel van elk of welke het grootste voordeel geeft.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v6",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "examen",
+          "ref": "vwo-2021-tv2 v5",
+          "p_value": null,
+          "note": "why_hard: ziet geen verschil tussen beide"
+        },
+        {
+          "kind": "cv",
+          "ref": "vwo-2021-tv2 v5",
+          "p_value": null,
+          "note": "punt voor: het voordeel van de aftrekpost is het marginale tarief"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P38"
+    },
+    {
+      "card_id": "I1.1-02-m1",
+      "group_id": "I1.1-02",
+      "criteria": [
+        "I1.1-02-a"
+      ],
+      "misconception": "De leerling denkt dat je de CPI krijgt door de deelindexcijfers gewoon te middelen, zonder de wegingsfactoren van het bestedingspatroon.",
+      "typical_wrong_answer": "Deelindexcijfers 104, 110 en 130 met gewichten 0,6/0,3/0,1: (104 + 110 + 130) / 3 ≈ 114,7 in plaats van 108,4.",
+      "catching_question": "Rekenvraag met deelindexcijfers die sterk uiteenlopen en ongelijke wegingsfactoren (de grootste post met de laagste prijsstijging), zodat ongewogen middelen een duidelijk ander antwoord geeft; gevraagd de CPI of een ontbrekend deelindexcijfer.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v1",
+          "p_value": 0.75,
+          "note": "nakijkopmerking: enkele leerlingen delen door 3; antwoord wijkt dan nauwelijks af"
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v9",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v3",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P39"
+    },
+    {
+      "card_id": "I1.1-02-m2",
+      "group_id": "I1.1-02",
+      "criteria": [
+        "I1.1-02-a"
+      ],
+      "misconception": "De leerling denkt dat een groep een andere wegingsfactor heeft omdat de prijzen voor die groep anders zijn, in plaats van omdat de groep een ander bestedingspatroon heeft.",
+      "typical_wrong_answer": "'Ouderen hebben een hogere wegingsfactor voor zorg omdat zorg duurder is geworden.' Correct: ouderen besteden een groter deel van hun budget aan zorg.",
+      "catching_question": "Gegeven de wegingsfactoren van twee groepen (werknemers, gepensioneerden) voor dezelfde post; gevraagd te verklaren waarom die verschillen.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v8",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-inhaal v1",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P40"
+    },
+    {
+      "card_id": "I1.1-02-m3",
+      "group_id": "I1.1-02",
+      "criteria": [
+        "I1.1-02-b"
+      ],
+      "misconception": "De leerling denkt dat de inflatie het verschil tussen twee CPI's in punten is (of de CPI min 100), in plaats van de procentuele verandering ten opzichte van de vorige periode.",
+      "typical_wrong_answer": "CPI 120 → 126: inflatie = 6 % (of 26 %) in plaats van 6 / 120 × 100 = 5 %.",
+      "catching_question": "Gegeven de CPI van twee opeenvolgende jaren, ver boven 100 (bijv. 120 en 126); gevraagd de inflatie in het tweede jaar.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v3",
+          "p_value": null,
+          "note": "valkuil: vergelijkt met het basisjaar"
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v2",
+          "p_value": 0.51,
+          "note": "nakijkafspraak: verschil van indexcijfers levert hooguit 1 punt"
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P41"
+    },
+    {
+      "card_id": "I1.4-01-m1",
+      "group_id": "I1.4-01",
+      "criteria": [
+        "I1.4-01-a",
+        "I1.4-01-c"
+      ],
+      "misconception": "De leerling denkt dat de koopkracht gelijk blijft zolang het nominale bedrag of de prijs gelijk blijft (een bevroren uitkering, dezelfde prijs voor een kleinere verpakking).",
+      "typical_wrong_answer": "'Het pensioen blijft 1.500 per maand, dus de koopkracht blijft gelijk.' Correct: bij 4 % inflatie daalt de koopkracht met ongeveer 3,8 %.",
+      "catching_question": "Gegeven een nominaal gelijk blijvend bedrag of een gelijke prijs voor minder product, plus een inflatiecijfer; gevraagd wat er met de koopkracht gebeurt, met uitleg of berekening.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-herkansing v1",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-inhaal v11",
+          "p_value": null,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P42"
+    },
+    {
+      "card_id": "I1.4-01-m2",
+      "group_id": "I1.4-01",
+      "criteria": [
+        "I1.4-01-b"
+      ],
+      "misconception": "De leerling denkt dat de koopkrachtverandering gelijk is aan de nominale inkomensverandering, ook als het prijsindexcijfer van het huishouden verandert.",
+      "typical_wrong_answer": "Inkomen daalt 20 %, prijsindex van het gezin daalt van 110 naar 100: 'koopkracht −20 %' in plaats van 0,80 × 110 / 100 − 1 = −12 %.",
+      "catching_question": "Gegeven een nominale inkomensdaling en een prijsindexcijfer dat ook verandert (bijv. door een ander bestedingspatroon na de daling); gevraagd de procentuele koopkrachtverandering.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2425-tw2-regulier v7",
+          "p_value": null,
+          "note": null
+        },
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v2",
+          "p_value": 0.51,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P43"
+    },
+    {
+      "card_id": "I1.4-02-m1",
+      "group_id": "I1.4-02",
+      "criteria": [
+        "I1.4-02-d"
+      ],
+      "misconception": "De leerling denkt dat inflatie een lener benadeelt (zijn schuld wordt 'duurder') en een spaarder met een lage nominale rente bevoordeelt.",
+      "typical_wrong_answer": "Hypotheek met 2 % rente bij 5 % inflatie: 'nadeel voor de huiseigenaar'. Correct: reële rente ≈ −2,9 %, de lener gaat er in koopkracht op vooruit.",
+      "catching_question": "Gegeven een nominale rente onder de inflatie en een lijst posten (schuld, spaarrekening, vaste uitkering); gevraagd per post voordeel of nadeel bij inflatie, met de reële rente als onderbouwing.",
+      "sources": [
+        {
+          "kind": "oude_toets",
+          "ref": "4v-2526-tw2-regulier v4",
+          "p_value": 0.52,
+          "note": null
+        }
+      ],
+      "evidence_strength": "matig",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P44"
+    },
+    {
+      "card_id": "I1.4-02-m2",
+      "group_id": "I1.4-02",
+      "criteria": [
+        "I1.4-02-b",
+        "I1.4-02-c"
+      ],
+      "misconception": "De leerling denkt dat de reële rente het verschil is tussen nominale rente en inflatie (of de nominale rente de som van reële rente en inflatie), in plaats van de formule met de factoren te gebruiken.",
+      "typical_wrong_answer": "Nominale rente 20 %, inflatie 10 %: reële rente = 10 % in plaats van 1,20 / 1,10 − 1 ≈ 9,1 %.",
+      "catching_question": "Rekenvraag met hoge percentages (bijv. een land met 15–25 % rente en inflatie), zodat de benadering zichtbaar afwijkt; gevraagd de reële rente of de nominale rente bij een gewenste reële rente. Zwak: alleen uit het criterium, geen examen- of toetsgegevens.",
+      "sources": [
+        {
+          "kind": "overig",
+          "ref": "criterium I1.4-02-b",
+          "p_value": null,
+          "note": "geen bron met fouten gevonden"
+        }
+      ],
+      "evidence_strength": "zwak",
+      "levels": null,
+      "status": "goedgekeurd",
+      "criteria_version": "20261012-2220-economie-vwo-2026-run2",
+      "proposed_in": "20261129-1639-toets-economie",
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "review_note": "alles goed",
+      "replaces": null,
+      "replaced_by": null,
+      "used_in": [],
+      "from_proposal": "20261129-1639-toets-economie:P45"
+    }
+  ],
+  "reviewed_groups": {
+    "E1.2-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2021-tv1",
+        "vwo-2022-tv1",
+        "vwo-2023-tv1",
+        "vwo-2024-tv1",
+        "vwo-2025-tv1"
+      ]
+    },
+    "E1.6-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2021-tv1",
+        "vwo-2025-tv2",
+        "vwo-2026-tv1"
+      ]
+    },
+    "E1.8-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2025-tv2",
+        "vwo-2026-tv1"
+      ]
+    },
+    "E2.1-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2025-tv1",
+        "vwo-2025-tv2"
+      ]
+    },
+    "E2.1-02": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2021-tv1",
+        "vwo-2021-tv3",
+        "vwo-2022-tv2",
+        "vwo-2022-tv3",
+        "vwo-2025-tv1",
+        "vwo-2025-tv2"
+      ]
+    },
+    "G2.2-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2022-tv2"
+      ]
+    },
+    "G4.4-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2023-tv1",
+        "vwo-2024-tv1",
+        "vwo-2024-tv2",
+        "vwo-2025-tv1",
+        "vwo-2026-tv1"
+      ]
+    },
+    "G5.2-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2021-tv1",
+        "vwo-2021-tv2",
+        "vwo-2022-tv3"
+      ]
+    },
+    "H4.1-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2021-tv2",
+        "vwo-2022-tv2",
+        "vwo-2023-tv1"
+      ]
+    },
+    "H4.1-02": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": []
+    },
+    "H4.3-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2023-tv2"
+      ]
+    },
+    "H4.4-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2021-tv1",
+        "vwo-2021-tv2",
+        "vwo-2022-tv2",
+        "vwo-2026-tv1"
+      ]
+    },
+    "H4.6-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2021-tv1",
+        "vwo-2021-tv2",
+        "vwo-2025-tv2",
+        "vwo-2026-tv1"
+      ]
+    },
+    "H4.6-02": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": [
+        "vwo-2021-tv1",
+        "vwo-2021-tv2",
+        "vwo-2022-tv2",
+        "vwo-2022-tv3",
+        "vwo-2024-tv1",
+        "vwo-2025-tv2"
+      ]
+    },
+    "I1.1-02": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": []
+    },
+    "I1.4-01": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": []
+    },
+    "I1.4-02": {
+      "reviewed_at": "2026-11-29",
+      "review": "2026-11-29.json",
+      "exams_seen": []
+    }
+  }
+}

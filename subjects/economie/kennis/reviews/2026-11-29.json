@@ -1,0 +1,254 @@
+{
+  "subject": "economie",
+  "reviewed_at": "2026-11-29",
+  "occasion": "pauze K run 20261129-1639-toets-economie",
+  "run_id": "20261129-1639-toets-economie",
+  "proposals_file": "runs/20261129-1639-toets-economie/30_kennis.proposals.json",
+  "read_back": true,
+  "entries": [
+    {
+      "action": "approve",
+      "proposal_id": "P1",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P2",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P3",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P4",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P5",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P6",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P7",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P8",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P9",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P10",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P11",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P12",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P13",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P14",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P15",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P16",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P17",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P18",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P19",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P20",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P21",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P22",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P23",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P24",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P25",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P26",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P27",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P28",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P29",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P30",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P31",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P32",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P33",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P34",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P35",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P36",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P37",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P38",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P39",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P40",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P41",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P42",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P43",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P44",
+      "note": "alles goed"
+    },
+    {
+      "action": "approve",
+      "proposal_id": "P45",
+      "note": "alles goed"
+    }
+  ],
+  "groups_reviewed": [
+    "E1.2-01",
+    "E1.6-01",
+    "E1.8-01",
+    "E2.1-01",
+    "E2.1-02",
+    "G2.2-01",
+    "G4.4-01",
+    "G5.2-01",
+    "H4.1-01",
+    "H4.1-02",
+    "H4.3-01",
+    "H4.4-01",
+    "H4.6-01",
+    "H4.6-02",
+    "I1.1-02",
+    "I1.4-01",
+    "I1.4-02"
+  ]
+}
