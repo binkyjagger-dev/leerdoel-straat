@@ -1,0 +1,594 @@
+{
+  "exam": "vwo-2022-tv3",
+  "in_bank": true,
+  "source": "E8 20261129-1216-examen-economie",
+  "cards": [
+    {
+      "vraag": 1,
+      "points": 2,
+      "group_ids": [
+        "D1.4b-01"
+      ],
+      "criteria": [
+        "D1.4b-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "twee tegengestelde effecten afwegen",
+      "mechanism_detail": "een schatting in beide richtingen laten afwijken",
+      "mechanism_also": [],
+      "move": "De leerling moet voor één steekproefkenmerk laten zien dat het de geschatte vraag omlaag drukt en voor een ander kenmerk dat het die omhoog drukt.",
+      "skeleton": "Gegeven: een vraagfunctie geschat op een niet-representatieve groep en de bewering dat de autonome vraag zowel te hoog als te laag kan zijn. Gevraagd: beide richtingen onderbouwen met een kenmerk van de groep. Valkuil: één richting uitleggen of alleen zeggen dat de groep niet representatief is.",
+      "why_hard": "Noemt alleen dat de onderzochte groep afwijkt, zonder per kenmerk aan te geven of de vraag daardoor groter of kleiner uitvalt; of geeft twee redenen in dezelfde richting.",
+      "cv_signal": null,
+      "status": "randgeval",
+      "status_note": "Het criterium gaat over verschuiven van de vraaglijn door een factor; de vraag gaat vooral over de representativiteit van een steekproef."
+    },
+    {
+      "vraag": 2,
+      "points": 3,
+      "group_ids": [
+        "D2.2-02"
+      ],
+      "criteria": [
+        "D2.2-02-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "minimaal verlies vinden met MO is MK",
+      "mechanism_also": [
+        "irrelevante gegevens negeren"
+      ],
+      "move": "De leerling moet inzien dat het kleinste verlies op hetzelfde punt ligt als de grootste winst, dus bij MO gelijk aan MK, en de vraagfunctie eerst omschrijven naar een prijsfunctie.",
+      "skeleton": "Gegeven: een lineaire vraagfunctie in de prijs, lineaire variabele kosten en vaste kosten die tot verlies leiden. Gevraagd: de prijs bij het kleinste verlies. Valkuil: door het woord verlies een andere voorwaarde zoeken, of de vaste kosten in de optimalisatie laten meetellen.",
+      "why_hard": "Zoekt het break-evenpunt of het punt waar TO maximaal is, of vergeet de vraagfunctie om te schrijven en differentieert naar de prijs; vult de gevonden hoeveelheid niet terug in om de prijs te krijgen.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 4,
+      "points": 2,
+      "group_ids": [
+        "D1.19-01",
+        "D3.9-02"
+      ],
+      "criteria": [
+        "D1.19-01-a",
+        "D3.9-02-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "winst en subsidiebedrag na een prijs- en kostenwijziging vergelijken",
+      "mechanism_also": [
+        "twee tegengestelde effecten afwegen"
+      ],
+      "move": "De leerling moet bij de nieuwe prijs en de verlaagde variabele kosten de afzet en winst opnieuw berekenen en die winst afzetten tegen wat de subsidie de overheid kost.",
+      "skeleton": "Gegeven: een vraagfunctie, kostenfuncties en een voorstel dat de prijs verlaagt en per eenheid subsidie geeft. Gevraagd: een argument tegen het voorstel, onderbouwd met een berekening. Valkuil: alleen de winst berekenen zonder die te vergelijken met de totale subsidiekosten.",
+      "why_hard": "Rekent met de oude afzet of de oude kosten per eenheid, of berekent wel de winst maar trekt geen conclusie door die naast het totale subsidiebedrag te leggen.",
+      "cv_signal": "Ook het eerste punt als de winstverbetering ten opzichte van het eerder berekende minimale verlies is berekend.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 5,
+      "points": 2,
+      "group_ids": [
+        "F2.4-02"
+      ],
+      "criteria": [
+        "F2.4-02-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "twee tegengestelde effecten afwegen",
+      "mechanism_detail": "voor- en tegenargument bij dezelfde beleidsaspecten",
+      "mechanism_also": [],
+      "move": "De leerling moet dezelfde twee aspecten (marktwerking en externe effecten) zowel in het voordeel als in het nadeel van een subsidie laten uitvallen.",
+      "skeleton": "Gegeven: een subsidievoorstel en twee beoordelingsaspecten. Gevraagd: één argument voor en één tegen, op basis van alleen die aspecten. Valkuil: argumenten gebruiken die buiten de genoemde aspecten vallen.",
+      "why_hard": "Geeft een argument over winst of subsidiekosten (aspecten van de vorige vraag) in plaats van over concurrentie of externe effecten; of geeft voor en tegen die elkaars spiegelbeeld zijn zonder inhoud.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 6,
+      "points": 2,
+      "group_ids": [
+        "I3.8-01",
+        "I4.5-01"
+      ],
+      "criteria": [
+        "I3.8-01-c",
+        "I4.5-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "causale keten via een tussenmarkt",
+      "mechanism_also": [],
+      "move": "De leerling moet een gunstig ogende gebeurtenis via de valutamarkt laten doorwerken: meer vraag naar de eigen munt, hogere koers, slechtere concurrentiepositie van de overige export, minder werk.",
+      "skeleton": "Gegeven: langdurige export van één grondstof en de bewering dat die tot werkloosheid leidde via de wisselkoers. Gevraagd: de keten uitleggen. Valkuil: de koersstap overslaan of de richting van het koerseffect omdraaien.",
+      "why_hard": "Redeneert dat export juist banen oplevert, of springt van export direct naar werkloosheid zonder de koersstijging en de verdringing van andere export.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 7,
+      "points": 1,
+      "group_ids": [
+        "G5.1-01"
+      ],
+      "criteria": [
+        "G5.1-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "irrelevante gegevens negeren",
+      "mechanism_detail": "gewogen rendement met een afgeleid restaandeel",
+      "mechanism_also": [
+        "rechtstreekse toepassing"
+      ],
+      "move": "De leerling moet het aandeel van de derde beleggingscategorie zelf als rest berekenen en gegevens over een latere herschikking en over onttrekkingen buiten de berekening laten.",
+      "skeleton": "Gegeven: de verdeling van een portefeuille over categorieën (één aandeel alleen als rest) en het rendement per categorie, plus gegevens over een later jaar. Gevraagd: het totale rendement in het genoemde jaar. Valkuil: een ongewogen gemiddelde nemen of de nieuwe verdeling gebruiken.",
+      "why_hard": "Middelt de drie rendementen zonder weging, gebruikt de verdeling van het volgende jaar, of trekt het maximale onttrekkingspercentage van het rendement af.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 8,
+      "points": 2,
+      "group_ids": [
+        "H1.2-03"
+      ],
+      "criteria": [
+        "H1.2-03-a",
+        "H1.2-03-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "twee tegengestelde effecten afwegen",
+      "mechanism_detail": "ingaande en uitgaande stromen op verschillende rekeningen van de betalingsbalans",
+      "mechanism_also": [],
+      "move": "De leerling moet de exportopbrengst als ingaande stroom op de lopende rekening plaatsen en de beleggingen in het buitenland als uitgaande stroom op de kapitaalrekening die dat compenseert.",
+      "skeleton": "Gegeven: een staatsfonds dat exportopbrengsten in het buitenland belegt en een stelling over evenwicht op de betalingsbalans. Gevraagd: de stelling toelichten. Valkuil: beide stromen op dezelfde rekening zetten of de richting van de beleggingsstroom verkeerd kiezen.",
+      "why_hard": "Noemt alleen dat er veel export is, zonder de compenserende kapitaaluitvoer; of boekt de buitenlandse beleggingen als ingaande stroom.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 9,
+      "points": 1,
+      "group_ids": [
+        "E1.3-01"
+      ],
+      "criteria": [
+        "E1.3-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "tijdsvoorkeur afleiden uit bestedingsgedrag van een overheid",
+      "mechanism_also": [],
+      "move": "De leerling moet het direct uitgeven van inkomsten koppelen aan een hoge tijdsvoorkeur en sparen voor later aan een lage.",
+      "skeleton": "Gegeven: twee overheden die dezelfde soort inkomsten verschillend besteden (meteen of opgespaard). Gevraagd: welke een hoge tijdsvoorkeur heeft, met uitleg. Valkuil: het begrip omdraaien.",
+      "why_hard": "Wijst het spaarzame land aan als land met hoge tijdsvoorkeur, of noemt het land zonder het gedrag erbij te betrekken.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 10,
+      "points": 3,
+      "group_ids": [
+        "G5.2-01"
+      ],
+      "criteria": [
+        "G5.2-01-a",
+        "G5.2-01-d"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "gevolg van een andere portefeuillemix voor risico en een toekomstige verplichting",
+      "mechanism_also": [],
+      "move": "De leerling moet uitleggen waarom een groter aandeel aandelen het rendement conjunctuurafhankelijker maakt en dat hogere risico doorrekenen naar het kunnen dragen van een toekomstige last bij een neergang.",
+      "skeleton": "Gegeven: een fonds dat zijn verdeling verschuift van vastrentende naar variabel renderende beleggingen en dat een toekomstige verplichting moet dekken. Gevraagd: verklaring van de gevoeligheid en het effect bij een neergang. Valkuil: het toegenomen risico niet expliciet benoemen.",
+      "why_hard": "Zegt alleen dat aandelen riskanter zijn zonder het verschil vaste rente tegenover winstafhankelijke opbrengst, of beschrijft een lager rendement zonder het gestegen risico te noemen.",
+      "cv_signal": "Bij het tweede deel hooguit één punt als niet genoemd wordt dat het risico is toegenomen.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 11,
+      "points": 2,
+      "group_ids": [
+        "I2.2-01"
+      ],
+      "criteria": [
+        "I2.2-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "doel van een uitzondering in een begrotingsregel verklaren (automatische stabilisator)",
+      "mechanism_also": [],
+      "move": "De leerling moet inzien dat stijgende uitkeringen bij een neergang het inkomensverlies dempen en zo de daling van bestedingen en productie beperken.",
+      "skeleton": "Gegeven: een begrotingsregel die uitgavengroei begrenst met één uitzondering voor een soort uitkering. Gevraagd: waarom die uitzondering bestaat. Valkuil: alleen zeggen dat die uitgaven vanzelf stijgen, zonder het effect op bestedingen.",
+      "why_hard": "Legt uit dat de uitkeringen in een neergang toenemen, maar maakt de stap naar het dempen van de bestedingen en de productie niet.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 12,
+      "points": 2,
+      "group_ids": [
+        "E2.2-02"
+      ],
+      "criteria": [
+        "E2.2-02-b",
+        "E2.2-02-c"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "mechanism_detail": "ontbrekende noemer terugrekenen uit een quote",
+      "mechanism_also": [
+        "zelf de relevante gegevens kiezen"
+      ],
+      "move": "De leerling moet de ontbrekende waarde van het bbp eerst terugrekenen uit een schuldbedrag en de bijbehorende schuldquote, en pas daarna het tekort als percentage van dat bbp berekenen.",
+      "skeleton": "Gegeven: een tabel over meerdere jaren met tekort, schuld en bbp, waarin voor het gevraagde jaar het bbp en de tekortquote ontbreken, en een grenswaarde. Gevraagd: aantonen dat de grens wordt overschreden. Valkuil: het bbp van een eerder jaar gebruiken.",
+      "why_hard": "Neemt het bbp of de tekortquote van het vorige jaar over, of deelt het tekort door de schuld in plaats van door het bbp.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 14,
+      "points": 2,
+      "group_ids": [
+        "I1.5-01",
+        "I3.8-03"
+      ],
+      "criteria": [
+        "I1.5-01-b",
+        "I3.8-03-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "causale keten via een tussenmarkt",
+      "mechanism_also": [],
+      "move": "De leerling moet een belastingverlaging laten doorwerken via meer besteedbaar inkomen en meer import naar meer aanbod van de eigen munt op de valutamarkt en dus een lagere koers.",
+      "skeleton": "Gegeven: een binnenlandse stimuleringsmaatregel en een eigen munt met een koers tegenover handelspartners. Gevraagd: uitleggen waarom de koers daalt. Valkuil: de importstap overslaan of over vraag en aanbod van de munt in de verkeerde richting redeneren.",
+      "why_hard": "Zegt dat stimulering de economie verbetert en de munt dus sterker wordt, of noemt de importstijging zonder het effect op het aanbod van de eigen munt.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 15,
+      "points": 2,
+      "group_ids": [
+        "I3.8-02",
+        "I1.5-01"
+      ],
+      "criteria": [
+        "I3.8-02-b",
+        "I1.5-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "twee tegengestelde effecten afwegen",
+      "mechanism_detail": "renteverhoging helpt de koers maar schaadt de conjunctuur",
+      "mechanism_also": [],
+      "move": "De leerling moet eerst bepalen welke kant de rente op moet om de munt te steunen en daarna het nadelige binnenlandse effect daarvan in een neergang benoemen.",
+      "skeleton": "Gegeven: een munt die onder een ondergrens dreigt te zakken en een economie in een neergang. Gevraagd: waarom de rente als instrument ongeschikt is. Valkuil: de richting van de benodigde renteaanpassing niet vaststellen.",
+      "why_hard": "Noemt alleen dat de rente omhoog moet om kapitaal aan te trekken, of alleen dat hogere rente de bestedingen remt, zonder beide stappen te verbinden.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 16,
+      "points": 2,
+      "group_ids": [
+        "D3.10-01",
+        "I3.8-01"
+      ],
+      "criteria": [
+        "D3.10-01-a",
+        "I3.8-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "overschot bij de ondergrens bepalen en omrekenen naar de andere munt",
+      "mechanism_also": [],
+      "move": "De leerling moet vraag en aanbod van de munt bij de laagst toegestane koers berekenen, het overschot bepalen en dat met de koers omrekenen naar de munt waarin de centrale bank betaalt.",
+      "skeleton": "Gegeven: vraag- en aanbodfuncties van een munt (aanbod na verschuiving) en een koersgrens. Gevraagd: het minimale interventiebedrag in de andere munt. Valkuil: het antwoord in de verkeerde munt geven of bij de spilkoers rekenen.",
+      "why_hard": "Stopt bij het overschot in eigen munt, rekent met de verkeerde koers (spilkoers of oude evenwichtskoers) of gebruikt de aanbodfunctie van vóór de verschuiving.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 19,
+      "points": 2,
+      "group_ids": [
+        "I1.1-01"
+      ],
+      "criteria": [
+        "I1.1-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "mechanism_detail": "groei afleiden uit een afwijking van de trend en over twee perioden samenstellen",
+      "mechanism_also": [
+        "grondslag kiezen"
+      ],
+      "move": "De leerling moet uit de figuur de groei ten opzichte van de trend én de verandering ten opzichte van het vorige kwartaal halen, de groei van het vorige kwartaal daaruit terugrekenen en de twee groeicijfers samenstellen.",
+      "skeleton": "Gegeven: een figuur die per indicator de afwijking van een trend en de verandering daarvan toont, plus de trendgroei. Gevraagd: de groei over twee perioden. Valkuil: de afwijking van de trend lezen als de groei zelf.",
+      "why_hard": "Gebruikt de afwijking van de trend als groeipercentage, vergeet de trendgroei op te tellen, of rekent alleen het laatste kwartaal.",
+      "cv_signal": "Optellen van de twee kwartaalgroeicijfers wordt ook goed gerekend.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 20,
+      "points": 2,
+      "group_ids": [
+        "E1.7-01"
+      ],
+      "criteria": [
+        "E1.7-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "mechanism_detail": "verwachting onderbouwen met een passende andere indicator",
+      "mechanism_also": [],
+      "move": "De leerling moet in de figuur een indicator kiezen die al enige tijd stijgt en uitleggen waarom die bedrijven aanzet tot uitbreiding van de capaciteit.",
+      "skeleton": "Gegeven: een figuur met meerdere conjunctuurindicatoren en een voorspelling over één ervan. Gevraagd: een argument op basis van een andere indicator. Valkuil: een indicator kiezen die niet stijgt of geen verband met investeren leggen.",
+      "why_hard": "Herhaalt de voorspelling zonder indicator, kiest een indicator die daalt, of noemt de indicator zonder de stap naar capaciteitsuitbreiding.",
+      "cv_signal": null,
+      "status": "randgeval",
+      "status_note": "De vraag draait om het lezen van de conjunctuurklok (ouder model); investeren als intertemporele ruil wordt alleen zijdelings geraakt."
+    },
+    {
+      "vraag": 21,
+      "points": 2,
+      "group_ids": [
+        "I4.1-03",
+        "D1.24-01"
+      ],
+      "criteria": [
+        "I4.1-03-a",
+        "D1.24-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "mechanism_detail": "een gegeven voorspelling onderbouwen met een vroeg kerende indicator",
+      "mechanism_also": [],
+      "move": "De leerling moet uit een al dalende indicator afleiden dat de hoogconjunctuur ten einde loopt en dat via lagere vraag en winsten naar lagere aandelenkoersen doortrekken.",
+      "skeleton": "Gegeven: een gunstige conjunctuurstand met één indicator die al terugloopt, en een voorspelling van dalende koersen. Gevraagd: de voorspelling onderbouwen. Valkuil: alleen naar de gunstige stand kijken.",
+      "why_hard": "Stelt dat koersen in een hoogconjunctuur stijgen, of noemt de daling van de indicator zonder de stap via vraag en winst naar de koers.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 22,
+      "points": 3,
+      "group_ids": [
+        "E2.1-02"
+      ],
+      "criteria": [
+        "E2.1-02-d",
+        "E2.1-02-c"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "gevolgen van een stijgend aantal uitkeringstrekkers in een omslagstelsel",
+      "mechanism_also": [],
+      "move": "De leerling moet doorrekenen dat bij evenveel betalers en meer ontvangers de premiedruk stijgt, en dat zowel tussen leeftijdsgroepen als binnen een leeftijdsgroep laten zien.",
+      "skeleton": "Gegeven: een ratio van ontvangers tot betalers, een omslagstelsel en vergrijzing. Gevraagd: verklaring van de financieringsproblemen en van de druk op beide soorten solidariteit. Valkuil: binnen en tussen generaties verwarren.",
+      "why_hard": "Legt uit dat er meer ouderen komen, maar verbindt dat niet met de premie per werkende; of geeft voor binnen en tussen generaties hetzelfde argument.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 23,
+      "points": 2,
+      "group_ids": [
+        "H2.4-01"
+      ],
+      "criteria": [
+        "H2.4-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "één maatregel beïnvloedt teller én noemer van een ratio",
+      "mechanism_also": [],
+      "move": "De leerling moet zien dat dezelfde maatregel de teller verkleint en de noemer vergroot, en beide afzonderlijk verklaren.",
+      "skeleton": "Gegeven: een ratio met ontvangers in de teller en werkenden in de noemer en een maatregel die mensen langer laat werken. Gevraagd: twee verklaringen voor de daling. Valkuil: één effect in twee bewoordingen geven.",
+      "why_hard": "Noemt alleen dat er minder gepensioneerden zijn en mist dat dezelfde mensen ook als werkende in de noemer erbij komen.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 24,
+      "points": 2,
+      "group_ids": [
+        "H5.3-01"
+      ],
+      "criteria": [
+        "H5.3-01-c"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "mechanism_detail": "uit een vergelijking van twee stelsels de prikkels voor lage inkomens kiezen",
+      "mechanism_also": [],
+      "move": "De leerling moet uit alle verschillen tussen het oude en nieuwe stelsel de wijzigingen kiezen die het inkomensverschil tussen werken en niet werken aan de onderkant vergroten.",
+      "skeleton": "Gegeven: twee belastingtabellen met schijven, tarieven en een korting. Gevraagd: twee aspecten die een doelgroep met lage inkomens aanzetten tot werken, met toelichting. Valkuil: wijzigingen noemen die vooral hoge inkomens raken.",
+      "why_hard": "Noemt het lagere toptarief, of noemt een wijziging zonder uit te leggen dat werken daardoor meer oplevert dan een uitkering.",
+      "cv_signal": "Voor beide punten moeten twee verschillende aspecten gegeven zijn.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 25,
+      "points": 3,
+      "group_ids": [
+        "H4.6-02"
+      ],
+      "criteria": [
+        "H4.6-02-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "belasting over schijven met een afbouwende korting",
+      "mechanism_also": [],
+      "move": "De leerling moet in beide stelsels het inkomen over de juiste schijven verdelen en de afbouw van de korting berekenen over alleen het deel van het inkomen boven de drempel.",
+      "skeleton": "Gegeven: twee schijventabellen en een korting die boven een inkomensgrens per eenheid inkomen wordt verminderd. Gevraagd: het verschil in te betalen belasting voor één inkomen. Valkuil: de afbouw over het hele inkomen berekenen of het hele inkomen tegen één tarief belasten.",
+      "why_hard": "Past het tarief van de hoogste bereikte schijf op het hele inkomen toe, berekent de afbouw van de korting over het volledige inkomen, of vergeet de korting in één van beide stelsels.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 26,
+      "points": 2,
+      "group_ids": [
+        "H4.5-01"
+      ],
+      "criteria": [
+        "H4.5-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "twee tegengestelde effecten afwegen",
+      "mechanism_detail": "inkomenseffect van een belastingverlaging op het arbeidsaanbod",
+      "mechanism_also": [],
+      "move": "De leerling moet inzien dat een hoger netto-inkomen het mogelijk maakt met minder uren hetzelfde inkomen te halen, waardoor het arbeidsaanbod in uren kan dalen.",
+      "skeleton": "Gegeven: een belastingverlaging voor werkenden en de verwachting dat zij minder arbeid aanbieden. Gevraagd: die verwachting uitleggen. Valkuil: alleen de prikkel om meer te werken zien.",
+      "why_hard": "Redeneert dat lagere belasting werken aantrekkelijker maakt en dus meer aanbod geeft, of noemt het hogere besteedbare inkomen zonder de stap naar minder uren.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 27,
+      "points": 2,
+      "group_ids": [
+        "E1.5-02"
+      ],
+      "criteria": [
+        "E1.5-02-d"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "causale keten via een tussenmarkt",
+      "mechanism_also": [],
+      "move": "De leerling moet het probleem van de banken laten doorwerken via minder aanbod van vermogen naar een hogere rente en vandaar naar lagere bestedingen en productie.",
+      "skeleton": "Gegeven: banken met te weinig buffers en een vertrouwenscrisis. Gevraagd: via de markt voor vermogen verklaren dat een recessie kan volgen. Valkuil: de renteschakel overslaan.",
+      "why_hard": "Zegt dat banken minder lenen en de economie daardoor krimpt, zonder het effect op het aanbod van vermogen en de rente; of laat de rente dalen.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 29,
+      "points": 2,
+      "group_ids": [
+        "I4.6-02"
+      ],
+      "criteria": [
+        "I4.6-02-c"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "bepalen welke grootheid in een identiteit reageert bij onderbezetting",
+      "mechanism_also": [],
+      "move": "De leerling moet bij een stijging van de geldhoeveelheid en gelijke omloopsnelheid beredeneren dat in een neergang het volume en niet het prijsniveau stijgt.",
+      "skeleton": "Gegeven: een ruimere geldhoeveelheid, een economie in een neergang en de verkeersvergelijking. Gevraagd: verklaren dat herstel sneller gaat. Valkuil: het effect in de prijzen laten landen.",
+      "why_hard": "Laat de extra geldhoeveelheid leiden tot inflatie, of noemt niet waarom de prijzen bij onderbezetting niet meteen stijgen.",
+      "cv_signal": null,
+      "status": "randgeval",
+      "status_note": "Gekoppeld aan een criterium over budget- en monetair beleid in een GA-model; de vraag zelf gebruikt de verkeersvergelijking (ouder model)."
+    },
+    {
+      "vraag": 30,
+      "points": 2,
+      "group_ids": [
+        "I4.2-02"
+      ],
+      "criteria": [
+        "I4.2-02-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "twee tegengestelde effecten afwegen",
+      "mechanism_detail": "meer geld gecompenseerd door een lagere omloopsnelheid",
+      "mechanism_also": [
+        "veranderde voorwaarde doorrekenen"
+      ],
+      "move": "De leerling moet zien dat dalend vertrouwen leidt tot oppotten, zodat de omloopsnelheid daalt en de grotere geldhoeveelheid de totale bestedingen niet verhoogt.",
+      "skeleton": "Gegeven: een ruimere geldhoeveelheid en dalend vertrouwen op korte termijn. Gevraagd: waarom het beleid de neergang dan niet bestrijdt. Valkuil: de omloopsnelheid constant houden zoals in de vorige redenering.",
+      "why_hard": "Blijft V constant veronderstellen, of zegt alleen dat mensen minder uitgeven zonder dit te koppelen aan een lagere omloopsnelheid en een gelijkblijvende geldstroom.",
+      "cv_signal": null,
+      "status": "randgeval",
+      "status_note": "Gekoppeld aan een criterium over autonome bestedingen; de vraag draait om de omloopsnelheid in de verkeersvergelijking (ouder model)."
+    }
+  ],
+  "skipped": [
+    3,
+    13,
+    17,
+    18,
+    28
+  ],
+  "proposed_mechanisms": [],
+  "notes": "Tijdvak 3: geen TIA, p_value null. Vijf vragen zonder criteriumkoppeling overgeslagen (3, 13, 17, 18, 28: buiten huidige syllabus, o.a. conjunctuurklok, GWM en verkeersvergelijking als ouder model). Correctievoorschrift vraag 23 zet tussen haakjes dat de ratio stijgt, terwijl de vraag over een daling gaat; vermoedelijk een fout in het cv. Het krantenartikel bij vraag 7 staat in de tekst van vraag 10 (volgorde in de tekstlaag). NIEUW-voorstellen opgelost via economie-115."
+}

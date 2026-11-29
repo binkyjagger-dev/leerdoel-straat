@@ -2852,11 +2852,11 @@
         "vwo-2025-tv1-q9",
         "vwo-2025-tv1-q11"
       ],
-      "status": "open",
-      "answer": null,
-      "answered_by": null,
-      "answered_at": null,
-      "source_run": "20261115-1902-examen-economie",
+      "status": "answered",
+      "answer": "Analoog koppelen aan E1.2-01-c met de notitie 'analoog: contante waarde, geen eigen eindterm' (zoals nu, lijn van economie-084)",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T12:15:15Z",
+      "source_run": "20261129-1216-examen-economie",
       "raised_by": "intake",
       "supersedes": null,
       "scope": null
@@ -2889,11 +2889,11 @@
         "vwo-2026-tv1-q25",
         "vwo-2026-tv1-q29"
       ],
-      "status": "open",
-      "answer": null,
-      "answered_by": null,
-      "answered_at": null,
-      "source_run": "20261115-1902-examen-economie",
+      "status": "answered",
+      "answer": "Per scorepunt: het punt dat de (open) conclusie draagt = toepassen, mechanismestappen = begrijpen (zoals 22 §3 voor Analyseer-vragen); classificatievragen blijven begrijpen",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T12:15:15Z",
+      "source_run": "20261129-1216-examen-economie",
       "raised_by": "intake",
       "supersedes": null,
       "scope": null
@@ -2918,11 +2918,11 @@
         "vwo-2025-tv1-q28",
         "vwo-2026-tv1-q5"
       ],
-      "status": "open",
-      "answer": null,
-      "answered_by": null,
-      "answered_at": null,
-      "source_run": "20261115-1902-examen-economie",
+      "status": "answered",
+      "answer": "Toepassen als het genoemde antwoord met een geleerde procedure uit gegevens van de vraag bepaald moet worden; onthouden alleen bij een feit of begrip zonder gegevens",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T12:15:15Z",
+      "source_run": "20261129-1216-examen-economie",
       "raised_by": "intake",
       "supersedes": null,
       "scope": null
@@ -2948,11 +2948,11 @@
         "vwo-2025-tv1-q10",
         "vwo-2025-tv2-q14"
       ],
-      "status": "open",
-      "answer": null,
-      "answered_by": null,
-      "answered_at": null,
-      "source_run": "20261115-1902-examen-economie",
+      "status": "answered",
+      "answer": "Alleen het prijseffect van minder marktmacht koppelen (D2.1-01-d); kostenefficiëntie door concurrentiedruk blijft 'buiten huidige syllabus'",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T12:15:15Z",
+      "source_run": "20261129-1216-examen-economie",
       "raised_by": "intake",
       "supersedes": null,
       "scope": null
@@ -3171,6 +3171,470 @@
       "answered_at": null,
       "source_run": "20261117-1624-toets-economie",
       "raised_by": "verifier",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-104",
+      "question": "Welke syllabusvermelding krijgen de tien examens van 2021 tot en met 2024 in de examenbank, nu ze allemaal geschreven zijn vóór de syllabus 2026 waaraan ze gekoppeld worden?",
+      "context": "Bij de eerste economie-examenrun (economie-082) kreeg elk examen de syllabus van zijn examenjaar, gekoppeld aan syllabus 2026 versie 2, met de opmerking dat 2025 alleen redactioneel verschilt. Voor 2021-2024 is dat verschil niet nagelopen (de oude syllabi zitten niet in de invoer), en de examens laten zien dat het niet overal redactioneel is: de examens van 2021 en 2022 gebruiken in het macrodeel nog een model met prijspeil, geaggregeerde vraag en lange- en kortetermijnaanbod (2021-II opgave 4), de verkeersvergelijking van Fisher en de omloopsnelheid (2022-III opgave 6), de conjunctuurklok (2022-III opgave 4) en de preventieve en correctieve arm van de begrotingsregels (2022-III opgave 3). Vanaf 2023 gebruiken de examens het IS-MB-GA-model en het Keynesiaans kruis zoals de syllabus 2026. Het gaat om 10 examens (waarvan twee derde tijdvakken: 2021-III en 2022-III), 290 vragen.",
+      "options": [
+        "Per examen het examenjaar noemen ('geschreven voor de CE-syllabus economie vwo <jaar>'), gekoppeld aan syllabus 2026 versie 2, met de opmerking dat de verschillen niet tegen de oude syllabus zijn nagelopen en dat 2021-2022 in het macrodeel een ouder model gebruiken",
+        "Zoals optie 1, maar ik lever de syllabi 2021-2024 aan zodat de verschillen per examen worden opgezocht en vermeld",
+        "Eén gelijke vermelding voor alle tien: 'gekoppeld aan syllabus 2026 versie 2'; oudere stof blijkt vanzelf uit de punten buiten huidige syllabus"
+      ],
+      "proposed": "Optie 1: volgt de lijn van economie-082 en zegt eerlijk wat niet is nagelopen; het verschil 2021-2022 tegenover 2023-2024 is uit de examens zelf af te lezen en helpt bij het gebruiken van oude vragen als oefenstof.",
+      "impact": "high",
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2021-tv1",
+        "vwo-2021-tv2",
+        "vwo-2021-tv3",
+        "vwo-2022-tv1",
+        "vwo-2022-tv2",
+        "vwo-2022-tv3",
+        "vwo-2023-tv1",
+        "vwo-2023-tv2",
+        "vwo-2024-tv1",
+        "vwo-2024-tv2"
+      ],
+      "status": "answered",
+      "answer": "Per examen het examenjaar noemen ('geschreven voor de CE-syllabus economie vwo <jaar>'), gekoppeld aan syllabus 2026 versie 2, met de opmerking dat de verschillen niet tegen de oude syllabus zijn nagelopen en dat 2021-2022 in het macrodeel een ouder model gebruiken",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T12:15:15Z",
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "intake",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-105",
+      "question": "Hoe koppelen we scorepunten uit de examens van 2021 en 2022 die een model of begrip toetsen dat de syllabus 2026 niet (meer) noemt, zoals de verkeersvergelijking van Fisher, het prijspeilmodel met geaggregeerde vraag en aanbod, de conjunctuurklok en de armen van de Europese begrotingsregels?",
+      "context": "economie-083 (prestatie telt) en economie-084 (analoog koppelen) gaan over begrippen die het examen zelf uitlegt of over varianten van een criterium; ze zeggen niet wat er gebeurt met stof uit een oudere syllabusversie. Het gaat om 11 vragen: 2021-II v16, v19, v20 (prijspeil, geaggregeerde vraag en aanbod op lange en korte termijn; deels hetzelfde mechanisme als de GA-curve en loon- en prijsrigiditeit in I4.4), 2022-II v23 en 2022-III v17 (conjunctuurindicatoren, achterlopende indicator; I1.1 noemt alleen begrippen voor de beschrijving van de conjunctuur), 2022-III v11, v12 (preventieve/correctieve arm; I3.9 noemt die niet), 2022-III v27-v30 (verkeersvergelijking van Fisher, omloopsnelheid, ruimgeldpolitiek; Fisher staat niet in I3.2 of I3.5). Bij bedrijfseconomie besliste 'de prestatie telt' zulke oude stof.",
+      "options": [
+        "Prestatie telt: koppelen als het gevraagde mechanisme in een huidig criterium staat (bijv. hogere inflatieverwachting duwt het aanbod omhoog = I4.4, consumentenvertrouwen = I4.2, meer geld via lagere rente naar meer bestedingen = I3.5), met de notitie 'ouder model in examen'; buiten huidige syllabus als het punt het oude model zelf vraagt (rekenen met MV = PT, omloopsnelheid, de armen van de begrotingsregels, achterlopende indicator)",
+        "Alles wat een ouder model of begrip gebruikt telt als buiten huidige syllabus, ook als het mechanisme in een huidig criterium staat",
+        "Alles analoog koppelen aan het meest verwante huidige criterium (zoals economie-084), met de notitie 'oudere syllabus'"
+      ],
+      "proposed": "Optie 1: sluit aan op economie-083 en op de bedrijfseconomie-lijn 'prestatie telt'; zo blijven bruikbare oefenvragen gekoppeld, en zie je in het overzicht welke punten echt oude stof zijn.",
+      "impact": "high",
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2021-tv2-q16",
+        "vwo-2021-tv2-q19",
+        "vwo-2021-tv2-q20",
+        "vwo-2022-tv2-q23",
+        "vwo-2022-tv3-q11",
+        "vwo-2022-tv3-q12",
+        "vwo-2022-tv3-q17",
+        "vwo-2022-tv3-q27",
+        "vwo-2022-tv3-q28",
+        "vwo-2022-tv3-q29",
+        "vwo-2022-tv3-q30"
+      ],
+      "status": "answered",
+      "answer": "Prestatie telt: koppelen als het gevraagde mechanisme in een huidig criterium staat (bijv. hogere inflatieverwachting duwt het aanbod omhoog = I4.4, consumentenvertrouwen = I4.2, meer geld via lagere rente naar meer bestedingen = I3.5), met de notitie 'ouder model in examen'; buiten huidige syllabus als het punt het oude model zelf vraagt (rekenen met MV = PT, omloopsnelheid, de armen van de begrotingsregels, achterlopende indicator)",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T12:15:15Z",
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "intake",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-106",
+      "question": "Aan welk criterium koppelen we de opgave over overbevissing (een visgrond waar iedereen mag vissen), nu de syllabus dit niet als eigen begrip noemt?",
+      "context": "2023-I opgave 4 'Achter het net vissen' (v16-v19, 10 punten) laat zien dat individuele vissers samen de visstand uitputten, en vraagt naar een heffing per ton vis (v18) en vergunningen met een quotum (v19). De syllabus kent geen 'gemeenschappelijke hulpbron'; in aanmerking komen F2.2 (tegenstelling individueel en collectief belang bij collectieve goederen), F2.3 (meeliftersgedrag), F2.4 (externe effecten en internaliseren) en D3.9 voor de heffing. Zonder afspraak kiezen beoordelaars per scorepunt verschillend, zoals bij eerdere 'raakt ook'-gevallen.",
+      "options": [
+        "Het overbevissingsmechanisme (individueel tegenover collectief belang) aan F2.2, de heffing en het quotum als middel om het effect te internaliseren aan F2.4; notitie 'analoog: gemeenschappelijke hulpbron'",
+        "Alles aan F2.4: overbevissing is een negatief extern effect van iedere visser op de andere vissers",
+        "Buiten huidige syllabus: gemeenschappelijke hulpbronnen staan niet in de syllabus"
+      ],
+      "proposed": "Optie 1: de syllabus omschrijft de tegenstelling individueel-collectief belang in F2.2 en het internaliseren in F2.4; dat zijn precies de twee stappen van deze opgave, en het past bij economie-084.",
+      "impact": "medium",
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2023-tv1-q16",
+        "vwo-2023-tv1-q17",
+        "vwo-2023-tv1-q18",
+        "vwo-2023-tv1-q19"
+      ],
+      "status": "answered",
+      "answer": "Het overbevissingsmechanisme (individueel tegenover collectief belang) aan F2.2, de heffing en het quotum als middel om het effect te internaliseren aan F2.4; notitie 'analoog: gemeenschappelijke hulpbron'",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T12:15:15Z",
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "intake",
+      "supersedes": null,
+      "scope": "vwo-2023-tv1"
+    },
+    {
+      "id": "economie-107",
+      "question": "Koppelen we vragen waarvan de gegevens of het antwoord alleen in een figuur, tabel of uitwerkbijlage als afbeelding staan op de vraag- en correctietekst, of krijgen de beoordelaars daarvoor de pagina als plaatje?",
+      "context": "In de tekstlaag ontbreken de getallen van veel figuren en sommige tabellen (bijv. 2021-III v16: van tabel 1 met de cumulatieve effecten staat alleen de kop in de tekst). 22 vragen verwijzen in de opdracht zelf naar een figuur, spelboom of de uitwerkbijlage (o.a. 2021-I v16, 2021-II v20, 2022-I v3, v4, v15, v16, 2022-III v18, v19, 2023-I v17, 2023-II v15, v20, 2024-I v7, v26, 2024-II v5). Bij zes teken- en arceervragen is ook het antwoord in het correctievoorschrift een figuur: 2023-II v9 en v23, 2024-I v4 en v21, 2024-II v15 en v20 (de uitwerkbijlagen zijn er, maar de figuren staan er alleen als afbeelding in). De examens 2021-2023-I hebben geen uitwerkbijlage nodig. Bij 2025-I (economie-091) is op tekst doorgewerkt met een notitie.",
+      "options": [
+        "Op vraag- en correctietekst koppelen (het correctievoorschrift beschrijft het antwoord meestal in woorden); alleen voor de zes teken- en arceervragen en voor tabellen zonder getallen in de tekst de pagina als plaatje meegeven; notitie 'figuur alleen als afbeelding'",
+        "Bij alle 22 vragen met een figuur in de opdracht de pagina als plaatje meegeven",
+        "Overal op tekst doorwerken met de notitie, zoals bij economie-091"
+      ],
+      "proposed": "Optie 1: het criterium volgt bijna altijd uit opdracht en correctievoorschrift; alleen waar het antwoord zelf een tekening is of de tabelgetallen ontbreken, kan de beoordelaar anders niet zien wat er getoetst wordt.",
+      "impact": "medium",
+      "applies_to": [
+        "exam-ingest",
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2021-tv3-q16",
+        "vwo-2023-tv2-q9",
+        "vwo-2023-tv2-q23",
+        "vwo-2024-tv1-q4",
+        "vwo-2024-tv1-q21",
+        "vwo-2024-tv2-q15",
+        "vwo-2024-tv2-q20"
+      ],
+      "status": "answered",
+      "answer": "Op vraag- en correctietekst koppelen (het correctievoorschrift beschrijft het antwoord meestal in woorden); alleen voor de zes teken- en arceervragen en voor tabellen zonder getallen in de tekst de pagina als plaatje meegeven; notitie 'figuur alleen als afbeelding'",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T12:15:15Z",
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "intake",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-108",
+      "question": "Mogen de volgende termen uit de examens 2021-2024 bij het koppelen gelijkstaan aan de term in de syllabus of het criterium (woordenlijst voor alle examens)?",
+      "context": "Voorgestelde paren (examenterm -> syllabus-/criteriumterm), met de vragen waar ze voorkomen: 'loonquote' -> 'arbeidsinkomensquote' (2022-I v15-v18; let op: de loonquote telt het toegerekend loon van zelfstandigen niet mee, dus alleen als zoekterm); 'devaluatie' -> 'depreciatie' bij een vaste wisselkoers (2021-I v19, v20, v22); 'financieringstekort' -> 'begrotingstekort' (2022-I v14, 2022-III v11-v13); 'ruimgeldpolitiek' -> 'ruimer monetair beleid' (2022-III v29, v30); 'verlies aan economische doelmatigheid' -> 'verloren surplus' (2024-I v4); 'loonstarheid' -> 'loon- en prijsrigiditeit' (2022-I v19; aanvulling op de bestaande regel); 'ruilen over tijd' -> 'intertemporele ruil' (2023-I v1; variant van de bestaande regel); 'mededingingsautoriteit' -> 'toezichthouder' (2023-II v16); 'arbeidsdeelname' -> 'participatie' (2021-III v21-v25); spellingvarianten 'Ginicoëfficiënt' -> 'Gini-coëfficiënt' (2021-I v25) en 'informatie-asymmetrie' -> 'informatieasymmetrie' (2021-I v9). De woordenlijst helpt alleen bij het vinden van kandidaat-criteria; het oordeel blijft bij de beoordelaar. Samen 24 vragen.",
+      "options": [
+        "Alle paren vastleggen voor alle examens (zonder scope), 'loonquote' en 'devaluatie' met de opmerking 'alleen als zoekterm, niet gelijk in betekenis'",
+        "Alle paren behalve 'loonquote' -> 'arbeidsinkomensquote' en 'devaluatie' -> 'depreciatie' (die verschillen in betekenis)",
+        "Geen nieuwe paren; de beoordelaars herkennen de termen zelf"
+      ],
+      "proposed": "Optie 1: dezelfde aanpak als economie-089; de twee paren die niet precies gelijk zijn helpen wel het juiste criterium te vinden, en de opmerking voorkomt dat het verschil wegvalt.",
+      "impact": "medium",
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "vwo-2021-tv1-q9",
+        "vwo-2021-tv1-q19",
+        "vwo-2021-tv1-q20",
+        "vwo-2021-tv1-q22",
+        "vwo-2021-tv1-q25",
+        "vwo-2021-tv3-q21",
+        "vwo-2021-tv3-q22",
+        "vwo-2021-tv3-q23",
+        "vwo-2021-tv3-q24",
+        "vwo-2021-tv3-q25",
+        "vwo-2022-tv1-q14",
+        "vwo-2022-tv1-q15",
+        "vwo-2022-tv1-q16",
+        "vwo-2022-tv1-q17",
+        "vwo-2022-tv1-q18",
+        "vwo-2022-tv1-q19",
+        "vwo-2022-tv3-q11",
+        "vwo-2022-tv3-q12",
+        "vwo-2022-tv3-q13",
+        "vwo-2022-tv3-q29",
+        "vwo-2022-tv3-q30",
+        "vwo-2023-tv1-q1",
+        "vwo-2023-tv2-q16",
+        "vwo-2024-tv1-q4"
+      ],
+      "status": "answered",
+      "answer": "Alle paren vastleggen voor alle examens (zonder scope), 'loonquote' en 'devaluatie' met de opmerking 'alleen als zoekterm, niet gelijk in betekenis'",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T12:15:15Z",
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "intake",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-109",
+      "question": "Welk Bloom-niveau krijgt een scorepunt bij een examenvraag met 'Onderbouw' (de stelling, de conclusie, de bewering)?",
+      "context": "economie-087 noemt 'leg uit / motiveer / beargumenteer / geef een verklaring' (begrijpen als de conclusie in de vraag staat). 'Onderbouw' staat er niet in, en de algemene werkwoordentabel zet 'onderbouwen' op analyseren/evalueren. In 2021-II v15 kregen drie punten van dezelfde vraag begrijpen, analyseren en analyseren; in 2021-III v14 kregen beide punten analyseren. De verifier heeft ze als geschil naar begrijpen gezet.",
+      "options": [
+        "'Onderbouw' valt onder economie-087: begrijpen als de conclusie in de vraag staat, toepassen als de leerling de uitkomst zelf bepaalt",
+        "'Onderbouw' blijft op het niveau van de werkwoordentabel (analyseren)",
+        "Per vraag beoordelen; geen algemene regel"
+      ],
+      "proposed": "Optie 1: 'Onderbouw de conclusie' vraagt hetzelfde als 'beargumenteer' met een gegeven conclusie. Zo krijgen punten van dezelfde vraag ook hetzelfde niveau.",
+      "impact": "medium",
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2021-tv2-q15",
+        "vwo-2021-tv3-q14"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "verifier",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-110",
+      "question": "Koppelen we scorepunten die uitleggen hoe een depreciatie of appreciatie de rente- en aflossingslasten van schulden in vreemde valuta verandert (en wat dat betekent voor winst, investeringen of overheidsgaranties)?",
+      "context": "Geen criterium noemt valutaschulden. In 2021-II staan ze nu op I3.8-01-a (een bedrag met een wisselkoers omrekenen): v11 (2p), v12-s1 en v15-s3. Daardoor krijgt I3.8-01-a 5 punten, terwijl alleen v14-s1 echt omrekent. De prestatie is een mechanisme (lasten in lira stijgen als de lira daalt), geen berekening.",
+      "options": [
+        "Analoog koppelen aan I3.8-01-a met de notitie 'analoog: valutaschuld, geen eigen eindterm' (lijn van economie-084)",
+        "Koppelen aan I3.8-01-c (gevolgen van depreciatie/appreciatie) met dezelfde notitie",
+        "Buiten huidige syllabus"
+      ],
+      "proposed": "Optie 1: het omrekenen van de schuld naar eigen valuta is de kern. De notitie laat zien dat het criterium hier analoog wordt gebruikt.",
+      "impact": "low",
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2021-tv2-q11",
+        "vwo-2021-tv2-q12",
+        "vwo-2021-tv2-q15"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "verifier",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-111",
+      "question": "Koppelen we scorepunten over wat de premie van een pensioen in een kapitaaldekkingsstelsel bepaalt (rendement/rente, levensverwachting en uitkeringsduur, opbouwduur) aan bestaande criteria, of zijn ze buiten huidige syllabus?",
+      "context": "Geen criterium noemt de factoren van de pensioenpremie. Beoordelaars kozen elk een ander opvangcriterium: 2021-I v11 (levensverwachting -> E2.1-02-a), v14 (lage rente -> G5.2-01-a en E1.2-01-c), 2021-III v6-s2 (levensverwachting -> E2.1-02-b), v8 (beleggingsduur, opbouw- en uitkeringsduur -> E2.1-02-b, 2p). Samen ongeveer 7 punten in twee examens; het puntengewicht van E2.1-02-a/b is daardoor te hoog.",
+      "options": [
+        "Analoog koppelen aan E2.1-02-b (kapitaaldekking: eigen vermogen opbouwen), en aan E1.2-01-c als het rendement of de rente het punt draagt; notitie 'analoog: premiefactoren pensioen'",
+        "Koppelen aan E2.1-02-a (levensloop sparen/ontsparen) met dezelfde notitie",
+        "Buiten huidige syllabus"
+      ],
+      "proposed": "Optie 1: de factoren werken via het vermogen dat een deelnemer zelf opbouwt (E2.1-02-b) en via de samengestelde interest (E1.2-01-c). Een vaste keuze maakt het puntengewicht vergelijkbaar tussen examens.",
+      "impact": "medium",
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2021-tv1-q11",
+        "vwo-2021-tv1-q14",
+        "vwo-2021-tv3-q6",
+        "vwo-2021-tv3-q8"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "verifier",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-112",
+      "question": "Welk Bloom-niveau krijgt een 'Toon met een berekening aan óf …'-vraag, waarbij de uitkomst niet in de vraag staat (2022-II v5: 'Toon met een berekening aan of het armoedeprobleem … wordt verminderd')?",
+      "context": "economie-088 zet 'toon met een berekening aan' op begrijpen, omdat de uitkomst gegeven is. Bij 'toon aan óf' bepaalt de leerling de uitkomst zelf met gegevens en een model; volgens de lijn van economie-087/093 is dat toepassen. De beoordelaars volgden 088 letterlijk (begrijpen), de merge maakte er toepassen van. Komt in de examens 2021-2024 mogelijk vaker voor.",
+      "options": [
+        "Toepassen: 'toon aan óf' telt als open conclusie (lijn economie-087/093); 088 geldt alleen voor 'toon aan dat'",
+        "Begrijpen: 088 geldt voor elke 'toon met een berekening aan'-vraag",
+        "Per scorepunt: het punt met de conclusie toepassen, de rekenstappen begrijpen (zoals economie-093)"
+      ],
+      "proposed": "Optie 1: de leerling bepaalt de uitkomst zelf; dat is het onderscheid dat 087 en 093 al maken.",
+      "impact": "medium",
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2022-tv2-q5"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "verifier",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-113",
+      "question": "Welk Bloom-niveau krijgt een examenpunt waarin de leerling uit voorwaarden of opties die in de context staan, kiest welke het probleem vermindert ('leg uit welke voorwaarde', 'geef aan welke voorwaarde')?",
+      "context": "2023-I v12-s3 (welke verzekeringsvoorwaarde het principaal-agentprobleem vermindert), v13-s1 (welke twee voorwaarden moral hazard verminderen) en v14-s1 (welke voorwaarde averechtse selectie vermindert): judge A gaf begrijpen, judge B toepassen. economie-093 zegt dat het punt met de open conclusie toepassen is en dat classificatievragen begrijpen blijven; een keuze uit gegeven opties valt tussen die twee. De verifier heeft de drie punten naar toepassen gedisputeerd.",
+      "options": [
+        "Toepassen: de leerling past het mechanisme toe op elke optie en bepaalt zelf welke werkt (open conclusie, economie-093)",
+        "Begrijpen: kiezen uit gegeven opties is classificeren (economie-093, laatste zin)",
+        "Toepassen als de leerling de keuze ook moet uitleggen, begrijpen als alleen de keuze punten oplevert"
+      ],
+      "proposed": "Optie 1: de conclusie staat niet in de vraag en de leerling moet het mechanisme op de context toepassen; dat is de lijn van economie-087/093.",
+      "impact": "low",
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2023-tv1-q12",
+        "vwo-2023-tv1-q13",
+        "vwo-2023-tv1-q14"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "verifier",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-114",
+      "question": "Hoe koppelen we examenpunten die een oorzaak van (een verandering van) de prijselasticiteit van de vraag vragen, zoals meer welvaart of het verdwijnen van concurrenten waardoor de vraag minder prijselastisch wordt?",
+      "context": "2024-I v23-s1 (door meer welvaart wordt de vraag naar vis minder prijselastisch) staat nu buiten huidige syllabus: geen criterium noemt oorzaken van prijselasticiteit. 2023-I v3-s2 (monopolie: geen overstapmogelijkheid, vraag prijsinelastischer, omzet stijgt) is gekoppeld aan D1.15-01-a via het omzeteffect. Het correctievoorschrift van 2024-I v23 beloont ook de verschuiving van de vraaglijn door hogere welvaart (D1.4b-01-b). De verifier stelde een analoge koppeling aan D1.4b-01-b voor.",
+      "options": [
+        "Analoog koppelen aan het meest verwante criterium (verschuiving vraaglijn D1.4b-01-b of elasticiteit D1.6-01-b) met de notitie 'analoog: geen eigen eindterm' (lijn van economie-084)",
+        "Buiten huidige syllabus: oorzaken van prijselasticiteit staan niet in de syllabus 2026",
+        "Koppelen en bij een volgende /generate een criterium over oorzaken van prijselasticiteit laten toevoegen aan D1.6"
+      ],
+      "proposed": "Optie 1: economie-084 koppelt varianten van elasticiteiten al analoog; zo blijft het punt in de examenbank zichtbaar.",
+      "impact": "low",
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2024-tv1-q23",
+        "vwo-2023-tv1-q3"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "verifier",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-115",
+      "question": "Nemen we het mechanisme 'causale keten met tussenschakels doortrekken' op als vakmechanisme voor economie?",
+      "context": "9 voorstellen van de mechanisten (o.a. 'ontbrekende schakels in een gegeven keten leggen', 'oorzaak-gevolgketen aanvullen', 'redeneerketen via een tussenschakel'), ruim 60 examenvragen 2021-2026: oorzaak en eindgevolg gegeven, de leerling legt de schakels ertussen, vaak via een tweede markt of land.",
+      "options": [
+        "opnemen als vakmechanisme",
+        "onder rechtstreekse toepassing",
+        "niet opnemen"
+      ],
+      "proposed": "opnemen als vakmechanisme",
+      "impact": "low",
+      "applies_to": [
+        "mechanisms"
+      ],
+      "affects_units": null,
+      "status": "answered",
+      "answer": "opnemen als vakmechanisme",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T13:33:11Z",
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "ingest",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-116",
+      "question": "Nemen we het mechanisme 'begrip toetsen aan de voorwaarden in de situatie' op als vakmechanisme voor economie?",
+      "context": "3 voorstellen ('begrip toetsen aan de situatie', 'situatie toetsen aan de voorwaarden van een begrip', 'een uitgelokt begrip afwijzen'), 12 vragen.",
+      "options": [
+        "opnemen als vakmechanisme",
+        "onder een half juiste redenering beoordelen",
+        "niet opnemen"
+      ],
+      "proposed": "opnemen als vakmechanisme",
+      "impact": "low",
+      "applies_to": [
+        "mechanisms"
+      ],
+      "affects_units": null,
+      "status": "answered",
+      "answer": "opnemen als vakmechanisme",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T13:33:11Z",
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "ingest",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-117",
+      "question": "Nemen we het mechanisme 'het model op de context leggen' op als vakmechanisme voor economie?",
+      "context": "4 voorstellen ('verbale situatie vertalen naar een model', 'modelrollen toewijzen aan partijen in de context', 'de verklaringsroute kiezen die bij de context hoort', 'contextvoorwaarde bepaalt het standaardeffect'), 9 vragen.",
+      "options": [
+        "opnemen als vakmechanisme",
+        "onder zelf de relevante gegevens kiezen",
+        "niet opnemen"
+      ],
+      "proposed": "opnemen als vakmechanisme",
+      "impact": "low",
+      "applies_to": [
+        "mechanisms"
+      ],
+      "affects_units": null,
+      "status": "answered",
+      "answer": "opnemen als vakmechanisme",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T13:33:11Z",
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "ingest",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-118",
+      "question": "Wat doen we met drie losse mechanismevoorstellen van elk één vraag?",
+      "context": "'samenstellingseffect op een gemiddelde' (2022-I v18), 'groei van teller en noemer vergelijken' (2025-II v10), 'onbekende maatstaf uit een gegeven formule interpreteren' (2024-II v17).",
+      "options": [
+        "alle drie opnemen",
+        "onder veranderde voorwaarde doorrekenen",
+        "niet opnemen"
+      ],
+      "proposed": "onder veranderde voorwaarde doorrekenen",
+      "impact": "low",
+      "applies_to": [
+        "mechanisms"
+      ],
+      "affects_units": null,
+      "status": "answered",
+      "answer": "onder veranderde voorwaarde doorrekenen",
+      "answered_by": "user",
+      "answered_at": "2026-11-29T13:33:11Z",
+      "source_run": "20261129-1216-examen-economie",
+      "raised_by": "ingest",
       "supersedes": null,
       "scope": null
     }

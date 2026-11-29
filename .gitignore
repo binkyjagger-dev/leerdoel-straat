@@ -21,3 +21,6 @@ subjects/*/toets/toetsformulier-*.html
 
 # Office lock files
 ~$*
+
+# old school toetsen (teacher material, never committed)
+subjects/*/toets/toetsen-*/

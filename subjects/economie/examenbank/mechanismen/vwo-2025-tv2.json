@@ -1,0 +1,688 @@
+{
+  "exam": "vwo-2025-tv2",
+  "in_bank": true,
+  "source": "E8 20261129-1216-examen-economie",
+  "cards": [
+    {
+      "vraag": 1,
+      "points": 2,
+      "group_ids": [
+        "D1.16-01"
+      ],
+      "criteria": [
+        "D1.16-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "mechanism_detail": "situatie toetsen aan de voorwaarden van een begrip",
+      "mechanism_also": [],
+      "move": "De leerling leidt uit de richting van een kostenlijn of -functie af tot welke soort variabele kosten het verloop behoort, in plaats van een definitie op te zeggen.",
+      "skeleton": "Gegeven: een kostenfunctie en een figuur met een kostenlijn. Gevraagd: de soort kostenverloop kiezen uit drie mogelijkheden en dit motiveren. Valkuil: de stijging van totale kosten verwarren met het verloop per extra eenheid.",
+      "why_hard": "Een zwakke leerling noemt de kosten proportioneel omdat ze gewoon stijgen, of beschrijft alleen de lijn zonder de koppeling naar kosten per extra product.",
+      "cv_signal": null,
+      "status": "randgeval",
+      "status_note": "Soort variabele kosten heeft geen eigen eindterm; analoog gekoppeld aan het kostencriterium (economie-084)."
+    },
+    {
+      "vraag": 2,
+      "points": 3,
+      "group_ids": [
+        "D2.2-02",
+        "D1.19-01"
+      ],
+      "criteria": [
+        "D2.2-02-a",
+        "D1.19-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "totale functies opbouwen uit gemiddelde kosten en een afzet in andere eenheden",
+      "mechanism_also": [
+        "rechtstreekse toepassing"
+      ],
+      "move": "De leerling moet uit een gemiddelde-kostenfunctie eerst de totale en marginale kosten opbouwen en de afzet omrekenen uit de gegeven eenheid voordat de winst klopt.",
+      "skeleton": "Gegeven: een prijsafzetfunctie, een functie voor gemiddelde variabele kosten, vaste kosten en een afzet in een grotere eenheid. Gevraagd: de maximale totale winst. Valkuil: met de gemiddelde functie rekenen alsof het de totale is, of de eenheid van de afzet vergeten.",
+      "why_hard": "Een zwakke leerling stelt de gemiddelde kosten gelijk aan de marginale kosten, of vult het optimum in zonder de eenheid van de afzet te verwerken en komt een factor te laag uit.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 3,
+      "points": 2,
+      "group_ids": [
+        "D2.3-01"
+      ],
+      "criteria": [
+        "D2.3-01-c"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "mechanism_detail": "situatie toetsen aan de voorwaarden van een begrip",
+      "mechanism_also": [],
+      "move": "De leerling toetst beide voorwaarden afzonderlijk aan de situatie en ziet dat er één wel en één niet vervuld is, zodat de conclusie negatief wordt.",
+      "skeleton": "Gegeven: een overheidsmaatregel die maar voor één groep kopers geldt. Gevraagd: of hierdoor het begrip ontstaat, met uitleg. Valkuil: uit het bestaan van aparte groepen al concluderen dat het begrip van toepassing is.",
+      "why_hard": "Een zwakke leerling ziet twee groepen met een verschillende prijs en concludeert direct dat er prijsdiscriminatie is, zonder de doorverkoop te bekijken.",
+      "cv_signal": "Het volledige antwoord vraagt drie elementen (deelmarkten, doorverkoop, conclusie); met twee juist slechts één punt.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 4,
+      "points": 2,
+      "group_ids": [
+        "D1.4b-01",
+        "D2.2-02"
+      ],
+      "criteria": [
+        "D1.4b-01-c",
+        "D2.2-02-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "verschuiving van vraag- en marginale-opbrengstlijn door een subsidie aan vragers",
+      "mechanism_also": [],
+      "move": "De leerling vertaalt een vast bedrag per stuk voor de koper naar een evenwijdige verschuiving van de prijsafzetlijn en ziet dat de marginale-opbrengstlijn met hetzelfde bedrag mee verschuift.",
+      "skeleton": "Gegeven: een figuur met de lijnen van een monopolist en een subsidie per stuk aan de kopers. Gevraagd: de nieuwe opbrengstlijnen tekenen. Valkuil: de subsidie bij de kostenkant verwerken of maar één lijn verschuiven.",
+      "why_hard": "Een zwakke leerling verschuift de kostenlijn in plaats van de vraagkant, of tekent de marginale opbrengst met een andere helling of een verkeerd snijpunt.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 5,
+      "points": 2,
+      "group_ids": [
+        "D3.9-02"
+      ],
+      "criteria": [
+        "D3.9-02-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "subsidiebedrag arceren bij de nieuwe optimale afzet",
+      "mechanism_also": [],
+      "move": "De leerling bepaalt eerst het nieuwe winstmaximum na de verschoven kostenlijn en gebruikt die afzet, met het bedrag per stuk tussen de twee kostenlijnen, als vlak voor het totale bedrag.",
+      "skeleton": "Gegeven: een figuur met een oude en een nieuwe marginale-kostenlijn na een subsidie aan de producent. Gevraagd: het totale subsidiebedrag aanwijzen als vlak. Valkuil: de oude afzet gebruiken of een surplusvlak arceren.",
+      "why_hard": "Een zwakke leerling arceert het vlak bij de afzet van vóór de subsidie, of arceert een consumenten- of producentensurplus in plaats van bedrag per stuk maal hoeveelheid.",
+      "cv_signal": "Alleen nul of alle punten: een gedeeltelijk juist vlak levert niets op.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 6,
+      "points": 2,
+      "group_ids": [
+        "D3.5-01"
+      ],
+      "criteria": [
+        "D3.5-01-b",
+        "D3.5-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "Pareto-efficiëntie koppelen aan maximaal totaal surplus bij volkomen concurrentie",
+      "mechanism_also": [],
+      "move": "De leerling geeft de standaardredenering: bij dit evenwicht is het totale surplus maximaal en kan niemand erop vooruit zonder dat een ander erop achteruitgaat.",
+      "skeleton": "Gegeven: een markt die eindigt in een evenwicht bij volledige mededinging. Gevraagd: uitleggen waarom dit evenwicht aan het efficiëntiebegrip voldoet.",
+      "why_hard": "Een zwakke leerling noemt alleen het maximale surplus of alleen de definitie, zonder beide te verbinden, of verwart efficiëntie met een eerlijke verdeling.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 7,
+      "points": 2,
+      "group_ids": [
+        "E1.1-01"
+      ],
+      "criteria": [
+        "E1.1-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "intertemporele ruil herkennen in premie nu en uitkering later",
+      "mechanism_also": [],
+      "move": "De leerling herkent in een spaarregeling het uitstellen van consumptie nu en het inhalen ervan later.",
+      "skeleton": "Gegeven: een regeling waarin nu wordt betaald en later wordt ontvangen. Gevraagd: uitleggen waarom dit een ruil tussen perioden is.",
+      "why_hard": "Een zwakke leerling beschrijft alleen dat er later geld komt, zonder het uitstel van consumptie nu te noemen, of verwart het met een ruil tussen generaties.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 8,
+      "points": 2,
+      "group_ids": [
+        "E1.6-01",
+        "E2.1-01"
+      ],
+      "criteria": [
+        "E1.6-01-a",
+        "E2.1-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "mechanism_detail": "indexering koppelen aan de juiste combinatie van aannames",
+      "mechanism_also": [
+        "irrelevante gegevens negeren"
+      ],
+      "move": "De leerling moet weten aan welke grootheid een welvaartsvaste uitkering gekoppeld is en daarvoor zelf de passende aannames combineren (prijsstijging plus reële groei).",
+      "skeleton": "Gegeven: een lijst aannames over prijzen, groei, rendement en aantallen. Gevraagd: de richting van de totale uitgaven bij een bepaalde soort indexering. Valkuil: alleen de prijsstijging gebruiken of een niet-relevante aanname meenemen.",
+      "why_hard": "Een zwakke leerling verwart welvaartsvast met waardevast en redeneert alleen met de inflatie, of haalt het rendement erbij dat voor de uitgaven niet telt.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 9,
+      "points": 1,
+      "group_ids": [
+        "E1.8-01"
+      ],
+      "criteria": [
+        "E1.8-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "stroom of voorraad bepalen aan het meetmoment",
+      "mechanism_also": [],
+      "move": "De leerling beslist aan de hand van meten per periode of op een tijdstip welk soort grootheid het is.",
+      "skeleton": "Gegeven: een omschrijving van een grootheid als verschil tussen ingaande en uitgaande bedragen. Gevraagd: de soort grootheid met motivering. Valkuil: het verschil van twee stromen verwarren met de opgebouwde stand.",
+      "why_hard": "Een zwakke leerling kiest op gevoel en motiveert zonder het meetmoment te noemen; de omschrijving laat bovendien beide lezingen toe.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 10,
+      "points": 2,
+      "group_ids": [
+        "E2.2-02"
+      ],
+      "criteria": [
+        "E2.2-02-d"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "groei van teller en noemer vergelijken",
+      "mechanism_also": [],
+      "move": "De leerling vergelijkt de groeivoet van de teller (gekoppeld aan het bbp) met die van de noemer (gedreven door het rendement) en leidt daaruit de daling van de verhouding af.",
+      "skeleton": "Gegeven: aannames over groei van prijzen, productie en rendement en een vaste verhouding van een grootheid tot het bbp. Gevraagd: uitleggen waarom een andere verhouding daalt. Valkuil: alleen de noemer of alleen de teller bespreken.",
+      "why_hard": "Een zwakke leerling zegt dat de premies dalen, terwijl ze in absolute zin meegroeien met het bbp; de vergelijking van twee groeivoeten ontbreekt.",
+      "cv_signal": "Twee punten: één voor de relatie vermogen-bbp en één voor de relatie verhouding-bbp; een antwoord over alleen de premies mist het eerste.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 11,
+      "points": 2,
+      "group_ids": [
+        "E2.1-02"
+      ],
+      "criteria": [
+        "E2.1-02-d"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "causale keten met tussenschakels invullen",
+      "mechanism_also": [],
+      "move": "De leerling vult de schakels in tussen een gegeven maatregel en een gegeven gevolg: meer betalers of minder ontvangers, daardoor een lagere premie, daardoor een hoger netto-inkomen.",
+      "skeleton": "Gegeven: een maatregel en het eindgevolg voor een groep. Gevraagd: de tussenstappen. Valkuil: de stap over de premie overslaan.",
+      "why_hard": "Een zwakke leerling springt van maatregel naar koopkracht (langer werken geeft meer inkomen) zonder het effect op de premie van de huidige betalers.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 12,
+      "points": 2,
+      "group_ids": [
+        "I2.2-01",
+        "I2.1-01"
+      ],
+      "criteria": [
+        "I2.2-01-b",
+        "I2.1-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "causale keten met tussenschakels invullen",
+      "mechanism_also": [],
+      "move": "De leerling verbindt grotere overmakingen in een slechte periode met minder dalende bestedingen en daardoor een kleinere productiedaling, en herkent dat als tegen de conjunctuur in.",
+      "skeleton": "Gegeven: geldstromen die toenemen als het ontvangende land in een neergang zit. Gevraagd: waarom die stromen de conjunctuur afvlakken. Valkuil: alleen zeggen dat er meer geld komt, zonder het productie-effect.",
+      "why_hard": "Een zwakke leerling noemt het effect op het inkomen van gezinnen maar legt geen verband met bestedingen en productie, of verwart anticyclisch met procyclisch.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 13,
+      "points": 2,
+      "group_ids": [
+        "I3.8-01"
+      ],
+      "criteria": [
+        "I3.8-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "transactiewinst bij aftrek vooraf en een afwijkende koers",
+      "mechanism_also": [],
+      "move": "De leerling moet volgen op welk bedrag de koers wordt toegepast (na aftrek van de vaste vergoeding) en het koersverlies met de officiële koers terugrekenen naar de eigen munt.",
+      "skeleton": "Gegeven: een bedrag, een vaste vergoeding vooraf, een officiële en een ongunstiger wisselkoers. Gevraagd: de totale opbrengst voor de tussenpersoon in de eigen munt. Valkuil: de koers op het volle bedrag toepassen of het verschil met de verkeerde koers terugrekenen.",
+      "why_hard": "Een zwakke leerling telt alleen de vergoeding, of rekent het koersverschil over het volle bedrag, of laat de uitkomst in vreemde valuta staan.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 14,
+      "points": 2,
+      "group_ids": [
+        "D2.1-01",
+        "I4.1-01"
+      ],
+      "criteria": [
+        "D2.1-01-d",
+        "I4.1-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "causale keten met tussenschakels invullen",
+      "mechanism_also": [],
+      "move": "De leerling vertaalt meer concurrentie naar betere prijsvoorwaarden voor de klant en volgt het hogere ontvangen bedrag via bestedingen naar productiegroei.",
+      "skeleton": "Gegeven: een markt van tussenpersonen en een eindgevolg voor een ander land. Gevraagd: de keten van marktvorm naar groei. Valkuil: alleen het prijseffect of alleen het groei-effect noemen.",
+      "why_hard": "Een zwakke leerling zegt dat concurrentie efficiënter maakt (niet gevraagd) en vergeet dat de ontvangers meer krijgen en dus meer besteden.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 15,
+      "points": 1,
+      "group_ids": [
+        "H1.2-02"
+      ],
+      "criteria": [
+        "H1.2-02-c"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "mechanism_detail": "spaarsaldo uit de saldo-identiteit met overbodige reeksen",
+      "mechanism_also": [
+        "terugredeneren vanuit een uitkomst",
+        "irrelevante gegevens negeren"
+      ],
+      "move": "De leerling herkent dat alleen de twee saldi van één jaar nodig zijn en leidt met de identiteit van de sectorsaldi het teken van het particuliere saldo af.",
+      "skeleton": "Gegeven: een tabel met meerdere jaren en meer reeksen dan nodig, twee saldi als percentage. Gevraagd: het teken van het derde saldo met motivering. Valkuil: de overige reeksen gebruiken of het teken omdraaien.",
+      "why_hard": "Een zwakke leerling ziet twee negatieve saldi en concludeert dat ook het particuliere saldo negatief is, of trekt in de verkeerde volgorde af.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 16,
+      "points": 2,
+      "group_ids": [
+        "I3.8-03",
+        "I3.8-02"
+      ],
+      "criteria": [
+        "I3.8-03-a",
+        "I3.8-02-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "causale keten met tussenschakels invullen",
+      "mechanism_also": [],
+      "move": "De leerling bepaalt zelf de richting: een slechter saldo zet de munt onder druk, dus moet de vraag naar de munt omhoog of het aanbod omlaag, wat een hogere rente vraagt.",
+      "skeleton": "Gegeven: een vaste koers en een verwachte verslechtering van een betalingsbalanssaldo. Gevraagd: of de centrale bank de rente verlaagt of verhoogt, met uitleg. Valkuil: renteverlaging kiezen om de economie te steunen.",
+      "why_hard": "Een zwakke leerling kiest een lagere rente om de economie te stimuleren, of noemt de hogere rente zonder het effect op vraag of aanbod van de munt.",
+      "cv_signal": "Twee routes voor het tweede punt: via kapitaalinstroom of via minder besteden en importeren.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 17,
+      "points": 2,
+      "group_ids": [
+        "F2.4-01",
+        "F2.4-02"
+      ],
+      "criteria": [
+        "F2.4-01-b",
+        "F2.4-02-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "causale keten met tussenschakels invullen",
+      "mechanism_also": [],
+      "move": "De leerling ziet de vaste bijdrage als subsidie die de prijs voor de gebruiker verlaagt, en verbindt dat met de maatschappelijke baten die anders niet in de prijs zitten.",
+      "skeleton": "Gegeven: een financieringsregeling voor een dienst met externe baten. Gevraagd: uitleggen waarom de regeling die baten verwerkt. Valkuil: alleen de externe baten noemen zonder het prijsmechanisme.",
+      "why_hard": "Een zwakke leerling beschrijft de voordelen van onderwijs maar legt niet uit hoe de bijdrage de prijs verlaagt en het gebruik richting het maatschappelijk optimum brengt.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 18,
+      "points": 2,
+      "group_ids": [
+        "G3.2-01"
+      ],
+      "criteria": [
+        "G3.2-01-c"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "mechanism_detail": "situatie toetsen aan de voorwaarden van een begrip",
+      "mechanism_also": [],
+      "move": "De leerling wijst principaal en agent aan en toetst beide kenmerken (informatievoorsprong en tegengestelde belangen) aan de situatie voordat hij concludeert.",
+      "skeleton": "Gegeven: een toezichthouder en een uitvoerder met elk een eigen doel. Gevraagd: of het probleem bestaat, met uitleg. Valkuil: alleen één kenmerk noemen of de rollen omdraaien.",
+      "why_hard": "Een zwakke leerling noemt alleen de informatievoorsprong, of draait principaal en agent om.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 19,
+      "points": 3,
+      "group_ids": [
+        "D1.14-01",
+        "D1.16-01",
+        "D1.19-01"
+      ],
+      "criteria": [
+        "D1.14-01-b",
+        "D1.16-01-c",
+        "D1.19-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "tijdsafbakening",
+      "mechanism_detail": "budget gebaseerd op een vorige periode in een berekening voor de huidige",
+      "mechanism_also": [
+        "zelf de relevante gegevens kiezen"
+      ],
+      "move": "De leerling ziet dat het maximale budget wordt berekend op de bijdrage van de vorige periode (met de oude aantallen), terwijl opbrengst en variabele kosten bij de nieuwe aantallen horen.",
+      "skeleton": "Gegeven: vraagfuncties, een kostenfunctie, een bijdrage per gebruiker en een budget als percentage van een bedrag uit de vorige periode. Gevraagd: aantonen dat een gegeven uitkomst klopt. Valkuil: het budget op de aantallen van de huidige periode baseren.",
+      "why_hard": "Een zwakke leerling berekent het budget over het nieuwe aantal, komt niet op de gegeven uitkomst en gaat dan met cijfers schuiven om er toch op uit te komen.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 20,
+      "points": 2,
+      "group_ids": [
+        "F1.5-01"
+      ],
+      "criteria": [
+        "F1.5-01-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "mechanism_detail": "situatie toetsen aan de voorwaarden van een begrip",
+      "mechanism_also": [],
+      "move": "De leerling vergelijkt per speler de uitkomsten bij elke keuze van de ander, vindt de dominante strategie en concludeert welk evenwicht ontstaat.",
+      "skeleton": "Gegeven: een uitbetalingsmatrix van twee spelers met drie keuzes. Gevraagd: of er een evenwicht is, met getallen. Valkuil: de cel kiezen met de hoogste gezamenlijke uitkomst.",
+      "why_hard": "Een zwakke leerling kiest de cel die voor beide het beste is, of vergelijkt de uitkomsten van de twee spelers met elkaar in plaats van per speler.",
+      "cv_signal": "Het eerste punt vraagt getallen uit de matrix; een uitleg zonder vergelijking van uitkomsten scoort dat punt niet.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 21,
+      "points": 2,
+      "group_ids": [
+        "D1.20-01",
+        "D1.16-01"
+      ],
+      "criteria": [
+        "D1.20-01-b",
+        "D1.16-01-c"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "vereiste daling van vaste kosten na samenvoeging",
+      "mechanism_also": [
+        "irrelevante gegevens negeren"
+      ],
+      "move": "De leerling rekent de vaste kosten vóór de samenvoeging uit als som van beide organisaties en vergelijkt die met het maximum dat bij break-even past.",
+      "skeleton": "Gegeven: twee organisaties met een kostenfunctie, een opbrengst per eenheid en het samengevoegde aantal. Gevraagd: met hoeveel de vaste kosten moeten dalen. Valkuil: de vaste kosten van één organisatie als uitgangspunt nemen of vervallen kosten meetellen.",
+      "why_hard": "Een zwakke leerling geeft het nieuwe maximum als antwoord in plaats van de daling, of vergelijkt met de vaste kosten van één school.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 22,
+      "points": 2,
+      "group_ids": [
+        "H5.1-02"
+      ],
+      "criteria": [
+        "H5.1-02-d"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "causale keten met tussenschakels invullen",
+      "mechanism_also": [],
+      "move": "De leerling volgt de keten van lagere kosten bij ontslag naar minder risico bij aannemen en daardoor een sterkere prikkel om personeel aan te nemen.",
+      "skeleton": "Gegeven: een versoepeling van een regel voor werkgevers en een gegeven eindgevolg. Gevraagd: de tussenstappen. Valkuil: het risico niet als kosten uitwerken.",
+      "why_hard": "Een zwakke leerling zegt dat werkgevers meer vrijheid krijgen zonder te verklaren waarom dat aannemen goedkoper of minder riskant maakt.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 23,
+      "points": 2,
+      "group_ids": [
+        "F2.1-01",
+        "H1.1-03"
+      ],
+      "criteria": [
+        "F2.1-01-b",
+        "H1.1-03-d"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "causale keten met tussenschakels invullen",
+      "mechanism_also": [],
+      "move": "De leerling verbindt een grotere kans op vertrek met het berovingsprobleem (niet investeren in scholing), daardoor lagere productiviteit en hogere loonkosten per product.",
+      "skeleton": "Gegeven: een kortere binding van werknemers en een gegeven eindgevolg voor de kosten per product. Gevraagd: de keten via een gegeven begrip. Valkuil: hogere lonen noemen in plaats van lagere productiviteit.",
+      "why_hard": "Een zwakke leerling zegt dat de lonen stijgen, terwijl de keten via minder investeren in de werknemer en lagere productiviteit loopt.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 24,
+      "points": 2,
+      "group_ids": [
+        "I4.4-01"
+      ],
+      "criteria": [
+        "I4.4-01-c"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "causale keten met tussenschakels invullen",
+      "mechanism_also": [],
+      "move": "De leerling verbindt sneller kunnen ontslaan met sneller dalende prijzen bij een productiedaling, en vertaalt die prijsflexibiliteit naar een steilere curve.",
+      "skeleton": "Gegeven: een maatregel op de arbeidsmarkt en een macromodel met een aanbodcurve. Gevraagd: waarom de curve steiler wordt. Valkuil: de maatregel als verschuiving in plaats van als hellingverandering behandelen.",
+      "why_hard": "Een zwakke leerling laat de curve verschuiven, of noemt flexibiliteit zonder het verband met prijsaanpassing bij een productiedaling.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 25,
+      "points": 2,
+      "group_ids": [
+        "I4.4-01",
+        "I4.3-02"
+      ],
+      "criteria": [
+        "I4.4-01-d",
+        "I4.3-02-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "renteaanpassing vergelijken bij twee hellingen van de aanbodcurve",
+      "mechanism_also": [],
+      "move": "De leerling vergelijkt twee modellen die alleen in de helling verschillen en leidt af dat bij de steilere curve het inflatieverschil groter is en de beleidsrente dus sterker moet reageren.",
+      "skeleton": "Gegeven: twee figuren met dezelfde schok en een verschillende helling. Gevraagd: in welk model de centrale bank sterker ingrijpt, met uitleg. Valkuil: de productieafwijking vergelijken in plaats van het inflatieverschil.",
+      "why_hard": "Een zwakke leerling kiest het model met de grootste productiedaling, of zegt dat een flexibele markt minder ingrijpen nodig heeft zonder naar het inflatieverschil te kijken.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 26,
+      "points": 2,
+      "group_ids": [
+        "D1.22-01",
+        "D1.15-01"
+      ],
+      "criteria": [
+        "D1.22-01-c",
+        "D1.15-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "twee tegengestelde effecten afwegen",
+      "mechanism_detail": "prijsstijging toetsen aan twee beleidsdoelen",
+      "mechanism_also": [],
+      "move": "De leerling ziet dat een prijsstijging het ene doel dient en dat het andere doel afhangt van hoe sterk de hoeveelheid reageert: hogere prijs tegenover lagere hoeveelheid.",
+      "skeleton": "Gegeven: een tekortmarkt en twee doelen van de overheid. Gevraagd: per doel of marktwerking het haalt. Valkuil: één antwoord voor beide doelen geven.",
+      "why_hard": "Een zwakke leerling zegt dat marktwerking beide doelen haalt of geen van beide, zonder het verschil tussen hoeveelheid en totale uitgaven.",
+      "cv_signal": "Voor het tweede punt telt elke onderbouwde conclusie (gelijk gebruik, of een sterke daling van de hoeveelheid).",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 27,
+      "points": 2,
+      "group_ids": [
+        "D3.9-01"
+      ],
+      "criteria": [
+        "D3.9-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "mechanism_detail": "juiste vraaglijn en capaciteit kiezen in een figuur met meerdere lijnen",
+      "mechanism_also": [],
+      "move": "De leerling kiest uit meerdere vraag- en aanbodlijnen de lijnen die bij de bedoelde periode en de situatie na de heffing horen en vergelijkt het nieuwe evenwicht met de capaciteit.",
+      "skeleton": "Gegeven: een figuur met twee vraaglijnen, twee aanbodlijnen en een capaciteitsgrens. Gevraagd: of een heffing het tekort oplost. Valkuil: de vraaglijn van de verkeerde periode gebruiken.",
+      "why_hard": "Een zwakke leerling leest het snijpunt bij de vraaglijn van de normale maanden af, of zegt alleen dat een hogere prijs de vraag verlaagt zonder het nieuwe evenwicht met de capaciteit te vergelijken.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 28,
+      "points": 3,
+      "group_ids": [
+        "H4.6-02"
+      ],
+      "criteria": [
+        "H4.6-02-b"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "belastbare hoeveelheid na vrijstelling, schijven en korting achteraf",
+      "mechanism_also": [],
+      "move": "De leerling past de vrijstelling toe vóór de schijven, verdeelt de rest over de schijven en trekt de korting pas van de berekende heffing af.",
+      "skeleton": "Gegeven: een vrijstelling, een korting, een schijventabel en een verbruik. Gevraagd: aantonen dat het bedrag boven een grens ligt. Valkuil: het hele verbruik in de schijven zetten, het hoogste tarief op alles toepassen of de korting van de hoeveelheid aftrekken.",
+      "why_hard": "Een zwakke leerling slaat de vrijstelling over of rekent het tarief van de bereikte schijf over het hele verbruik.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 29,
+      "points": 2,
+      "group_ids": [
+        "H4.6-01"
+      ],
+      "criteria": [
+        "H4.6-01-a"
+      ],
+      "p_value": null,
+      "rit": null,
+      "rir": null,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "gemiddeld tarief als netto bedrag gedeeld door het totale verbruik",
+      "mechanism_also": [
+        "een half juiste redenering beoordelen"
+      ],
+      "move": "De leerling berekent het gemiddelde over het totale verbruik met het netto bedrag en zet dat tegen het tarief van de laatste eenheid om de prikkel te verklaren.",
+      "skeleton": "Gegeven: een uitkomst van een eerdere berekening en een bewering over marginaal en gemiddeld tarief. Gevraagd: de bewering uitleggen met een berekening van het gemiddelde. Valkuil: delen door het belastbare deel of het bruto bedrag gebruiken.",
+      "why_hard": "Een zwakke leerling deelt door het verbruik na vrijstelling of gebruikt het bedrag vóór korting, en legt niet uit waarom de laatste eenheid de prikkel geeft.",
+      "cv_signal": "Doorrekenen met een fout antwoord uit de vorige vraag mag volledig scoren.",
+      "status": "actief",
+      "status_note": null
+    }
+  ],
+  "skipped": [],
+  "proposed_mechanisms": [],
+  "notes": "Tijdvak 2: geen TIA, p_value null. Alle 29 vragen in scope. Economie heeft veel uitlegvragen met een gegeven eindgevolg; daarvoor is 'causale keten met tussenschakels invullen' voorgesteld. V1 randgeval (analoge koppeling, economie-084). V9: het cv kiest voorraadgrootheid terwijl de omschrijving ook als stroom te lezen is (twijfelpunt uit de examenrun). In de tekstbestanden staat de inleiding van de volgende vraag soms achter de vraagtekst (v3, v4, v5). NIEUW-voorstellen opgelost via economie-115. NIEUW-voorstellen opgelost via economie-116. NIEUW-voorstellen opgelost via economie-118."
+}

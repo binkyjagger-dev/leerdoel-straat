@@ -35,7 +35,8 @@ def read_sheet(wb, name: str) -> list[dict]:
     rows = list(ws.iter_rows(values_only=True))
     if not rows:
         return []
-    head = [str(h).strip().lower() if h is not None else "" for h in rows[0]]
+    # Cito writes "max. score" in some years and "max.score" in others: one spelling, with ". "
+    head = [re.sub(r"\.\s*", ". ", str(h).strip().lower()) if h is not None else "" for h in rows[0]]
     return [dict(zip(head, r)) for r in rows[1:] if r and any(c is not None for c in r)]
 
 

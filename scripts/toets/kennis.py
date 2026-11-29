@@ -28,6 +28,8 @@ Usage:
   kennis.py vocabulary <subject>     list the mechanism vocabulary (base + subject layer)
   kennis.py mechanism-add <subject> <decision_id> <entries.json>
         add subject mechanisms (schema mechanisms#/$defs/mechanism records) against an *answered* decision (D2)
+  kennis.py mechanism-resolve <subject> <decision_id> <map.json>
+        rebind NIEUW mechanism cards ({"<proposal name>": "<vocabulary name>"}) against an answered decision
 
 Options: --subjects <dir> replaces subjects/, --base <file> replaces data/toets/mechanisms.json (fixture test).
 B = subjects/<subject>/examenbank.
@@ -813,6 +815,38 @@ def cmd_mechanism_add(k: Kennis, did: str, entries_path: str) -> None:
     print(f"[kennis] {k.subject}: {len(new)} mechanisms from {did}; {len(data['entries'])} subject mechanisms")
 
 
+def cmd_mechanism_resolve(k: Kennis, did: str, map_path: str) -> None:
+    """Rebind NIEUW cards to the vocabulary name an *answered* decision chose: map.json = {"<proposal name>":
+    "<base or subject mechanism>"}. The proposal name stays in mechanism_detail; resolved proposals leave
+    proposed_mechanisms."""
+    dp = k.subjects / k.subject / "decisions.json"
+    dec = next((d for d in load_json(dp)["decisions"] if d["id"] == did), None) if dp.exists() else None
+    if not dec or dec["status"] != "answered":
+        sys.exit(f"decision {did} is not an answered decision of {k.subject}")
+    mapping = load_json(map_path)
+    voc = {m["name"] for m in load_json(k.base)["mechanisms"]}
+    if k.vak_path.exists():
+        voc |= {e["name"] for e in load_json(k.vak_path)["entries"] if e["status"] == "active"}
+    unknown = sorted({t for t in mapping.values() if t not in voc})
+    if unknown:
+        sys.exit(f"refusing: target mechanism(s) not in the vocabulary: {unknown}")
+    n_cards = 0
+    for p in sorted(k.mech_dir.glob("*.json")):
+        d = load_json(p)
+        changed = False
+        for c in d["cards"]:
+            if c["mechanism"] == "NIEUW" and c.get("mechanism_detail") in mapping:
+                c["mechanism"] = mapping[c["mechanism_detail"]]
+                n_cards += 1
+                changed = True
+        before = len(d.get("proposed_mechanisms") or [])
+        d["proposed_mechanisms"] = [m for m in d.get("proposed_mechanisms") or [] if m.get("name") not in mapping]
+        if changed or len(d["proposed_mechanisms"]) != before:
+            d["notes"] = ((d.get("notes") or "") + f" NIEUW-voorstellen opgelost via {did}.").strip()
+            save_json(p, d)
+    print(f"[kennis] {k.subject}: {n_cards} NIEUW cards rebound via {did}")
+
+
 def main(argv: list[str]) -> None:
     if len(argv) < 3:
         print(__doc__)
@@ -838,6 +872,8 @@ def main(argv: list[str]) -> None:
         cmd_vocabulary(k)
     elif cmd == "mechanism-add" and len(pos) >= 2:
         cmd_mechanism_add(k, pos[0], pos[1])
+    elif cmd == "mechanism-resolve" and len(pos) >= 2:
+        cmd_mechanism_resolve(k, pos[0], pos[1])
     elif cmd == "scope" and pos:
         cmd_scope(k, Path(pos[0]))
     elif cmd == "record-use" and pos:
