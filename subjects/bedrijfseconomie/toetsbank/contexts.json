@@ -263,6 +263,54 @@
       ],
       "level": "5vwo",
       "date": "2026-11-27"
+    },
+    {
+      "toets_id": "20261129-0948-toets-bedrijfseconomie",
+      "opgave_id": "O1",
+      "title": "Meubelmakerij Eikenhout",
+      "context_tags": [
+        "meubelbranche",
+        "meubelmakerij",
+        "cnc-freesmachine"
+      ],
+      "level": "5vwo",
+      "date": "2026-11-29"
+    },
+    {
+      "toets_id": "20261129-0948-toets-bedrijfseconomie",
+      "opgave_id": "O2",
+      "title": "Bloemenwinkel De Tulpenhoek",
+      "context_tags": [
+        "bloemenbranche",
+        "bloemenwinkel",
+        "boeketten"
+      ],
+      "level": "5vwo",
+      "date": "2026-11-29"
+    },
+    {
+      "toets_id": "20261129-0948-toets-bedrijfseconomie",
+      "opgave_id": "O3",
+      "title": "Fietskoerier Trapper",
+      "context_tags": [
+        "koeriersdiensten",
+        "fietskoerier",
+        "bakfietsritten"
+      ],
+      "level": "5vwo",
+      "date": "2026-11-29"
+    },
+    {
+      "toets_id": "20261129-0948-toets-bedrijfseconomie",
+      "opgave_id": "O4",
+      "title": "IJsbaan Winterplein",
+      "context_tags": [
+        "evenementenbranche",
+        "tijdelijke ijsbaan",
+        "schaatsseizoen"
+      ],
+      "level": "5vwo",
+      "date": "2026-11-29"
     }
   ]
 }

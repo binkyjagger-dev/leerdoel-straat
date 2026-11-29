@@ -1,0 +1,16 @@
+{
+  "run_id": "20261129-0948-toets-bedrijfseconomie",
+  "subject": "bedrijfseconomie",
+  "level": "5vwo",
+  "criteria_run": "20261021-1647-bedrijfseconomie-vwo-2028-run2",
+  "reference": "bank-2-examens",
+  "max_repair_rounds": 2,
+  "writer_batch": 4,
+  "status": "done",
+  "started_at": "2026-11-29T09:48:32",
+  "note": "specs/38 stap 8: testrun met dezelfde order als de proef 20261125-2236, vanuit de overgezette kennis",
+  "n_opgaven_note": "O8: docent koos 4 (zoals proef)",
+  "examples_missing": [],
+  "finished_at": "2026-11-29T11:53",
+  "toets_id": "20261129-0948-toets-bedrijfseconomie"
+}
