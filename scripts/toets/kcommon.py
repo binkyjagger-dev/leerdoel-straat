@@ -28,7 +28,7 @@ def kennis_scope(run_dir: Path) -> dict | None:
     return load_json(p) if p.exists() else None
 
 
-EXAMPLE_RE = re.compile(r"^([a-z]+-[0-9]{4}-tv[12])\s+v([0-9]+)$")
+EXAMPLE_RE = re.compile(r"^([a-z]+-[0-9]{4}-tv[1-3])\s+v([0-9]+)$")
 
 
 def parse_example(ref: str | None) -> tuple[str, int] | None:
