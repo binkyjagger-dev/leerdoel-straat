@@ -39,7 +39,9 @@ Bedrijfseconomie dient hieronder als voorbeeld; voor een ander vak vervang je da
     - het aantal opgaven en vragen. Naast *Aantal opgaven* staat hoeveel opgaven het eindexamen bij dit aantal punten zou hebben (ongeveer 10 punten per opgave). Met **Zet op eindexamen** neem je dat over;
     - de **toetsduur in minuten**: de tijd die leerlingen krijgen, bijvoorbeeld 90. Ernaast zie je hoeveel minuten per punt dat is en wat het eindexamen geeft (ongeveer 3 minuten per punt). Let op: vul hier geen punten in;
     - het **leesbudget**: hoeveel tekst de toets mag hebben, als percentage van het eindexamen. 60 % betekent: per punt 60 % van het aantal woorden dat het eindexamen gebruikt. Ernaast zie je hoeveel woorden dat voor jouw toets is. Kies *Geen leesbudget* als je geen grens wilt, of laat het op *Niet ingesteld*: dan vraagt de straat het;
-    - de Bloom-mix en de knoppen. Naast elke knop zie je het eindexamen als referentie; wat je leeg laat, vraagt de straat straks na.
+    - de Bloom-mix en de knoppen. Naast elke knop zie je het eindexamen als referentie; wat je leeg laat, vraagt de straat straks na;
+    - eventueel een **focus** onder een leerdoel: een fout die leerlingen vaak maken en die de toets moet vangen ("vergeten de installatiekosten bij de aanschafwaarde"). Daar wordt een kenniskaartje van;
+    - of je **twee varianten per vraag** wilt zien om zelf te kiezen (staat standaard aan; uitzetten scheelt een pauze).
 4. **Download de opdracht.** Klik op *Download toetsopdracht.json*. Het bestand komt meestal in je map Downloads.
 5. **Start de toets.** Typ in Claude Code: `/toets C:\Users\<jouw naam>\Downloads\toetsopdracht.json --subject bedrijfseconomie`.
 6. **Pauze 1: de opdracht.** De straat stelt vragen over wat je open liet, steeds met knoppen als *Zoals eindexamen*, *Lichter* of *Zwaarder*. Daarna leest hij de hele opdracht terug. Daarin staat altijd, telkens naast het eindexamen:
@@ -49,17 +51,20 @@ Bedrijfseconomie dient hieronder als voorbeeld; voor een ander vak vervang je da
     - hoeveel leerdoelen er per punt zijn.
 
     Wijkt iets veel af, dan vraagt de straat het, bijvoorbeeld *Zoals eindexamen (3)* of *Houden (5)* voor het aantal opgaven. Klopt het, kies dan **Akkoord**; anders **Aanpassen** en typ wat er anders moet.
+6a. **Pauze K: de kenniskaartjes** (alleen als er iets nieuws is). Elke vraag in de toets moet een **misconcept** vangen: een denkfout die leerlingen echt maken. De straat bewaart die per vak als kenniskaartjes, samen met de **denkstappen** uit echte examenvragen (bijvoorbeeld *terugredeneren vanuit een uitkomst*), met de p-waarde van Cito erbij. Heeft een leerdoel nog geen twee goedgekeurde kaartjes, of is er een nieuw examen bijgekomen, dan stelt de straat nieuwe kaartjes voor. Je krijgt `kennis-kaartjes.md` en kiest per voorstel **Goedkeuren**, **Aanpassen** of **Afwijzen**. Wat je goedkeurt, blijft bewaard voor volgende toetsen; de straat leest je keuzes terug voordat hij ze vastlegt. Is er niets nieuws, dan slaat de straat deze pauze over.
 7. **Wacht op het bouwplan** (ongeveer 5 minuten). De straat bedenkt per opgave één verhaal: een situatie met vaste personen of bedrijven, waarin de vragen elkaar opvolgen, zoals in het eindexamen. Per vraag staan het type, de punten, de leerdoelen en het aantal opdrachten in de vraag. Je krijgt een korte samenvatting en het bestand `bouwplan.md`. Staat bij een knop *weinig marge*, dan zit het plan al dicht bij de grens van wat je bestelde; na het schrijven valt zo'n knop er makkelijk buiten.
 8. **Pauze 2: het bouwplan.** Lees het plan. Kies **Akkoord**, of:
     - **Context vervangen**, als een onderwerp je niet bevalt (bijvoorbeeld "geen fietsen");
     - **Vraag aanpassen**, als een vraag zwaarder, lichter of anders moet;
     - **Opnieuw plannen**, als het helemaal anders moet.
 
-    De straat leest je wijziging terug voordat hij hem doorvoert. Er wordt niets geschreven voordat jij akkoord geeft.
+    De straat leest je wijziging terug voordat hij hem doorvoert. Er wordt niets geschreven voordat jij akkoord geeft. In het bouwplan zie je per vraag ook welk misconcept hij vangt en welke denkstap hij vraagt.
+8a. **Pauze V: de varianten** (als je varianten aan liet staan). Per vraag zijn er twee versies, A en B, die hetzelfde misconcept op een andere manier vangen. In `varianten.md` staat per vraag ook welk fout antwoord het misconcept oplevert. Kies per vraag **A**, **B** of **Geen van beide** (met een opmerking wat er anders moet). Daarna voegt de straat jouw keuzes samen tot één toets.
 9. **Wacht op de toets** (ongeveer een uur; je hoeft er niet bij te blijven). In die tijd gebeurt het volgende:
     - de straat schrijft de opgaven en rekent alle getallen na;
     - een onafhankelijke "leerling" maakt de toets blind;
     - twee beoordelaars meten hoe zwaar elke vraag is;
+    - een tweede "leerling" maakt de toets met het misconcept in zijn hoofd: krijgt die toch de punten, dan vangt de vraag het misconcept niet en wordt hij verbeterd;
     - een controleur keurt elke vraag en laat zwakke vragen maximaal twee keer verbeteren.
 10. **Lees het eindbericht.** Claude meldt hoeveel vragen zijn goedgekeurd, wat nog openstaat, en waar de bestanden staan: `runs\<datum>-toets-bedrijfseconomie\output\`.
 

@@ -85,7 +85,9 @@ With `variants: false` the writers write one version straight into `33_items/` (
 ## T6 Export and toetsbank (specs/35)
 1. `python3 scripts/toets/export_toets.py R --pdf` → `R/output/`: `<slug>-leerling`, `<slug>-correctievoorschrift`, `<slug>-verantwoording` (each `.docx` + `.md`), final `bouwplan.md`, `twijfellijst.md`, `figuren/`, `toets.json`. `--pdf` converts each docx with LibreOffice when it is installed and fails on a document without pages. On Windows a docx that is open in Word blocks the write: ask the teacher to close it and run again.
 2. `python3 scripts/toets/toetsbank_add.py R` → `subjects/<subject>/toetsbank/` (`register.json`, `toetsen/<toets_id>.json`, `contexts.json`, `output/overzicht.md`). An existing `toets_id` → ask the teacher (AskUserQuestion: *Vervangen* / *Overslaan*); *Vervangen* → add `--replace` (the old record is kept with a date suffix). A toetsbank bound to another criteria run → stop and ask; moving it to `toetsbank.<criteria_run>/` is the one destructive step (as `/examen --rebuild`).
-3. `run.json`: `status: "done"`, `finished_at`, `toets_id`.
+3. With `R/30_kennis.json`: `python3 scripts/toets/kennis.py record-use <subject> R` (appends `used_in` with the catch result to every card the toets used; after a teacher review add `--teacher <oordeel.json>`).
+4. `run.json`: `status: "done"`, `finished_at`, `toets_id`.
+Optional, only when the teacher asks to compare two toetsen blind (specs/38 D9): `python3 scripts/toets/blind_compare.py build R --against runs/<other run>` → `output/blind-vergelijking.md` (never show `blind-sleutel.json`); transcribe the teacher's verdicts per number, read them back, then `blind_compare.py tally R <oordeel.json>` → `output/blind-telling.md`.
 
 ## Report (≤ 10 lines, Dutch)
 Points per leerdoel (exact?), Bloom mix and knob shares outside tolerance (with reason: accepted at pause 2 or left after repair), solver mismatches left, doubt list count (`twijfellijst.md`), contexts used, missing exam examples, reused opgaven, and the files: `output/<slug>-leerling.docx`, `-correctievoorschrift.docx`, `-verantwoording.docx`, `bouwplan.md`, `twijfellijst.md`, and the toetsbank entry.

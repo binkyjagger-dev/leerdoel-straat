@@ -256,7 +256,7 @@ structure: a changed number of scorepunten → full T4 after all; the script che
   `deels` catches.
 - `toetsbank_add.py`: per vraag `misconcept`, `mechanism`, `catches` in `toetsen/<id>.json`, plus `used_in` on the card.
 - `blind_compare.py build R --against <run_id> [--seed n]` → `R/output/blind-vergelijking.md` + `R/blind-sleutel.json`
-  (the proef's ad-hoc script, kept as `docs/tools/blind_build_proef.py` until this is built). `blind_compare.py tally R <oordeel.json>` → a table per origin,
+  (built 2026-11-29 from the proef's ad-hoc script). `blind_compare.py tally R <oordeel.json>` → a table per origin,
   plus mechanisms and cards of the *goed* vragen. The cv summary shows the scorepunten only, without rules, because
   trap rules would give away the origin.
 

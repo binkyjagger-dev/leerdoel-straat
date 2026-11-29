@@ -790,6 +790,41 @@ def step_kennis(tmp: Path, subj: Path, bank: Path, S: list[str]) -> bool:
     k_bad = {"reviewed_at": "2026-11-29", "read_back": True, "keuzes": [{"vraag": "O2-V4", "keuze": "geen"}]}
     ok &= check("variant_choice: 'geen' needs a remark", not validate_schema(k_ok, "variant_choice.schema.json")
                 and validate_schema(k_bad, "variant_choice.schema.json"))
+
+    print("# specs/38 step 7 - kennis.py record-use, blind_compare.py")
+    kd = subj / "fixturevak/kennis"; kd.mkdir(parents=True, exist_ok=True)
+    (kd / "misconcepten.json").write_text(json.dumps({"subject": "fixturevak", "criteria_version": "x",
+        "cards": [scope["groups"][0]["cards"][0], scope["groups"][1]["cards"][0]]}, ensure_ascii=False), encoding="utf-8")
+    (R / "output").mkdir(exist_ok=True)
+    (R / "output/toets.json").write_text(json.dumps({"toets_id": "fx-toets"}), encoding="utf-8")
+    misc([ans(3, [1800]), ans(4, [5000, 1800, 3200])])
+    K = ["scripts/toets/kennis.py"]
+    ok &= run("record-use", *K, "record-use", "fixturevak", str(R), *S)
+    cards = {c["card_id"]: c for c in load(kd / "misconcepten.json")["cards"]}
+    ok &= check("used_in per vraag with the catch result", [(u["vraag_id"], u["catches"]) for u in cards["X1.1-01-m1"]["used_in"]]
+                == [("O1-V1", None), ("O1-V2", None), ("O2-V3", "ja")] and cards["X1.2-01-m1"]["used_in"][0]["catches"] == "deels")
+    tf = R / "teacher.json"
+    tf.write_text(json.dumps({"items": [{"vraag_id": "O2-V3", "oordeel": "weg", "opmerking": "te makkelijk"}]}), encoding="utf-8")
+    ok &= run("record-use --teacher (idempotent per toets and vraag)", *K, "record-use", "fixturevak", str(R), *S, "--teacher", str(tf))
+    u = [u for u in load(kd / "misconcepten.json")["cards"][0]["used_in"] if u["vraag_id"] == "O2-V3"]
+    ok &= check("one entry, teacher verdict added, catch kept", len(u) == 1 and u[0]["teacher"] == "weg" and u[0]["catches"] == "ja")
+
+    R2 = pipeline_run(tmp, subj, bank, S, "toets_kennis_oud")
+    ok &= run("blind_compare build", f"{t}/blind_compare.py", "build", str(R), "--against", str(R2))
+    key = load(R / "blind-sleutel.json")["items"]
+    bv = (R / "output/blind-vergelijking.md").read_text(encoding="utf-8")
+    ok &= check("8 vragen, 4 per origin; no origin and no cv rule in the teacher's file",
+                len(key) == 8 and sum(1 for k_ in key if k_["origin"] == "nieuw") == 4
+                and "nieuw" not in bv.lower().replace("nieuwe", "") and "niet toekennen" not in bv)
+    verdict = {"items": [{"nr": k_["nr"], "oordeel": "goed" if k_["origin"] == "nieuw" else "weg"} for k_ in key]}
+    (R / "oordeel.json").write_text(json.dumps(verdict), encoding="utf-8")
+    ok &= run("blind_compare tally", f"{t}/blind_compare.py", "tally", str(R), str(R / "oordeel.json"))
+    tel = (R / "output/blind-telling.md").read_text(encoding="utf-8")
+    ok &= check("tally per origin and the mechanisms of the good new vragen", "| nieuw | 4 | 0 | 0 | 4 |" in tel and "| oud | 0 | 0 | 4 | 4 |" in tel
+                and "grondslag kiezen: 1×" in tel)
+    verdict["items"] = verdict["items"][1:]
+    (R / "oordeel.json").write_text(json.dumps(verdict), encoding="utf-8")
+    ok &= run("tally refuses a missing verdict", f"{t}/blind_compare.py", "tally", str(R), str(R / "oordeel.json"), expect_fail=True)
     return ok
 
 

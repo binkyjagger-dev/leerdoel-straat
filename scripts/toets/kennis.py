@@ -17,6 +17,9 @@ Usage:
         -> R/30_kennis.json (schema kennis_scope): per matrix group the approved cards (level-filtered), active
            mechanism cards, old-toets notes and need none|propose (< 2 cards, or a new exam since the group's last
            review, or a matrix focus without focus_card); refuses a focus_card that is not an approved card of its group
+  kennis.py record-use <subject> <run_dir> [--teacher <oordeel.json>]
+        after T6: append used_in (toets_id, vraag_id, catches from 34_misconcept_check.json) to every card the toets used;
+        --teacher adds the teacher's verdict per vraag (items with vraag_id, oordeel goed|aanpassen|weg, opmerking)
   kennis.py set-focus <subject> <run_dir>
         after pause K: set focus_card in R/31_order.json from the approved card of a for_focus proposal (D10)
   kennis.py check-proposals <subject> <run_dir>
@@ -580,6 +583,51 @@ def cmd_set_focus(k: Kennis, run_dir: Path) -> None:
     print(f"[kennis set-focus] {len(changed)} focus rows set in {op}")
 
 
+def cmd_record_use(k: Kennis, run_dir: Path, teacher_file: str | None) -> None:
+    """After T6 (and after a teacher review): append per card where it was used, whether the vraag caught it and,
+    with --teacher, the teacher's verdict (specs/38 §3.2 used_in). Idempotent per toets_id + vraag_id."""
+    from kcommon import intent_of
+    tj = run_dir / "output" / "toets.json"
+    if not tj.exists():
+        sys.exit(f"[kennis record-use] {tj} missing: run export_toets.py first")
+    toets_id = load_json(tj)["toets_id"]
+    bp = load_json(run_dir / "32_blueprint.json")
+    mp = run_dir / "34_misconcept_check.json"
+    mc = {r["vraag_id"]: r for o in load_json(mp)["opgaven"] for r in o["vragen"]} if mp.exists() else {}
+    teacher = {}
+    if teacher_file:
+        for x in load_json(teacher_file)["items"]:
+            if x.get("vraag_id") and x.get("oordeel") in ("goed", "aanpassen", "weg") and x.get("origin", "nieuw") == "nieuw":
+                teacher[x["vraag_id"]] = (x["oordeel"], x.get("opmerking") or None)
+    doc = k.cards_doc()
+    by_id = {c["card_id"]: c for c in doc["cards"]}
+    n, unknown = 0, []
+    for o in bp["opgaven"]:
+        for v in o["vragen"]:
+            cid = intent_of(v)["misconcept"]
+            if not cid:
+                continue
+            c = by_id.get(cid)
+            if c is None:
+                unknown.append(f"{v['vraag_id']}: {cid}")
+                continue
+            old = next((u for u in c["used_in"] if u["toets_id"] == toets_id and u["vraag_id"] == v["vraag_id"]), None)
+            t = teacher.get(v["vraag_id"])
+            entry = {"toets_id": toets_id, "vraag_id": v["vraag_id"],
+                     "catches": (mc.get(v["vraag_id"]) or {}).get("catches") or (old or {}).get("catches"),
+                     "teacher": t[0] if t else (old or {}).get("teacher"),
+                     "note": t[1] if t and t[1] else (old or {}).get("note")}
+            c["used_in"] = [u for u in c["used_in"] if u is not old] + [entry]
+            n += 1
+    if unknown:
+        sys.exit("[kennis record-use] cards not in misconcepten.json: " + "; ".join(unknown))
+    errs = validate_schema(doc, "misconception_cards.schema.json")
+    if errs:
+        sys.exit("[kennis record-use] refusing to write:" + "".join("\n  " + e for e in errs[:10]))
+    save_json(k.cards_path, doc)
+    print(f"[kennis record-use] {k.subject}: {n} uses of {toets_id} recorded" + (f", {len(teacher)} teacher verdicts" if teacher else ""))
+
+
 def cmd_check_proposals(k: Kennis, run_dir: Path) -> None:
     r = Report("kennis check-proposals")
     pp = run_dir / "30_kennis.proposals.json"
@@ -792,6 +840,8 @@ def main(argv: list[str]) -> None:
         cmd_mechanism_add(k, pos[0], pos[1])
     elif cmd == "scope" and pos:
         cmd_scope(k, Path(pos[0]))
+    elif cmd == "record-use" and pos:
+        cmd_record_use(k, Path(pos[0]), opt("--teacher"))
     elif cmd == "set-focus" and pos:
         cmd_set_focus(k, Path(pos[0]))
     elif cmd == "check-proposals" and pos:

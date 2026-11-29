@@ -30,6 +30,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from docmodel import write
+from kcommon import intent_of, kennis_scope
 from tcommon import LABEL_KNOBS, MIX_LEVELS, Report, exam_label, lead_task, load_json, pattern_codes, save_json
 from toetsrun import ToetsRun, subjects_opt
 
@@ -68,6 +69,9 @@ class Toets:
         self.title = self.order.get("title") or "Toets"
         self.slug = slugify(self.title)
         self.max_score = sum(v["points"] for it in self.items.values() for v in it["vragen"])
+        self.kennis = kennis_scope(R)  # specs/38: misconceptions and mechanisms (None before specs/38)
+        mp = R / "34_misconcept_check.json"
+        self.mcheck = {r["vraag_id"]: r for o in load_json(mp)["opgaven"] for r in o["vragen"]} if mp.exists() else {}
         self.open = defaultdict(list)
         for v in self.ver["vragen"]:
             if v["verdict"] == "repair":
@@ -261,6 +265,26 @@ class Toets:
                          "; ".join(diffs) or "zoals gepland", it["title"],
                          ", ".join(f["id"] for f in self.open.get(v["vraag_id"], [])) or "–"])
         B += [("h2", "5. Per vraag"), ("table", rows, True)]
+        if self.kennis is not None:  # specs/38 §8
+            cards = {c["card_id"]: c for g in self.kennis["groups"] for c in g["cards"]}
+            bpv = {v["vraag_id"]: v for o in self.opgaven for v in o["vragen"]}
+            krows = [["vraag", "misconcept", "mechanisme (voorbeeld)", "vangt", "opmerking"]]
+            for og, it, v in self.vragen():
+                i = intent_of(bpv.get(v["vraag_id"], {}))
+                c = cards.get(i["misconcept"]) if i["misconcept"] else None
+                m = self.mcheck.get(v["vraag_id"], {})
+                note = []
+                if (v.get("trap") or {}).get("defused_by_teacher"):
+                    note.append("valkuil bewust weggenomen door de docent")
+                if m.get("note"):
+                    note.append(m["note"])
+                krows.append([v["number"], f"{c['card_id']}: {c['misconception']}" if c else (f"geen ({i['no_misconcept_reason']})" if i["no_misconcept_reason"] else "–"),
+                              (i["mechanism"] or "–") + (f" ({i['mechanism_example']})" if i["mechanism_example"] else ""),
+                              m.get("catches") or m.get("status") or "–", "; ".join(note) or "–"])
+            B += [("h2", "5a. Misconcepten en mechanismen"),
+                  ("p", "Per vraag het misconcept dat de vraag moet vangen (goedgekeurd kenniskaartje), het denkmechanisme met het "
+                        "examenvoorbeeld, en of het misconcept-antwoord het punt mist (vangt: ja / deels / nee)."),
+                  ("table", krows, True)]
         # 6 Patronen
         refp = (self.ref.get("pooled") or {}).get("pattern") or {}
         pat = rz["knobs"].get("pattern", {}).get("values", {})
@@ -384,8 +408,11 @@ class Toets:
                     L.append(f"| {v['vraag_id']} | {f['id']} (should) | {f['evidence']} | {f['fix_hint']} |")
         for f in self.ver.get("toets_findings", []):
             L.append(f"| toets | {f['id']} ({f['severity']}) | {f['evidence']} | {f['fix_hint']} |")
+        for r in self.mcheck.values():
+            if r.get("catches") == "deels":
+                L.append(f"| {r['vraag_id']} | misconcept {r['card_id']} (deels gevangen) | {r.get('note') or 'het misconcept komt toevallig op de goede conclusie'} | controleer of de regel het punt weigert |")
         for f in sorted(glob.glob(str(self.R / "33_checks" / "*.json"))):
-            if f.endswith(".calc.json"):
+            if f.endswith(".calc.json") or re.match(r"^O[0-9]+\.[AB]\.", Path(f).name):  # variant reports (specs/38)
                 continue
             for i in load_json(f).get("items", []):
                 if i["severity"] == "warn" and i["rule"] in ("IT7", "O6"):
@@ -471,7 +498,9 @@ def main(argv: list[str]) -> None:
                        "scorepunten": [{"seq": s["seq"], "points": s["points"], "criterion_id": s["criterion_id"],
                                         "group_id": (T.run.crit.get(s["criterion_id"]) or {}).get("group_id"), "bloom": bl.get(s["seq"])}
                                        for s in v["cv"]["scorepunten"]],
-                       "open_findings": [f["id"] for f in T.open.get(v["vraag_id"], [])]})
+                       "open_findings": [f["id"] for f in T.open.get(v["vraag_id"], [])],
+                       "misconcept": intent_of(b)["misconcept"], "mechanism": intent_of(b)["mechanism"],
+                       "catches": (T.mcheck.get(v["vraag_id"]) or {}).get("catches")})
         record["opgaven"].append({"opgave_id": og["opgave_id"], "title": it["title"], "context": og["context"],
                                   "context_tags": og["context_tags"], "reused_from": og.get("reused_from"), "intro": it["intro"],
                                   "data": it["data"], "sources": it["sources"], "figures": it["figures"], "vragen": vr})
