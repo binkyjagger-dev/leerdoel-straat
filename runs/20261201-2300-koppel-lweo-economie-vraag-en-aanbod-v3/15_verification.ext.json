@@ -1,0 +1,30 @@
+{
+  "links": [
+    {
+      "criterion_id": "D1.12-01-c",
+      "unit_id": "H1.5",
+      "verdict": "pass",
+      "treatment_should_be": "explains",
+      "confidence_adjust": "down",
+      "reason": "Tekst legt uit naar welke kant de aanbodlijn verschuift (kostprijs omhoog: links; meer aanbieders: rechts; kostprijs telt via economie-028) en dat alleen het vaste getal verandert; 'evenwijdig' staat er niet, geen figuur van een aanbodverschuiving, dus alleen het deel 'juiste kant' expliciet: high -> medium."
+    },
+    {
+      "criterion_id": "D1.12-01-c",
+      "unit_id": "H4.2",
+      "verdict": "dispute",
+      "treatment_should_be": "none",
+      "confidence_adjust": null,
+      "reason": "De evenwijdige verschuiving komt hier alleen door een heffing/subsidie; dat is D1.13, en economie-044 sluit heffing en subsidie uit van D1.12. Geen productiefactorprijzen, techniek of aantal aanbieders genoemd: ook geen 'noemt' voor D1.12-01-c."
+    }
+  ],
+  "missing_links": [],
+  "gradation_findings": [
+    {
+      "criterion_id": "D1.12-01-c",
+      "unit_id": "H1.5",
+      "finding": "Leert in H1.5 is plausibel: H1.1-H1.4 noemen geen verschuiving van de aanbodlijn (H1.3 bouwt de collectieve aanbodlijn op zonder verschuiving). Let op: het 'evenwijdig tekenen' uit de v3-tekst wordt in de methode nergens expliciet uitgelegd voor de D1.12-oorzaken; H1.5 geeft alleen 'het vaste getal -10 verandert ... de aanbodlijn naar links verschuift' (helling blijft impliciet gelijk). Het enige expliciete 'evenwijdig' staat in H4.2 bij een heffing (D1.13)."
+    }
+  ],
+  "proposed_decisions": [],
+  "sample": {"method": "rebind scope: every scope pair with a link judged (2 of 2); no sampling", "seed": null}
+}

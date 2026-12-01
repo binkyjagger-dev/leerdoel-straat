@@ -3725,6 +3725,62 @@
       "raised_by": "intake",
       "supersedes": null,
       "scope": null
+    },
+    {
+      "id": "economie-122",
+      "question": "Hoort de nieuwe groep F1.6-02 (Nash-evenwicht in een sequentieel spel via terugredeneren in de spelboom) bij de criteria die we in de lesbrief Levensloop verwachten?",
+      "context": "economie-050 zette F1.6 in scope maar sloot de spelboomgroep F1.2-02 uit. De nieuwe groep F1.6-02 (leerdoelen v3) gaat ook over de spelboom. §1.4 zegt letterlijk: 'In deze lesbrief beperken we ons tot een spelsituatie waarbij beide spelers simultaan, dat wil zeggen gelijktijdig en zonder overleg, tussen twee strategieën moeten kiezen.' Zonder besluit staan F1.6-02-a/b/c als gat ('niet in deze methode') in het gatenrapport van Levensloop.",
+      "options": [
+        "F1.6-02 uitsluiten uit scope_criteria van Levensloop, zoals F1.2-02 (sequentiële spelen horen bij Marktgedrag); koppelingen blijven bewaard",
+        "F1.6-02 in scope houden: het gat is echt en moet in het gatenrapport blijven staan"
+      ],
+      "proposed": "Optie 1: de lesbrief sluit sequentiële spelen expliciet uit, net als bij F1.2-02.",
+      "impact": "low",
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "F1.6"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261201-2300-koppel-lweo-economie-levensloop-v3",
+      "raised_by": "intake",
+      "supersedes": null,
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-123",
+      "question": "Koppelen we 'soort variabele kosten' (proportioneel/progressief/degressief) in Marktgedrag analoog aan D1.16/D1.17, zoals economie-084 voor examens, of blijft het buiten syllabus zoals economie-041?",
+      "context": "economie-041 (Vraag en aanbod, overgenomen in Marktgedrag via economie-065) zegt 'alleen GCK/GVK of de soort variabele kosten = buiten syllabus'. economie-084 (algemeen, examens) koppelt 2025-II v1 (degressief/proportioneel/progressief) analoog aan het meest verwante kostencriterium (D1.16/D1.17). Daardoor staat 2.7a (Geox, TVK = 20q, GVK constant dus proportioneel) in de methode als 'oefenstof buiten syllabus' terwijl dezelfde prestatie in de examenbank wel een criterium heeft.",
+      "options": [
+        "Methode volgt economie-084: soort variabele kosten analoog aan D1.16-01-c/D1.17-01-b met notitie 'analoog: geen eigen eindterm'",
+        "economie-041 blijft voor de methodes: buiten syllabus (examens en methodes mogen verschillen)"
+      ],
+      "proposed": "Optie 1: dan tellen methode en examenbank dezelfde prestatie gelijk.",
+      "impact": "low",
+      "applies_to": [
+        "exercise-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "D1.16",
+        "D1.17"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261201-2300-koppel-lweo-economie-marktgedrag-v3",
+      "raised_by": "intake",
+      "supersedes": null,
+      "scope": "lweo-economie-vwo-marktgedrag-2023"
     }
   ]
 }

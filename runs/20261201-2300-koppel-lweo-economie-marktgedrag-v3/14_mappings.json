@@ -1,0 +1,3224 @@
+{
+  "links": [
+    {
+      "criterion_id": "D1.1-01-b",
+      "group_id": "D1.1-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "Een klant die niet wil wachten heeft een hoge betalingsbereidheid en zal het boek gewoon kopen.",
+      "quote_page": 49,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.11-01-a",
+      "group_id": "D1.11-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "dan verschuift niet alleen de individuele maar ook de collectieve aanbodlijn.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.12-01-a",
+      "group_id": "D1.12-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Door een loonkostenstijging stijgen de marginale kosten en verandert voor elke aanbieder de individuele aanbodfunctie.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "hogere prijzen van productiefactoren",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "hogere kosten (lonen)",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Steekproef high: loonkosten -> MK -> minder aanbod bij elke prijs wordt uitgelegd.",
+      "note": "tweede citaat: De aanbieder houdt van de prijs een kleiner deel over, de winstmarge is lager.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.12-01-b",
+      "group_id": "D1.12-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Het aantal aanbieders neemt dan toe. Hierdoor verschuift de collectieve aanbodlijn evenwijdig naar rechts.",
+      "quote_page": 12,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "verandering aantal aanbieders",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "verandering aantal aanbieders",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.12-01-b",
+      "group_id": "D1.12-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "In het geval van een kostenstijging verschuift de lijn naar links. Bij een kostendaling verschuift de lijn naar rechts.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kostenverandering door productiefactorprijzen",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "verandering productiekosten",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: Steekproef high: richting bij kostenstijging/-daling uitgelegd; let op eerdere uitleg (aantal aanbieders) in H1.3, zie gradation_findings.",
+      "note": "breidt uit: kostenverandering door productiefactorprijzen",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.12-01-c",
+      "group_id": "D1.12-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "In figuur 1.8 is de collectieve aanbodlijn met € 10 omhoog geschoven.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Tekst geeft de kant (kostenstijging links, daling rechts) en de omvang: P wordt P - kostenstijging, Qa = 2P - 50 wordt 2P - 70 (zelfde helling) en de lijn schuift in figuur 1.8 € 10 omhoog; dat is de evenwijdige verschuiving die de leerling tekent. 'Evenwijdig' staat er niet letterlijk (wel in H1.3, zie gradatie).",
+      "note": "tweede citaat: In het geval van een kostenstijging verschuift de lijn naar links. Bij een kostendaling verschuift de lijn naar rechts.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.14-01-b",
+      "group_id": "D1.14-01",
+      "unit_id": "H2.2",
+      "treatment": "practises",
+      "quote": "Zijn totale opbrengst is dan 84 × 3 = 252 (× 10.000 = € 2.520.000).",
+      "quote_page": null,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "TO als p × q",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "TO als p × q",
+          "repaired": true
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": "tweede citaat: Zijn totale opbrengst wordt 72 × 4 = 288 (× 10.000 = € 2.880.000).",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.15-01-a",
+      "group_id": "D1.15-01",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "Als de prijs verder daalt, neemt de afzet toe maar daalt de omzet, omdat de prijsdaling in verhouding sneller gaat dan de afzetstijging.",
+      "quote_page": null,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "elastisch en inelastisch, zonder −1",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "elastisch en inelastisch, zonder −1",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Aanvankelijk stijgt de omzet als de prijs daalt en daardoor de afzet relatief meer toeneemt. De prijselasticiteit van de vraag is elastisch.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.15-01-b",
+      "group_id": "D1.15-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "Met de prijselasticiteit van de vraag kunnen de gevolgen van prijsveranderingen voor de afzet en de omzet beredeneerd worden.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.15-01-c",
+      "group_id": "D1.15-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "Met de prijselasticiteit van de vraag kunnen de gevolgen van prijsveranderingen voor de afzet en de omzet beredeneerd worden.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.17-01-a",
+      "group_id": "D1.17-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "Het collectieve aanbod, Qa, komt van slechts een bedrijf en wordt bepaald door de marginale kosten van de monopolist.",
+      "quote_page": 48,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Alleen de term marginale kosten; het verschil TK/GTK/MK wordt niet uitgelegd: noemt klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.17-01-b",
+      "group_id": "D1.17-01",
+      "unit_id": "H1.2.1",
+      "treatment": "explains",
+      "quote": "MO is de eerste afgeleide van TO, dus MO = TO', terwijl MK de eerste afgeleide is van TK, dus MK = TK'.",
+      "quote_page": 11,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "MK uit TK-functie",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "MK uit TK-functie",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Als TK = q² + 3q + 60, dan geldt dus: MK = 2q + 3.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.18-01-a",
+      "group_id": "D1.18-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Omdat het bedrijf geen invloed heeft op de marginale opbrengsten, zijn het dus de marginale kosten (MK) die bepalen hoeveel Black zal aanbieden.",
+      "quote_page": 9,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Bij een afzet van 31 T-shirts zal de winst dalen omdat MO < MK.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.18-01-b",
+      "group_id": "D1.18-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "De marginale kostenfunctie, MK = q + 5, kan daarom worden herschreven tot de individuele aanbodfunctie: qa = P - 5.",
+      "quote_page": 9,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "aanbodfunctie uit MK-functie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "aanbodfunctie uit MK-functie",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: MK is vervangen door P en q door qa, vervolgens is de functie omgeschreven met de hoeveelheid aan de linkerkant van het =-teken.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.18-01-b",
+      "group_id": "D1.18-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "Dit komt in de collectieve aanbodfunctie tot uitdrukking door 'P' te vervangen door 'P – kostenstijging'.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.18-01-c",
+      "group_id": "D1.18-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "De marginale kosten en het individuele aanbod vallen daarom samen vanaf het punt waar P > GVK.",
+      "quote_page": 9,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "samenvallen MK en aanbod vanaf GVK",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Op korte termijn is het verstandig om door te gaan als het totale verlies lager is dan bij gelijk stoppen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.20-01-a",
+      "group_id": "D1.20-01",
+      "unit_id": "H1.2",
+      "treatment": "mentions",
+      "quote": "Streeft een ondernemer naar kostendekking of break-even dan neemt hij genoegen met een winst van nul.",
+      "quote_page": 8,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.21-01-a",
+      "group_id": "D1.21-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Zolang MO > MK zal de winst stijgen bij een vergroting van de afzet.",
+      "quote_page": 9,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Steekproef high: MO > MK -> winst stijgt, MO < MK -> daalt, maximum bij MO = MK.",
+      "note": "tweede citaat: De maximale winst zal worden behaald bij de afzet waar MO = MK.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.21-01-a",
+      "group_id": "D1.21-01",
+      "unit_id": "H1.2.1",
+      "treatment": "mentions",
+      "quote": "De totale winst is maximaal bij de afzet waar de marginale opbrengst en de marginale kosten aan elkaar gelijk zijn, dus als MO = MK.",
+      "quote_page": 11,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.21-01-c",
+      "group_id": "D1.21-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Bij een afzet van 31 T-shirts zal de winst dalen omdat MO < MK.",
+      "quote_page": 9,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De marginale opbrengsten zijn altijd groter dan de marginale kosten en uitbreiding van de productie is dus altijd gunstig.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.21-01-d",
+      "group_id": "D1.21-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "bij dezelfde prijs wordt de winstmarge kleiner waardoor aanbieders minder van het product willen leveren.",
+      "quote_page": null,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "hogere MK verkleint de afzet",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Hogere MK -> bij dezelfde prijs minder aanbod staat met reden in de lopende tekst (economie-056/066: begrip + gevolg = leert); opmerking 'deels': constante kosten ontbreken.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.22-01-a",
+      "group_id": "D1.22-01",
+      "unit_id": "H1.1",
+      "treatment": "explains",
+      "quote": "De hoge prijs stimuleert producenten om meer te gaan produceren, maar om de volledige productie te kunnen verkopen moet de prijs weer zakken.",
+      "quote_page": 6,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Het samenspel van vraag en aanbod bepaalt voor welke prijs er welke hoeveelheid op de markt wordt aangeboden. Dit proces noemen we het marktmechanisme of prijsmechanisme.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.22-01-c",
+      "group_id": "D1.22-01",
+      "unit_id": "H1.1",
+      "treatment": "explains",
+      "quote": "De hoge prijs stimuleert producenten om meer te gaan produceren, maar om de volledige productie te kunnen verkopen moet de prijs weer zakken.",
+      "quote_page": 6,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen aanpassing door aanbieders",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "reactie van aanbieders op prijs",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.23-01-a",
+      "group_id": "D1.23-01",
+      "unit_id": "H1.1",
+      "treatment": "explains",
+      "quote": "Dit proces herhaalt zich tot de markt weer in evenwicht is.",
+      "quote_page": 6,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "evenwicht als rustpunt, overschot impliciet",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Prijs past zich aan 'tot de markt weer in evenwicht is', waar aangeboden = gevraagde hoeveelheid (tweede citaat): begrip + gevolg, economie-056.",
+      "note": "tweede citaat: De hoeveelheid die bij deze prijs aangeboden en gevraagd wordt is de evenwichtshoeveelheid.",
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.24-01-a",
+      "group_id": "D1.24-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Er wordt nu meer aangeboden dan gevraagd. Er is een aanbodoverschot en de aanbieders zullen de prijs verlagen.",
+      "quote_page": 12,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Bij dit nieuwe evenwicht hoort dan een lagere evenwichtsprijs.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.24-01-b",
+      "group_id": "D1.24-01",
+      "unit_id": "H1.1",
+      "treatment": "mentions",
+      "quote": "Als door een slechte oogst het aanbod stagneert, stijgt de prijs.",
+      "quote_page": 6,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Steekproef high: aanbod stagneert -> prijs stijgt, zonder grafiek: noemt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.24-01-b",
+      "group_id": "D1.24-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "Hierdoor verschuift de collectieve aanbodlijn evenwijdig naar rechts.",
+      "quote_page": 12,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "resolved: Geen grafiek en niets getekend of afgelezen; de tekst legt het mechanisme via het aanbodoverschot uit, dat is D1.24-01-a (zie missing_links).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.4b-01-a",
+      "group_id": "D1.4b-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "Er verandert een ding tegelijk en de andere factoren blijven constant. We noemen dit ceteris paribus.",
+      "quote_page": 15,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.4b-01-b",
+      "group_id": "D1.4b-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "Het aantal vragers en het aantal aanbieders zijn voorbeelden van factoren die vallen onder de ceteris-paribusvoorwaarden.",
+      "quote_page": 15,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.5-01-a",
+      "group_id": "D1.5-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Ev = procentuele verandering van de gevraagde hoeveelheid / procentuele verandering van de prijs",
+      "quote_page": null,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De prijselasticiteit van de vraag geeft aan hoe sterk de vraag reageert op een prijsverandering.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.5-01-c",
+      "group_id": "D1.5-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "Ev = procentuele verandering van de gevraagde hoeveelheid / procentuele verandering van de prijs",
+      "quote_page": null,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "resolved: Steekproef high: het citaat is de definitieformule (D1.5-01-a, zie missing_links); de procentuele verandering van de vraag uit Ev en de prijsverandering berekenen wordt niet uitgelegd of gedaan.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.5-01-d",
+      "group_id": "D1.5-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "De vraag is inelastisch als de verandering van de vraag relatief kleiner is dan de verandering van de prijs.",
+      "quote_page": null,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "elastisch of inelastisch duiden",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "elastisch of inelastisch duiden",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Bij een elastische vraag is dat andersom en ligt de absolute waarde van Ev boven de 1.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D2.1-01-a",
+      "group_id": "D2.1-01",
+      "unit_id": "H1.1",
+      "treatment": "explains",
+      "quote": "De marktvorm wordt bepaald door verschillende kenmerken: het aantal aanbieders, het soort product en de hoogte van de toetredingsbarrières.",
+      "quote_page": 7,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen volkomen concurrentie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kenmerken van volkomen concurrentie",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Bij volkomen concurrentie is het aantal aanbieders zo groot dat elke aanbieder een klein deel van de totale afzet voor zijn rekening neemt.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-a",
+      "group_id": "D2.1-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Op een markt van monopolistische concurrentie onderscheiden de vele aanbieders zich met een heterogeen product.",
+      "quote_page": 23,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen monopolistische concurrentie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kenmerken monopolistische concurrentie",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: alleen monopolistische concurrentie; tweede citaat: De marktvorm lijkt veel op de marktvorm volkomen concurrentie, er zijn veel aanbieders die gemakkelijk toe- en uit kunnen treden.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-a",
+      "group_id": "D2.1-01",
+      "unit_id": "H2.2",
+      "treatment": "mentions",
+      "quote": "Op een markt van monopolistische concurrentie onderscheiden de vele aanbieders zich met een heterogeen product met zijn eigen unieke prijsafzetfunctie.",
+      "quote_page": 23,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-a",
+      "group_id": "D2.1-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "het is een marktvorm met een beperkt aantal aanbieders.",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kenmerken van oligopolie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kenmerken van oligopolie",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: kenmerken van oligopolie; tweede citaat: De toetredingsbarrières zijn hoog op deze marktvorm en het gevaar van nieuwe concurrenten op de korte termijn niet groot.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-a",
+      "group_id": "D2.1-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Op een markt van volkomen concurrentie of monopolistische concurrentie zal de winst nieuwe toetreders aantrekken. Bij een oligopolie is dat moeilijker vanwege de toetredingsbarrières.",
+      "quote_page": 33,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "toetredingsmogelijkheden per marktvorm",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "toetreding oligopolie versus concurrentie",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: toetredingsmogelijkheden per marktvorm",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-a",
+      "group_id": "D2.1-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "Oligopolie is een marktvorm met veel dynamiek.",
+      "quote_page": 35,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-a",
+      "group_id": "D2.1-01",
+      "unit_id": "H4.1",
+      "treatment": "explains",
+      "quote": "De marktvorm waarop slechts één onderneming een bepaald product of soortgelijke producten aanbiedt, noemen we een monopolie.",
+      "quote_page": 48,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kenmerken van monopolie",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kenmerken van monopolie",
+          "repaired": true
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: kenmerken van monopolie; tweede citaat: Voor nieuwkomers is het een toetredingsbarrière.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D2.1-01-b",
+      "group_id": "D2.1-01",
+      "unit_id": "H1.1",
+      "treatment": "explains",
+      "quote": "De marktvorm wordt bepaald door verschillende kenmerken: het aantal aanbieders, het soort product en de hoogte van de toetredingsbarrières.",
+      "quote_page": 7,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen volkomen concurrentie",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen volkomen concurrentie",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": "resolved: Buiten steekproef (gradatiecontrole): H1.1 classificeert de T-shirtmarkt op de genoemde kenmerken en bespreekt waarom echte markten (katoen, olie) er dicht bij komen = uitgewerkte classificatie; beter citaat: 'De markt van merkloze zwarte T-shirts, zoals hierboven beschreven, heeft de kenmerken van de marktvorm volkomen concurrentie'.",
+      "note": "tweede citaat: De markt van merkloze zwarte T-shirts, zoals hierboven beschreven, heeft de kenmerken van de marktvorm volkomen concurrentie of volledige mededinging.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D2.1-01-b",
+      "group_id": "D2.1-01",
+      "unit_id": "H2.1",
+      "treatment": "practises",
+      "quote": "Webwinkels opereren op een markt van monopolistische concurrentie.",
+      "quote_page": 23,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "alleen monopolistische concurrentie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "monopolistische concurrentie herkennen",
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-b",
+      "group_id": "D2.1-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "De Nederlandse supermarktmarkten opereren op een markt van oligopolie. Op deze marktvorm is het marktaandeel van de vier grootste aanbieders 70% of hoger",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "oligopolie herkennen via marktaandeel",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "classificeren als oligopolie",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: oligopolie herkennen via marktaandeel",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-b",
+      "group_id": "D2.1-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Bedrijven die grootschalige reclamecampagnes organiseren zijn meestal oligopolisten.",
+      "quote_page": 35,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Losse vuistregel over reclamecampagnes, geen classificatie van een context: noemt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D2.1-01-b",
+      "group_id": "D2.1-01",
+      "unit_id": "H4.1",
+      "treatment": "practises",
+      "quote": "Een voorbeeld daarvan is een onderneming die in een stad een netwerk van glasvezelkabels aanlegt voor een snelle internetverbinding.",
+      "quote_page": 48,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "context als monopolie herkennen",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "context als monopolie herkennen",
+          "repaired": true
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D2.1-01-c",
+      "group_id": "D2.1-01",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "De grafiek van deze functie, de prijsafzetlijn, heeft voor een aanbieder op de marktvorm monopolistische concurrentie een dalend verloop.",
+      "quote_page": 23,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "dalende lijn bij monopolistische concurrentie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "dalende lijn bij monopolistische concurrentie",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De vraag naar zijn eigen product neemt af naarmate zijn eigen prijs hoger is.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-d",
+      "group_id": "D2.1-01",
+      "unit_id": "H1.2",
+      "treatment": "mentions",
+      "quote": "Het marktaandeel van de aanbieders is zo klein dat ze de prijs niet zelfstandig kunnen vaststellen, maar zich moeten aanpassen aan de marktprijs.",
+      "quote_page": 8,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-d",
+      "group_id": "D2.1-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Hoe hoger de winst, hoe meer aanbieders gebruik zullen maken van de lage toetredingsbarrières en ook een onderneming zullen starten.",
+      "quote_page": 12,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "toetreding, zonder prijsafzetlijn",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "toetreding, zonder prijsafzetlijn",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Op de lange termijn is de prijs op perfect werkende markten daarom gelijk aan de gemiddelde totale kosten en de winst is dus nul.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D2.1-01-d",
+      "group_id": "D2.1-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "De speelruimte wordt iets groter als er minder concurrerende producten zijn of de heterogeniteit groter.",
+      "quote_page": 23,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "redenering zonder prijsafzetlijn",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "marktmacht zonder prijsafzetlijn",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: redenering zonder prijsafzetlijn; tweede citaat: Het maakt dat de bedrijfjes op een markt van monopolistische concurrentie in beperkte mate invloed hebben op de prijs, het zijn beperkte prijszetters.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-d",
+      "group_id": "D2.1-01",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "Hoe meer een bedrijf erin slaagt zijn klanten aan zich te binden, hoe groter zijn marktmacht is.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "marktmacht bij monopolistische concurrentie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "bij monopolistische concurrentie",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: marktmacht bij monopolistische concurrentie; tweede citaat: Door de voorkeur die zijn klanten hebben voor zijn product kan hij ook op lange termijn zijn verkoopprijs vaststellen boven de marginale kosten.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-d",
+      "group_id": "D2.1-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "Oligopolisten hebben daardoor meer invloed op de prijs dan bij de marktvorm monopolistische concurrentie.",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "marktmacht oligopolie, zonder grafiek",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "marktmacht uit kenmerken, zonder grafiek",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: marktmacht oligopolie, zonder grafiek; tweede citaat: Bij een heterogeen oligopolie verschilt het productaanbod een beetje waardoor de aanbieder nog iets meer invloed heeft op de prijs.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-d",
+      "group_id": "D2.1-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Bij een oligopolie is dat moeilijker vanwege de toetredingsbarrières.",
+      "quote_page": 33,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-d",
+      "group_id": "D2.1-01",
+      "unit_id": "H4.1",
+      "treatment": "mentions",
+      "quote": "Daardoor bepaalt het bedrijf in hoge mate de prijs en de productie van deze vaccins.",
+      "quote_page": 47,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D2.1-01-d",
+      "group_id": "D2.1-01",
+      "unit_id": "H4.3",
+      "treatment": "mentions",
+      "quote": "Monopolisten hebben veel marktmacht.",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-01-a",
+      "group_id": "D2.2-01",
+      "unit_id": "H1.1",
+      "treatment": "explains",
+      "quote": "De individuele aanbieder heeft geen invloed op de prijs, omdat hij maar een zeer klein marktaandeel heeft.",
+      "quote_page": 7,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "waarom geen invloed op prijs",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "geen invloed op de prijs",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-01-a",
+      "group_id": "D2.2-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "de marktprijs bij elke afzet gelijk is, zal bij een toename van de afzet met één product de marginale opbrengst gelijk zijn aan de prijs",
+      "quote_page": 8,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "prijsnemer en MO = P",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "prijsnemer en MO = p",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: prijsnemer en MO = P; tweede citaat: Het marktaandeel van de aanbieders is zo klein dat ze de prijs niet zelfstandig kunnen vaststellen, maar zich moeten aanpassen aan de marktprijs.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-01-a",
+      "group_id": "D2.2-01",
+      "unit_id": "H2.2",
+      "treatment": "mentions",
+      "quote": "niet samenvalt met de MO-lijn zoals bij de marktvorm volkomen concurrentie.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-01-b",
+      "group_id": "D2.2-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Het kenmerkende van volkomen concurrentie is dat de marginale opbrengst gelijk is aan de prijs (MO = P).",
+      "quote_page": 8,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "afzet uit P = MK",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "afzet uit p = MK",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De maximale winst zal worden behaald bij de afzet waar MO = MK.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-01-b",
+      "group_id": "D2.2-01",
+      "unit_id": "H1.2.1",
+      "treatment": "explains",
+      "quote": "De afzet bij maximale winst volgt uit MO = MK. In dit voorbeeld: 21 = 2q + 3. Dus q = 9.",
+      "quote_page": 11,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "tweede citaat: TW = TO – TK → TW = 21 × 9 – (9² + 3 × 9 + 60) = 21.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-01-c",
+      "group_id": "D2.2-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "maken winst als de marktprijs boven de kostprijs ligt en de winstmarge dus positief is (GW = GO – GTK).",
+      "quote_page": 12,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-02-a",
+      "group_id": "D2.2-02",
+      "unit_id": "H1.2.1",
+      "treatment": "explains",
+      "quote": "MO is de eerste afgeleide van TO, dus MO = TO', terwijl MK de eerste afgeleide is van TK, dus MK = TK'.",
+      "quote_page": 11,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "MO afleiden uit TO",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "MO uit TO afleiden, MO = MK",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-02-a",
+      "group_id": "D2.2-02",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "De marginale opbrengst bij deze verandering is (MO) = Δ TO / Δ q = 36 / 1 = € 36.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "MO uit prijsafzetfunctie berekenen",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "MO uit prijsafzetfunctie",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: MO uit prijsafzetfunctie berekenen; tweede citaat: Door deze prijs in te vullen in de prijsafzetfunctie kun je de afzet uitrekenen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-02-a",
+      "group_id": "D2.2-02",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "De prijsafzetfunctie volgt dan logischerwijs uit de collectieve vraagfunctie, waarbij Qv = q en P = GO.",
+      "quote_page": 48,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Steekproef high: prijsafzetfunctie = collectieve vraagfunctie genoemd, geen MO-berekening: noemt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-02-b",
+      "group_id": "D2.2-02",
+      "unit_id": "H2.2",
+      "treatment": "mentions",
+      "quote": "De bovenste grafiek laat zien dat de prijsafzetlijn (P = GO) bij monopolistische concurrentie niet samenvalt met de MO-lijn",
+      "quote_page": null,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Figuur 2.2 toont alleen GO-, MO- en TO-lijn; MK/GTK en het bepalen van de winstmaximaliserende afzet ontbreken: noemt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D2.2-02-c",
+      "group_id": "D2.2-02",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "De beperkte machtspositie van het bedrijf maakt het mogelijk een prijs vast te stellen die iets hoger is dan de marginale kosten.",
+      "quote_page": 23,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-02-c",
+      "group_id": "D2.2-02",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "de prijsverlaging geldt voor alle ademende jacks die Geox verkoopt, ook voor de jacks die eerder tegen een hogere prijs werden verkocht.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "MO onder prijs verklaren",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "MO onder prijs door dalende prijsafzetlijn",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: kan hij ook op lange termijn zijn verkoopprijs vaststellen boven de marginale kosten.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-02-c",
+      "group_id": "D2.2-02",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Een oligopolist gedraagt zich als een prijszetter.",
+      "quote_page": 33,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.3-01-c",
+      "group_id": "D2.3-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "Een klant met een lagere betalingsbereidheid zal willen wachten op de goedkopere paperback of e-book.",
+      "quote_page": 49,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D3.11-01-a",
+      "group_id": "D3.11-01",
+      "unit_id": "H4.1",
+      "treatment": "explains",
+      "quote": "Een octrooi of patent is het exclusieve recht op de commerciële exploitatie van een uitvinding.",
+      "quote_page": 47,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Het alleenrecht, dat meestal 15 tot 20 jaar duurt, wordt door overheden via octrooibureaus verleend.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D3.11-01-a",
+      "group_id": "D3.11-01",
+      "unit_id": "H4.4",
+      "treatment": "mentions",
+      "quote": "Een monopolie dat wordt beschermd door een patent is per definitie tijdelijk",
+      "quote_page": 53,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Steekproef high: patent tijdelijk, terloops: noemt (uitleg staat in H4.1, zie missing_links).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D3.11-01-d",
+      "group_id": "D3.11-01",
+      "unit_id": "H4.1",
+      "treatment": "explains",
+      "quote": "Het onderzoek naar nieuwe medicijnen vraagt veel investeringen van fabrikanten. Het vooruitzicht van een patent maakt dat de investeringen rendabel kunnen zijn.",
+      "quote_page": 47,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "F1.10-01-a",
+      "group_id": "F1.10-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "Pas als de andere speler de 'afspraak' schendt, gaat ook de ander voor de dominante strategie en andersom.",
+      "quote_page": 39,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De kans is groot dat een van hen aanvankelijk kiest voor de niet dominante strategie die leidt tot de optimale situatie.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.10-01-c",
+      "group_id": "F1.10-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "Flavoured Drinks heeft een eenmalig voordeel als het zijn prijs vanuit de optimale situatie verlaagt van € 13,20 naar € 12,00.",
+      "quote_page": 39,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kwalitatief, zonder totalen",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "redenering zonder berekening",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Op de lange termijn heeft het bedrijf hier geen voordeel van en leidt het bovendien tot reputatieschade.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.11-01-a",
+      "group_id": "F1.11-01",
+      "unit_id": "H4.4",
+      "treatment": "mentions",
+      "quote": "Om de nieuwkomers succesvol van de markt te weren, moet de dreiging wel geloofwaardig zijn.",
+      "quote_page": 53,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.11-01-b",
+      "group_id": "F1.11-01",
+      "unit_id": "H4.4",
+      "treatment": "mentions",
+      "quote": "Of hij kan dreigen met prijsverlagingen zodat toetreding voor nieuwkomers niet rendabel zal zijn.",
+      "quote_page": 53,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.11-01-c",
+      "group_id": "F1.11-01",
+      "unit_id": "H4.4",
+      "treatment": "mentions",
+      "quote": "Ondernemers wijzen daarbij vaak naar de gemaakte verzonken kosten.",
+      "quote_page": 53,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Verzonken kosten genoemd, geen spelboom en geen aangepaste pay-offs: noemt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "F1.11-01-d",
+      "group_id": "F1.11-01",
+      "unit_id": "H4.4",
+      "treatment": "mentions",
+      "quote": "Ondernemers wijzen daarbij vaak naar de gemaakte verzonken kosten.",
+      "quote_page": 53,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.12-01-a",
+      "group_id": "F1.12-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "Binding is belangrijker dan flexibiliteit.",
+      "quote_page": 39,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.12-01-a",
+      "group_id": "F1.12-01",
+      "unit_id": "H3.4",
+      "treatment": "explains",
+      "quote": "Voor de aanbieders levert de binding op de lange termijn meer op dan prijsflexibiliteit op de korte termijn.",
+      "quote_page": 39,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "afruil binding en flexibiliteit",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "binding tegenover flexibiliteit (deels)",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Steekproef high: binding levert op lange termijn meer op dan flexibiliteit, met kartel als voorbeeld.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.12-01-b",
+      "group_id": "F1.12-01",
+      "unit_id": "H3.4",
+      "treatment": "practises",
+      "quote": "Een bindend contract kan ze tot samenwerking dwingen. Omdat kartelafspraken juridisch gezien niet mogen, is het afsluiten van een bindend contract een probleem.",
+      "quote_page": 39,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.2-01-a",
+      "group_id": "F1.2-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "Een simultaan spel wordt geanalyseerd met behulp van een opbrengstenmatrix of pay-off matrix.",
+      "quote_page": 37,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Term pay-off matrix ingevoerd met tabel 3.4 als beschreven voorbeeld (spelers SW/FD, prijzen, winsten): uitleg via figuur, economie-058.",
+      "note": "tweede citaat: Tabel 3.4 is een voorbeeld van zo'n matrix waarbij beide spelers meerdere keuzes hebben.",
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "F1.2-01-c",
+      "group_id": "F1.2-01",
+      "unit_id": "H3.3",
+      "treatment": "practises",
+      "quote": "In tabel 3.4 zijn beide bedrijven beter af als SW een prijs kiest van € 12,10 en Flavoured Drinks een prijs van € 12,00.",
+      "quote_page": 37,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.2-02-a",
+      "group_id": "F1.2-02",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "Een sequentieel spel kan worden geanalyseerd met behulp van een spelboom of beslisboom, een schema dat de volgorde van beslissen en de bijbehorende uitkomsten toont.",
+      "quote_page": 36,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "volgorde van beslissen en uitkomsten",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Steekproef high: spelboom gedefinieerd en figuur 3.2 als voorbeeld.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.2-02-a",
+      "group_id": "F1.2-02",
+      "unit_id": "H4.4",
+      "treatment": "mentions",
+      "quote": "cartoon \"De beslissingsboom van Henk Argeloos\".",
+      "quote_page": 53,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.3-01-a",
+      "group_id": "F1.3-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "In een sequentieel spel nemen de spelers na elkaar een beslissing. Bij een simultaan spel nemen de spelers de beslissing tegelijkertijd,",
+      "quote_page": 36,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Steekproef high: sequentieel vs simultaan uitgelegd; herhaald spel in het tweede citaat.",
+      "note": "tweede citaat: Het speelt ook mee of een spel eenmalig wordt gespeeld of herhaaldelijk. Steeds opnieuw zullen de aanbieders nadenken over de hoogte van de verkoopprijs.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.3-01-b",
+      "group_id": "F1.3-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "Het gevangenendilemma, een simultane spelsituatie waarbij het volgen van de dominante strategie door beide spelers leidt tot een suboptimaal Nash-evenwicht",
+      "quote_page": 35,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Het gevangenendilemma wordt als simultaan aangeduid, maar er wordt geen context geclassificeerd: noemt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "F1.3-01-c",
+      "group_id": "F1.3-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "Een sequentieel spel kan worden geanalyseerd met behulp van een spelboom of beslisboom",
+      "quote_page": 36,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Een simultaan spel wordt geanalyseerd met behulp van een opbrengstenmatrix of pay-off matrix.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.4-01-a",
+      "group_id": "F1.4-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "Deze cellen zijn de Nash-evenwichten, gegeven de keuze van de ander kan geen van beide spelers zich verbeteren.",
+      "quote_page": 37,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.4-01-b",
+      "group_id": "F1.4-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "De vraag voor elke speler is: Wat is mijn beste antwoord bij elke keuze van de ander?",
+      "quote_page": 37,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.4-01-c",
+      "group_id": "F1.4-01",
+      "unit_id": "H3.3",
+      "treatment": "practises",
+      "quote": "Flavoured Drinks weet ook dat Smaakwater dan zal reageren met een prijsverlaging van € 12,10 naar € 11,00",
+      "quote_page": 39,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": "pass: Steekproef high: het afwijken van FD vanuit de optimale situatie en de reactie van SW worden in het voorbeeld toegepast: practises.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.5-01-a",
+      "group_id": "F1.5-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "het volgen van de dominante strategie door beide spelers leidt tot een suboptimaal Nash-evenwicht",
+      "quote_page": 35,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Steekproef high: 'dominante strategie' wordt gebruikt, nergens gedefinieerd: noemt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.5-01-b",
+      "group_id": "F1.5-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "Op de korte termijn heeft een supermarkt altijd een prikkel om zijn winst te verhogen door klanten te trekken met lagere prijzen.",
+      "quote_page": 35,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.5-01-c",
+      "group_id": "F1.5-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "Een Nash-evenwicht geeft niet altijd het optimale resultaat.",
+      "quote_page": 37,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "suboptimaal: beiden slechter af",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "suboptimaal evenwicht, niet in gevangenendilemma",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Steekproef high: Nash-evenwichten vergeleken met de optimale uitkomst en 'suboptimaal' verklaard.",
+      "note": "tweede citaat: Bij beide Nash-evenwichten zijn beide spelers slechter af. Daarom noemen we dit resultaat suboptimaal.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.5-01-d",
+      "group_id": "F1.5-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "Het gevangenendilemma, een simultane spelsituatie waarbij het volgen van de dominante strategie door beide spelers leidt tot een suboptimaal Nash-evenwicht, is het bekendste voorbeeld.",
+      "quote_page": 35,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Ook bij concurrentie tussen supermarkten doet zich het gevangenendilemma voor. Hogere prijzen leiden tot de optimale situatie waarbij beiden een hogere winst behalen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.5-01-d",
+      "group_id": "F1.5-01",
+      "unit_id": "H4.3",
+      "treatment": "mentions",
+      "quote": "het voor beide bedrijven verleidelijk is om meer te produceren dan afgesproken.",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Steekproef high: verleiding om meer te produceren dan afgesproken, zonder gevangenendilemma te benoemen: noemt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.6-01-c",
+      "group_id": "F1.6-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "Als je goed hebt gekozen, zijn er twee cellen waarin beide getallen zijn onderstreept. Deze cellen zijn de Nash-evenwichten",
+      "quote_page": 37,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "meerdere evenwichten met best response",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.6-02-a",
+      "group_id": "F1.6-02",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "Een sequentieel spel kan worden geanalyseerd met behulp van een spelboom of beslisboom, een schema dat de volgorde van beslissen en de bijbehorende uitkomsten toont.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Spelboom met pay-offs (figuur 3.2) wordt alleen getoond; de tekst bepaalt nergens de keuze bij een laatste beslissingsknoop. Mentions is juist.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.6-02-b",
+      "group_id": "F1.6-02",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "Een sequentieel spel kan worden geanalyseerd met behulp van een spelboom of beslisboom, een schema dat de volgorde van beslissen en de bijbehorende uitkomsten toont.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Nash-evenwicht wordt alleen in de opbrengstenmatrix (tabel 3.4, best response) bepaald; geen terugredeneren in de spelboom. Mentions is juist.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.6-02-c",
+      "group_id": "F1.6-02",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "In een sequentieel spel nemen de spelers na elkaar een beslissing.",
+      "quote_page": 36,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Het sequentiele spel wordt gedefinieerd (spelers beslissen na elkaar), het idee van de eerste speler die het beste antwoord van de ander meeweegt niet; FD-anticipeert-op-SW gaat over het herhaalde simultane spel. Mentions (niet none) is verdedigbaar omdat de context van het criterium wordt benoemd; low blijft passend.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "F1.7-01-a",
+      "group_id": "F1.7-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "Door zelfbinding, waarbij een speler openlijk uitspreekt dat hij zich niet aan de dominante strategie zal houden,",
+      "quote_page": 36,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vastleggen en geloofwaardigheid",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vastleggen en geloofwaardigheid",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De zelfbinding moet dan wel geloofwaardig zijn, bijvoorbeeld door een negatieve consequentie te verbinden aan de dominante strategie.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.7-01-b",
+      "group_id": "F1.7-01",
+      "unit_id": "H3.4",
+      "treatment": "mentions",
+      "quote": "Een bindend contract kan ze tot samenwerking dwingen.",
+      "quote_page": 39,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": "tweezijdige afspraak",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": "tweezijdige afspraak",
+          "repaired": true
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "F1.7-01-c",
+      "group_id": "F1.7-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "kan een supermarkt de andere speler ervan overtuigen dat hij zijn prijzen niet verlaagt.",
+      "quote_page": 36,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.7-01-c",
+      "group_id": "F1.7-01",
+      "unit_id": "H3.4",
+      "treatment": "mentions",
+      "quote": "Een bindend contract kan ze tot samenwerking dwingen.",
+      "quote_page": 39,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": "tweezijdige afspraak",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": "tweezijdige afspraak",
+          "repaired": true
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "F1.7-01-d",
+      "group_id": "F1.7-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "In het voorbeeld van de supermarkten zagen we al de kracht van geloofwaardige zelfbinding.",
+      "quote_page": 39,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Verwijst terug naar zelfbinding zonder pay-offvergelijking: noemt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "F1.8-01-c",
+      "group_id": "F1.8-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "de sociale norm zegt dat het netjes is om je aan afspraken te houden.",
+      "quote_page": 39,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.9-01-c",
+      "group_id": "F1.9-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "Flavoured Drinks heeft een eenmalig voordeel als het zijn prijs vanuit de optimale situatie verlaagt van € 13,20 naar € 12,00.",
+      "quote_page": 39,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: heeft het bedrijf hier geen voordeel van en leidt het bovendien tot reputatieschade. Het terugkeren naar de optimale situatie wordt een stuk lastiger",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "G3.4-01-a",
+      "group_id": "G3.4-01",
+      "unit_id": "H3.4",
+      "treatment": "explains",
+      "quote": "In Nederland is de toezichthouder de Autoriteit Consument & Markt (ACM).",
+      "quote_page": 39,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "ACM als toezichthouder",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "ACM als toezichthouder",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Steekproef high: ACM en Europese Commissaris van Mededinging als toezichthouders, met hun rol.",
+      "note": "tweede citaat: Op Europees niveau houdt de Europese Commissaris van Mededinging streng toezicht.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G3.4-01-a",
+      "group_id": "G3.4-01",
+      "unit_id": "H4.3",
+      "treatment": "mentions",
+      "quote": "maar de mededingingsautoriteiten letten wel goed op of er geen misbruik wordt gemaakt van de marktmacht.",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Steekproef high: mededingingsautoriteiten genoemd (woordenlijst economie-070): noemt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G3.4-01-c",
+      "group_id": "G3.4-01",
+      "unit_id": "H3.4",
+      "treatment": "explains",
+      "quote": "De onderneming die als eerste geheime afspraken meldt, krijgt geen of een lage geldboete.",
+      "quote_page": 39,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kartels opsporen en beboeten",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "toezicht op kartels (marktmacht)",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Volgens de kartelwaakhond moet een boete zo hoog zijn om kartelvorming voldoende af te schrikken.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G3.4-01-c",
+      "group_id": "G3.4-01",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "de mededingingsautoriteiten letten wel goed op of er geen misbruik wordt gemaakt van de marktmacht.",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "misbruik marktmacht, niet informatievoorsprong",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "misbruik van marktmacht",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: misbruik marktmacht, niet informatievoorsprong; tweede citaat: Als het even kan, zorgen zij ervoor dat er meer concurrentie komt. Concurrentie werkt prijsverlagend en is daarom goed voor de consument.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    }
+  ],
+  "voided": [],
+  "findings": [
+    {
+      "criterion_id": "D2.2-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D2.2-02-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.11-01-a",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.11-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.11-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.11-01-d",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.12-01-b",
+      "unit_id": null,
+      "finding": "alleen geoefend"
+    },
+    {
+      "criterion_id": "F1.2-01-c",
+      "unit_id": null,
+      "finding": "alleen geoefend"
+    },
+    {
+      "criterion_id": "F1.3-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.4-01-c",
+      "unit_id": null,
+      "finding": "alleen geoefend"
+    },
+    {
+      "criterion_id": "F1.5-01-a",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.5-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.6-02-a",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.6-02-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.6-02-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.7-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.7-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.7-01-d",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.21-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.2-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.2-02-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.2-02-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.6-01-a",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.6-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.6-01-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.10-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.12-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "G3.4-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": "H4.2",
+      "finding": "buiten syllabus (geen koppeling)"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": "H4.4",
+      "finding": "buiten syllabus (geen koppeling)"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['D1.17-01', 'D2.2-02']: 'mo is de eerste afgeleide van to, dus mo = to', terwijl mk d…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['F1.10-01', 'F1.9-01']: 'flavoured drinks heeft een eenmalig voordeel als het zijn pr…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['F1.2-02', 'F1.6-02']: 'een sequentieel spel kan worden geanalyseerd met behulp van …'"
+    }
+  ]
+}

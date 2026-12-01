@@ -1,0 +1,28 @@
+{
+  "mode": "exercises",
+  "sample": "rebind K3: alle 6 links op de 19 scope-deelvragen uit 17_rebind_scope.json beoordeeld (geen steekproef)",
+  "links": [
+    {"criterion_id": "E1.3-01-b", "unit_id": "H1.3-opg1.10c", "verdict": "pass", "criterion_should_be": null, "bloom_should_be": null, "confidence_adjust": null,
+     "reason": "Antwoord: BC, omdat hij door hoge tijdsvoorkeur kiest voor lenen in plaats van sparen; uitleggen waarom sterke tijdsvoorkeur tot lenen leidt = begrijpen. Geen spel, dus geen F1.6-02."},
+    {"criterion_id": "F1.10-01-c", "unit_id": "H1.4-opg1.16e", "verdict": "pass", "criterion_should_be": null, "bloom_should_be": null, "confidence_adjust": null,
+     "reason": "Herhaald simultaan spel met bekend einde: het antwoord bouwt zelf de keten (vooruitlopen, steeds een week eerder) waardoor samenwerken geen evenwicht meer is; analyseren, gelijk aan 1.16c in de vorige verificatie. Geen spelboom, dus niet F1.6-02."},
+    {"criterion_id": "F1.6-01-a", "unit_id": "H1.5-opg1.17g", "verdict": "pass", "criterion_should_be": null, "bloom_should_be": null, "confidence_adjust": null,
+     "reason": "Antwoord bepaalt voor Het kikkertje met de getallen (1.200 > 800; 2.600 > 2.200) dat met reclame dominant is; uitkomst zelf bepaald = toepassen (economie-063). Simultaan spel in een matrix, geen F1.6-02-c; geen Nash-evenwicht gevraagd, geen F1.5-01-b."},
+    {"criterion_id": "F1.10-01-a", "unit_id": "H1.6-opg1.23c", "verdict": "pass", "criterion_should_be": null, "bloom_should_be": null, "confidence_adjust": null,
+     "reason": "Antwoord steunt op vergelding: verlaging door Marrill wordt beantwoord door Stokes, dus Marrill houdt de provisie constant zolang Stokes dat doet; begrijpen."},
+    {"criterion_id": "F1.10-01-c", "unit_id": "H1.6-opg1.23c", "verdict": "dispute", "criterion_should_be": null, "bloom_should_be": "begrijpen", "confidence_adjust": null,
+     "reason": "Criterium klopt (herhaald spel geeft samenwerken, eenmalig spel niet), maar de conclusie staat in de vraag ('Verklaar dat ... niet tot provisieverlaging zal besluiten') en het antwoord vergelijkt geen pay-offs over perioden: begrijpen (economie-063), zoals 1.22d."},
+    {"criterion_id": "H4.6-01-a", "unit_id": "H4.4-opg4.14b", "verdict": "pass", "criterion_should_be": null, "bloom_should_be": null, "confidence_adjust": null,
+     "reason": "economie-078 wijst 4.14b toe aan H4.6-01-a; het antwoord redeneert met het lagere gemiddelde percentage (alleen eerste schijf). Conclusie gegeven, geen berekening: begrijpen (economie-063). H4.6-03-c is alleen btw."}
+  ],
+  "missing_links": [],
+  "findings": [
+    {"unit_id": "H1.1-opg1.2a, H1.1-opg1.2b, H1.1-opg1.3a, H1.1-opg1.3c", "finding": "Geen link terecht: schaarste, alternatieve aanwendbaarheid en opofferingskosten zijn 'geen eindterm' (economie-051). Geen spel, dus geen F1.6-02."},
+    {"unit_id": "H1.2-opg1.7f, H1.2-opg1.7h", "finding": "Geen link terecht: 1.7f interpreteert het snijpunt van cumulatieve lijnen zonder rente, prijs van tijd of rendement van uitstel (dus niet E1.1/E1.2, economie-051); 1.7h noemt niet-financiele motieven, geen tijdsvoorkeur in het antwoord (niet E1.3)."},
+    {"unit_id": "H1.3-opg1.9d, H1.3-opg1.9e, H1.3-opg1.9f, H1.3-opg1.9g, H1.3-opg1.9h", "finding": "Geen link terecht: gewone budgetlijn tekenen, verschuiven en draaien, restant en opofferingskosten berekenen = 'geen eindterm' (economie-051); 'sparen' in 1.9e is geen intertemporele ruil (geen rente, geen nu/later)."},
+    {"unit_id": "H1.5-opg1.17b", "finding": "Geen link terecht: rekenen met de gewone budgetvergelijking (economie-051)."},
+    {"unit_id": "H4.3-opg4.11a, H4.7-opg4.22.9", "finding": "Geen link terecht: economie-077 punt 1 noemt 4.11a en 4.22.9 letterlijk als 'geen eindterm' (gewogen CPI, budgetonderzoek)."},
+    {"criterion_id": "F1.6-02-a, F1.6-02-b, F1.6-02-c", "finding": "Gat 'niet geoefend' is echt: geen tekstbestand van de lesbrief noemt spelboom, sequentieel spel of beslissingsboom; de herhaalde spellen (1.16e, 1.23c) zijn simultaan in een pay-off matrix."}
+  ],
+  "proposed_decisions": []
+}

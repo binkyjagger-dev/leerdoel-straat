@@ -1,0 +1,156 @@
+{
+  "revision_run": "20261201-1700-economie-vwo-2026-rev3",
+  "prev_run": "20261106-1009-koppel-lweo-economie-vwo-levensloop-2025-ext",
+  "criteria": {
+    "D1.12-01-c": "changed",
+    "F1.6-02-a": "new",
+    "F1.6-02-b": "new",
+    "F1.6-02-c": "new",
+    "H4.6-03-c": "changed",
+    "H5.2-01-b": "changed",
+    "H5.2-01-c": "changed",
+    "H5.3-01-a": "changed",
+    "I1.2-01-b": "changed"
+  },
+  "new_in_scope": [
+    "F1.6-02-a",
+    "F1.6-02-b",
+    "F1.6-02-c"
+  ],
+  "pairs": [
+    {
+      "criterion_id": "F1.6-02-a",
+      "unit_id": "H1.4",
+      "reason": "RK-b F1.6-02-a new, paragraph rank 1"
+    },
+    {
+      "criterion_id": "F1.6-02-a",
+      "unit_id": "H2.1",
+      "reason": "RK-b F1.6-02-a new, paragraph rank 3"
+    },
+    {
+      "criterion_id": "F1.6-02-a",
+      "unit_id": "H3.2",
+      "reason": "RK-b F1.6-02-a new, paragraph rank 2"
+    },
+    {
+      "criterion_id": "F1.6-02-b",
+      "unit_id": "H1.4",
+      "reason": "RK-b F1.6-02-b new, paragraph rank 1"
+    },
+    {
+      "criterion_id": "F1.6-02-b",
+      "unit_id": "H3.2",
+      "reason": "RK-b F1.6-02-b new, paragraph rank 2"
+    },
+    {
+      "criterion_id": "F1.6-02-b",
+      "unit_id": "H4.3",
+      "reason": "RK-b F1.6-02-b new, paragraph rank 3"
+    },
+    {
+      "criterion_id": "F1.6-02-c",
+      "unit_id": "H1.1",
+      "reason": "RK-b F1.6-02-c new, rank 5"
+    },
+    {
+      "criterion_id": "F1.6-02-c",
+      "unit_id": "H1.4",
+      "reason": "RK-b F1.6-02-c new, paragraph rank 1"
+    },
+    {
+      "criterion_id": "F1.6-02-c",
+      "unit_id": "H3.2",
+      "reason": "RK-b F1.6-02-c new, paragraph rank 2"
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "unit_id": "H1.2",
+      "reason": "RK-a H4.6-03-c changed"
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "unit_id": "H2.1",
+      "reason": "RK-a H4.6-03-c changed"
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "unit_id": "H2.2",
+      "reason": "RK-a H4.6-03-c changed"
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "unit_id": "H2.3",
+      "reason": "RK-a H4.6-03-c changed"
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "unit_id": "H3.2",
+      "reason": "RK-a H4.6-03-c changed"
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "unit_id": "H3.3",
+      "reason": "RK-a H4.6-03-c changed"
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "unit_id": "H4.1",
+      "reason": "RK-a H4.6-03-c changed"
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "unit_id": "H4.2",
+      "reason": "RK-a H4.6-03-c changed"
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "unit_id": "H4.4",
+      "reason": "RK-a H4.6-03-c changed"
+    }
+  ],
+  "per_paragraph": {
+    "H1.4": [
+      "F1.6-02-a",
+      "F1.6-02-b",
+      "F1.6-02-c"
+    ],
+    "H2.1": [
+      "F1.6-02-a",
+      "H4.6-03-c"
+    ],
+    "H3.2": [
+      "F1.6-02-a",
+      "F1.6-02-b",
+      "F1.6-02-c",
+      "H4.6-03-c"
+    ],
+    "H4.3": [
+      "F1.6-02-b"
+    ],
+    "H1.1": [
+      "F1.6-02-c"
+    ],
+    "H1.2": [
+      "H4.6-03-c"
+    ],
+    "H2.2": [
+      "H4.6-03-c"
+    ],
+    "H2.3": [
+      "H4.6-03-c"
+    ],
+    "H3.3": [
+      "H4.6-03-c"
+    ],
+    "H4.1": [
+      "H4.6-03-c"
+    ],
+    "H4.2": [
+      "H4.6-03-c"
+    ],
+    "H4.4": [
+      "H4.6-03-c"
+    ]
+  }
+}

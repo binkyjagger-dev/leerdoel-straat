@@ -1,0 +1,25 @@
+{
+  "scope": "rebind K2: 10 pairs of 12_rebind_scope.json; precision on all 4 linked pairs (no sampling), recall on the 6 unlinked pairs, gradation for D1.12-01-c and F1.6-02-a/b/c",
+  "links": [
+    {"criterion_id": "D1.12-01-c", "unit_id": "H1.4", "verdict": "pass", "treatment_should_be": null, "confidence_adjust": null,
+     "reason": "Tekst geeft de kant (kostenstijging links, daling rechts) en de omvang: P wordt P - kostenstijging, Qa = 2P - 50 wordt 2P - 70 (zelfde helling) en de lijn schuift in figuur 1.8 € 10 omhoog; dat is de evenwijdige verschuiving die de leerling tekent. 'Evenwijdig' staat er niet letterlijk (wel in H1.3, zie gradatie)."},
+    {"criterion_id": "F1.6-02-a", "unit_id": "H3.3", "verdict": "pass", "treatment_should_be": null, "confidence_adjust": null,
+     "reason": "Spelboom met pay-offs (figuur 3.2) wordt alleen getoond; de tekst bepaalt nergens de keuze bij een laatste beslissingsknoop. Mentions is juist."},
+    {"criterion_id": "F1.6-02-b", "unit_id": "H3.3", "verdict": "pass", "treatment_should_be": null, "confidence_adjust": null,
+     "reason": "Nash-evenwicht wordt alleen in de opbrengstenmatrix (tabel 3.4, best response) bepaald; geen terugredeneren in de spelboom. Mentions is juist."},
+    {"criterion_id": "F1.6-02-c", "unit_id": "H3.3", "verdict": "pass", "treatment_should_be": null, "confidence_adjust": null,
+     "reason": "Het sequentiele spel wordt gedefinieerd (spelers beslissen na elkaar), het idee van de eerste speler die het beste antwoord van de ander meeweegt niet; FD-anticipeert-op-SW gaat over het herhaalde simultane spel. Mentions (niet none) is verdedigbaar omdat de context van het criterium wordt benoemd; low blijft passend."}
+  ],
+  "missing_links": [],
+  "gradation_findings": [
+    {"criterion_id": "D1.12-01-c", "unit_id": "H1.3",
+     "finding": "eerdere uitleg in H1.3 (deels): 'Het aantal aanbieders neemt dan toe. Hierdoor verschuift de collectieve aanbodlijn evenwijdig naar rechts.' Dit noemt evenwijdig en de juiste kant voor een D1.12-factor, maar zonder grafiek of omvang van de verschuiving; geen volledige uitleg van het tekenen, dus leert blijft op H1.4. Het paar (D1.12-01-c, H1.3) heeft geen link en lag buiten de rebind-scope; overweeg een noemt-link (mentions) via R of teacher review. Let op: D1.12-01-c staat niet in scope_criteria van 12_candidates.json (geen per_criterion-lijst)."},
+    {"criterion_id": "F1.6-02-a", "unit_id": "H3.3",
+     "finding": "Geen eerdere uitleg (H1.1, H1.2, H3.1 bevatten geen spel/spelboom). In de paragraafteksten wordt terugredeneren nergens uitgelegd; de gap 'alleen genoemd' is echt voor deel A. Opgaven 3.9 (spelboom figuur 3.2, antwoord 'eerst maakt een speler een keuze ... daarna reageert de andere speler') en 3.11e-h in H3.3 bevatten spelbomen: deel B moet nagaan of die F1.6-02-a/b/c oefenen (oefent zonder uitleg)."},
+    {"criterion_id": "F1.6-02-b", "unit_id": "H3.3",
+     "finding": "Geen eerdere uitleg; gap 'alleen genoemd' echt voor de lopende tekst. Zie opgaven H3.3 3.9 en 3.11e-h en later H4.4 opgave 4.9 (spelboom) in deel B."},
+    {"criterion_id": "F1.6-02-c", "unit_id": "H3.3",
+     "finding": "Geen eerdere uitleg; H3.1 (kandidaat rang 2) gaat over marktaandeel van supermarkten, geen spel. Gap 'alleen genoemd' is echt."}
+  ],
+  "proposed_decisions": []
+}

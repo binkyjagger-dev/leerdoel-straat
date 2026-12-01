@@ -35,7 +35,7 @@ docs/             HANDLEIDING.md (one-page tutorial, Dutch) · HANDLEIDING-toets
 .claude/commands/ generate (/generate orchestrator) · koppel (/koppel orchestrator) · examen (/examen orchestrator, incl. E7 and --label) · toets (/toets; T0–T6)
 .claude/agents/   method-ingest mapping-judge mapping-verifier exercise-judge   (methode-straat; intake is shared, mapping mode)
 .claude/agents/   exam-ingest exam-judge exam-mechanist (E8)   (examen-straat; intake exam mode, mapping-verifier exam mode) · item-labeller (E7 exam mode, /toets T4 toets mode) · misconcept-proposer (T1b) toets-planner toets-writer toets-solver toets-verifier (toets-straat)
-scripts/mapping/  ocr_pdf ocr_images docx_text validate_method candidates gradation check_mappings export_mappings compare_baseline · part B: ex_candidates ex_merge check_ex_mappings export_exercises · koppel_extend (/koppel --extend, specs/13 §5)
+scripts/mapping/  ocr_pdf ocr_images docx_text validate_method candidates gradation check_mappings export_mappings compare_baseline · part B: ex_candidates ex_merge check_ex_mappings export_exercises · koppel_extend (/koppel --extend, specs/13 §5) · koppel_rebind (/koppel --rebind to a revision run, specs/13 §6)
 scripts/exam/     exam_text validate_exam exam_candidates exam_merge check_exam_mappings bank_add bank_export exam_sample bank_rebind (/examen --rebind to a revision run, specs/23 §6) (ecommon = shared helpers, reuses scripts/mapping) · E7: label_merge (--fields) check_labels bank_labels_add profile_build (lcommon) · specs/36: exam_metrics (B/metrics/) house_rules · specs/38 E8: tia_import (B/tia/) check_mechanisms
 scripts/toets/    kennis (specs/38: validate review merge report scope check-proposals set-focus record-use vocabulary mechanism-add) · patterns (catalogue) form_build validate_toets (order|blueprint|items|verification) · T2: blueprint_check blueprint_report blueprint_apply · T3: exam_examples items_check calc_check figures overlap_check · T4: student_build (--check-unchanged) solver_compare realized · specs/38: misconcept_cards misconcept_check variants_report blind_compare (kcommon; checks take --file for variants) · T6: export_toets (docmodel: md + python-docx) toetsbank_add (+ --history) · reuse_copy · specs/36: tasks (shared with exam_metrics) house_checks (IT8–IT11, RB, --budget) (tcommon toetsrun shares nlnum = shared helpers)
 subjects/<vak>/examenbank/  (examen-straat) register.json + links/<exam>.json + output/ — bound to one criteria run; see specs/25
@@ -107,6 +107,13 @@ python3 tests/run_kennis_fixture.py                  # exercise the specs/38 kno
 - EP2 (whole-exam sums) cannot run on a partial run; skipped in rebind, checked as RB1 at apply.
 - Mechanism cards carry the vraag's primary criteria; apply syncs them (RB3), then `kennis.py merge`. Dated backups (links/labels `*.<date>.json`) must not be rewritten.
 - Open: 2021-II v2 s1 keeps also_touches H4.6-03-c although v3 limits it to btw (verifier finding, no points); decision proposed on explaining kwantitatieve structurele werkloosheid in H5.3. No fixture test for bank_rebind yet.
+
+## Lessons from the economie koppel rebind to v3 (2026-12-01)
+- First `/koppel --rebind` (specs/13 §6) on the three current LWEO runs (Vraag en aanbod-ext, Levensloop-ext, Marktgedrag) into new `*-v3` runs. Part A: 36 pairs (26 paragraphs), part B: 60 sub-questions; 6 A/B part-A judges (one per method and letter, all paragraphs), 4 exercise judges, 5 verifiers, 4 repair judges. 0 differences outside the scope (checked by comparing 14_mappings).
+- Old judgements on scope pairs are left out of the copied A/B/R folders instead of being overridden by file order; new files are `<unit>.rb.json` (an extend run already has `.ext.json`).
+- Exercise judges read the earlier run's outcome for the same sub-questions although not asked to; add "do not open earlier runs" to every rebind judge prompt (done for the repair judges).
+- Marktgedrag's spelboom exercises (3.9c, 3.11f–h, 4.9c) moved from F1.11-01-b to F1.6-02; D1.12-01-c got its *leert* in H1.4. Levensloop has no sequential games: F1.6-02 stays a gap (open decision on scope).
+- Open: no fixture test for koppel_rebind; `steekproef*.md` still samples the whole run, not only the scope.
 
 ## Methode-straat ground rules (specs/10–15, decided 2026-10-22)
 - Links are criterion × paragraph; judges output treatment (explains/practises/mentions) + verbatim quote (≤ 25 words); the gradation is computed from book order (first explains = leert). Never let an agent set gradations.

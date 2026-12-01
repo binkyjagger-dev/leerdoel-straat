@@ -1,0 +1,5114 @@
+{
+  "links": [
+    {
+      "criterion_id": "E1.1-01-a",
+      "group_id": "E1.1-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Sparen en lenen zijn voorbeelden van ruilen over de tijd, ook wel intertemporele ruil genoemd.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "intertemporele ruil, zonder rente",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "intertemporele ruil, niet rente",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.1-01-a",
+      "group_id": "E1.1-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "De rente op een bepaald moment vertegenwoordigt de opbrengst (bij sparen) of de kosten (bij lenen) van ruilen over de tijd",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "tweede citaat: van ruilen over de tijd en wordt daarmee ook wel de marktprijs van tijd genoemd.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.1-01-b",
+      "group_id": "E1.1-01",
+      "unit_id": "H1.2",
+      "treatment": "mentions",
+      "quote": "Hoe hoger de tijdsvoorkeur des te hoger de rente zal zijn die deze consument bereid is te betalen over het geleende bedrag.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.1-01-b",
+      "group_id": "E1.1-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Daarnaast bestaat er ook een individuele prijs van tijd: het nadeel dat iemand ervaart van uitstel van consumptie.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Dit zou je kunnen vertalen in hoeveel procent iemand bereid is extra te betalen om nu te kunnen consumeren.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.1-01-d",
+      "group_id": "E1.1-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "Bij iemands beslissing om te sparen of te lenen wordt er een afweging gemaakt tussen zijn individuele prijs van tijd en de marktprijs van tijd.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.2-01-a",
+      "group_id": "E1.2-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Wie spaart, kan nu minder consumeren, maar in de toekomst juist meer.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass",
+      "note": "tweede citaat: Wie leent, kan nu meer consumeren, maar in de toekomst minder, omdat de lening dan terugbetaald moet worden.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.2-01-a",
+      "group_id": "E1.2-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Door te sparen vergroot je je toekomstige consumptiemogelijkheden (ten koste van je huidige consumptiemogelijkheden) en door te lenen vergroot je je huidige consumptiemogelijkheden",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.2-01-a",
+      "group_id": "E1.2-01",
+      "unit_id": "H4.1",
+      "treatment": "explains",
+      "quote": "Sparen betekent het niet consumeren van inkomen en is dus een vorm van ruilen over de tijd.",
+      "quote_page": 58,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen de spaarder",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen de spaarder",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: Sparen als niet consumeren en ruilen over de tijd is uitleg van de spaarderskant; de lener ontbreekt in de lopende tekst (de cartoon telt niet, economie-058). Herhaalt klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.2-01-b",
+      "group_id": "E1.2-01",
+      "unit_id": "H1.2",
+      "treatment": "mentions",
+      "quote": "In figuur 1.1 is te zien dat er periodes zijn waarin er geleend wordt en periodes waarin er gespaard wordt.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.2-01-b",
+      "group_id": "E1.2-01",
+      "unit_id": "H4.1",
+      "treatment": "mentions",
+      "quote": "EERST LENEN, DAN CONSUMEREN, DAN WEER LENEN",
+      "quote_page": 58,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.3-01-a",
+      "group_id": "E1.3-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Tijdsvoorkeur is de voorkeur van huidige consumptie boven toekomstige consumptie, oftewel hoe sterk is de behoefte om nu te consumeren.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.3-01-a",
+      "group_id": "E1.3-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "Hoe hoger iemands tijdsvoorkeur, des te hoger zal zijn individuele prijs van tijd zijn.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.3-01-b",
+      "group_id": "E1.3-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Als iemand een hoge tijdsvoorkeur heeft, vindt deze persoon het belangrijk om snel in zijn behoeften te voorzien.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Daardoor zal deze persoon sneller de keuze maken om te lenen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.3-01-b",
+      "group_id": "E1.3-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "Hoe hoger iemands tijdsvoorkeur, des te hoger zal zijn individuele prijs van tijd zijn.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.3-01-c",
+      "group_id": "E1.3-01",
+      "unit_id": "H3.1",
+      "treatment": "mentions",
+      "quote": "Mensen kiezen graag voor zekerheid en zijn risicomijdend oftewel risicoavers.",
+      "quote_page": 43,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Alleen de term risicoavers, geen vermogen vragen/aanbieden; noemt klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "E1.3-01-c",
+      "group_id": "E1.3-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "Beleggen is niet zonder risico. Bij de keuze van beleggers tussen de verschillende vormen van beleggen speelt risico-aversie een rol.",
+      "quote_page": 60,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.4-01-a",
+      "group_id": "E1.4-01",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "Een belegger verlangt ook een compensatie voor prijsstijgingen, bijvoorbeeld in de vorm van een hogere rente.",
+      "quote_page": 60,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "deels: compensatie voor inflatie",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "deels: compensatie voor inflatie",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: loopt de belegger het risico dat zijn vermogen reëel minder waard wordt door inflatie.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "E1.6-01-a",
+      "group_id": "E1.6-01",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "De reële waarde wordt ook wel koopkracht genoemd en geeft aan hoeveel goederen en diensten je met je nominale vermogen kunt kopen.",
+      "quote_page": 60,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Door inflatie verandert het vermogen in euro's gemeten, de nominale waarde, niet.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.6-01-b",
+      "group_id": "E1.6-01",
+      "unit_id": "H4.3",
+      "treatment": "practises",
+      "quote": "Dit betekent dat de reële waarde van de cao-lonen is gestegen met 0,96%.",
+      "quote_page": 61,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.6-01-c",
+      "group_id": "E1.6-01",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "Indexcijfer reële waarde = (indexcijfer nominale waarde / prijsindexcijfer) x 100",
+      "quote_page": 61,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "reëel indexcijfer berekenen",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "reëel indexcijfer berekenen",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Formule plus uitgewerkt voorbeeld (RIC = 105 / 104 x 100) leggen het reëel indexcijfer uit; geen eerdere uitleg in H1-H3.",
+      "note": "tweede citaat: In ons voorbeeld is de berekening van het reëel indexcijfer: RIC = 105 / 104 x 100 = 100,96.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.7-01-a",
+      "group_id": "E1.7-01",
+      "unit_id": "H1.2",
+      "treatment": "mentions",
+      "quote": "Tijdens de studieperiode investeert de laatverdiener in zijn menselijk kapitaal",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.7-01-b",
+      "group_id": "E1.7-01",
+      "unit_id": "H1.2",
+      "treatment": "mentions",
+      "quote": "Een investering in menselijk kapitaal is lonend voor het individu, maar ook de samenleving als geheel profiteert.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.7-01-d",
+      "group_id": "E1.7-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Hoe hoger het menselijk kapitaal, des te hoger ook de verdiencapaciteit: het bedrag dat iemand maximaal kan verdienen.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Een goed opgeleide bevolking is beter in staat te produceren en te concurreren met het buitenland",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.7-01-d",
+      "group_id": "E1.7-01",
+      "unit_id": "H2.3",
+      "treatment": "mentions",
+      "quote": "Ze worden minder geprikkeld om een (grotere) baan te zoeken of om via scholing te investeren in hun menselijk kapitaal.",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.8-01-a",
+      "group_id": "E1.8-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Een stroomgrootheid meet je altijd over een bepaalde periode.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Een voorraadgrootheid wordt gemeten op een bepaald moment.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "E1.8-01-b",
+      "group_id": "E1.8-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Een stroomgrootheid meet je altijd over een bepaalde periode.",
+      "quote_page": 8,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "inkomen en schuld/vermogen",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "resolved: Lopende tekst, geen opgave: 'inkomen per maand' (stroom) en 'schuld/vermogen op elk moment' (voorraad) zijn begrip + voorbeeld waarmee de indeling wordt uitgelegd (economie-056, deels: kapitaalgoederen/investeringen ontbreken).",
+      "note": "tweede citaat: Een voorraadgrootheid wordt gemeten op een bepaald moment. Iemand die een schuld (negatief vermogen) heeft, kan op elk moment de omvang van die schuld op dat moment bepalen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.10-01-a",
+      "group_id": "F1.10-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Gaat de ander mee in de nieuwe strategie, dan ontstaat er samenwerking. Gaat de ander niet mee dan wordt de oude niet-coöperatieve strategie hervat.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "samenwerken of terugvallen",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "deels: samenwerken en hervatten",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.10-01-c",
+      "group_id": "F1.10-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Ze gaan zich dan eerder coöperatief opstellen, omdat dan ook hun eigen opbrengst hoger wordt.",
+      "quote_page": 17,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kwalitatieve conclusie, zonder pay-offs",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kwalitatieve conclusie, zonder pay-offs",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": "resolved: Lopende tekst geeft het mechanisme: bij herhaling levert de dominante strategie niet de hoogste opbrengst, dus coöperatief opstellen 'omdat dan ook hun eigen opbrengst hoger wordt' - begrip + gevolg, economie-056 (noemt F1.10), deels: geen vergelijking van totale pay-offs. De Kunnen-lijst van H1 bevestigt dat dit hier uitgelegd wordt.",
+      "note": "tweede citaat: Omdat ze al eerder voor dezelfde keuze hebben gestaan, weten ze dat het volgen van de dominante strategie hen niet de hoogste opbrengst oplevert.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "F1.2-01-a",
+      "group_id": "F1.2-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Het resultaat dat bij elke keuze hoort, wordt ook wel de pay-off genoemd.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De mogelijke strategieën voor beide spelers: geen reclame maken of wel reclame maken.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.2-01-b",
+      "group_id": "F1.2-01",
+      "unit_id": "H1.4",
+      "treatment": "practises",
+      "quote": "Als beiden blijven zwijgen, krijgen ze alleen 3 jaar cel wegens verboden wapenbezit. Als beiden bekennen, gaan beiden 10 jaar de cel in.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.2-01-c",
+      "group_id": "F1.2-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "getallen links in elke cel geven de winst van Avanti weer, terwijl de (vetgedrukte) getallen rechts in elke cel de winst van Smash weergeven.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.3-01-a",
+      "group_id": "F1.3-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "beide spelers simultaan, dat wil zeggen gelijktijdig en zonder overleg, tussen twee strategieën moeten kiezen.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "simultaan en herhaald spel",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "simultaan en herhaald spel",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Als de situatie van een gevangenendilemma bij herhaling voorkomt, spreken we van een herhaald simultaan spel.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.3-01-b",
+      "group_id": "F1.3-01",
+      "unit_id": "H1.4",
+      "treatment": "practises",
+      "quote": "Er is dus geen overleg mogelijk over de te maken keuze, ze moeten simultaan kiezen.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "simultaan of herhaald",
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": "pass",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.4-01-a",
+      "group_id": "F1.4-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Het Nash-evenwicht geeft de uitkomst van een spel waarbij geen van de spelers zijn resultaat kan verbeteren, gegeven de keuze van de andere speler.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.4-01-b",
+      "group_id": "F1.4-01",
+      "unit_id": "H1.4",
+      "treatment": "practises",
+      "quote": "Het Nash-evenwicht waarin Avanti en Smash terecht zijn gekomen als ze beide kiezen voor hun dominante strategie, is een suboptimaal evenwicht",
+      "quote_page": 14,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "via dominante strategieën",
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": "pass: Oefent de beste-antwoordmethode in de uitwerking voor Avanti ('Als Smash ... kiest Avanti ...'); het citaat geeft alleen de conclusie en het controleren van een gegeven uitkomst wordt niet apart uitgelegd. Laag blijft terecht.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "F1.4-01-c",
+      "group_id": "F1.4-01",
+      "unit_id": "H1.4",
+      "treatment": "practises",
+      "quote": "Of is de prikkel om als enige te bekennen en daardoor 2 jaar minder gevangenisstraf te krijgen toch te groot?",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.5-01-a",
+      "group_id": "F1.5-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "spreken we van een dominante strategie: de strategie die het beste resultaat oplevert, ongeacht de keuze van de andere speler.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.5-01-b",
+      "group_id": "F1.5-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Conclusie: omdat Avanti, ongeacht de keuze van Smash, er steeds voor kiest om reclame te maken, is reclame maken de dominante strategie van Avanti.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Het Nash-evenwicht waarin Avanti en Smash terecht zijn gekomen als ze beide kiezen voor hun dominante strategie, is een suboptimaal evenwicht",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.5-01-c",
+      "group_id": "F1.5-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "is een suboptimaal evenwicht: het resultaat is voor beide spelers slechter dan bij een andere uitkomst van het spel.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass",
+      "note": "tweede citaat: Het optimale evenwicht wordt bereikt als beide clubs ervoor kiezen om geen reclame te maken",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.5-01-d",
+      "group_id": "F1.5-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Er is in de situatie van Avanti en Smash sprake van een gevangenendilemma, omdat aan de twee voorwaarden voor een gevangenendilemma zijn voldaan:",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: 2. Het Nash-evenwicht dat daardoor ontstaan is suboptimaal.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.6-01-a",
+      "group_id": "F1.6-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Omdat € 2.500 > € 1.900 kiest Avanti er dan voor om reclame te maken.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "speler met dominante strategie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "speler met dominante strategie",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": "resolved: De stap-voor-stap uitwerking 'Welke strategie zal Avanti kiezen? ... Conclusie' is de eerste en enige demonstratie van de methode om per speler de dominante strategie te bepalen (economie-056, deels: geval zonder dominante strategie ontbreekt).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.6-01-c",
+      "group_id": "F1.6-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "Het komt echter ook voor dat er meerdere Nash-evenwichten zijn",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.6-01-d",
+      "group_id": "F1.6-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Het komt echter ook voor dat er meerdere Nash-evenwichten zijn, waardoor de voorspelde uitkomst van het spel onzekerder is.",
+      "quote_page": 14,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "deels: zonder voorbeeld",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Begrip (meerdere Nash-evenwichten) + gevolg (voorspelde uitkomst onzekerder) in de lopende tekst; telt als uitleg volgens economie-056, deels.",
+      "note": "tweede citaat: Een evenwicht is een voorspelling van de uitkomst van het spel.",
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "F1.7-01-b",
+      "group_id": "F1.7-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "De wraak die volgt op het schenden van de afspraak weegt dan zwaarder dan een paar jaar extra gevangenisstraf.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "tweezijdige afspraak, zonder getallen",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kwalitatief, zonder getallen",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: zoals een contract tussen twee partijen met een boeteclausule voor als een van beiden zich niet aan de afspraak houdt.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.7-01-c",
+      "group_id": "F1.7-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "In dat geval zullen beide criminelen toch zwijgen, ook al is bekennen hun dominante strategie.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "tweezijdige afspraak, zonder matrix",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kwalitatief, zonder matrix",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.8-01-a",
+      "group_id": "F1.8-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Ook de invloed van normen en waarden kan ervoor zorgen dat spelers niet hun dominante strategie volgen.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "norm als reden tot samenwerking",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "deels: norm als nadeel",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass",
+      "note": "tweede citaat: Als een van de winkeliers niet bijdraagt, dan zal dat zijn reputatie bij de andere winkeliers geen goed doen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.8-01-c",
+      "group_id": "F1.8-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "kunnen sociale normen en reputaties van mensen of bedrijven ervoor zorgen dat de spelers zich coöperatief gedragen.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.9-01-a",
+      "group_id": "F1.9-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "sociale normen en reputaties van mensen of bedrijven",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F1.9-01-c",
+      "group_id": "F1.9-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "Omdat de winkeliers in het dorp elkaar allemaal kennen, is de kans klein dat er een winkelier is die meeliftersgedrag zal vertonen.",
+      "quote_page": 16,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Alleen het gevolg van elkaar kennen; geen afweging reputatie later versus pay-off nu. Noemt klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "F1.9-01-c",
+      "group_id": "F1.9-01",
+      "unit_id": "H3.1",
+      "treatment": "mentions",
+      "quote": "Voor bedrijven is het opbouwen van een goede reputatie daarom van belang.",
+      "quote_page": 43,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F2.3-01-a",
+      "group_id": "F2.3-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Dit profiteren van de inspanningen van anderen noemt men meeliftersgedrag of freeridergedrag.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Niet-vakbondsleden betalen geen contributie aan de vakbond, maar profiteren wel mee",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F2.3-01-c",
+      "group_id": "F2.3-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "Niet bijdragen betekent voor een individuele winkelier dat hij wel profiteert van een hogere opbrengst, maar dan zonder dat daar kosten tegenover staan.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Beschrijft het voordeel van niet bijdragen in woorden, geen matrix; noemt klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G1.1-01-a",
+      "group_id": "G1.1-01",
+      "unit_id": "H3.1",
+      "treatment": "mentions",
+      "quote": "Huishoudens zijn dagelijks bezig met ruiltransacties. Ze brengen altijd risico's en daarmee onzekerheden met zich mee.",
+      "quote_page": 43,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G1.1-01-a",
+      "group_id": "G1.1-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "een premie wordt betaald om de financiële schade die voortvloeit uit bepaalde risico's te dekken",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G1.1-01-a",
+      "group_id": "G1.1-01",
+      "unit_id": "H4.3",
+      "treatment": "mentions",
+      "quote": "Naast het risico dat de inleg verloren gaat, loopt de belegger het risico dat zijn vermogen reëel minder waard wordt door inflatie.",
+      "quote_page": 60,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G1.1-01-b",
+      "group_id": "G1.1-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "premie = kans op schade × het verwachte schadebedrag",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: de kans op schade 5% is, dan zal de verzekeraar een premie van 0,05 × € 1.000 = € 50",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G1.2-01-a",
+      "group_id": "G1.2-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "Mensen kiezen graag voor zekerheid en zijn risicomijdend oftewel risicoavers.",
+      "quote_page": 43,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen risicoavers (deels)",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen risicoavers omschreven",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G1.2-01-a",
+      "group_id": "G1.2-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Dat veel mensen vrij risicoavers zijn, bewijzen de maandelijkse uitgaven aan verzekeringen.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G1.2-01-a",
+      "group_id": "G1.2-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "vormen van beleggen speelt risico-aversie een rol",
+      "quote_page": 60,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G1.2-01-b",
+      "group_id": "G1.2-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Dat veel mensen vrij risicoavers zijn, bewijzen de maandelijkse uitgaven aan verzekeringen.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G2.1-01-a",
+      "group_id": "G2.1-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "niet gelijk verdeeld tussen de verkopende en de kopende partij, de ene partij beschikt vaak over meer informatie dan de andere partij.",
+      "quote_page": 43,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "informatietekort als asymmetrische informatie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "via asymmetrische informatie",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G2.1-01-a",
+      "group_id": "G2.1-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Een verzekeraar kent zijn klanten niet.",
+      "quote_page": null,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Alleen 'kent zijn klanten niet'; noemt klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "G2.1-01-b",
+      "group_id": "G2.1-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "Bij een tweedehands scooter kost het verkrijgen van de benodigde informatie meer tijd, moeite en eventueel geld, waardoor de transactiekosten van de ruil toenemen.",
+      "quote_page": 43,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass",
+      "note": "tweede citaat: Door informatie te verzamelen of een contract op te stellen, verminderen zij de mogelijke risico's. De transactiekosten nemen echter toe.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G2.1-01-b",
+      "group_id": "G2.1-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "De verzekeraar gaat op zoek naar deze verschillen door de klanten vragenlijsten te laten invullen",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Vragenlijsten van de verzekeraar = zoekkosten in een verzekeringscontext; noemt is verdedigbaar (geen uitleg, geen bepaling van kosten).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G2.1-01-c",
+      "group_id": "G2.1-01",
+      "unit_id": "H3.1",
+      "treatment": "practises",
+      "quote": "De koper van een tweedehands scooter steekt tijd in het vinden van de beste koop. De verkoper van de tweedehands scooter moet foto's maken",
+      "quote_page": 43,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "zoekkosten in voorbeeld",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vooral zoekkosten in voorbeeld",
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": "pass: Toepassing van transactiekosten (tijd, foto's, biedingen) op het scootervoorbeeld na de definitie; oefent klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "G2.2-01-a",
+      "group_id": "G2.2-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "niet gelijk verdeeld tussen de verkopende en de kopende partij, de ene partij beschikt vaak over meer informatie dan de andere partij.",
+      "quote_page": 43,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass",
+      "note": "tweede citaat: We spreken dan van asymmetrische informatie.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G2.2-01-a",
+      "group_id": "G2.2-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Als een verzekeraar een polis verkoopt, weet hij niet of hij een goed of een slecht risico in huis haalt.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "tweede citaat: De verzekerde kent dat risico veel beter, want hij kent zijn eigen gedrag. Er is sprake van informatieasymmetrie.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G2.2-01-b",
+      "group_id": "G2.2-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "Als kopers het verschil tussen hoge en lage kwaliteit niet kunnen zien, er is met andere woorden asymmetrische informatie",
+      "quote_page": 43,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G2.2-01-b",
+      "group_id": "G2.2-01",
+      "unit_id": "H3.2",
+      "treatment": "practises",
+      "quote": "De verzekerde kent dat risico veel beter, want hij kent zijn eigen gedrag.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G2.2-01-c",
+      "group_id": "G2.2-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "die tweedehands scooter blijkt thuis toch meer mankementen te hebben dan je in eerste instantie dacht.",
+      "quote_page": 43,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass",
+      "note": "tweede citaat: Om in te schatten welke risico's een bepaalde transactie met zich meebrengt, is informatie nodig.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G2.2-01-c",
+      "group_id": "G2.2-01",
+      "unit_id": "H3.2",
+      "treatment": "practises",
+      "quote": "Op de goede risico's kan de verzekeraar winst maken, maar op de slechte risico's maakt hij verlies.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": "tweede citaat: Tot welke groep een klant behoort weet de verzekeraar pas achteraf.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G3.2-02-a",
+      "group_id": "G3.2-02",
+      "unit_id": "H3.1",
+      "treatment": "mentions",
+      "quote": "Na enige tijd bestaat de markt nog slechts uit lemons. Akerlof noemde dit verschijnsel adverse selection.",
+      "quote_page": 43,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "resolved: Het Lemons-kader (telt als lopende tekst, economie-058) beschrijft alleen averechtse selectie op de automarkt; het criterium vraagt het verschil met moral hazard (voor/na het contract), dat pas in H3.2 staat ('Voor het afsluiten ... Is de verzekering eenmaal afgesloten ...').",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G3.2-02-a",
+      "group_id": "G3.2-02",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Voor het afsluiten van de verzekering speelt het probleem van de averechtse selectie.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "verzekeringscontext, zonder principaal-agent",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Is de verzekering eenmaal afgesloten dan kunnen de verzekerden moral hazard gaan vertonen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G4.1-01-a",
+      "group_id": "G4.1-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Dat veel mensen vrij risicoavers zijn, bewijzen de maandelijkse uitgaven aan verzekeringen.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G4.2-01-b",
+      "group_id": "G4.2-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Die premies moeten voldoende opleveren voor de uit te keren schadeclaims van de verzekerden en zijn daarnaast bestemd voor overige kosten en winst.",
+      "quote_page": null,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "quitte spelen per verzekerde",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Premies dekken schadeclaims, overige kosten en winst; 0,05 x EUR 1.000 = EUR 50 'om quitte te kunnen spelen' is het resultaat van de verzekeraar per verzekerde (economie-055), deels: geen groep polissen met kosten doorgerekend.",
+      "note": "tweede citaat: om quitte te kunnen spelen wat betreft de uit te keren schadeclaims",
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "G4.2-01-c",
+      "group_id": "G4.2-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Het risico dat de verzekerde in zijn eentje niet wil dragen, wordt bij verzekeren gespreid over een grote groep verzekerden.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G4.2-01-d",
+      "group_id": "G4.2-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "zal men steeds de afweging moeten maken of de kosten (de premies) opwegen tegen het financiële risico",
+      "quote_page": null,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Noemt alleen de afweging premie versus risico, geen beslissing met gegevens; noemt klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "G4.3-01-a",
+      "group_id": "G4.3-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Er is sprake van verplichte solidariteit. De overheid heeft de zorgverzekeraars een acceptatieplicht opgelegd.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De verzekeraar mag geen hogere premie vragen op grond van gezondheid en/of leeftijd. De premies zijn uniform",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G4.3-01-a",
+      "group_id": "G4.3-01",
+      "unit_id": "H3.3",
+      "treatment": "explains",
+      "quote": "De hoogte van deze premies is dus niet afhankelijk van het risico, maar van het inkomen. De verzekeringen zijn vastgelegd in wetten.",
+      "quote_page": 50,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "premie los van risico, wettelijk",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "premie los van risico, wettelijk",
+          "repaired": true
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "resolved: Gevonden in recall: 'De hoogte van deze premies is dus niet afhankelijk van het risico, maar van het inkomen. De verzekeringen zijn vastgelegd in wetten.' omschrijft (verplichte) solidariteit zonder de term; herhaalt na H3.2. Daarmee is H3.3 niet 'buiten syllabus'.",
+      "note": "tweede citaat: Bij een collectieve verzekering ben je automatisch via de wet verzekerd.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "G4.4-01-a",
+      "group_id": "G4.4-01",
+      "unit_id": "H3.1",
+      "treatment": "mentions",
+      "quote": "Akerlof noemde dit verschijnsel adverse selection.",
+      "quote_page": 43,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G4.4-01-a",
+      "group_id": "G4.4-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Door iedereen dezelfde premie in rekening te brengen, kunnen de goede risico's zich benadeeld voelen.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Op den duur blijven alleen de slechtste risico's over en verzekeren de goede risico's zich niet meer.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G4.4-01-b",
+      "group_id": "G4.4-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "De kosten per verzekerde nemen voor de verzekeraar toe waardoor de premie verhoogd moet worden.",
+      "quote_page": null,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Premiestijging door vertrek goede risico's alleen in woorden, geen berekening; noemt klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "G4.4-01-c",
+      "group_id": "G4.4-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Door deze zogenaamde collectieve dwang kunnen de goede risico's hun verzekering niet opzeggen en kan de gemiddelde premie laag blijven.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G4.4-01-c",
+      "group_id": "G4.4-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "Bij een collectieve verzekering ben je automatisch via de wet verzekerd.",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G4.4-01-d",
+      "group_id": "G4.4-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "Bij een collectieve verzekering ben je automatisch via de wet verzekerd.",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G4.5-01-a",
+      "group_id": "G4.5-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "De verzekerde weet immers dat hij een eventuele schade niet meer zelf hoeft te betalen, omdat de verzekeraar ervoor opdraait.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Dit gedrag is voor de verzekeraar vooraf niet zichtbaar en niet te controleren.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G4.5-01-b",
+      "group_id": "G4.5-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Om moral hazard tegen te gaan kunnen verzekeraars verschillende maatregelen nemen zoals het invoeren van een eigen risico,",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: de verzekerde draait zelf op voor het eerste deel van het schadebedrag",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G4.5-01-c",
+      "group_id": "G4.5-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Een eigen risico houdt in dat het eerste deel van het schadebedrag niet vergoed wordt",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.1-01-b",
+      "group_id": "G5.1-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "is het risico dat je je spaargeld verliest heel klein. Bij aandelen is het risico een stuk groter.",
+      "quote_page": 60,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: In het algemeen geldt: hoe hoger het risico van een belegging, hoe hoger het potentiële rendement.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.1-01-c",
+      "group_id": "G5.1-01",
+      "unit_id": "H3.1",
+      "treatment": "mentions",
+      "quote": "Mensen kiezen graag voor zekerheid en zijn risicomijdend oftewel risicoavers.",
+      "quote_page": 43,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.1-01-c",
+      "group_id": "G5.1-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "hoe hoger het risico van een belegging, hoe hoger het potentiële rendement",
+      "quote_page": 59,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.2-01-a",
+      "group_id": "G5.2-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "Als je spaargeld of obligaties bezit, ontvang je rente. Bezit je aandelen, dan ontvang je dividend.",
+      "quote_page": 59,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vergoeding, zonder rangorde faillissement",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vergoeding, niet rangorde faillissement",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Hoewel obligaties minder in koers schommelen dan aandelen, kan er dus ook koerswinst of -verlies mee gemaakt worden.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.2-01-a",
+      "group_id": "G5.2-01",
+      "unit_id": "H4.4",
+      "treatment": "mentions",
+      "quote": "Over het inkomen uit de aandelen, het dividend, moet belasting worden betaald.",
+      "quote_page": 63,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Noemt klopt: dividend staat er als belast inkomen, zonder vergelijking met obligaties.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.2-01-b",
+      "group_id": "G5.2-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "Een onderneming kan dividend uitkeren, maar is dat niet verplicht. Ook kan het aandeel minder waard worden.",
+      "quote_page": 60,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "risicoverschil aandeel en obligatie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "waarom aandeel risicovoller is",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Beleggen in obligaties is minder risicovol: obligatiehouders hebben recht op een afgesproken rentepercentage.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.2-01-c",
+      "group_id": "G5.2-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "Rendement bestaat enerzijds uit koerswinst, maar anderzijds uit het inkomen uit vermogen dat je met de belegging verdient.",
+      "quote_page": 59,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "opbouw rendement, geen berekening",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "samenstelling rendement, geen berekening",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Bezit je aandelen, dan ontvang je dividend.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.2-01-c",
+      "group_id": "G5.2-01",
+      "unit_id": "H4.4",
+      "treatment": "mentions",
+      "quote": "Bereken het totale inkomen uit vermogen: tel al het in dat jaar behaalde rendement bij elkaar op.",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.2-01-d",
+      "group_id": "G5.2-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "Bij de keuze van beleggers tussen de verschillende vormen van beleggen speelt risico-aversie een rol.",
+      "quote_page": 60,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "risico-aversie bij beleggingskeuze",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "risicohouding, niet beleggingshorizon",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H1.1-02-a",
+      "group_id": "H1.1-02",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Loon en winst uit een eigen zaak noemen we arbeidsinkomen. Daarnaast bestaat 6,5% van het gemiddelde huishoudinkomen uit inkomen uit vermogen, zoals bijvoorbeeld rente",
+      "quote_page": 23,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "loon, winst, rente indelen",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "loon, winst, rente indelen",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: In box 2 en box 3 gaat het om het belasten van inkomen wat verdiend wordt uit vermogen: het kapitaalinkomen.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "H1.1-02-a",
+      "group_id": "H1.1-02",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "De primaire inkomens bestaan uit arbeidsinkomens (loon en winst zelfstandigen) en kapitaalinkomens.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: Precies de indeling loon/winst zelfstandigen = arbeidsinkomen, rente/huur/pacht/winst aandelen = kapitaalinkomen; zie wel gradatie: H2.1 legt arbeids- versus kapitaalinkomen eerder uit.",
+      "note": "tweede citaat: Kapitaalinkomens zijn inkomens die ontstaan uit vermogen, zoals winst uit aandelenbezit, rente op spaargeld, huur uit de verhuur van bijvoorbeeld gebouwen en pacht",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H1.1-02-a",
+      "group_id": "H1.1-02",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "Deze rente, dividend, huur en pacht vormen samen het kapitaalinkomen.",
+      "quote_page": 59,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kapitaalkant: rente, dividend, huur, pacht",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kapitaalkant: rente, dividend, huur, pacht",
+          "repaired": true
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: kapitaalkant: rente, dividend, huur, pacht; tweede citaat: Het zijn primaire inkomens omdat ze worden verdiend door de inzet van een productiefactor, namelijk kapitaal.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "H1.1-02-a",
+      "group_id": "H1.1-02",
+      "unit_id": "H4.4",
+      "treatment": "explains",
+      "quote": "Het inkomen uit vermogen is het rendement op dat vermogen. Bij rendement moet je denken aan rente, dividend, huur en pacht",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "bestanddelen van kapitaalinkomen",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen de kapitaalinkomen-kant",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: bestanddelen van kapitaalinkomen; tweede citaat: Het inkomen uit vermogen: het kapitaalinkomen, wordt belast in de andere twee boxen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H2.4-01-b",
+      "group_id": "H2.4-01",
+      "unit_id": "H2.3",
+      "treatment": "mentions",
+      "quote": "Dit heeft een negatieve invloed op het aantal en de productiviteit van werkenden.",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H3.4-01-b",
+      "group_id": "H3.4-01",
+      "unit_id": "H1.1",
+      "treatment": "mentions",
+      "quote": "Zonlicht is een voorbeeld van een vrij goed, net als regen of wind.",
+      "quote_page": 6,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "resolved: H1.1 legt vrije versus schaarse goederen uit (buiten syllabus, economie-051); welzijn versus brede welvaart komt niet voor, 'zonlicht' is alleen het voorbeeld.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.1-01-a",
+      "group_id": "H4.1-01",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "De huishoudens worden hierbij eerst gerangschikt van laag inkomen naar hoog inkomen en verdeeld in bijvoorbeeld 5 groepen van 20%.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass",
+      "note": "tweede citaat: De lorenzcurve is een grafiek met op de horizontale as de huishoudens in procenten van het totaal aantal huishoudens en op de verticale as",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.1-01-b",
+      "group_id": "H4.1-01",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "de oppervlakte van A wordt gedeeld door de oppervlakte van A + B.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "berekeningswijze A/(A+B)",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.1-01-c",
+      "group_id": "H4.1-01",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "Naarmate de lorenzcurve verder van de diagonaal af komt te liggen, neemt oppervlakte A toe en stijgt de waarde van de Gini-coëfficiënt.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De Gini-coëfficiënt is dan dus ook 0.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.1-02-a",
+      "group_id": "H4.1-02",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "wordt de verhouding berekend tussen het inkomensaandeel van de 20% hoogste inkomens en het inkomensaandeel van de 20% laagste inkomens",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Zo heb je een indeling in percentielen (1%-groepen), decielen (10%-groepen), kwintielen (20%-groepen) en kwartielen (25%-groepen).",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.1-02-b",
+      "group_id": "H4.1-02",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "80/20-ratio = inkomensaandeel 20% hoogste inkomens / inkomensaandeel 20% laagste inkomen",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "formule, zonder rekenvoorbeeld",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "berekenen uit inkomensaandelen",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.1-02-c",
+      "group_id": "H4.1-02",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "Een 80/20-ratio van 5,5 geeft weer dat het aandeel in het totale inkomen van de hoogste 20% huishoudens 5,5 keer zo hoog is",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "betekenis van één waarde",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "interpretatie van de hoogte",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.2-01-a",
+      "group_id": "H4.2-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "overdrachtsinkomens, omdat ze bestaan uit geld dat door de overheid wordt overgedragen van de belasting- en premiebetaler naar de uitkerings- en toeslaggerechtigde",
+      "quote_page": 23,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.2-01-a",
+      "group_id": "H4.2-01",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "Inkomens die ontstaan omdat arbeid of kapitaal in het productieproces wordt gebruikt, noemen we primaire inkomens.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Het inkomen dat een huishouden uiteindelijk overhoudt nadat de overheid inkomstenbelasting (inclusief sociale premies) heeft geheven en inkomensoverdrachten heeft uitbetaald heet het secundair inkomen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.2-01-a",
+      "group_id": "H4.2-01",
+      "unit_id": "H2.3",
+      "treatment": "mentions",
+      "quote": "voornamelijk terechtkomen bij de mensen met geen of een laag primair inkomen",
+      "quote_page": 34,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.2-01-a",
+      "group_id": "H4.2-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "Het zijn primaire inkomens omdat ze worden verdiend door de inzet van een productiefactor, namelijk kapitaal.",
+      "quote_page": 59,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "primair inkomen uit kapitaal",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: Het citaat geeft de reden waarom kapitaalinkomen primair inkomen is (inzet van een productiefactor); dat is uitleg, geen losse term. Deels: secundair inkomen ontbreekt (economie-056). Herhaalt klopt, leert staat in H2.2.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "H4.2-01-c",
+      "group_id": "H4.2-01",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "De overdrachtsinkomens zorgen ervoor dat de verdeling van de bruto-inkomens gelijker is dan de verdeling van de primaire inkomens.",
+      "quote_page": null,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "uitkeringen maken verdeling gelijker",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Overdrachtsinkomens maken de verdeling van het bruto- (totaal) inkomen gelijker dan die van het primaire inkomen: de uitkeringshelft, begrip + gevolg (economie-056, deels: kapitaalinkomen ongelijker ontbreekt).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "H4.2-01-d",
+      "group_id": "H4.2-01",
+      "unit_id": "H2.2",
+      "treatment": "mentions",
+      "quote": "Het progressieve belastingstelsel zorgt er vervolgens voor dat de verdeling van de secundaire inkomens gelijker is dan de verdeling van de bruto-inkomens.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.3-01-a",
+      "group_id": "H4.3-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Het vermogen is negatief als er meer schulden dan bezittingen zijn en positief als er meer bezittingen dan schulden zijn.",
+      "quote_page": 8,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "saldo, zonder voorbeelden",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "saldo bezittingen en schulden",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.3-01-a",
+      "group_id": "H4.3-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "Directe belastingen worden geheven over inkomen en vermogen.",
+      "quote_page": 27,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.3-01-a",
+      "group_id": "H4.3-01",
+      "unit_id": "H4.1",
+      "treatment": "explains",
+      "quote": "Iemands vermogen is de waarde van zijn bezittingen minus de waarde van zijn schulden op een bepaald moment.",
+      "quote_page": 58,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: De definitie staat letterlijk in de tekst; de voorbeelden staan in het tweede citaat. Herhaalt klopt naast H1.2.",
+      "note": "tweede citaat: Het gaat ook om de waarde van de eigen woning, beleggingen, cryptomunten en een eventuele tweede woning.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.3-01-a",
+      "group_id": "H4.3-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "Stijgt de koers van je belegging dan stijgt de waarde van je vermogen.",
+      "quote_page": 59,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Noemt klopt: de waarde van het vermogen komt voor bij de koersstijging, zonder omschrijving van vermogen.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "H4.3-01-a",
+      "group_id": "H4.3-01",
+      "unit_id": "H4.4",
+      "treatment": "explains",
+      "quote": "De bezittingen in box 3 bestaan uit: banktegoeden en spaargeld, beleggingen, onroerende zaken en overige bezittingen zoals cryptomunten. Eventuele schulden worden van de bezittingen afgetrokken.",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vermogen in box 3",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vermogen in box 3",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: vermogen in box 3",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.3-01-a",
+      "group_id": "H4.3-01",
+      "unit_id": "H4.5",
+      "treatment": "practises",
+      "quote": "huishoudens met de laagste vermogens hebben samen meer schulden dan bezittingen. Per saldo heeft deze groep een negatief vermogen van 35 miljard euro.",
+      "quote_page": 65,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.3-01-b",
+      "group_id": "H4.3-01",
+      "unit_id": "H4.1",
+      "treatment": "explains",
+      "quote": "Negatieve inkomens komen niet of nauwelijks voor, maar negatieve vermogens wel.",
+      "quote_page": 58,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen negatief vermogen",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "negatief vermogen als oorzaak",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De vermogensverschillen tussen gezinnen zijn een stuk groter dan de inkomensverschillen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.3-01-b",
+      "group_id": "H4.3-01",
+      "unit_id": "H4.5",
+      "treatment": "explains",
+      "quote": "De vermogensverschillen laten zich deels verklaren door de levensloop. Jonge mensen tot ongeveer 25 jaar hebben nauwelijks vermogen.",
+      "quote_page": 66,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "verklaring via levensloop",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "verklaring vermogensverschillen via levensloop",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: Levensloop als verklaring van vermogensverschillen is uitleg; economie-079 laat -b bij een verklaring toe. Deels: de vergelijking met inkomen staat in H4.1, niet hier.",
+      "note": "breidt uit: verklaring via levensloop; tweede citaat: Dat wordt pas opgebouwd in de loop der jaren. De hoogste vermogens zijn dan ook te vinden bij de gepensioneerden: de 65-plussers.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.3-01-c",
+      "group_id": "H4.3-01",
+      "unit_id": "H4.5",
+      "treatment": "practises",
+      "quote": "rijkste 10 procent huishoudens 1.344 miljard euro aan vermogen (inclusief eigen woning) in handen. Dat komt overeen met 54 procent van het totale vermogen.",
+      "quote_page": 65,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "maatstaf op vermogen, zonder inkomen",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "maatstaf voor vermogen, zonder inkomensvergelijking",
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": "pass: Past de maatstaf uit het criterium (aandeel 10% rijkste) toe op gegevens en valt volgens economie-079 onder H4.3-01-c. Deels: de vergelijking met de inkomensongelijkheid ontbreekt in H4.5, dus oefent en niet uitleg.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.4-01-a",
+      "group_id": "H4.4-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "We spreken dan van nivellering, de verhouding hoog inkomen/laag inkomen neemt dan af.",
+      "quote_page": 26,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Hierdoor worden de relatieve inkomensverschillen na belastingheffing juist groter. We spreken dan van denivellering.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.4-01-a",
+      "group_id": "H4.4-01",
+      "unit_id": "H2.2",
+      "treatment": "mentions",
+      "quote": "Een deel van deze inkomensongelijkheid wordt verminderd door de nivellerende werking van het progressieve belastingstelsel.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.4-01-b",
+      "group_id": "H4.4-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "De heffingskorting werkt dan nivellerend, ook als die voor iedereen in euro's even hoog is.",
+      "quote_page": 27,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "via gelijke heffingskorting",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "via gelijke heffingskorting",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.4-01-d",
+      "group_id": "H4.4-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "maar voor lagere inkomens is die daling procentueel gezien groter dan voor hogere inkomens, waardoor het gemiddelde belastingtarief voor de lagere inkomens sterker afneemt.",
+      "quote_page": 27,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "kwalitatief, zonder berekening",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "redenering, zonder berekening",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.5-01-a",
+      "group_id": "H4.5-01",
+      "unit_id": "H2.3",
+      "treatment": "explains",
+      "quote": "Belasting op inkomen uit arbeid leidt ertoe dat werken minder loont, waardoor mensen zich minder gaan inspannen om een arbeidsinkomen te verwerven.",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "werken en scholing",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "prikkel tot werken en scholing",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Daarnaast kunnen toeslagen er ook voor zorgen dat iemand die bijvoorbeeld meer uren gaat werken er financieel nauwelijks op vooruit gaat.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.5-01-d",
+      "group_id": "H4.5-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "De arbeidskorting is alleen voor werkenden en is ingevoerd om werken aantrekkelijker te maken.",
+      "quote_page": 24,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.5-01-d",
+      "group_id": "H4.5-01",
+      "unit_id": "H2.3",
+      "treatment": "explains",
+      "quote": "Als een verhoging van de uitkeringen of een belastingverhoging er bijvoorbeeld toe leidt dat mensen minder gaan werken, dan wordt arbeid minder optimaal ingezet",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "afruil via werkprikkel",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "wanneer afruil optreedt",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Dit dilemma betreft de afruil (afweging) tussen doelmatigheid en rechtvaardigheid.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-01-a",
+      "group_id": "H4.6-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Het marginale belastingtarief geeft aan hoeveel procent belasting je moet betalen over een euro extra inkomen.",
+      "quote_page": 27,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Gemiddelde belastingtarief of gemiddelde belastingdruk = (te betalen belasting / bruto arbeidsinkomen) × 100%",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-01-a",
+      "group_id": "H4.6-01",
+      "unit_id": "H4.4",
+      "treatment": "mentions",
+      "quote": "Box 3 heeft geen schijventarief. Over het hele belastbaar inkomen uit vermogen wordt hetzelfde percentage betaald.",
+      "quote_page": 64,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Noemt klopt: de tekst zegt dat box 3 één percentage heeft, maar berekent geen gemiddeld of marginaal tarief. De koppeling aan 4.14b en 4.31 uit economie-078 geldt voor deel B.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "H4.6-01-b",
+      "group_id": "H4.6-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "We spreken dan van een progressief belastingstelsel, een belastingstelsel waarbij het gemiddelde belastingtarief stijgt als het inkomen toeneemt.",
+      "quote_page": 26,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass",
+      "note": "tweede citaat: Als het gemiddelde belastingtarief daalt bij een stijgend inkomen, dan spreken we van een degressief belastingstelsel.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-01-b",
+      "group_id": "H4.6-01",
+      "unit_id": "H2.2",
+      "treatment": "mentions",
+      "quote": "Het progressieve belastingstelsel zorgt er vervolgens voor dat de verdeling van de secundaire inkomens gelijker is",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-01-c",
+      "group_id": "H4.6-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Als een vlaktaks wordt gecombineerd met een heffingskorting, dan wordt het belastingstelsel alsnog progressief. Ook als die heffingskorting voor iedereen even hoog is.",
+      "quote_page": 27,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Indien een belastingstelsel slechts één marginaal tarief voor elk inkomen kent, spreken we van een vlaktaks.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-02-a",
+      "group_id": "H4.6-02",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Nadat je de bijtellingen bij het bruto-arbeidsinkomen hebt geteld en de aftrekposten ervan af hebt gehaald, krijg je het belastbaar inkomen.",
+      "quote_page": 24,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Een heffingskorting is een korting op het te betalen belastingbedrag.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-02-a",
+      "group_id": "H4.6-02",
+      "unit_id": "H4.4",
+      "treatment": "mentions",
+      "quote": "Er zijn ook geen extra heffingskortingen van toepassing.",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-02-b",
+      "group_id": "H4.6-02",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Over het belastbaar inkomen wordt aan de hand van het schijventarief het berekende belastingbedrag berekend.",
+      "quote_page": 24,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: belasting 3e schijf: 0,495 × (€ 82.400 – € 76.817) = € 2.763",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-02-b",
+      "group_id": "H4.6-02",
+      "unit_id": "H4.4",
+      "treatment": "explains",
+      "quote": "Bereken de te betalen belasting: tarief × het belastbaar inkomen uit vermogen.",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "belasting in box 3",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "box 3-berekening",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: Stappenplan en voorbeeld leggen de box 3-berekening uit, conform economie-078. Dat besluit vraagt de opmerking 'deels: box 2/3, zonder aftrekposten en heffingskortingen'; die ontbreekt in de note van de link. Buiten de steekproef.",
+      "note": "tweede citaat: Box 3 heeft geen schijventarief. Over het hele belastbaar inkomen uit vermogen wordt hetzelfde percentage betaald.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-02-c",
+      "group_id": "H4.6-02",
+      "unit_id": "H2.3",
+      "treatment": "explains",
+      "quote": "De belastingwig is het verschil tussen de loonkosten die een werkgever kwijt is aan een werknemer en het nettoloon dat een werknemer daarvan overhoudt",
+      "quote_page": 33,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "definitie, geen rekenvoorbeeld",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-02-d",
+      "group_id": "H4.6-02",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "De invoering van de heffingskorting zorgt er weliswaar voor dat het te betalen belastingbedrag in euro's bij lagere en hogere inkomens evenveel daalt",
+      "quote_page": 27,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Alleen de heffingskortingshelft; aftrekpost/marginaal tarief ontbreekt; economie-059: belastingvoordeel alleen via opgaven.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-02-d",
+      "group_id": "H4.6-02",
+      "unit_id": "H4.4",
+      "treatment": "mentions",
+      "quote": "Er zijn ook geen extra heffingskortingen van toepassing.",
+      "quote_page": 64,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Noemt klopt: de term heffingskorting komt voor, het verschil in besparing tussen aftrekpost en heffingskorting niet.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "H4.6-03-a",
+      "group_id": "H4.6-03",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Box 1 betreft het belasten van inkomen verdiend uit werk en woning: het arbeidsinkomen.",
+      "quote_page": 23,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De inkomstenbelasting is een voorbeeld van een directe belasting, evenals de winstbelasting die bedrijven betalen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-03-a",
+      "group_id": "H4.6-03",
+      "unit_id": "H2.3",
+      "treatment": "mentions",
+      "quote": "We beperken ons hier tot de belastingheffing in box 1, dus belasting op werk en woning.",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-03-a",
+      "group_id": "H4.6-03",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "gefinancierd met (sociale) premies die de bevolking afdraagt via de inkomstenbelasting in de eerste schijf van box 1",
+      "quote_page": 50,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Box 1/inkomstenbelasting als term bij de financiering van premies; geen indeling van belastingen. Noemt klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "H4.6-03-a",
+      "group_id": "H4.6-03",
+      "unit_id": "H4.4",
+      "treatment": "explains",
+      "quote": "In het Nederlandse belastingstelsel wordt het inkomen ingedeeld in drie soorten en belast in drie bijbehorende 'boxen' voor de inkomstenbelasting.",
+      "quote_page": 63,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "arbeid en vermogen (boxen)",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "indeling in boxen",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: De indeling in boxen is volgens economie-078 de indeling van dit criterium; de tekst benoemt per box wat belast wordt.",
+      "note": "tweede citaat: De belasting over het inkomen uit sparen en beleggen wordt ook wel de vermogensrendementsheffing genoemd.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-03-b",
+      "group_id": "H4.6-03",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Directe belastingen worden geheven over inkomen en vermogen.",
+      "quote_page": 27,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Indirecte belastingen zijn belastingen die geheven worden over de aankoop van goederen en diensten en worden ook wel kostprijsverhogende belastingen genoemd.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "group_id": "H4.6-03",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "Voorbeelden van indirecte belastingen zijn de btw, accijnzen op bijvoorbeeld alcohol en tabak, wegenbelasting en energiebelasting.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: 'btw' komt als voorbeeld van indirecte belasting voor zonder prijs exclusief/inclusief btw of berekening; noemt is juist (de indeling zelf hoort bij H4.6-03-a).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.6-03-d",
+      "group_id": "H4.6-03",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "bij stijgende inkomens neem de druk van de indirecte belastingen af. Dit wordt veroorzaakt door het gegeven dat hogere inkomens gemiddeld genomen een kleiner deel",
+      "quote_page": 28,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.7-01-a",
+      "group_id": "H4.7-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "overdrachtsinkomens, omdat ze bestaan uit geld dat door de overheid wordt overgedragen van de belasting- en premiebetaler naar de uitkerings- en toeslaggerechtigde",
+      "quote_page": 23,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.7-01-a",
+      "group_id": "H4.7-01",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "De overheid bemoeit zich uitdrukkelijk met de inkomensongelijkheid door het verdiende primaire inkomen te herverdelen.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "herverdeling, niet verzekering",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen herverdeling",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Herverdeling van het primaire inkomen om ongelijkheid te verminderen; deels (verzekering ontbreekt), economie-056.",
+      "note": "tweede citaat: Maar de overheid heeft nog meer instrumenten om te zorgen voor minder inkomensongelijkheid, namelijk het verstrekken van sociale uitkeringen en toeslagen",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.7-01-a",
+      "group_id": "H4.7-01",
+      "unit_id": "H2.3",
+      "treatment": "explains",
+      "quote": "Uitkeringen en toeslagen verminderen de inkomensongelijkheid, omdat deze voornamelijk terechtkomen bij de mensen met geen of een laag primair inkomen",
+      "quote_page": 34,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "omschrijving herverdeling",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: Omschrijft herverdeling expliciet als van hoge naar lage primaire inkomens ('terechtkomen bij ... geen of een laag primair inkomen, ... betaald door ... hoog'); uitleg, herhaalt na H2.2.",
+      "note": "breidt uit: omschrijving herverdeling",
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "H4.7-01-a",
+      "group_id": "H4.7-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Het risico dat de verzekerde in zijn eentje niet wil dragen, wordt bij verzekeren gespreid over een grote groep verzekerden.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.7-01-a",
+      "group_id": "H4.7-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "De werknemersverzekeringen gelden alleen voor mensen in loondienst, dus niet voor zelfstandigen, en zijn allemaal bedoeld als dekking bij inkomensverlies.",
+      "quote_page": 50,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Werknemersverzekeringen als dekking bij inkomensverlies raakt 'verzekering', maar omschrijft herverdeling/verzekering niet; noemt klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "H4.7-01-b",
+      "group_id": "H4.7-01",
+      "unit_id": "H2.2",
+      "treatment": "mentions",
+      "quote": "namelijk het verstrekken van sociale uitkeringen en toeslagen (overdrachtsinkomens) aan huishoudens.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.7-01-b",
+      "group_id": "H4.7-01",
+      "unit_id": "H2.3",
+      "treatment": "mentions",
+      "quote": "kunnen toeslagen krijgen die een deel van de kosten dekken van huur (huurtoeslag), zorgverzekering (zorgtoeslag) en kinderopvang (kinderopvangtoeslag).",
+      "quote_page": 34,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.7-01-b",
+      "group_id": "H4.7-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Zorgvragers die de premie vanwege een laag inkomen moeilijk kunnen betalen, ontvangen van de overheid een bijdrage in de vorm van een inkomensafhankelijke zorgtoeslag.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.7-01-b",
+      "group_id": "H4.7-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "De kinderbijslag en de bijstand zijn voorbeelden van een sociale voorziening.",
+      "quote_page": 51,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.7-01-c",
+      "group_id": "H4.7-01",
+      "unit_id": "H2.3",
+      "treatment": "explains",
+      "quote": "Uitkeringen en toeslagen verminderen de inkomensongelijkheid, omdat deze voornamelijk terechtkomen bij de mensen met geen of een laag primair inkomen",
+      "quote_page": 34,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "waarom toeslag herverdeelt",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "waarom toeslag herverdeelt",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": "resolved: Gevonden in recall: H2.3 legt uit waarom toeslagen herverdelen - 'Uitkeringen en toeslagen verminderen de inkomensongelijkheid, omdat deze voornamelijk terechtkomen bij de mensen met geen of een laag primair inkomen'; het huidige citaat draagt dat niet, gebruik dit citaat. Deels: WW als verzekering staat in H3.3.",
+      "note": "tweede citaat: Huishoudens met een laag inkomen en vermogen, kunnen toeslagen krijgen",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "H4.7-01-c",
+      "group_id": "H4.7-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Zorgvragers die de premie vanwege een laag inkomen moeilijk kunnen betalen, ontvangen van de overheid een bijdrage in de vorm van een inkomensafhankelijke zorgtoeslag.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H4.7-01-c",
+      "group_id": "H4.7-01",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "De werknemersverzekeringen gelden alleen voor mensen in loondienst, dus niet voor zelfstandigen, en zijn allemaal bedoeld als dekking bij inkomensverlies.",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "H5.1-02-d",
+      "group_id": "H5.1-02",
+      "unit_id": "H3.3",
+      "treatment": "mentions",
+      "quote": "De werknemersverzekeringen gelden alleen voor mensen in loondienst, dus niet voor zelfstandigen",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "I1.1-02-a",
+      "group_id": "I1.1-02",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "door inflatie zijn waarde (gedeeltelijk) verliest",
+      "quote_page": 59,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Noemt klopt: inflatie staat er als vooruitwijzing naar H4.3, zonder prijspeil of CPI.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "I1.1-02-a",
+      "group_id": "I1.1-02",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "Om de verandering van het algemeen prijspeil te kunnen bepalen, wordt door het Centraal Bureau voor de Statistiek (CBS) de consumentenprijsindex berekend.",
+      "quote_page": 62,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Inflatie betekent het stijgen van het algemeen prijspeil, de prijzen van alle goederen en diensten samen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "I1.1-02-b",
+      "group_id": "I1.1-02",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "De procentuele verandering van het CPI in een jaar is gelijk aan de inflatie in dat jaar",
+      "quote_page": 62,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "I1.4-01-a",
+      "group_id": "I1.4-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "Er is altijd een kans dat je jouw belegde vermogen (deels) niet terug krijgt of dat het bijvoorbeeld door inflatie zijn waarde (gedeeltelijk) verliest.",
+      "quote_page": 58,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "I1.4-01-a",
+      "group_id": "I1.4-01",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "Door inflatie verandert het vermogen in euro's gemeten, de nominale waarde, niet. De reële waarde van het vermogen verandert wel.",
+      "quote_page": 60,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "daling bij inflatie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen koopkrachtdaling bij inflatie",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: loopt de belegger het risico dat zijn vermogen reëel minder waard wordt door inflatie",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "I1.4-01-b",
+      "group_id": "I1.4-01",
+      "unit_id": "H4.3",
+      "treatment": "mentions",
+      "quote": "De reële waarde wordt ook wel koopkracht genoemd",
+      "quote_page": 60,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: Noemt klopt: koopkracht staat er in de juiste betekenis, maar de enige berekening gaat over cao-lonen, en die telt volgens economie-075 niet voor I1.4-01-b. De berekening van een geldbedrag zit in de opgaven (deel B).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    }
+  ],
+  "voided": [],
+  "findings": [
+    {
+      "criterion_id": "E1.1-01-d",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "E1.2-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "E1.3-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "E1.6-01-b",
+      "unit_id": null,
+      "finding": "alleen geoefend"
+    },
+    {
+      "criterion_id": "E1.7-01-a",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "E1.7-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.2-01-b",
+      "unit_id": null,
+      "finding": "alleen geoefend"
+    },
+    {
+      "criterion_id": "F1.3-01-b",
+      "unit_id": null,
+      "finding": "alleen geoefend"
+    },
+    {
+      "criterion_id": "F1.4-01-b",
+      "unit_id": null,
+      "finding": "alleen geoefend"
+    },
+    {
+      "criterion_id": "F1.4-01-c",
+      "unit_id": null,
+      "finding": "alleen geoefend"
+    },
+    {
+      "criterion_id": "F1.6-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.8-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.9-01-a",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F1.9-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F2.3-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "G1.1-01-a",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "G1.2-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "G2.1-01-c",
+      "unit_id": null,
+      "finding": "alleen geoefend"
+    },
+    {
+      "criterion_id": "G4.1-01-a",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "G4.2-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "G4.2-01-d",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "G4.4-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "G4.4-01-d",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "G4.5-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "G5.1-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "H4.2-01-d",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "H4.3-01-c",
+      "unit_id": null,
+      "finding": "alleen geoefend"
+    },
+    {
+      "criterion_id": "H4.6-02-d",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "H4.7-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "I1.4-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "E1.1-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "E1.2-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "E1.2-01-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "E1.3-01-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "E1.6-01-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "E1.7-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "E1.8-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "E1.8-01-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.3-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.6-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.6-02-a",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.6-02-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.6-02-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.7-01-a",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.7-01-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.8-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.9-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F1.10-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F2.3-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "F2.3-01-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "G1.1-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "G1.2-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "G4.1-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "G4.1-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "G4.2-01-a",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "G4.3-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "G4.3-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "G5.1-01-a",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "G5.1-01-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "H4.1-02-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "H4.2-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "H4.4-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "H4.5-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "H4.5-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "I1.1-02-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "I1.1-02-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "I1.4-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": "H1.1",
+      "finding": "buiten syllabus (geen koppeling)"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['E1.3-01', 'G1.2-01', 'G5.1-01']: 'mensen kiezen graag voor zekerheid en zijn risicomijdend oft…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['G1.2-01', 'G4.1-01']: 'dat veel mensen vrij risicoavers zijn, bewijzen de maandelij…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['G2.1-01', 'G2.2-01']: 'niet gelijk verdeeld tussen de verkopende en de kopende part…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['G4.2-01', 'H4.7-01']: 'het risico dat de verzekerde in zijn eentje niet wil dragen,…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['H4.2-01', 'H4.7-01']: 'overdrachtsinkomens, omdat ze bestaan uit geld dat door de o…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['H4.3-01', 'H4.6-03']: 'directe belastingen worden geheven over inkomen en vermogen.…'"
+    }
+  ]
+}

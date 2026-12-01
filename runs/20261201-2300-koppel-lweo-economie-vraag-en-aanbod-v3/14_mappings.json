@@ -1,0 +1,4344 @@
+{
+  "links": [
+    {
+      "criterion_id": "D1.1-01-a",
+      "group_id": "D1.1-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Het maximale bedrag dat een vrager bereid is voor een goed of dienst te betalen, noemen we de betalingsbereidheid.",
+      "quote_page": 6,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.1-01-a",
+      "group_id": "D1.1-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "Hierdoor neemt de betalingsbereidheid van de vragers af, waardoor de vraaglijn omlaag verschuift met het bedrag van de heffing.",
+      "quote_page": 67,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.1-01-a",
+      "group_id": "D1.1-01",
+      "unit_id": "H4.3",
+      "treatment": "mentions",
+      "quote": "Bij de meeste markten voor goederen en diensten wordt de betalingsbereidheid bepaald door het nut",
+      "quote_page": 69,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.1-01-b",
+      "group_id": "D1.1-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Het maximale bedrag dat een vrager bereid is voor een goed of dienst te betalen, noemen we de betalingsbereidheid.",
+      "quote_page": 6,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "afzien boven de grens",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "afzien boven de grens",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": "resolved: [gericht, hoog] Twee zinnen achter elkaar: eerst de definitie (maximale bedrag dat een vrager bereid is te betalen), dan het gevolg: 'Bij een prijs van € 120 is die grens voor Ilse bereikt, haar vraag ... is dan gedaald tot nul'. Dat legt uit waarom een vrager niet koopt als de prijs boven de betalingsbereidheid ligt. Wordt 'explains' (deels, aspect: grens/afzien van kopen; niet per eenheid). Hiermee vervalt de bevinding 'alleen genoemd'.",
+      "note": "tweede citaat: Bij een prijs van € 120 is die grens voor Ilse bereikt, haar vraag naar spijker- broeken is dan gedaald tot nul.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.1-01-b",
+      "group_id": "D1.1-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "kopers niet bereid zijn om meer dan € 100 neer te tellen voor een spijkerbroek",
+      "quote_page": 12,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Noemt alleen dat kopers niet meer dan € 100 willen betalen; geen uitleg van de koopregel. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.10-01-a",
+      "group_id": "D1.10-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Een hogere winstmarge lokt vervolgens extra aanbod uit, omdat aanbieders hun productiemiddelen het liefst inzetten bij producten met een hoge winstmarge.",
+      "quote_page": 10,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Vandaar dat Samira bij een prijs van € 100 meer spijkerbroeken aanbiedt dan bij een prijs van € 40.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.10-01-a",
+      "group_id": "D1.10-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "Omgekeerd zullen sommige kledingzaken door de lagere prijs geen of te weinig winstmarge meer hebben en het product niet meer aanbieden.",
+      "quote_page": 12,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.10-01-a",
+      "group_id": "D1.10-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "Als we de kostprijs constant veronderstellen (ceteris paribus) dan leidt een hogere (verkoop)prijs tot een hogere winstmarge, waardoor de aanbieders meer gaan aanbieden.",
+      "quote_page": 17,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "stijgend verloop via winstmarge",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "stijgend verloop via winstmarge",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.10-01-b",
+      "group_id": "D1.10-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Deze functie is dan de individuele aanbodfunctie (of aanbodvergelijking) van Samira, die het verband weergeeft tussen de prijs en de aangeboden hoeveelheid van één aanbieder.",
+      "quote_page": 9,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "aanbodfunctie en tabel, niet aflezen",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "via aanbodfunctie en tabel",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": "resolved: [medium] Het citaat is alleen de functie, zonder toepassing; 'practises' wordt niet gedragen. De lopende tekst introduceert de individuele aanbodfunctie als het verband tussen prijs en aangeboden hoeveelheid en laat tabel 1.3 aflezen. Dat is precies hoe H1.2 D1.2-01-b uitlegt, en daar staat de koppeling op 'explains'/hoog. Voor consistentie wordt dit 'explains'. Beter citaat: 'Deze functie is dan de individuele aanbodfunctie (of aanbodvergelijking) van Samira, die het verband weergeeft tussen de prijs en de aangeboden hoeveelheid van één aanbieder.'",
+      "note": "tweede citaat: Qa=5P-100 Qa = aangeboden hoeveelheid spijkerbroeken door Samira",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.10-01-c",
+      "group_id": "D1.10-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Daarbij staat op de horizontale as altijd de aangeboden hoeveelheid en op de verticale as de prijs.",
+      "quote_page": 9,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Je tekent dan de aanbodlijn: de lijn die het verband weergeeft tussen de prijs van een product en de aangeboden hoeveelheid.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.11-01-a",
+      "group_id": "D1.11-01",
+      "unit_id": "H1.1",
+      "treatment": "mentions",
+      "quote": "Economen zijn echter meer geinteresseerd in ontwikkelingen van de totale vraag naar en het totale aanbod van een goed of een dienst",
+      "quote_page": 6,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] 'totale aanbod' als term; collectief aanbod wordt pas in H1.3 uitgelegd. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.11-01-a",
+      "group_id": "D1.11-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Het collectieve aanbod kan vervolgens bepaald worden door het aanbod van individuele aanbieders bij elke prijs bij elkaar op te tellen.",
+      "quote_page": 11,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [steekproef hoog] Optellen bij elke prijs wordt expliciet uitgelegd.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.11-01-b",
+      "group_id": "D1.11-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Deze methode van samenvoegen kunnen we dus ook toepassen op alle aanbieders.",
+      "quote_page": 11,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "horizontaal optellen, knik niet uitgewerkt",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [low] Wel uitleg: horizontaal optellen bij elke prijs, getoond in figuur 1.4 (drie grafieken), conform economie-029 ('uitleg via figuur, niet gecontroleerd op het paginabeeld'). Deels: de knik bij de aanbodlijn wordt niet uitgelegd. Citaat is zwak; sterker is 'Het collectieve aanbod kan vervolgens bepaald worden door het aanbod van individuele aanbieders bij elke prijs bij elkaar op te tellen.'",
+      "note": "tweede citaat: zijn ook hier de knikjes verwaarloosbaar klein en gebruiken we in het vervolg alleen rechte aanbodlijnen.",
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.11-01-c",
+      "group_id": "D1.11-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "zijn ook hier de knikjes verwaarloosbaar klein en gebruiken we in het vervolg alleen rechte aanbodlijnen.",
+      "quote_page": 11,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.12-01-a",
+      "group_id": "D1.12-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "De kostprijs van een product bevat alle kosten die bij de productie gemaakt worden om één eenheid van dat product te produceren.",
+      "quote_page": 10,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.12-01-a",
+      "group_id": "D1.12-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "Als de kostprijs bijvoorbeeld stijgt, dan daalt de winstmarge bij dezelfde (verkoop)prijs. Hierdoor gaan aanbieders bij dezelfde prijs minder aanbieden",
+      "quote_page": 17,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.12-01-b",
+      "group_id": "D1.12-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "Als het aantal aanbieders bij dezelfde prijs toeneemt, verandert het vaste getal -10 bijvoorbeeld in -8, waardoor de aanbodlijn naar rechts verschuift.",
+      "quote_page": 18,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: het vaste getal -10 verandert dan bijvoorbeeld in -12, waardoor de aanbodfunctie verandert en de aanbodlijn naar links verschuift.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.12-01-c",
+      "group_id": "D1.12-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "het vaste getal -10 verandert dan bijvoorbeeld in -12, waardoor de aanbodfunctie verandert en de aanbodlijn naar links verschuift.",
+      "quote_page": 17,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "juiste kant van verschuiving",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "juiste kant van verschuiving",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: Tekst legt uit naar welke kant de aanbodlijn verschuift (kostprijs omhoog: links; meer aanbieders: rechts; kostprijs telt via economie-028) en dat alleen het vaste getal verandert; 'evenwijdig' staat er niet, geen figuur van een aanbodverschuiving, dus alleen het deel 'juiste kant' expliciet: high -> medium.",
+      "note": "tweede citaat: Als het aantal aanbieders bij dezelfde prijs toeneemt, verandert het vaste getal -10 bijvoorbeeld in -8, waardoor de aanbodlijn naar rechts verschuift.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.13-01-a",
+      "group_id": "D1.13-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "De heffing zorgt voor een toename van de marginale kosten, waardoor de aanbieders hun leveringsbereidheid bij elke hoeveelheid verhogen met het bedrag van de heffing.",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: waardoor de minimale leveringsbereidheid daalt en de aanbodlijn naar beneden verschuift met het bedrag van de subsidie per stuk",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.13-01-b",
+      "group_id": "D1.13-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "Eris in principe steeds sprake van een vaste heffing per stuk, waardoor de aanbodlijn evenwijdig omhoog verschuift met het bedrag van de heffing.",
+      "quote_page": 66,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "resolved: [low] Kern van -b is de vergelijking vast bedrag vs. percentage van de prijs (btw); §4.2 behandelt alleen de evenwijdige verschuiving bij een vaste heffing (al -a/-c), btw wordt alleen als term genoemd. Niets van de vergelijking wordt uitgelegd: 'noemt' (zoals A).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.13-01-c",
+      "group_id": "D1.13-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "De aanbodlijn verschuift hierdoor naar boven met het bedrag van de heffing.",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "per product, niet percentage",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "heffing per product",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Na het instellen van de heffing willen de aanbieders die 300.000 trainingsjacks aanbieden tegen een prijs van € 25 + € 10 = € 35.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.13-01-d",
+      "group_id": "D1.13-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "Om de nieuwe aanbodfunctie te bepalen vervang je in de oude aanbodfunctie P door ‘P — heffing’.",
+      "quote_page": 66,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Om de nieuwe aanbodfunctie te bepalen vervang je in de oude aanbodfunctie P door ‘P + subsidie’.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.14-01-a",
+      "group_id": "D1.14-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "De gemiddelde opbrengst is altijd gelijk aan de prijs: GO =P.",
+      "quote_page": 45,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [high, steekproef] GO = TO/q, voor Blue 25q/q = 25, en GO = P: uitleg zoals het criterium vraagt.",
+      "note": "tweede citaat: Voor Blue wordt dat GO = 25q/q = 25.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.14-01-b",
+      "group_id": "D1.14-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "De omzet kan berekend worden door de prijs te vermenigvuldigen met de verkochte hoeveelheid op de markt, ook wel de afzet genoemd.",
+      "quote_page": 13,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "TO = p × q",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "TO = p × q",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Omzet = prijs x afzet.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.14-01-b",
+      "group_id": "D1.14-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "De totale winst wordt berekend als het verschil tussen de totale omzet en de totale kosten.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.14-01-b",
+      "group_id": "D1.14-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "We kunnen dan de vergelijking van de totale opbrengst weergeven als: TO=Pxq.",
+      "quote_page": 45,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "TO als p × q",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "TO als p × q",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: TO als p × q",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.14-01-d",
+      "group_id": "D1.14-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Als bijvoorbeeld de prijs stijgt met 10%, wordt de prijsindex 110. En als tegelijkertijd de afzet daalt met 4%, wordt de afzetindex 96.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "indexmethode zonder uitgewerkte uitkomst",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: prijsindex x afzetindex waarbij elke index in de uitgangssituatie een waarde van 100 heeft.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.15-01-a",
+      "group_id": "D1.15-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "Door een prijsverandering kan de omzet toenemen, maar een afname van de omzet is ook mogelijk.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.15-01-b",
+      "group_id": "D1.15-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "Met de prijselasticiteit van de vraag naar spijkerbroeken kunnen de gevolgen van prijsveranderingen voor de afzet en de omzet van spijkerbroeken berekend worden.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [steekproef hoog] De zin zegt alleen dat het berekend kan worden, niet hoe (geen uitgewerkte keten elasticiteit → afzet → omzetindex). 'noemt' klopt; het gat is echt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.15-01-c",
+      "group_id": "D1.15-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "een instrument om te bepalen of zij er verstandig aan doen om de prijs van spijkerbroeken te verhogen of te verlagen.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.16-01-a",
+      "group_id": "D1.16-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "Kosten die niet veranderen als de productieomvang verandert, noemen we de constante kosten of vaste kosten.",
+      "quote_page": 41,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Als Blue meer (of minder) spijkerbroeken maakt, zijn er ook meer (of minder) materialen en werk- nemers nodig.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.16-01-b",
+      "group_id": "D1.16-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "Deze liggen voor langere tijd vast en ze staan los van de productieomvang.",
+      "quote_page": 41,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Omdat de hoogte van TVK afhangt van de productieomvang, moet de productieomvang in de vergelijking van TVK worden opgenomen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.16-01-b",
+      "group_id": "D1.16-01",
+      "unit_id": "H3.2",
+      "treatment": "practises",
+      "quote": "zal het verlies gelijk zijn aan het bedrag van de totale constante kosten, aangezien het bedrijf die kosten sowieso al kwijt is",
+      "quote_page": 47,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "TCK onafhankelijk van q",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": "TCK onafhankelijk van q",
+          "repaired": true
+        }
+      },
+      "gradation": "oefent",
+      "verifier": "resolved: [high, steekproef] Meer dan een term: de tekst redeneert dat het verlies bij stoppen gelijk is aan de TCK 'aangezien het bedrijf die kosten sowieso al kwijt is, ook als er niets geproduceerd' wordt; dat past toe dat TCK niet met q veranderen. 'oefent', niet 'noemt'.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.16-01-c",
+      "group_id": "D1.16-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "De totale kosten bestaan uit de som van de totale variabele kosten en de totale constante kosten: TK = TVK + TCK.",
+      "quote_page": 41,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "opbouw TK uit TVK en TCK",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "TK = TVK + TCK, kostenfunctie",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: We weten inmiddels dat de TK-vergelijking van Blue luidt: TK = 7,5q + 17.500",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.16-01-c",
+      "group_id": "D1.16-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Spijkerbroekenfabrikant Blue had als TK-functie: TK = 7,5q + 17.500",
+      "quote_page": 45,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] TK-functie van Blue wordt alleen herhaald, TCK/TVK/TK niet berekend. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.17-01-a",
+      "group_id": "D1.17-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "De kostprijs van een product bevat alle kosten die bij de productie gemaakt worden om één eenheid van dat product te produceren.",
+      "quote_page": 10,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [steekproef hoog] Alleen een definitie van kostprijs; geen TK/GTK/MK. 'noemt' klopt (buiten scope).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.17-01-a",
+      "group_id": "D1.17-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "De totale kosten geven we weer met de afkorting TK.",
+      "quote_page": 42,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "TK en GTK, zonder MK",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "TK en GTK, zonder MK",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: kunnen we de gemiddelde totale kosten, afgekort GTK, berekenen. Dit zijn de totale kosten per spijkerbroek.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.17-01-a",
+      "group_id": "D1.17-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "De extra kosten bij uitbreiding van de productieomvang met één eenheid noemen we de marginale kosten (MK).",
+      "quote_page": 48,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "betekenis van MK",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "begrip MK",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: betekenis van MK",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.17-01-a",
+      "group_id": "D1.17-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "De heffing zorgt voor een toename van de marginale kosten",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.17-01-b",
+      "group_id": "D1.17-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "De kostprijs van een product bevat alle kosten die bij de productie gemaakt worden om één eenheid van dat product te produceren.",
+      "quote_page": 10,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.17-01-b",
+      "group_id": "D1.17-01",
+      "unit_id": "H3.1",
+      "treatment": "explains",
+      "quote": "Dit wordt ook wel de kostprijs genoemd en deze wordt berekend door de totale kosten te delen door de productieomvang:",
+      "quote_page": 42,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "GTK = TK / q",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "GTK = TK / q",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [high, steekproef] GTK = TK/q en GTK = GCK + GVK uitgelegd; MK volgt in §3.2 (herhaalt, breidt uit). Leert in §3.1 is terecht.",
+      "note": "tweede citaat: kunnen de gemiddelde totale kosten ook berekend worden door de gemiddelde variabele kosten en de gemiddelde constante kosten op te tellen:",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.17-01-b",
+      "group_id": "D1.17-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Als er één extra spijkerbroek geproduceerd wordt, dan nemen de totale kosten altijd toe met 30, waardoor de marginale kosten steeds 30 bedragen",
+      "quote_page": 49,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "MK = ΔTK / Δq",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "MK = ΔTK / Δq",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: [high, steekproef] MK = ΔTK/Δq met het voorbeeld TK = 30q + 20.000 -> MK = 30. Herhaalt/breidt uit klopt.",
+      "note": "breidt uit: MK = ΔTK / Δq; tweede citaat: MK = ΔTK/Δq waarin Δ staat voor verandering.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.18-01-c",
+      "group_id": "D1.18-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Als de verkoopprijs zelfs onvoldoende is om de gemiddelde variabele kosten te dekken, moet een onderneming direct stoppen met produceren",
+      "quote_page": 47,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "stopregel prijs onder GVK",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "stopregel prijs onder GVK",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.19-01-a",
+      "group_id": "D1.19-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "De winstmarge kan dan vervolgens berekend worden als het verschil tussen de verkoopprijs en de kostprijs.",
+      "quote_page": 10,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "winst per eenheid",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "winst per eenheid",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De winst per product, de winstmarge, speelt een belangrijke rol bij de leveringsbereidheid van aanbieders.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.19-01-a",
+      "group_id": "D1.19-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "De totale winst wordt berekend als het verschil tussen de totale omzet en de totale kosten.",
+      "quote_page": 26,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.19-01-a",
+      "group_id": "D1.19-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "De totale winst (TW) is het verschil tussen de totale opbrengst en de totale kosten: TW =TO-TK.",
+      "quote_page": 45,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "tweede citaat: GW = TW/q of GW = GO - GTK.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.19-01-b",
+      "group_id": "D1.19-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Trek bij die q een lijn tussen GO en GTK. Dat is de winst per stuk (GW).",
+      "quote_page": 53,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "oppervlakte (GO − GTK) × q",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "winst als oppervlakte",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Je krijgt dan de rechthoek (GW x q) die de maximale totale winst weergeeft.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.19-01-c",
+      "group_id": "D1.19-01",
+      "unit_id": "H1.3",
+      "treatment": "explains",
+      "quote": "Hoe hoger de verkoopprijs is, des te hoger is de winst per spijkerbroek voor Samira, ervan uitgaande dat de kostprijs steeds € 20 blijft.",
+      "quote_page": 10,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "winst per eenheid bij prijsverandering",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "winst per eenheid bij prijsverandering",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De winstmarge kan dan vervolgens berekend worden als het verschil tussen de verkoopprijs en de kostprijs.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.19-01-c",
+      "group_id": "D1.19-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "Omgekeerd zullen sommige kledingzaken door de lagere prijs geen of te weinig winstmarge meer hebben en het product niet meer aanbieden.",
+      "quote_page": null,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Lagere prijs -> geen of te weinig winstmarge, terloops als verklaring voor minder aanbod. 'noemt' is verdedigbaar.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.19-01-c",
+      "group_id": "D1.19-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "Als de kostprijs bijvoorbeeld stijgt, dan daalt de winstmarge bij dezelfde (verkoop)prijs.",
+      "quote_page": null,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen winst per eenheid",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen winst per eenheid",
+          "repaired": true
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "resolved: [high, gericht] Algemeen geformuleerde regel in de lopende tekst: 'Als de kostprijs bijvoorbeeld stijgt, dan daalt de winstmarge bij dezelfde (verkoop)prijs' (winstmarge = winst per eenheid, kostprijs = GTK, economie-044). Dat is uitleg van het deel winst per eenheid bij een kostenverandering, aspect 'alleen winst per eenheid, niet totale winst'. Zie ook de eerdere uitleg in H1.3 (missing link). Raakt het open economie-034 (begrip + gevolg als uitleg), maar hier staat de regel algemeen, dus ook optie 2 telt het als uitleg.",
+      "note": "breidt uit: alleen winst per eenheid; tweede citaat: Als we de kostprijs constant veronderstellen (ceteris paribus) dan leidt een hogere (verkoop)prijs tot een hogere winstmarge,",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.19-01-d",
+      "group_id": "D1.19-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "De laagste kostprijs (GTK) in tabel 3.2 is 5,50 bij 4 of 5 T-shirts. De winst is daar echter nog lang niet maximaal.",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "aan de hand van tabel",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [high, steekproef] Laagste GTK bij 4-5 T-shirts, maximale winst bij 14: precies het verschil tussen hoogste winst per eenheid en hoogste totale winst.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.2-01-a",
+      "group_id": "D1.2-01",
+      "unit_id": "H1.2",
+      "treatment": "mentions",
+      "quote": "In tabel 1.1 kun je aflezen hoeveel spijkerbroeken Ilse bereid is te kopen bij uiteenlopende prijzen.",
+      "quote_page": 6,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.2-01-a",
+      "group_id": "D1.2-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "Bij een hogere prijs zal er normaal gesproken minder gevraagd worden van een goed",
+      "quote_page": null,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Noemt het negatieve verband prijs-vraag, zonder de waardering per extra eenheid. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.2-01-b",
+      "group_id": "D1.2-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Deze functie is dan de individuele vraagfunctie (of vraagvergelijking) van Ilse, die het verband weer- geeft tussen de prijs van een product",
+      "quote_page": 6,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "via vraagfunctie en tabel",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: In tabel 1.1 kun je aflezen hoeveel spijkerbroeken Ilse bereid is te kopen bij uiteenlopende prijzen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.2-01-c",
+      "group_id": "D1.2-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Daarbij staat op de horizontale as altijd de gevraagde hoeveelheid en op de verticale as de prijs. Je tekent dan de vraaglijn",
+      "quote_page": 6,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [steekproef hoog] De assen en het tekenen van de vraaglijn worden expliciet uitgelegd.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.2-01-c",
+      "group_id": "D1.2-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "Net als een vraagfunctie kan een",
+      "quote_page": 9,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.20-01-a",
+      "group_id": "D1.20-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Bij het break-evenpunt speelt de spijkerbroekenfabrikant quitte: zijn totale opbrengst is precies voldoende om alle kosten te dekken: TO = TK.",
+      "quote_page": 47,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "TW nul bij break-even",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De afzet waarbij de totale omzet gelijk is aan de totale kosten staat bekend als de break-evenafzet.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.20-01-b",
+      "group_id": "D1.20-01",
+      "unit_id": "H3.2",
+      "treatment": "mentions",
+      "quote": "Voor de fabrikant uit opdracht 3.11 bedraagt de break-evenafzet 1.000 stuks.",
+      "quote_page": 46,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.20-01-c",
+      "group_id": "D1.20-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Het snijpunt van de TO-lijn en de TK-lijn geeft het break-evenpunt aan.",
+      "quote_page": 46,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "snijpunt TO- en TK-lijn",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "snijpunt TO- en TK-lijn",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [high, steekproef] Snijpunt TO-lijn en TK-lijn = break-evenpunt, bij figuur 3.5. Klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.21-01-a",
+      "group_id": "D1.21-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Zolang de marginale opbrengst groter is dan de marginale kosten, stijgt de totale winst als er één extra eenheid product wordt verkocht.",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De maximale totale winst ligt dan bij de hoeveelheid waarbij geldt: MO = MK.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.21-01-b",
+      "group_id": "D1.21-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "hoe de productieomvang die maximale totale winst oplevert gevonden kan worden: met een tabel, met een figuur en met de functies.",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.21-01-c",
+      "group_id": "D1.21-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Als Yochum nu ook het 15° T-shirt produceert en verkoopt, dan neemt de totale winst met 0,5 af.",
+      "quote_page": 50,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Dat komt omdat de extra opbrengst van dat 15° T-shirt (15) kleiner is dan de extra kosten van dat 15° T-shirt (15,50).",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.22-01-a",
+      "group_id": "D1.22-01",
+      "unit_id": "H1.1",
+      "treatment": "mentions",
+      "quote": "de meeste prijzen komen tot stand door prijsvorming op een markt, waarbij de prijs tot stand komt door het samenspel van vraag en aanbod",
+      "quote_page": 6,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [steekproef hoog] Alleen een aankondiging ('Om dat proces goed te begrijpen'); de uitleg volgt in H1.4. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.22-01-a",
+      "group_id": "D1.22-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Op de markt komen de collectieve vraag en het collectieve aanbod samen. Zij bepalen uiteindelijk de prijs van de spijkerbroeken",
+      "quote_page": 11,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "afstemming via prijsaanpassing",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "afstemming via prijsaanpassing",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: In theorie gaat dit proces net zo lang door tot er een prijs ontstaat waarbij de gevraagde en aangeboden hoeveelheid aan elkaar gelijk zijn.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.22-01-a",
+      "group_id": "D1.22-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "zorgt de werking van het marktmechanisme ervoor dat er bij de andere lijn een verschuiving langs de lijn ontstaat, totdat het marktevenwicht weer hersteld is.",
+      "quote_page": 17,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "aanpassing na verschuiving",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: [low] Legt de werking van het marktmechanisme na een verschuiving stap voor stap uit (vraagoverschot, prijs stijgt, winstmarge, aanbod neemt toe): echte uitleg, terecht 'herhaalt, breidt uit'.",
+      "note": "breidt uit: aanpassing na verschuiving",
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.22-01-a",
+      "group_id": "D1.22-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "kan de overheid ingrijpen in de vrije prijsvorming op de markt door het instellen van heffingen en subsidies",
+      "quote_page": null,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] 'vrije prijsvorming' als term; de afstemming via de prijs wordt hier toegepast (D1.22-01-b oefent), niet opnieuw uitgelegd. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.22-01-b",
+      "group_id": "D1.22-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Bij een aanbodoverschot is het aanbod bij een bepaalde prijs groter dan de vraag",
+      "quote_page": 12,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "soort overschot en prijsdaling",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "aanbodoverschot en prijsdaling",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Zo zal de prijs dalen bij een aanbodoverschot.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.22-01-b",
+      "group_id": "D1.22-01",
+      "unit_id": "H1.5",
+      "treatment": "practises",
+      "quote": "Hierdoor ontstaat er op de markt een vraagoverschot, waardoor de prijs gaat stijgen. Dit zorgt voor een hogere winstmarge",
+      "quote_page": 18,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vraagoverschot en prijsstijging",
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": "pass: [medium] Past de regel 'vraagoverschot → prijs stijgt' (uitgelegd in H1.4) toe op een verschuiving; 'practises' (oefent) is juist, niet 'explains'.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.22-01-b",
+      "group_id": "D1.22-01",
+      "unit_id": "H4.2",
+      "treatment": "practises",
+      "quote": "De vragers vragen bij een prijs van € 35 echter slechts 100.000 trainingsjacks, er ontstaat bij die prijs dus een aanbodoverschot.",
+      "quote_page": 65,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.22-01-c",
+      "group_id": "D1.22-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Consumenten die de spijkerbroeken eerst te duurvonden, willen nu wel een spijker- broek kopen, de vraag neemt toe.",
+      "quote_page": 12,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "bij een prijsdaling",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Omgekeerd zullen sommige kledingzaken door de lagere prijs geen of te weinig winstmarge meer hebben en het product niet meer aanbieden.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.22-01-c",
+      "group_id": "D1.22-01",
+      "unit_id": "H1.5",
+      "treatment": "practises",
+      "quote": "Dit zorgt voor een hogere winstmarge, waardoor het aanbod toe gaat nemen.",
+      "quote_page": 18,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "reactie aanbieders op prijsstijging",
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": "pass: [medium] Past de aanpassing van het aanbod bij een prijsstijging (uitgelegd in H1.4) toe; 'practises' is juist.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.23-01-a",
+      "group_id": "D1.23-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Zolang de aangeboden hoeveelheid niet gelijk is aan de gevraagde hoeveelheid zal de prijs van spijkerbroeken veranderen.",
+      "quote_page": 12,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [steekproef hoog] Expliciete uitleg dat de prijs blijft veranderen tot Qv = Qa.",
+      "note": "tweede citaat: In theorie gaat dit proces net zo lang door tot er een prijs ontstaat waarbij de gevraagde en aangeboden hoeveelheid aan elkaar gelijk zijn.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.23-01-a",
+      "group_id": "D1.23-01",
+      "unit_id": "H1.5",
+      "treatment": "mentions",
+      "quote": "Het marktevenwicht komt tot stand bij een ander punt op dezelfde vraaglijn.",
+      "quote_page": 13,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.23-01-a",
+      "group_id": "D1.23-01",
+      "unit_id": "H4.2",
+      "treatment": "practises",
+      "quote": "Door dit aanbodoverschot daalt de prijs, net zolang totdat de vraag en het aanbod weer aan elkaar gelijk zijn.",
+      "quote_page": 65,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.23-01-b",
+      "group_id": "D1.23-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "We kunnen het marktevenwicht berekenen door Qv gelijk te stellen aan Qa.",
+      "quote_page": 12,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De prijs waarbij geldt dat Qv = Qa noemen we de evenwichtsprijs. De daarbij behorende hoeveelheid is de evenwichtshoeveelheid.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.23-01-c",
+      "group_id": "D1.23-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Bij prijzen boven de € 70 is er een aanbodoverschot en bij prijzen onder de € 70 een vraagoverschot.",
+      "quote_page": 12,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen evenwichtsprijs aflezen",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen evenwichtsprijs aflezen",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": "resolved: [gericht, hoog] De tekst beschrijft wat figuur 1.5 laat zien: aanbod pas vanaf € 10, vraag tot € 100, aanbodoverschot boven € 70 en vraagoverschot onder € 70. Het evenwicht wordt dus uit de grafiek afgelezen, in de paragraaf waar het begrip wordt geïntroduceerd. Volgens economie-029 telt dat als uitleg ('explains', opmerking 'uitleg via figuur, niet gecontroleerd op het paginabeeld'). Een 'practises' zonder eerdere uitleg is niet houdbaar; de bevinding 'alleen geoefend' vervalt.",
+      "note": "tweede citaat: De prijs waarbij geldt dat Qv = Qa noemen we de evenwichtsprijs. De daarbij behorende hoeveelheid is de evenwichtshoeveelheid.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.23-01-c",
+      "group_id": "D1.23-01",
+      "unit_id": "H4.2",
+      "treatment": "practises",
+      "quote": "In figuur 4.1 is te zien dat de evenwichtsprijs door de invoering van de heffing van € 10 stijgt van € 25 naar € 30.",
+      "quote_page": 65,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": "pass: [high, steekproef] Evenwichtsprijs afgelezen uit figuur 4.1 (25 -> 30): toepassing, oefent.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.24-01-a",
+      "group_id": "D1.24-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "Hierdoor kan er bij dezelfde prijs toch een verandering in de vraag of het aanbod optreden, waardoor uiteindelijk ook de prijs zal veranderen.",
+      "quote_page": 13,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.24-01-a",
+      "group_id": "D1.24-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "verschuift de vraaglijn naar rechts van v naar v’. Hierdoor ontstaat er op de markt een vraagoverschot, waardoor de prijs gaat stijgen.",
+      "quote_page": 18,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "verschuiving van de vraaglijn",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [steekproef hoog] Verschuiving → vraagoverschot → prijs stijgt: dat is de gevraagde route. Juist.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.24-01-a",
+      "group_id": "D1.24-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "Door dit aanbodoverschot daalt de prijs, net zolang totdat de vraag en het aanbod weer aan elkaar gelijk zijn.",
+      "quote_page": 65,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "aanbodverschuiving door heffing",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "verschuiving aanbod door heffing",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": "pass: [high, steekproef] Verschuiving aanbodlijn -> aanbodoverschot bij 35 -> prijs daalt tot nieuw evenwicht: uitleg via overschot, herhaalt (leert in H1.5).",
+      "note": "breidt uit: aanbodverschuiving door heffing; tweede citaat: Na het instellen van de heffing willen de aanbieders die 300.000 trainingsjacks aanbieden tegen een prijs van € 25 + € 10 = € 35.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.24-01-b",
+      "group_id": "D1.24-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "Door een stijging van inkomen verschuift de vraaglijn naar rechts van v naar v’.",
+      "quote_page": 18,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "inkomensstijging, vraaglijn",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "verschuiving bij inkomensstijging",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Omdat voor de aanbieders alleen de prijs van het goed gestegen is, ontstaat er een verschuiving langs de aanbodlijn, tot het marktevenwicht weer hersteld is.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.24-01-b",
+      "group_id": "D1.24-01",
+      "unit_id": "H4.2",
+      "treatment": "practises",
+      "quote": "In figuur 4.1 is te zien dat de evenwichtsprijs door de invoering van de heffing van € 10 stijgt van € 25 naar € 30.",
+      "quote_page": 65,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "practises",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "oefent",
+      "verifier": "pass: [high, steekproef] Nieuw evenwicht na de heffing afgelezen in figuur 4.1; oefent klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.24-01-c",
+      "group_id": "D1.24-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "De prijs van spijkerbroeken verandert onder invloed van veranderingen in de vraag naar en het aanbod van spijker- broeken.",
+      "quote_page": 13,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.3-01-a",
+      "group_id": "D1.3-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Die wil weten hoeveel broeken alle vragers samen willen aanschaffen bij een bepaalde prijs. Deze gezamenlijke vraag van alle consumenten noemen we de collectieve vraag.",
+      "quote_page": 8,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "som van hoeveelheden per prijs",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De collectieve vraaglijn vinden we door de individuele vraaglijnen van alle vragers samen te voegen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.3-01-b",
+      "group_id": "D1.3-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Om de collectieve vraagfunctie te maken, worden de individuele vraagfuncties bij elkaar opgeteld.",
+      "quote_page": 9,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "uit individuele vraagfuncties",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "uit individuele vraagfuncties",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Qv = Qvi + Qv2 = (-0,05P + 6) + (-0,0625P + 5) =-0,1125P +11.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.3-01-c",
+      "group_id": "D1.3-01",
+      "unit_id": "H1.2",
+      "treatment": "explains",
+      "quote": "Deze knik ontstaat doordat Sanne geen vraag meer uitoefent als de prijs hoger wordt dan € 80.",
+      "quote_page": 9,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De collectieve vraaglijn bestaat vanaf een prijs van meer dan € 80 alleen nog maar uit de individuele vraaglijn van Ilse.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.3-01-c",
+      "group_id": "D1.3-01",
+      "unit_id": "H1.3",
+      "treatment": "mentions",
+      "quote": "zijn ook hier de knikjes verwaarloosbaar klein",
+      "quote_page": 11,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Verwijst alleen terug naar knikjes ('ook hier'); 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.4a-01-a",
+      "group_id": "D1.4a-01",
+      "unit_id": "H1.2",
+      "treatment": "mentions",
+      "quote": "De collectieve vraaglijn is de grafische weergave van de collectieve vraagfunctie.",
+      "quote_page": 8,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Het citaat definieert alleen de collectieve vraaglijn; als 'noemt' juist. (Zie gradatiebevinding: de knik-zin in H1.2 kan eerdere uitleg zijn.)",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.4a-01-a",
+      "group_id": "D1.4a-01",
+      "unit_id": "H1.4",
+      "treatment": "explains",
+      "quote": "Consumenten die de spijkerbroeken eerst te duurvonden, willen nu wel een spijker- broek kopen",
+      "quote_page": 12,
+      "confidence": "medium",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "zonder de term betalingsbereidheid",
+          "repaired": true
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "zonder de term betalingsbereidheid",
+          "repaired": true
+        }
+      },
+      "gradation": "leert",
+      "verifier": "resolved: [low] Geen toepassing van eerder geleerde stof: de zin legt zelf uit waarom de gevraagde hoeveelheid bij een lagere prijs toeneemt, namelijk doordat vragers die het eerst te duur vonden nu wel kopen (prijs op of onder hun betalingsbereidheid). Dat is het mechanisme van D1.4a-01-a, en er bestaat geen eerdere uitleg waarop 'oefent' kan steunen. Wordt 'explains' (deels: niet expliciet aan de lijn of de betalingsbereidheid gekoppeld).",
+      "note": "tweede citaat: het negatieve verband tussen de prijs en de gevraagde hoeveelheid.",
+      "status": "proposed",
+      "confidence_judged": "medium"
+    },
+    {
+      "criterion_id": "D1.4a-01-a",
+      "group_id": "D1.4a-01",
+      "unit_id": "H1.5",
+      "treatment": "mentions",
+      "quote": "In de gegeven vraagfunctie wordt de (negatieve) invloed van de prijs op de gevraagde hoeveelheid weergegeven door het eerste deel van de vraagfunctie: -5P.",
+      "quote_page": 13,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.4a-01-c",
+      "group_id": "D1.4a-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "In het algemeen geldt: hoe steiler de vraaglijn van een goed, des te minder substituten er voor zo’n goed zijn.",
+      "quote_page": 29,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Steilheid gekoppeld aan substituten/klantenbinding, niet aan spreiding van betalingsbereidheden. 'noemt' is ruim maar verdedigbaar.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.4a-01-d",
+      "group_id": "D1.4a-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "Hierdoor neemt de betalingsbereidheid van de vragers af, waardoor de vraaglijn omlaag verschuift met het bedrag van de heffing.",
+      "quote_page": 67,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Lagere betalingsbereidheid door heffing bij vragers -> vraaglijn omlaag; dat is economie-043 (D1.13, vraagzijde), voor D1.4a-01-d hooguit noemt. Klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.4b-01-a",
+      "group_id": "D1.4b-01",
+      "unit_id": "H1.2",
+      "treatment": "mentions",
+      "quote": "Ilse let bij haar koopbeslissing op de prijs van een spijkerbroek. Maar er spelen ook andere factoren een rol.",
+      "quote_page": 7,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.4b-01-a",
+      "group_id": "D1.4b-01",
+      "unit_id": "H1.4",
+      "treatment": "mentions",
+      "quote": "Hierdoor kan er bij dezelfde prijs toch een verandering in de vraag of het aanbod optreden",
+      "quote_page": 13,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.4b-01-a",
+      "group_id": "D1.4b-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "Als alleen de prijs van een bioscoopkaartje verandert, bijvoorbeeld doordat er meer of minder aangeboden wordt, blijft de vraagfunctie en dus ook de vraaglijn hetzelfde.",
+      "quote_page": 13,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Als er een verandering plaatsvindt bij de factoren 2 t/ms, dan verandert de constante in de vraagfunctie.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.4b-01-b",
+      "group_id": "D1.4b-01",
+      "unit_id": "H1.2",
+      "treatment": "mentions",
+      "quote": "Verder bepaalt haar besteedbaar inkomen hoeveel spijkerbroeken ze kan kopen.",
+      "quote_page": 7,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.4b-01-b",
+      "group_id": "D1.4b-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "Het verband tussen het inkomen en de gevraagde hoeveelheid is (normaal gesproken) positief: hoe hoger het inkomen, des te groter is de vraag.",
+      "quote_page": 15,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Bij complementaire goederen is er juist een negatief verband tussen de prijs van het ene goed en de vraag naar het andere goed.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.4b-01-b",
+      "group_id": "D1.4b-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "hangt af van verschillende factoren, zoals we in hoofdstuk 1 gezien hebben.",
+      "quote_page": 25,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Alleen een terugverwijzing naar factoren uit hoofdstuk 1. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.4b-01-b",
+      "group_id": "D1.4b-01",
+      "unit_id": "H2.3",
+      "treatment": "mentions",
+      "quote": "Veranderingen in het besteedbaar inkomen van de vragers leiden tot veranderingen in de vraag naar een goed.",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [steekproef hoog] Inkomen → vraag, maar zonder de richting van de verschuiving van de lijn te bepalen. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.4b-01-c",
+      "group_id": "D1.4b-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "Dat proces is te zien in figuur 1.8. Door een stijging van inkomen verschuift de vraaglijn naar rechts van v naar v’.",
+      "quote_page": 18,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "juiste kant, niet evenwijdig",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "nieuwe lijn aan juiste kant",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.5-01-a",
+      "group_id": "D1.5-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "De prijselasticiteit van de vraag geeft aan hoe sterk de vraag reageert op een prijsverandering.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: procentuele verandering van de gevraagde hoeveelheid procentuele verandering van de prijs",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.5-01-b",
+      "group_id": "D1.5-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Hieruit blijkt dat de uitgangssituatie bepalend is voor de hoogte van de prijselasticiteit van de vraag en niet de nieuwe situatie.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Het is dus erg belangrijk om niet naar de absolute veranderingen van aantallen of bedragen te kijken, maar naar de relatieve veranderingen",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.5-01-c",
+      "group_id": "D1.5-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "Met de prijselasticiteit van de vraag naar spijkerbroeken kunnen de gevolgen van prijsveranderingen voor de afzet en de omzet van spijkerbroeken berekend worden.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.5-01-d",
+      "group_id": "D1.5-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Het minteken bij de prijselasticiteit van de vraag (Ev) geeft een negatief verband aan.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Het getal geeft aan of de reactie van de gevraagde hoeveelheid op een verandering van de prijs sterk of zwak is.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.6-01-a",
+      "group_id": "D1.6-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "Is de absolute waarde van de prijselasticiteit groter dan 1, dan spreken we over een prijselastische vraag.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Is de absolute waarde van de prijselasticiteit kleiner dan 1, dan is er sprake van een prijsinelastische vraag.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.6-01-b",
+      "group_id": "D1.6-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "De procentuele vraagverandering is in dat geval groter dan de procentuele prijsverandering.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De procentuele vraagverandering is in dat geval kleiner dan de procentuele prijsverandering.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.6-01-c",
+      "group_id": "D1.6-01",
+      "unit_id": "H2.1",
+      "treatment": "explains",
+      "quote": "De procentuele vraagverandering is in dat geval groter dan de procentuele prijsverandering.",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "regel, zonder contextvoorbeeld",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.7-01-a",
+      "group_id": "D1.7-01",
+      "unit_id": "H2.3",
+      "treatment": "explains",
+      "quote": "De formule voor de inkomenselasticiteit van de vraag luidt: _ procentuele verandering van de gevraagde hoeveelheid ~ procentuele verandering van het besteedbaar inkomen",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [steekproef hoog] De formule voor Ey wordt gegeven en uitgelegd (oorzaak in de noemer, gevolg in de teller). Juist.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.7-01-b",
+      "group_id": "D1.7-01",
+      "unit_id": "H2.3",
+      "treatment": "mentions",
+      "quote": "kunnen we meten met behulp van de inkomens- elasticiteit van de vraag",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.7-01-c",
+      "group_id": "D1.7-01",
+      "unit_id": "H2.3",
+      "treatment": "mentions",
+      "quote": "kunnen we meten met behulp van de inkomens- elasticiteit van de vraag",
+      "quote_page": 32,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] H2.3 rekent niet met een gegeven Ey; alleen de term. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.7-01-d",
+      "group_id": "D1.7-01",
+      "unit_id": "H2.3",
+      "treatment": "explains",
+      "quote": "Hoe sterk de reactie van vragers is op veranderingen van het besteedbaar inkomen, kunnen we meten met behulp van de inkomens- elasticiteit van de vraag.",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "gevoeligheid kwalitatief, zonder getalvoorbeeld",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "gevoeligheid kwalitatief, zonder getalvoorbeeld",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De procentuele stijging van de vraag is dan lager dan de procentuele stijging van het inkomen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.8-01-a",
+      "group_id": "D1.8-01",
+      "unit_id": "H2.3",
+      "treatment": "explains",
+      "quote": "Normale goederen hebben een positieve inkomenselasticiteit",
+      "quote_page": 32,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "indeling via teken en (in)elastisch",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "teken; grens 1 impliciet",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [steekproef hoog] Indeling op teken/grootte van Ey wordt uitgelegd. Volgens economie-033 moet D1.8-01-a in het gatenrapport ook gemeld worden als 'methode wijkt af van definitie' (normaal = Ey > 0, primair = 0 < Ey < 1); dat staat nog niet in 14_findings (zie gradatiebevinding).",
+      "note": "tweede citaat: waardoor de inkomenselasticiteit van de vraag naar een inferieur goed negatief is.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.8-01-b",
+      "group_id": "D1.8-01",
+      "unit_id": "H2.3",
+      "treatment": "explains",
+      "quote": "Er bestaan ook goederen die juist minder gekocht worden als het inkomen stijgt, de inferieure goederen.",
+      "quote_page": 33,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De vraag naar een primair goed reageert niet sterk op een inkomens- verandering: de vraag naar primaire goederen is inkomensinelastisch.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.8-01-c",
+      "group_id": "D1.8-01",
+      "unit_id": "H2.3",
+      "treatment": "explains",
+      "quote": "Eenmaal voorbij het drempelinkomen stijgt de vraag naar luxe goederen relatief sterker dan het inkomen.",
+      "quote_page": 33,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vergelijking zonder berekening",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vergelijking met inkomensverandering, zonder berekening",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De procentuele stijging van de vraag is dan lager dan de procentuele stijging van het inkomen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.9-01-a",
+      "group_id": "D1.9-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "We spreken van substitutiegoederen als goederen elkaar in meerdere of mindere mate kunnen vervangen.",
+      "quote_page": 15,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [steekproef hoog] Definities van substitutie- en complementaire goederen, met voorbeelden. Juist.",
+      "note": "tweede citaat: Complementaire goederen zijn goederen die elkaar aanvullen, zoals een broek en een broekriem of tandpasta en een tandenborstel.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.9-01-a",
+      "group_id": "D1.9-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "De mate waarin de vraag reageert op prijsveranderingen wordt mede bepaald door de mate waarin er substitutiegoederen beschikbaar zijn",
+      "quote_page": null,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.9-01-a",
+      "group_id": "D1.9-01",
+      "unit_id": "H2.2",
+      "treatment": "mentions",
+      "quote": "maar ook door de prijzen van andere goederen, zoals substitutiegoederen of complementaire goederen.",
+      "quote_page": 30,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": true
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "resolved: [low] Het citaat beschrijft het gedrag van vragers bij een substituut (substitutie-effect); dat is uitleg voor D1.9-01-b (daar al gekoppeld als 'herhaalt'), niet het herkennen of indelen van substituten/complementen. Voor D1.9-01-a noemt H2.2 de begrippen alleen ('zoals substitutiegoederen of complementaire goederen'). Wordt 'mentions'.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.9-01-a",
+      "group_id": "D1.9-01",
+      "unit_id": "H2.3",
+      "treatment": "mentions",
+      "quote": "Het zijn goederen waarvoor kwalitatief betere substituten bestaan, zeg maar de C-merken in de supermarkt.",
+      "quote_page": 33,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.9-01-b",
+      "group_id": "D1.9-01",
+      "unit_id": "H1.5",
+      "treatment": "explains",
+      "quote": "Bij substitutiegoederen geldt dat er een positief verband is tussen de prijs van het ene goed en de vraag naar het andere goed.",
+      "quote_page": 16,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "richting van het verband",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "richting van het verband",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [steekproef hoog] Geeft het positieve/negatieve verband. De uitleg vanuit het gedrag van vragers is hier dun (alleen 'elkaar vervangen'); als eerste uitleg aanvaardbaar, zie gradatiebevinding.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.9-01-b",
+      "group_id": "D1.9-01",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "de vraag naar gewone broeken daalt en de vraag naar spijkerbroeken stijgt, omdat een deel van de vragers de gewone broek vervangt door een spijkerbroek.",
+      "quote_page": 31,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen substituten",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen substituten",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": "breidt uit: alleen substituten; tweede citaat: Voor de meeste goederen geldt dat het substitutie-effect groter is dan het inkomenseffect, waardoor",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.9-01-c",
+      "group_id": "D1.9-01",
+      "unit_id": "H1.5",
+      "treatment": "mentions",
+      "quote": "Een prijsverandering van een substitutiegoed heeft dus een ander effect op de vraag naar het andere goed dan een prijsverandering van een complementair goed.",
+      "quote_page": 16,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Geen vraagfunctie met pA en geen berekening; H1.5 stopt de prijs van andere goederen in de constante. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D1.9-02-a",
+      "group_id": "D1.9-02",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "Hoe sterk de vraag naar een goed reageert op een prijsverandering van een ander goed geven we weer met de kruislingse prijselasticiteit van de vraag.",
+      "quote_page": 30,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [steekproef hoog] Definitie en formule van Ek. Juist.",
+      "note": "tweede citaat: procentuele verandering van de gevraagde hoeveelheid van een product procentuele verandering van de prijs van een ander product",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.9-02-b",
+      "group_id": "D1.9-02",
+      "unit_id": "H2.2",
+      "treatment": "explains",
+      "quote": "Dit is terug te zien in de positieve kruislingse prijselasticiteit bij substitutiegoederen.",
+      "quote_page": 31,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "positief teken bij substituten",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: kan zowel positief als negatief zijn, afhankelijk van het gegeven of het andere goed een substitutiegoed of een complementair goed is",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.9-02-c",
+      "group_id": "D1.9-02",
+      "unit_id": "H2.2",
+      "treatment": "mentions",
+      "quote": "Hoe sterk de vraag naar een goed reageert op een prijsverandering van een ander goed",
+      "quote_page": 30,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D1.9-02-d",
+      "group_id": "D1.9-02",
+      "unit_id": "H2.2",
+      "treatment": "mentions",
+      "quote": "Ook hier staat de oorzaak in de noemer en het gevolg in de teller.",
+      "quote_page": 30,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Alleen de opbouw van de formule; er wordt niet gerekend met een gegeven Ek. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D2.1-01-a",
+      "group_id": "D2.1-01",
+      "unit_id": "H1.1",
+      "treatment": "mentions",
+      "quote": "De prijsvorming op zo’n markt, ook wel een markt van volkomen concurrentie genoemd, wordt dan ook volledig bepaald door het totaal van vraag en aanbod.",
+      "quote_page": 6,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [steekproef hoog] Alleen volkomen concurrentie wordt genoemd, de vier marktvormen niet. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.1-01-b",
+      "group_id": "D2.1-01",
+      "unit_id": "H1.1",
+      "treatment": "mentions",
+      "quote": "De prijsvorming op zo’n markt, ook wel een markt van volkomen concurrentie genoemd, wordt dan ook volledig bepaald door het totaal van vraag en aanbod.",
+      "quote_page": 6,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Noemt volkomen concurrentie bij veel aanbieders; er wordt geen markt ingedeeld. 'noemt' klopt (buiten scope, economie-024).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D2.1-01-d",
+      "group_id": "D2.1-01",
+      "unit_id": "H1.1",
+      "treatment": "mentions",
+      "quote": "Omdat er met zoveel aanbieders sprake is van enorme concurrentie, gaan we ervan uit dat geen enkele individuele aanbieder een andere prijs kan vragen",
+      "quote_page": 6,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Verband veel aanbieders → geen prijsmacht wordt genoemd, maar niet onderbouwd met de prijsafzetlijn. 'noemt' klopt (buiten scope).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D2.2-01-a",
+      "group_id": "D2.2-01",
+      "unit_id": "H1.1",
+      "treatment": "explains",
+      "quote": "Omdat er met zoveel aanbieders sprake is van enorme concurrentie, gaan we ervan uit dat geen enkele individuele aanbieder een andere prijs kan vragen",
+      "quote_page": 6,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "waarom prijsnemer bij volkomen concurrentie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "waarom prijsnemer bij volkomen concurrentie",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [gericht, hoog] Legt uit dat een individuele aanbieder geen andere prijs kan vragen: het prijsnemer-deel. MO = p en de horizontale prijsafzetlijn ontbreken, dus 'explains' alleen voor dat deel (buiten scope, economie-024).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-01-b",
+      "group_id": "D2.2-01",
+      "unit_id": "H2.1",
+      "treatment": "mentions",
+      "quote": "De totale winst wordt berekend als het verschil tussen de totale omzet en de totale kosten.",
+      "quote_page": 26,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Winst = omzet − kosten als term; geen p = MK. 'noemt' klopt (buiten scope).",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "D2.2-01-b",
+      "group_id": "D2.2-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Door uit te gaan van MO = MK vinden we dan de productieomvang die maximale winst oplevert.",
+      "quote_page": 54,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "afzet uit p = MK",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "afzet uit MO = MK",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Hieruit volgt dat bij een vaste prijs altijd geldt:",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D2.2-01-c",
+      "group_id": "D2.2-01",
+      "unit_id": "H3.2",
+      "treatment": "explains",
+      "quote": "Om de maximale totale winst te markeren in een figuur zoals figuur 3.9 zet je de volgende stappen:",
+      "quote_page": 53,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Bepaal de productieomvang (q) waarvoor geldt MO = MK.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "D3.9-01-c",
+      "group_id": "D3.9-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "Hoe steiler de vraaglijn verloopt, des te ongevoeliger vragers zijn voor prijsveranderingen, waardoor de aanbieders een groter deel van de heffing kunnen afwentelen",
+      "quote_page": 66,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "steilheid vraaglijn, afwentelingspercentage",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "invloed steilheid vraaglijn",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De aanbieders kunnen van de heffing van € 10 maar € 5 doorberekenen aan de vragers",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F2.4-01-a",
+      "group_id": "F2.4-01",
+      "unit_id": "H4.1",
+      "treatment": "explains",
+      "quote": "externe effecten: gevolgen van productie en/of consumptie voor de welvaart van anderen die niet in de prijs van het product zijn doorberekend.",
+      "quote_page": 62,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F2.4-01-a",
+      "group_id": "F2.4-01",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "Negatieve externe effecten hebben een negatieve invloed op de welvaart van anderen zonder dat de veroorzaker van deze negatieve invloed daar een prijs voor betaalt.",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "negatieve externe effecten",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "negatief extern effect",
+          "repaired": false
+        }
+      },
+      "gradation": "herhaalt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F2.4-01-b",
+      "group_id": "F2.4-01",
+      "unit_id": "H4.1",
+      "treatment": "explains",
+      "quote": "Er is sprake van positieve externe effecten als er bij productie en/of consumptie gevolgen optreden die de welvaart van anderen positief beïnvloeden.",
+      "quote_page": 62,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "positief of negatief onderscheiden",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "positief of negatief",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F2.4-01-b",
+      "group_id": "F2.4-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "Goederen of diensten die positieve externe effecten met zich meebrengen worden door de overheid vaak gesubsidieerd.",
+      "quote_page": 67,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F2.4-01-c",
+      "group_id": "F2.4-01",
+      "unit_id": "H4.1",
+      "treatment": "mentions",
+      "quote": "De maatschappelijke kosten bestaan uit de som van de private kosten en de kosten van de negatieve externe effecten.",
+      "quote_page": 62,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F2.4-01-c",
+      "group_id": "F2.4-01",
+      "unit_id": "H4.2",
+      "treatment": "mentions",
+      "quote": "De markt faalt hier eigenlijk om een prijs vast te stellen waarin zowel de private kosten als de kosten van de negatieve externe effecten",
+      "quote_page": null,
+      "confidence": "low",
+      "judges": {
+        "A": {
+          "treatment": "none",
+          "quote_valid": false,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [low] Marktfalen genoemd; dat de marktuitkomst groter is dan de maatschappelijk optimale hoeveelheid wordt niet bepaald. 'noemt' klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "low"
+    },
+    {
+      "criterion_id": "F2.4-02-a",
+      "group_id": "F2.4-02",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "Als aanbieders de kosten van de negatieve externe effecten wél als private kosten zouden opnemen, dan worden ook deze kosten onderdeel van de kostprijs.",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Het opnemen van externe effecten in de prijs van het product noemen we het internaliseren van externe effecten.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F2.4-02-b",
+      "group_id": "F2.4-02",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "door de aanbieders een heffing op te leggen, waardoor de aanbieders alsnog gedwongen worden de negatieve externe effecten te internaliseren",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "heffing en subsidie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "heffing en subsidie",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Om die reden stimuleert de overheid dit soort zaken door het verstrekken van subsidies.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "F2.4-02-c",
+      "group_id": "F2.4-02",
+      "unit_id": "H4.2",
+      "treatment": "explains",
+      "quote": "waardoor het nieuwe marktevenwicht bij een lagere hoeveelheid komt te liggen en de negatieve externe effecten in omvang afnemen",
+      "quote_page": 64,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "richting van de hoeveelheid",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "richting hoeveelheid bij heffing",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.1-01-a",
+      "group_id": "G5.1-01",
+      "unit_id": "H4.3",
+      "treatment": "mentions",
+      "quote": "geven veel beleggingsmaatschappijen de verwachte rendementspercentages weer bij drie mogelijke marktontwikkelingen: een slechte beleggingsmarkt, een gemiddelde markt en een goede markt.",
+      "quote_page": 69,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "mentions",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "noemt",
+      "verifier": "pass: [high, steekproef] Drie scenario's genoemd, geen kansen en geen berekening van het verwachte rendement. 'noemt' klopt; gat 'alleen genoemd' is echt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.1-01-b",
+      "group_id": "G5.1-01",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "Beleggen in aandelen is risicovoller dan beleggen in obligaties. Daar staat tegenover dat het gemiddelde rendement over een langere periode gemeten bij aandelen hoger is",
+      "quote_page": 72,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "alleen aandelen versus obligaties",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "aandelen versus obligaties",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Beleggers die minder risicovol willen beleggen, kunnen in plaats van aandelen bijvoorbeeld ook in obligaties beleggen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.1-01-c",
+      "group_id": "G5.1-01",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "Hoe hoger het risico, des te hoger moet het potentiéle rendement zijn dat daar tegenover staat.",
+      "quote_page": 71,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "zonder begrippen risicoaversie/risicopremie",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": "pass: [high, steekproef] 'Beleggers nemen dat risico alleen maar als het potentiële rendement hoog genoeg is. Hoe hoger het risico, des te hoger ...': risicoaversie en risicopremie in de lopende tekst, zonder het woord. Leert klopt.",
+      "note": null,
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.2-01-a",
+      "group_id": "G5.2-01",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "Als mede-eigenaar kan de aandeelhouder een deel van de winst die de onderneming behaald heeft krijgen, het zogenoemde dividend.",
+      "quote_page": 70,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vergoeding, niet faillissementsrangorde",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "vergoeding, niet rangorde",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: De belegger die zo’n obligatie koopt heeft 10 jaar lang recht op 4% rente over de nominale waarde van de obligatie.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.2-01-b",
+      "group_id": "G5.2-01",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "Beleggen in aandelen is risicovoller dan beleggen in obligaties.",
+      "quote_page": 72,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "risico via koersschommelingen",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "zonder rangorde bij faillissement",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Aandelen- koersen kunnen nogal fluctueren.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.2-01-c",
+      "group_id": "G5.2-01",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "Het rendement van een belegging bestaat uit de opbrengst van het belegde vermogen, meestal uitgedrukt in procenten van het belegde vermogen.",
+      "quote_page": 69,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "begrip rendement, geen rekenvoorbeeld",
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": "opbouw van het rendement",
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Als de prijs van het betreffende aandeel op de beurs, de beurskoers, hoger wordt dan de aankoop- prijs, kan de aandeelhouder rendement maken",
+      "status": "proposed",
+      "confidence_judged": "high"
+    },
+    {
+      "criterion_id": "G5.2-01-d",
+      "group_id": "G5.2-01",
+      "unit_id": "H4.3",
+      "treatment": "explains",
+      "quote": "Een belegger die niet zo’n lange beleggingstermijn heeft, heeft dan geen tijd meer om die verliezen goed te maken.",
+      "quote_page": 72,
+      "confidence": "high",
+      "judges": {
+        "A": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        },
+        "B": {
+          "treatment": "explains",
+          "quote_valid": true,
+          "aspect": null,
+          "repaired": false
+        }
+      },
+      "gradation": "leert",
+      "verifier": null,
+      "note": "tweede citaat: Beleggers die minder risicovol willen beleggen, kunnen in plaats van aandelen bijvoorbeeld ook in obligaties beleggen.",
+      "status": "proposed",
+      "confidence_judged": "high"
+    }
+  ],
+  "voided": [],
+  "findings": [
+    {
+      "criterion_id": "D1.11-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.13-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.15-01-a",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.15-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.15-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.2-01-a",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.20-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.24-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.4a-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.4a-01-d",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.5-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.7-01-b",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.7-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.9-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.9-02-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.9-02-d",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "F2.4-01-c",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "G5.1-01-a",
+      "unit_id": null,
+      "finding": "alleen genoemd"
+    },
+    {
+      "criterion_id": "D1.1-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "D1.4a-01-b",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "D1.14-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "D1.17-01-c",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "D1.21-01-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "D1.24-01-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": "G5.1-01-d",
+      "unit_id": null,
+      "finding": "niet in deze methode"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['D1.1-01', 'D1.4a-01']: 'hierdoor neemt de betalingsbereidheid van de vragers af, waa…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['D1.10-01', 'D1.19-01']: 'omgekeerd zullen sommige kledingzaken door de lagere prijs g…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['D1.12-01', 'D1.17-01']: 'de kostprijs van een product bevat alle kosten die bij de pr…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['D1.14-01', 'D1.19-01', 'D2.2-01']: 'de totale winst wordt berekend als het verschil tussen de to…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['D1.15-01', 'D1.5-01']: 'met de prijselasticiteit van de vraag naar spijkerbroeken ku…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['D1.23-01', 'D1.24-01']: 'door dit aanbodoverschot daalt de prijs, net zolang totdat d…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['D1.23-01', 'D1.24-01']: 'in figuur 4.1 is te zien dat de evenwichtsprijs door de invo…'"
+    },
+    {
+      "criterion_id": null,
+      "unit_id": null,
+      "finding": "zelfde citaat bij groepen ['D2.1-01', 'D2.2-01']: 'omdat er met zoveel aanbieders sprake is van enorme concurre…'"
+    }
+  ]
+}
