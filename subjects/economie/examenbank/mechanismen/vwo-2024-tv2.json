@@ -105,10 +105,11 @@
       "vraag": 5,
       "points": 2,
       "group_ids": [
-        "F1.11-01"
+        "F1.6-02"
       ],
       "criteria": [
-        "F1.11-01-b"
+        "F1.6-02-a",
+        "F1.6-02-b"
       ],
       "p_value": null,
       "rit": null,

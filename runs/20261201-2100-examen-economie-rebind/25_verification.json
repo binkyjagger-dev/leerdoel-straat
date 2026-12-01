@@ -1,0 +1,245 @@
+{
+ "mode": "exam",
+ "sample": {
+  "method": "rebind: all 22 scope scorepunten from rebind_scope.json judged, no sampling (orchestrator instruction)",
+  "n_checked": 22,
+  "seed": null
+ },
+ "links": [
+  {
+   "scorepunt_id": "vwo-2021-tv1-q16-s1",
+   "criterion_id": "F1.6-02-a",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "cv-punt 1 = Farbo's beste reactie bij elke prijs van IC (laatste knopen): terugredeneren in de spelboom, geen dreiging of zelfbinding, dus F1.6-02 in plaats van oude F1.11-01-b terecht. Begrijpen klopt: de conclusie ('niet zinvol de prijs aan te passen') staat in de vraag (economie-087)."
+  },
+  {
+   "scorepunt_id": "vwo-2021-tv1-q16-s2",
+   "criterion_id": "F1.6-02-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "cv-punt 2 = IC kiest p = 11,00 met de hoogste TW gegeven Farbo's reacties: evenwicht door terugredeneren; F1.6-02-c terecht als raakt-ook. Geen geloofwaardigheidsvraag, F1.11 past niet meer. Begrijpen (conclusie gegeven, 087)."
+  },
+  {
+   "scorepunt_id": "vwo-2021-tv2-q2-s1",
+   "criterion_id": "D1.14-01-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": "up",
+   "reason": "Punt = nettoprijs 2/1,20 en afzet uit TO/p (5.390): kern is q uit TO en p. Bloom begrijpen volgt economie-088 ('toon met een berekening aan'). Let op: raakt-ook H4.6-03-c past na v3 (alleen btw, prijs incl. btw berekenen) niet meer: dit is een frietheffing en een terugrekening naar de nettoprijs; D3.9-01-a (prijs die de aanbieder na afdracht overhoudt, stond in de oude koppeling) is de betere raakt-ook."
+  },
+  {
+   "scorepunt_id": "vwo-2021-tv2-q2-s2",
+   "criterion_id": "D1.5-01-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": "up",
+   "reason": "Procentuele afname van de afzet (-25,8%) is de eerste stap van de segmentelasticiteit uit procentuele veranderingen; geen losse rekenstap in de zin van economie-085. Begrijpen per 088."
+  },
+  {
+   "scorepunt_id": "vwo-2021-tv2-q2-s3",
+   "criterion_id": "D1.5-01-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": "up",
+   "reason": "Ev = -25,77/20 = -1,29 en conclusie elastisch: de berekening is D1.5-01-b, de indeling D1.6-01-a staat als raakt-ook (D1.6-01-c, de oude koppeling, was ook verdedigbaar). Begrijpen per 088."
+  },
+  {
+   "scorepunt_id": "vwo-2022-tv1-q4-s1",
+   "criterion_id": "F1.6-01-a",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": "up",
+   "reason": "Punt beloont alleen dat Badlands een dominante strategie heeft (104,6 > 100, 97,9 > 92,5) en dat de dreiging daarom geloofwaardig is: F1.6-01-a dekt precies de dominantie van een speler. F1.5-01-b (judge B, oude koppeling) is verdedigbaar omdat het spel een gevangenendilemma is, maar het Nash-evenwicht zit in punt 2. Figuur 1 is een matrix, geen spelboom: F1.6-02 en F1.11-01-b niet van toepassing; F1.11-01-a als raakt-ook terecht."
+  },
+  {
+   "scorepunt_id": "vwo-2022-tv1-q4-s2",
+   "criterion_id": "F1.5-01-c",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "Punt = Amadors beste antwoord (96,3 > 91,7) en een evenwicht met lagere omzet voor beiden dan de uitgangssituatie: suboptimaal t.o.v. de cooperatieve uitkomst = F1.5-01-c; F1.6-01-b als raakt-ook. Matrix, geen sequentieel spel: F1.6-02-c (RB-b-kandidaat) past niet."
+  },
+  {
+   "scorepunt_id": "vwo-2022-tv1-q14-s1",
+   "criterion_id": "F1.3-01-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "Punt = Cinai reageert met tegenmaatregelen 'waardoor er sprake is van een sequentieel spel': de volgorde van zetten herkennen. Geen spelboom of terugredeneren; F1.6-02-c (eerste speler moet het beste antwoord van de ander meewegen) raakt de hele vraag en staat terecht als raakt-ook, maar is niet wat dit punt beloont."
+  },
+  {
+   "scorepunt_id": "vwo-2022-tv1-q14-s2",
+   "criterion_id": "H1.2-01-a",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "Zwakke maar verdedigbare koppeling: route 1 (duurdere producten, lagere C, lager bbp) is bestedingen = productie (H1.2-01-a; I1.2-01-a van judge B is even dun). Route 2 (prijspeil omhoog, concurrentiepositie slechter, export daalt) is I3.8-01-b, dat terecht als raakt-ook staat. Laag blijft passend."
+  },
+  {
+   "scorepunt_id": "vwo-2022-tv1-q14-s3",
+   "criterion_id": "I2.2-01-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "Minder belastingontvangsten en meer uitkeringen bij krimp, financieringstekort loopt op: automatische stabilisatoren, I2.2-01-b. Begrijpen klopt."
+  },
+  {
+   "scorepunt_id": "vwo-2023-tv2-q20-s1",
+   "criterion_id": "F1.6-02-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "Punt = beste reactie FED na elke keuze JCB (104 > 100; 100 > 62,5), daarna kiest JCB ruim (100 > 75): terugredeneren naar het Nash-evenwicht = F1.6-02-b; geen dreiging of zelfbinding, F1.11-01-b (oud) past niet. Toepassen klopt: welk evenwicht staat niet in de vraag (087/094)."
+  },
+  {
+   "scorepunt_id": "vwo-2023-tv2-q20-s2",
+   "criterion_id": "I1.5-01-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "Rente omlaag, bestedingen omhoog = I1.5-01-b; de inflatiestap (stimuleren in hoogconjunctuur) is I1.5-02-c, terecht als raakt-ook. De oude koppeling I4.2-01-b (IS-curve) was zwakker. Laag blijft passend omdat het punt twee criteria half dekt."
+  },
+  {
+   "scorepunt_id": "vwo-2023-tv2-q20-s3",
+   "criterion_id": "I3.8-01-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "Binnenlands prijspeil stijgt t.o.v. buitenlands, concurrentiepositie verslechtert: I3.8-01-b. Begrijpen klopt (conclusie in de vraag, 087)."
+  },
+  {
+   "scorepunt_id": "vwo-2024-tv2-q5-s1",
+   "criterion_id": "F1.6-02-a",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": "up",
+   "reason": "Punt = keuze van de gemeente bij elk prijsvoorstel (150.000 < 180.000 enz.): de keuze bij elke laatste beslissingsknoop = F1.6-02-a. Geen dreiging. Toepassen klopt: uitkomst open, met gegevens bepaald (087/094); de MB2-twijfel op 'uitleggen' is door 087 beslist."
+  },
+  {
+   "scorepunt_id": "vwo-2024-tv2-q5-s2",
+   "criterion_id": "F1.6-02-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": "up",
+   "reason": "Punt = Civitas kiest kleine marge (45.000), uitkomst kleine marge/deal: Nash-evenwicht door terugredeneren = F1.6-02-b. Toepassen per 087/094."
+  },
+  {
+   "scorepunt_id": "vwo-2024-tv2-q11-s1",
+   "criterion_id": "I1.2-01-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "Y0 = Y* en natuurlijke werkloosheid uit te weinig arbeidsplaatsen, vakbondsmacht of minimumloon: natuurlijke = structurele werkloosheid incl. kwantitatieve (I1.2-01-b na economie-120). Begrijpen klopt (conclusie gegeven). H5.3-01 heeft geen blad voor een verbale verklaring van kwantitatieve structurele werkloosheid (alleen -d in een grafiek), zie findings."
+  },
+  {
+   "scorepunt_id": "vwo-2024-tv2-q22-s1",
+   "criterion_id": "G1.1-01-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": "up",
+   "reason": "Risico = verwachte schade (250.000 x 0,05 tegen 1.250.000 x 0,02): G1.1-01-b. Toepassen klopt: de klantengroep is open en volgt uit een berekening (087)."
+  },
+  {
+   "scorepunt_id": "vwo-2026-tv1-q3-s1",
+   "criterion_id": "D2.2-02-a",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "Afleiden van MO uit GO = -2Q + 100: eerste deel van D2.2-02-a."
+  },
+  {
+   "scorepunt_id": "vwo-2026-tv1-q3-s2",
+   "criterion_id": "D2.2-02-a",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "MO = MKbio geeft Q = 19: winstmaximaliserende afzet, D2.2-02-a; D1.21-01-d terecht als raakt-ook."
+  },
+  {
+   "scorepunt_id": "vwo-2026-tv1-q3-s3",
+   "criterion_id": "D2.2-02-a",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "Prijs 62 uit de prijsafzetfunctie en procentuele stijging t.o.v. 58: de prijsbepaling is D2.2-02-a, alleen de procentstap is domein A (085), dus koppelen terecht. F1.6-02-c (RB-b) speelt hier niet."
+  },
+  {
+   "scorepunt_id": "vwo-2026-tv1-q5-s1",
+   "criterion_id": "F1.6-02-b",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": "up",
+   "reason": "Speluitkomst (snellere boot; diesel) uit de spelboom: Nash-evenwicht door terugredeneren, F1.6-02-b; geen dreiging of zelfbinding, F1.11-01-b (oud) past niet. Toepassen per economie-094 ('geef aan' van een uit gegevens bepaalde speluitkomst); de MB2-twijfel op 'aangeven' is daarmee beslist."
+  },
+  {
+   "scorepunt_id": "vwo-2026-tv1-q5-s2",
+   "criterion_id": "F1.8-01-a",
+   "verdict": "pass",
+   "criterion_should_be": null,
+   "bloom_should_be": null,
+   "confidence_adjust": null,
+   "reason": "Afwijken van de sociale norm geeft reputatieschade of lagere afzet: sociale norm als niet-financiele kost (F1.8-01-a), F1.9-01-a terecht als raakt-ook. Begrijpen klopt (conclusie gegeven)."
+  }
+ ],
+ "missing_links": [],
+ "points_sanity": [],
+ "findings": [
+  {
+   "scorepunt_id": "vwo-2021-tv2-q2-s1",
+   "finding": "raakt-ook H4.6-03-c past niet meer na v3 (alleen btw; hier een frietheffing en een terugrekening naar de nettoprijs). Voorstel: H4.6-03-c uit also_touches, D3.9-01-a erin (zoals in de oude koppeling)."
+  },
+  {
+   "scorepunt_id": "vwo-2024-tv2-q11-s1",
+   "finding": "Geen blad in H5.3-01 voor het verbaal verklaren van kwantitatieve structurele werkloosheid uit een tekort aan arbeidsplaatsen of institutionele oorzaken (minimumloon, vakbondsmacht); alleen -d (grafiek). Het groepsdoel noemt het wel. Zie proposed_decisions."
+  },
+  {
+   "finding": "Spelboompunten: alle verplaatsingen van F1.11-01-b naar F1.6-02 (2021-I v16, 2023-II v20, 2024-II v5, 2026-I v5) zijn terugredeneren naar een evenwicht zonder dreiging of zelfbinding; F1.11 is in geen van de 22 scope-punten de juiste primaire koppeling. 2022-I v4 is een matrix: geloofwaardigheid via een dominante strategie (F1.11-01-a als raakt-ook)."
+  }
+ ],
+ "proposed_decisions": [
+  {
+   "question": "Aan welk criterium koppelen we examenpunten die kwantitatieve structurele (natuurlijke) werkloosheid in woorden verklaren uit een tekort aan arbeidsplaatsen, vakbondsmacht of een minimumloon, zonder grafiek?",
+   "context": "2024-II v11 ('Geef een verklaring dat er in de uitgangssituatie (Y0) sprake is van natuurlijke werkloosheid'; cv: te weinig arbeidsplaatsen / vakbondsmacht / minimumloon). Na economie-120 noemt het groepsdoel H5.3-01 kwantitatieve structurele werkloosheid en institutionele oorzaken, maar de bladen dekken alleen frictie en seizoen (-a), kwalitatief (-b), de uitkering (-c) en het minimumloon in een grafiek (-d). Nu gekoppeld aan I1.2-01-b (onthouden), wat 'examen boven criterium' geeft.",
+   "options": [
+    "I1.2-01-b houden (natuurlijke werkloosheid omschrijven), H5.3-01-d als raakt-ook",
+    "Koppelen aan H5.3-01-d met notitie 'analoog: zonder grafiek'",
+    "Bij de volgende revisie een blad aan H5.3-01 toevoegen: legt uit hoe een tekort aan arbeidsplaatsen of een minimumloon boven het evenwichtsloon tot kwantitatieve structurele werkloosheid leidt"
+   ],
+   "proposed": "Optie 1 nu (geen herkoppeling), optie 3 meenemen in de volgende /generate --revise.",
+   "impact": "low",
+   "applies_to": [
+    "exam-judge",
+    "mapping-verifier",
+    "generator"
+   ],
+   "affects_units": [
+    "H5.3",
+    "I1.2"
+   ]
+  }
+ ]
+}

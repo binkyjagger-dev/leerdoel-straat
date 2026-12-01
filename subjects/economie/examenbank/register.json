@@ -1,6 +1,6 @@
 {
   "subject": "economie",
-  "criteria_run": "20261012-2220-economie-vwo-2026-run2",
+  "criteria_run": "20261201-1700-economie-vwo-2026-rev3",
   "created_at": "2026-11-15",
   "exams": [
     {
@@ -216,5 +216,11 @@
       "added_by_run": "20261115-1902-examen-economie",
       "added_at": "2026-11-15"
     }
-  ]
+  ],
+  "rebound_from": {
+    "criteria_run": "20261012-2220-economie-vwo-2026-run2",
+    "run_id": "20261201-2100-examen-economie-rebind",
+    "at": "2026-12-01",
+    "snapshot": "examenbank.20261012-2220-economie-vwo-2026-run2"
+  }
 }

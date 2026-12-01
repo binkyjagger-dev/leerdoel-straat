@@ -1,6 +1,6 @@
 {
   "exam_id": "vwo-2022-tv1",
-  "criteria_run": "20261012-2220-economie-vwo-2026-run2",
+  "criteria_run": "20261201-1700-economie-vwo-2026-rev3",
   "run_id": "20261129-1216-examen-economie",
   "scorepunten": [
     {
@@ -122,18 +122,17 @@
       "scorepunt_seq": 1,
       "scorepunt_kind": "bullet",
       "points": 1,
-      "criterion_id": "F1.5-01-b",
-      "group_id": "F1.5-01",
+      "criterion_id": "F1.6-01-a",
+      "group_id": "F1.6-01",
       "also_touches": [
-        "F1.11-01-a",
-        "F1.6-01-a"
+        "F1.11-01-a"
       ],
       "bloom": "begrijpen",
       "bloom_verb": "uitleggen",
       "quote": "Leg de stelling van de analist uit. Motiveer het antwoord met behulp van relevante getallen uit figuur 1.",
-      "confidence": "high",
-      "verifier": null,
-      "note": null
+      "confidence": "medium",
+      "verifier": "pass: Punt beloont alleen dat Badlands een dominante strategie heeft (104,6 > 100, 97,9 > 92,5) en dat de dreiging daarom geloofwaardig is: F1.6-01-a dekt precies de dominantie van een speler. F1.5-01-b (judge B, oude koppeling) is verdedigbaar omdat het spel een gevangenendilemma is, maar het Nash-evenwicht zit in punt 2. Figuur 1 is een matrix, geen spelboom: F1.6-02 en F1.11-01-b niet van toepassing; F1.11-01-a als raakt-ook terecht.",
+      "note": "B: F1.5-01-b [rebind 20261201-2100-examen-economie-rebind]"
     },
     {
       "scorepunt_id": "vwo-2022-tv1-q4-s2",
@@ -148,14 +147,15 @@
       "criterion_id": "F1.5-01-c",
       "group_id": "F1.5-01",
       "also_touches": [
+        "F1.5-01-b",
         "F1.6-01-b"
       ],
       "bloom": "begrijpen",
       "bloom_verb": "uitleggen",
       "quote": "Leg de stelling van de analist uit. Motiveer het antwoord met behulp van relevante getallen uit figuur 1.",
       "confidence": "high",
-      "verifier": null,
-      "note": null
+      "verifier": "pass: Punt = Amadors beste antwoord (96,3 > 91,7) en een evenwicht met lagere omzet voor beiden dan de uitgangssituatie: suboptimaal t.o.v. de cooperatieve uitkomst = F1.5-01-c; F1.6-01-b als raakt-ook. Matrix, geen sequentieel spel: F1.6-02-c (RB-b-kandidaat) past niet.",
+      "note": "[rebind 20261201-2100-examen-economie-rebind]"
     },
     {
       "scorepunt_id": "vwo-2022-tv1-q5-s1",
@@ -586,14 +586,14 @@
       "criterion_id": "F1.3-01-b",
       "group_id": "F1.3-01",
       "also_touches": [
-        "F1.3-01-a"
+        "F1.6-02-c"
       ],
       "bloom": "begrijpen",
-      "bloom_verb": "verklaren",
+      "bloom_verb": "verklaring geven",
       "quote": "Geef een verklaring voor de mening van de economen.",
-      "confidence": "low",
-      "verifier": "pass: Het punt is de tegenzet van Cinai waardoor het een sequentieel spel is: de situatie indelen als sequentieel (F1.3-01-b) past beter dan het algemene verschil uitleggen (-a).",
-      "note": "B: F1.3-01-a"
+      "confidence": "high",
+      "verifier": "pass: Punt = Cinai reageert met tegenmaatregelen 'waardoor er sprake is van een sequentieel spel': de volgorde van zetten herkennen. Geen spelboom of terugredeneren; F1.6-02-c (eerste speler moet het beste antwoord van de ander meewegen) raakt de hele vraag en staat terecht als raakt-ook, maar is niet wat dit punt beloont.",
+      "note": "[rebind 20261201-2100-examen-economie-rebind]"
     },
     {
       "scorepunt_id": "vwo-2022-tv1-q14-s2",
@@ -605,17 +605,18 @@
       "scorepunt_seq": 2,
       "scorepunt_kind": "bullet",
       "points": 1,
-      "criterion_id": "I1.2-01-a",
-      "group_id": "I1.2-01",
+      "criterion_id": "H1.2-01-a",
+      "group_id": "H1.2-01",
       "also_touches": [
-        "I3.8-01-b"
+        "I3.8-01-b",
+        "I3.8-01-c"
       ],
       "bloom": "begrijpen",
-      "bloom_verb": "verklaren",
+      "bloom_verb": "verklaring geven",
       "quote": "Geef een verklaring voor de mening van de economen.",
       "confidence": "low",
-      "verifier": "pass: Hogere prijzen door protectie → minder bestedingen/export → lager bbp: feitelijke productie volgt de bestedingen (I1.2-01-a); I4.1-01-b is even verdedigbaar, geen reden voor wijziging.",
-      "note": "B: I4.1-01-b"
+      "verifier": "pass: Zwakke maar verdedigbare koppeling: route 1 (duurdere producten, lagere C, lager bbp) is bestedingen = productie (H1.2-01-a; I1.2-01-a van judge B is even dun). Route 2 (prijspeil omhoog, concurrentiepositie slechter, export daalt) is I3.8-01-b, dat terecht als raakt-ook staat. Laag blijft passend.",
+      "note": "B: I1.2-01-a [rebind 20261201-2100-examen-economie-rebind]"
     },
     {
       "scorepunt_id": "vwo-2022-tv1-q14-s3",
@@ -630,15 +631,14 @@
       "criterion_id": "I2.2-01-b",
       "group_id": "I2.2-01",
       "also_touches": [
-        "I2.3-01-a",
-        "I4.5-01-b"
+        "I2.3-01-a"
       ],
       "bloom": "begrijpen",
-      "bloom_verb": "verklaren",
+      "bloom_verb": "verklaring geven",
       "quote": "Geef een verklaring voor de mening van de economen.",
       "confidence": "high",
-      "verifier": null,
-      "note": null
+      "verifier": "pass: Minder belastingontvangsten en meer uitkeringen bij krimp, financieringstekort loopt op: automatische stabilisatoren, I2.2-01-b. Begrijpen klopt.",
+      "note": "[rebind 20261201-2100-examen-economie-rebind]"
     },
     {
       "scorepunt_id": "vwo-2022-tv1-q15-s1",
@@ -1221,5 +1221,6 @@
       "verifier": null,
       "note": null
     }
-  ]
+  ],
+  "rebind_run": "20261201-2100-examen-economie-rebind"
 }

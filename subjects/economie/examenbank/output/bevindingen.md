@@ -103,8 +103,8 @@
 - D2.2-02-a (toepassen) — vwo-2021-tv1 vraag 15 scorepunt 1: begrijpen
 - D2.2-02-a (toepassen) — vwo-2021-tv1 vraag 15 scorepunt 2: begrijpen
 - D2.2-02-a (toepassen) — vwo-2021-tv1 vraag 15 scorepunt 3: begrijpen
-- F1.11-01-b (toepassen) — vwo-2021-tv1 vraag 16 scorepunt 1: begrijpen
-- F1.11-01-b (toepassen) — vwo-2021-tv1 vraag 16 scorepunt 2: begrijpen
+- F1.6-02-a (toepassen) — vwo-2021-tv1 vraag 16 scorepunt 1: begrijpen
+- F1.6-02-b (toepassen) — vwo-2021-tv1 vraag 16 scorepunt 2: begrijpen
 - D1.5-01-c (toepassen) — vwo-2021-tv1 vraag 20 scorepunt 1: begrijpen
 - I3.8-01-a (toepassen) — vwo-2021-tv1 vraag 20 scorepunt 2: begrijpen
 - D1.15-01-b (toepassen) — vwo-2021-tv1 vraag 20 scorepunt 3: begrijpen
@@ -112,7 +112,7 @@
 - H4.4-01-d (toepassen) — vwo-2021-tv1 vraag 29 scorepunt 1: begrijpen
 - D1.14-01-b (toepassen) — vwo-2021-tv2 vraag 2 scorepunt 1: begrijpen
 - D1.5-01-b (toepassen) — vwo-2021-tv2 vraag 2 scorepunt 2: begrijpen
-- D1.6-01-c (toepassen) — vwo-2021-tv2 vraag 2 scorepunt 3: begrijpen
+- D1.5-01-b (toepassen) — vwo-2021-tv2 vraag 2 scorepunt 3: begrijpen
 - D1.4a-01-d (analyseren) — vwo-2021-tv2 vraag 4 scorepunt 1: begrijpen
 - D1.19-01-c (analyseren) — vwo-2021-tv2 vraag 4 scorepunt 2: begrijpen
 - G4.2-01-b (toepassen) — vwo-2021-tv2 vraag 8 scorepunt 3: begrijpen
@@ -136,7 +136,7 @@
 - D1.9-01-c (toepassen) — vwo-2022-tv1 vraag 2 scorepunt 1: begrijpen
 - D1.14-01-b (toepassen) — vwo-2022-tv1 vraag 3 scorepunt 1: begrijpen
 - D1.14-01-b (toepassen) — vwo-2022-tv1 vraag 3 scorepunt 2: begrijpen
-- F1.5-01-b (toepassen) — vwo-2022-tv1 vraag 4 scorepunt 1: begrijpen
+- F1.6-01-a (toepassen) — vwo-2022-tv1 vraag 4 scorepunt 1: begrijpen
 - D1.15-01-c (analyseren) — vwo-2022-tv1 vraag 5 scorepunt 1: begrijpen
 - D1.15-01-c (analyseren) — vwo-2022-tv1 vraag 5 scorepunt 2: begrijpen
 - E1.5-02-d (analyseren) — vwo-2022-tv1 vraag 9 scorepunt 1: toepassen
@@ -244,7 +244,7 @@
 - D1.18-01-c (analyseren) — vwo-2026-tv1 vraag 18 scorepunt 1: begrijpen
 - D1.19-01-c (analyseren) — vwo-2026-tv1 vraag 22 scorepunt 1: begrijpen
 
-## alleen geraakt (122 criteria: wel in een scorepunt, 0 punten)
+## alleen geraakt (121 criteria: wel in een scorepunt, 0 punten)
 
 - D1.1-01-b (begrijpen) Ik kan uitleggen waarom een vrager alleen koopt als de prijs niet hoger is dan zijn betalingsbereidheid. — vwo-2021-tv3 vraag 1
 - D1.3-01-a (begrijpen) Ik kan uitleggen dat de collectieve hoeveelheid per prijs de som van alle vragers is: horizontaal optellen, niet de prijzen. — vwo-2022-tv2 vraag 29
@@ -257,7 +257,7 @@
 - D1.9-02-d (toepassen) Ik kan met een kruislingse prijselasticiteit de procentuele hoeveelheidsverandering van het ene goed berekenen bij een prijsverandering van het andere. — vwo-2024-tv1 vraag 6
 - D1.13-01-a (begrijpen) Ik kan uitleggen waarom een heffing de aanbodlijn naar links en een subsidie naar rechts verschuift, vanuit de kosten. — vwo-2024-tv1 vraag 5; vwo-2025-tv2 vraag 27; vwo-2026-tv1 vraag 20
 - D1.13-01-c (toepassen) Ik kan de nieuwe aanbodlijn tekenen na een heffing of subsidie, per product of als percentage van de prijs. — vwo-2024-tv1 vraag 2; vwo-2025-tv2 vraag 4
-- D1.13-01-d (toepassen) Ik kan de nieuwe aanbodfunctie bepalen na een heffing of subsidie, bijvoorbeeld van Qa = 2p − 10 naar Qa = 2(p − 1) − 10. — vwo-2024-tv1 vraag 3
+- D1.13-01-d (toepassen) Ik kan een heffing of subsidie verwerken in de aanbodfunctie, bijvoorbeeld van Qa = 2p − 10 met € 1 accijns naar Qa = 2(p − 1) − 10. — vwo-2024-tv1 vraag 3
 - D1.14-01-a (begrijpen) Ik kan uitleggen dat de prijs gelijk is aan de gemiddelde opbrengst (GO), omdat GO = TO / q = (p × q) / q = p. — vwo-2023-tv2 vraag 13
 - D1.16-01-a (begrijpen) Ik kan kostenposten in een context indelen als constante (vaste) of variabele kosten, zoals huur van een pand en grondstoffen. — vwo-2021-tv3 vraag 4
 - D1.17-01-c (analyseren) Ik kan met MK afleiden of GTK daalt of stijgt, en verklaren waarom MK de GTK in het minimum snijdt. — vwo-2025-tv2 vraag 1
@@ -298,15 +298,15 @@
 - E2.2-01-a (begrijpen) Ik kan uitleggen dat staatsschuld een voorraad en begrotingssaldo een stroom is: een tekort vergroot de schuld, een overschot verkleint haar. — vwo-2024-tv1 vraag 9; vwo-2024-tv2 vraag 14
 - F1.2-01-b (toepassen) Ik kan een pay-off matrix invullen met de juiste spelers, strategieën en pay-offs per uitkomst, uit een beschreven context. — vwo-2021-tv1 vraag 5
 - F1.2-01-c (toepassen) Ik kan uit een pay-off matrix aflezen welke pay-off elke speler krijgt bij een combinatie van strategieën. — vwo-2024-tv2 vraag 3; vwo-2025-tv1 vraag 27
-- F1.2-02-c (toepassen) Ik kan uit een spelboom aflezen welke pay-offs de spelers krijgen bij een reeks keuzes. — vwo-2021-tv1 vraag 16; vwo-2023-tv2 vraag 20; vwo-2024-tv2 vraag 5; vwo-2026-tv1 vraag 5
-- F1.3-01-a (begrijpen) Ik kan het verschil uitleggen tussen simultaan (tegelijk kiezen), sequentieel (na elkaar, met zichtbare eerdere zet) en herhaald simultaan spel. — vwo-2022-tv1 vraag 14
+- F1.2-02-c (toepassen) Ik kan uit een spelboom aflezen welke pay-offs de spelers krijgen bij een reeks keuzes. — vwo-2024-tv2 vraag 5; vwo-2026-tv1 vraag 5
 - F1.4-01-a (begrijpen) Ik kan uitleggen dat een Nash-evenwicht een uitkomst is waarbij geen speler zijn pay-off verhoogt door eenzijdig af te wijken. — vwo-2024-tv1 vraag 25; vwo-2025-tv2 vraag 20
 - F1.4-01-b (toepassen) Ik kan met de beste-antwoordmethode in een pay-off matrix bepalen of een uitkomst een Nash-evenwicht is. — vwo-2021-tv1 vraag 5; vwo-2021-tv1 vraag 17; vwo-2021-tv2 vraag 3; vwo-2024-tv1 vraag 24; vwo-2025-tv1 vraag 29
 - F1.6-01-b (toepassen) Ik kan het Nash-evenwicht bepalen als één speler een dominante strategie heeft, via het beste antwoord van de ander daarop. — vwo-2022-tv1 vraag 4
 - F1.6-01-d (begrijpen) Ik kan uitleggen waarom bij meerdere Nash-evenwichten uit de pay-off matrix alleen niet volgt welke uitkomst optreedt. — vwo-2021-tv1 vraag 17
+- F1.6-02-c (begrijpen) Ik kan uitleggen waarom de eerste speler rekening houdt met het beste antwoord van de ander, en waarom de uitkomst daardoor kan afwijken van zijn hoogste pay-off. — vwo-2021-tv1 vraag 16; vwo-2022-tv1 vraag 14; vwo-2024-tv2 vraag 5
 - F1.7-01-b (toepassen) Ik kan de pay-offs in een matrix bepalen na zelfbinding, zoals een contract met een boete bij afwijken. — vwo-2021-tv3 vraag 5
 - F1.7-01-c (analyseren) Ik kan uit de aangepaste matrix afleiden hoe zelfbinding de beste keuze van de ander verandert en welke uitkomst volgt. — vwo-2025-tv1 vraag 16
-- F1.9-01-b (toepassen) Ik kan bepalen hoe de pay-offs in een volgende periode veranderen als een speler reputatie verliest of versterkt, zoals na bedrog. — vwo-2026-tv1 vraag 5
+- F1.9-01-a (begrijpen) Ik kan uitleggen hoe gedrag in eerdere perioden, zoals afspraken nakomen of bedriegen, een reputatie opbouwt die anderen verwachtingen geeft. — vwo-2026-tv1 vraag 5
 - F1.10-01-a (begrijpen) Ik kan uitleggen hoe een vergeldingsstrategie werkt: samenwerken zolang de ander samenwerkt, afwijken straffen met niet meer samenwerken. — vwo-2024-tv2 vraag 3
 - F1.12-01-a (begrijpen) Ik kan uitleggen dat binding in een langdurige relatie zekerheid en vertrouwen oplevert, maar de ruimte voor aanpassing beperkt. — vwo-2021-tv3 vraag 19; vwo-2025-tv2 vraag 22
 - F1.12-01-c (toepassen) Ik kan in een context, zoals vast tegenover flexibel arbeidscontract, per partij bepalen wat binding oplevert en aan flexibiliteit kost. — vwo-2025-tv2 vraag 22
@@ -341,17 +341,16 @@
 - H4.5-01-d (toepassen) Ik kan bij een herverdelingsmaatregel bepalen welke prikkel verandert en of daardoor een afruil tussen doelmatigheid en rechtvaardigheid optreedt. — vwo-2022-tv2 vraag 28
 - H4.6-01-b (toepassen) Ik kan uit het gemiddeld tarief bij stijgend inkomen bepalen of een stelsel progressief (tarief stijgt) of degressief (tarief daalt) is. — vwo-2021-tv2 vraag 21; vwo-2026-tv1 vraag 11
 - H4.6-02-a (begrijpen) Ik kan het verschil uitleggen tussen aftrekpost (lager belastbaar inkomen), bijtelling (hoger belastbaar inkomen) en heffingskorting (lagere te betalen belasting). — vwo-2021-tv2 vraag 5; vwo-2022-tv3 vraag 24; vwo-2022-tv3 vraag 26; vwo-2025-tv2 vraag 28
-- H4.6-03-c (toepassen) Ik kan de consumentenprijs berekenen uit prijs exclusief belasting, accijns (vast per eenheid) en btw (percentage over prijs inclusief accijns). — vwo-2021-tv2 vraag 2
+- H4.6-03-c (toepassen) Ik kan de consumentenprijs berekenen uit een prijs zonder btw en het btw-percentage. — vwo-2021-tv2 vraag 2
 - H5.1-01-a (onthouden) Ik kan arbeidsaanbod omschrijven als de beroepsbevolking (werkenden plus werklozen) en arbeidsvraag als werkgelegenheid plus openstaande vacatures. — vwo-2021-tv3 vraag 22
 - H5.1-01-c (toepassen) Ik kan uit het verschil tussen arbeidsvraag en arbeidsaanbod (vacatures tegenover werklozen) bepalen of de arbeidsmarkt ruim of krap is. — vwo-2022-tv1 vraag 19; vwo-2022-tv2 vraag 16
 - H5.1-02-a (toepassen) Ik kan de nominale en de reële loonontwikkeling in procenten berekenen uit loon- en prijsgegevens. — vwo-2021-tv1 vraag 13
-- H5.2-01-a (onthouden) Ik kan conjuncturele werkloosheid omschrijven als werkloosheid door te lage bestedingen in laagconjunctuur, structurele als werkloosheid bij normale conjunctuur. — vwo-2022-tv3 vraag 6
-- H5.3-01-b (begrijpen) Ik kan uitleggen hoe een mismatch tussen gevraagde en aangeboden vaardigheden, beroepen of regio's werkloosheid naast vacatures geeft. — vwo-2024-tv2 vraag 11
+- H5.2-01-a (onthouden) Ik kan conjuncturele werkloosheid omschrijven als werkloosheid door te lage bestedingen in laagconjunctuur, structurele als werkloosheid bij normale conjunctuur. — vwo-2022-tv3 vraag 6; vwo-2024-tv2 vraag 11
 - I1.1-02-a (begrijpen) Ik kan uitleggen dat het prijspeil met de consumentenprijsindex wordt gemeten en inflatie de procentuele stijging van dat prijspeil is. — vwo-2022-tv2 vraag 24; vwo-2026-tv1 vraag 27
 - I1.1-02-c (begrijpen) Ik kan het verschil uitleggen tussen de nominale rente van de centrale bank en de reële rente, gecorrigeerd voor inflatie. — vwo-2021-tv3 vraag 27
 - I1.2-01-d (toepassen) Ik kan uit gegevens over Y en Y*, bestedingen of werkloosheid bepalen of er hoogconjunctuur of laagconjunctuur is. — vwo-2022-tv2 vraag 22; vwo-2022-tv3 vraag 21
 - I1.4-01-a (begrijpen) Ik kan uitleggen waarom de koopkracht van een geldbedrag daalt bij inflatie en stijgt bij deflatie. — vwo-2021-tv1 vraag 13; vwo-2023-tv2 vraag 19
-- I1.5-02-c (begrijpen) Ik kan uitleggen wat de gevolgen zijn van een te zware dosering (oververhitting, inflatie, krimp) en een te lichte (te weinig effect). — vwo-2024-tv2 vraag 28
+- I1.5-02-c (begrijpen) Ik kan uitleggen wat de gevolgen zijn van een te zware dosering (oververhitting, inflatie, krimp) en een te lichte (te weinig effect). — vwo-2023-tv2 vraag 20; vwo-2024-tv2 vraag 28
 - I2.1-01-a (begrijpen) Ik kan een begrotingsmaatregel indelen als stimulerend (hogere overheidsuitgaven of lagere belastingen) of verkrappend (lagere uitgaven of hogere belastingen). — vwo-2022-tv3 vraag 14; vwo-2024-tv2 vraag 8
 - I2.3-01-c (toepassen) Ik kan de netto kosten of opbrengst van een maatregel berekenen door het in- of uitverdieneffect te verrekenen met de oorspronkelijke verandering. — vwo-2023-tv1 vraag 23
 - I3.3-01-a (onthouden) Ik kan de doelstelling noemen bij enkelvoudig mandaat (prijsstabiliteit, ECB) en bij duaal mandaat (ook groei, zoals de FED). — vwo-2021-tv2 vraag 16
@@ -369,7 +368,7 @@
 - I4.4-02-b (begrijpen) Ik kan uitleggen dat deze aanpassing de economie naar het langetermijnevenwicht brengt, met inflatie gelijk aan verwachting en Y = Y*. — vwo-2023-tv1 vraag 22; vwo-2023-tv2 vraag 25; vwo-2024-tv1 vraag 21; vwo-2024-tv2 vraag 15
 - I4.6-01-a (begrijpen) Ik kan het verschil aangeven tussen Keynesianen (begrotingsbeleid krachtig, monetair zwak) en monetaristen (begrotingsbeleid zwak, monetair sterk). — vwo-2023-tv1 vraag 24; vwo-2023-tv2 vraag 24
 
-## nooit getoetst (214 van 551 criteria)
+## nooit getoetst (216 van 554 criteria)
 
 - D1.1-01-a (onthouden) Ik kan betalingsbereidheid omschrijven als de maximale prijs die een vrager voor één eenheid van een goed wil betalen.
 - D1.1-01-c (toepassen) Ik kan bepalen hoeveel eenheden een vrager bij een gegeven prijs koopt, uit gegeven betalingsbereidheden per eenheid.
@@ -388,7 +387,7 @@
 - D1.10-01-c (toepassen) Ik kan de individuele aanbodlijn tekenen uit een tabel of aanbodfunctie, met prijs verticaal en hoeveelheid horizontaal.
 - D1.11-01-b (toepassen) Ik kan in een grafiek de collectieve aanbodlijn tekenen door bij meerdere prijzen de hoeveelheden horizontaal op te tellen, inclusief de knik.
 - D1.11-01-c (analyseren) Ik kan verklaren waarom de collectieve aanbodlijn na de knik vlakker loopt: meer aanbieders reageren op een prijsstijging.
-- D1.12-01-c (toepassen) Ik kan in een gegeven grafiek de nieuwe collectieve aanbodlijn aan de juiste kant van de oorspronkelijke lijn tekenen.
+- D1.12-01-c (toepassen) Ik kan in een gegeven grafiek de nieuwe collectieve aanbodlijn evenwijdig aan de oorspronkelijke lijn tekenen, aan de juiste kant.
 - D1.13-01-b (begrijpen) Ik kan vergelijken hoe de aanbodlijn verschuift bij een vast bedrag per product en bij een percentage van de prijs.
 - D1.14-01-c (toepassen) Ik kan in een vraaggrafiek de TO bij een prijs bepalen als de oppervlakte van de rechthoek p × q.
 - D1.19-01-b (toepassen) Ik kan in een grafiek de totale winst bepalen als afstand tussen TO- en TK-lijn, of als oppervlakte (GO − GTK) × q.
@@ -443,11 +442,12 @@
 - F1.2-01-a (onthouden) Ik kan in een pay-off matrix de spelers, hun strategieën en de pay-offs bij elke combinatie van strategieën benoemen.
 - F1.2-02-a (onthouden) Ik kan in een spelboom de beslissingsknopen per speler, de takken als keuzes en de eindpunten met pay-offs benoemen.
 - F1.2-02-b (toepassen) Ik kan uit een context een spelboom tekenen met de volgorde van zetten, keuzes per speler en pay-offs per eindpunt.
+- F1.3-01-a (begrijpen) Ik kan het verschil uitleggen tussen simultaan (tegelijk kiezen), sequentieel (na elkaar, met zichtbare eerdere zet) en herhaald simultaan spel.
 - F1.3-01-c (toepassen) Ik kan bepalen of een spelsituatie in een pay-off matrix of spelboom weergegeven moet worden, passend bij het soort spel.
 - F1.4-01-c (begrijpen) Ik kan bij een uitkomst zonder Nash-evenwicht uitleggen welke speler eenzijdig wil afwijken en welke hogere pay-off hij zo bereikt.
 - F1.7-01-d (analyseren) Ik kan vergelijken en verklaren waarom wie zich bindt, ondanks lagere pay-off van die strategie, toch beter af kan zijn.
 - F1.8-01-b (toepassen) Ik kan de nieuwe pay-offs in een matrix bepalen als een sociale norm een extra kost of opbrengst toevoegt.
-- F1.9-01-a (begrijpen) Ik kan uitleggen hoe gedrag in eerdere perioden, zoals afspraken nakomen of bedriegen, een reputatie opbouwt die anderen verwachtingen geeft.
+- F1.9-01-b (toepassen) Ik kan bepalen hoe de pay-offs in een volgende periode veranderen als een speler reputatie verliest of versterkt, zoals na bedrog.
 - F1.9-01-c (analyseren) Ik kan afleiden hoe het belang van reputatie voor latere pay-offs de keuze nu verandert, bijvoorbeeld waarom bedrog niet loont.
 - F1.10-01-b (toepassen) Ik kan met een pay-off matrix de totale pay-off over meerdere perioden berekenen bij samenwerken en bij afwijken met vergelding.
 - F1.10-01-c (analyseren) Ik kan uit die totale pay-offs afleiden of samenwerken in het herhaalde spel een evenwicht kan zijn, in het eenmalige niet.
@@ -528,10 +528,11 @@
 - H4.7-01-b (begrijpen) Ik kan een regeling in een context, zoals bijstand of huurtoeslag, classificeren als instrument voor herverdeling, verzekering of beide.
 - H4.7-01-c (begrijpen) Ik kan uitleggen waarom een inkomensafhankelijke toeslag vooral herverdeelt en een uitkering gefinancierd met premies vooral verzekert.
 - H5.1-02-c (onthouden) Ik kan flexwerk, zoals uitzendwerk, en werken als zzp omschrijven als vormen van arbeid naast een vast dienstverband.
-- H5.2-01-b (onthouden) Ik kan frictiewerkloosheid, werkloosheid door mismatch en institutionele werkloosheid noemen als vormen van structurele werkloosheid.
-- H5.2-01-c (begrijpen) Ik kan werkloosheid in een context, zoals schoolverlaters die een baan zoeken, indelen als frictie-, mismatch-, institutionele of conjuncturele werkloosheid.
+- H5.2-01-b (onthouden) Ik kan frictie-, seizoens-, kwantitatieve en kwalitatieve structurele werkloosheid noemen als vormen van structurele werkloosheid.
+- H5.2-01-c (begrijpen) Ik kan werkloosheid in een context, zoals schoolverlaters die een baan zoeken, indelen als frictie-, seizoens-, kwantitatieve of kwalitatieve structurele of conjuncturele werkloosheid.
 - H5.2-01-d (toepassen) Ik kan met gegevens over werkloosheid en vacatures bepalen of de werkloosheid vooral structureel of vooral conjunctureel is.
-- H5.3-01-a (begrijpen) Ik kan uitleggen hoe de zoektijd van werkzoekenden en werkgevers tot frictiewerkloosheid leidt, ook bij evenveel vacatures als werklozen.
+- H5.3-01-a (begrijpen) Ik kan uitleggen hoe de zoektijd van werkzoekenden en werkgevers tot frictiewerkloosheid leidt, ook bij evenveel vacatures als werklozen, en hoe seizoensschommelingen in de vraag naar arbeid (zoals in de bouw) tot seizoenswerkloosheid leiden.
+- H5.3-01-b (begrijpen) Ik kan uitleggen hoe een slechte aansluiting van vaardigheden, beroepen of regio's leidt tot kwalitatieve structurele werkloosheid: werkloosheid naast vacatures.
 - I1.1-01-a (begrijpen) Ik kan uitleggen wat het verschil is tussen bbp-niveau en bbp-groei, en tussen werkloosheid en werkgelegenheid.
 - I1.1-01-d (toepassen) Ik kan uit jaarreeksen de procentuele verandering van de werkgelegenheid en het aantal werklozen berekenen en met de bbp-groei de ontwikkeling van productie en arbeidsmarkt beschrijven.
 - I1.1-02-b (toepassen) Ik kan de inflatie berekenen uit de consumentenprijsindex van twee opeenvolgende perioden.

@@ -1,6 +1,6 @@
 # Examenbank economie
 
-Criteria: run `20261012-2220-economie-vwo-2026-run2` · examens: vwo-2021-tv1 (60 p), vwo-2021-tv2 (60 p), vwo-2021-tv3 (58 p), vwo-2022-tv1 (61 p), vwo-2022-tv2 (60 p), vwo-2022-tv3 (60 p), vwo-2023-tv1 (60 p), vwo-2023-tv2 (58 p), vwo-2024-tv1 (59 p), vwo-2024-tv2 (59 p), vwo-2025-tv1 (59 p), vwo-2025-tv2 (59 p), vwo-2026-tv1 (59 p)
+Criteria: run `20261201-1700-economie-vwo-2026-rev3` · examens: vwo-2021-tv1 (60 p), vwo-2021-tv2 (60 p), vwo-2021-tv3 (58 p), vwo-2022-tv1 (61 p), vwo-2022-tv2 (60 p), vwo-2022-tv3 (60 p), vwo-2023-tv1 (60 p), vwo-2023-tv2 (58 p), vwo-2024-tv1 (59 p), vwo-2024-tv2 (59 p), vwo-2025-tv1 (59 p), vwo-2025-tv2 (59 p), vwo-2026-tv1 (59 p)
 
 ## D Markt
 
@@ -18,14 +18,14 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 - **D1.2-01-a** (begrijpen) Ik kan uitleggen waarom de vraaglijn van één vrager daalt: hij waardeert elke extra eenheid lager. — niet getoetst
 - **D1.2-01-b** (toepassen) Ik kan de gevraagde hoeveelheid van één vrager bij een gegeven prijs bepalen met de vraaglijn of de vraagfunctie. — vwo-2022-tv1 vraag 26 (raakt ook); vwo-2022-tv2 vraag 29 (1 p); vwo-2022-tv3 vraag 2 (raakt ook); vwo-2024-tv2 vraag 1 (1 p); vwo-2024-tv2 vraag 2 (1 p); vwo-2025-tv2 vraag 19 (raakt ook)
 - **D1.2-01-c** (toepassen) Ik kan de individuele vraaglijn tekenen uit een tabel of vraagfunctie, met prijs verticaal en hoeveelheid horizontaal. — niet getoetst
-### D1.3-01 — Ik kan de collectieve vraaglijn afleiden uit de individuele vraaglijnen door de hoeveelheden per prijs op te tellen.
+### D1.3-01 — Ik kan de collectieve vraaglijn afleiden uit de individuele vraaglijnen.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
 - **D1.3-01-a** (begrijpen) Ik kan uitleggen dat de collectieve hoeveelheid per prijs de som van alle vragers is: horizontaal optellen, niet de prijzen. — vwo-2022-tv2 vraag 29 (raakt ook)
 - **D1.3-01-b** (toepassen) Ik kan de collectief gevraagde hoeveelheid bij een gegeven prijs berekenen uit een tabel of individuele vraagfuncties. — vwo-2022-tv1 vraag 1 (raakt ook)
 - **D1.3-01-c** (analyseren) Ik kan het verloop van de collectieve vraaglijn afleiden, inclusief de knik waar een vrager niets meer vraagt. — niet getoetst
-### D1.4a-01 — Ik kan grafisch het verloop van de collectieve vraaglijn afleiden uit de betalingsbereidheden van alle vragers.
+### D1.4a-01 — Ik kan het verloop van de collectieve vraaglijn afleiden uit de betalingsbereidheden van alle vragers en dat verloop uitleggen.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
@@ -40,22 +40,22 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 1 p · vwo-2022-
 - **D1.4b-01-a** (begrijpen) Ik kan uitleggen waarom de eigen prijs een beweging langs de vraaglijn geeft en een andere factor een verschuiving. — vwo-2022-tv1 vraag 23 (raakt ook); vwo-2024-tv2 vraag 25 (1 p); vwo-2024-tv2 vraag 25 (1 p)
 - **D1.4b-01-b** (toepassen) Ik kan bepalen of de collectieve vraaglijn naar rechts of links verschuift door inkomen, behoeften, prijzen van andere goederen of aantal vragers. — vwo-2021-tv1 vraag 18 (raakt ook); vwo-2021-tv2 vraag 4 (raakt ook); vwo-2021-tv2 vraag 22 (1 p); vwo-2021-tv3 vraag 1 (1 p); vwo-2021-tv3 vraag 1 (raakt ook); vwo-2022-tv1 vraag 9 (raakt ook); vwo-2022-tv1 vraag 22 (raakt ook); vwo-2022-tv1 vraag 23 (1 p); vwo-2022-tv3 vraag 1 (1 p); vwo-2022-tv3 vraag 1 (1 p); vwo-2022-tv3 vraag 21 (raakt ook); vwo-2024-tv1 vraag 23 (1 p); vwo-2024-tv2 vraag 25 (raakt ook); vwo-2026-tv1 vraag 25 (1 p); vwo-2026-tv1 vraag 25 (raakt ook)
 - **D1.4b-01-c** (toepassen) Ik kan in een gegeven grafiek de nieuwe collectieve vraaglijn evenwijdig aan de oorspronkelijke lijn tekenen, aan de juiste kant. — vwo-2025-tv1 vraag 19 (raakt ook); vwo-2025-tv2 vraag 4 (1 p)
-### D1.5-01 — Ik kan de prijselasticiteit van de vraag als segmentelasticiteit berekenen en de uitkomst interpreteren.
+### D1.5-01 — Ik kan de prijselasticiteit van de vraag berekenen en de uitkomst interpreteren.
 
-Punten: vwo-2021-tv1: 1 p · vwo-2021-tv2: 2 p · vwo-2021-tv3: 1 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 1 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 2 p
+Punten: vwo-2021-tv1: 1 p · vwo-2021-tv2: 3 p · vwo-2021-tv3: 1 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 1 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 2 p
 
 - **D1.5-01-a** (onthouden) Ik kan de prijselasticiteit omschrijven als procentuele verandering van de gevraagde hoeveelheid gedeeld door die van de prijs. — vwo-2021-tv1 vraag 19 (raakt ook); vwo-2021-tv3 vraag 15 (raakt ook); vwo-2026-tv1 vraag 9 (raakt ook)
-- **D1.5-01-b** (toepassen) Ik kan de prijselasticiteit van de vraag berekenen tussen twee prijs-hoeveelheidcombinaties (segmentelasticiteit) uit de procentuele veranderingen. — vwo-2021-tv2 vraag 2 (1 p); vwo-2021-tv2 vraag 2 (raakt ook); vwo-2023-tv2 vraag 12 (1 p); vwo-2023-tv2 vraag 12 (raakt ook); vwo-2026-tv1 vraag 9 (1 p); vwo-2026-tv1 vraag 9 (1 p)
+- **D1.5-01-b** (toepassen) Ik kan de prijselasticiteit van de vraag berekenen tussen twee prijs-hoeveelheidcombinaties (segmentelasticiteit) uit de procentuele veranderingen. — vwo-2021-tv2 vraag 2 (1 p); vwo-2021-tv2 vraag 2 (1 p); vwo-2023-tv2 vraag 12 (1 p); vwo-2023-tv2 vraag 12 (raakt ook); vwo-2026-tv1 vraag 9 (1 p); vwo-2026-tv1 vraag 9 (1 p)
 - **D1.5-01-c** (toepassen) Ik kan met een gegeven prijselasticiteit en prijsverandering in procenten de procentuele verandering van de gevraagde hoeveelheid berekenen. — vwo-2021-tv1 vraag 20 (1 p); vwo-2021-tv1 vraag 20 (raakt ook); vwo-2021-tv2 vraag 14 (1 p); vwo-2021-tv3 vraag 15 (1 p); vwo-2021-tv3 vraag 15 (raakt ook)
 - **D1.5-01-d** (begrijpen) Ik kan een berekende prijselasticiteit interpreteren als gevoeligheid van de vraag, bijvoorbeeld −2 als 2% minder bij 1% duurder. — vwo-2022-tv2 vraag 29 (raakt ook)
 ### D1.6-01 — Ik kan in een context onderscheiden of de vraag naar een goed prijselastisch of prijsinelastisch is.
 
-Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 1 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 1 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 1 p
+Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 1 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 1 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 1 p
 
-- **D1.6-01-a** (begrijpen) Ik kan de vraag indelen als prijselastisch (kleiner dan −1) of prijsinelastisch (tussen −1 en 0) met een gegeven prijselasticiteit. — vwo-2022-tv1 vraag 5 (raakt ook); vwo-2022-tv1 vraag 5 (raakt ook); vwo-2022-tv2 vraag 29 (1 p)
+- **D1.6-01-a** (begrijpen) Ik kan de vraag indelen als prijselastisch (kleiner dan −1) of prijsinelastisch (tussen −1 en 0) met een gegeven prijselasticiteit. — vwo-2021-tv2 vraag 2 (raakt ook); vwo-2022-tv1 vraag 5 (raakt ook); vwo-2022-tv1 vraag 5 (raakt ook); vwo-2022-tv2 vraag 29 (1 p)
 - **D1.6-01-b** (begrijpen) Ik kan uitleggen dat bij prijselastische vraag de hoeveelheid relatief sterker verandert dan de prijs, bij prijsinelastische vraag minder sterk. — vwo-2021-tv3 vraag 14 (raakt ook); vwo-2021-tv3 vraag 14 (raakt ook); vwo-2022-tv2 vraag 28 (raakt ook); vwo-2022-tv2 vraag 29 (raakt ook); vwo-2023-tv1 vraag 3 (raakt ook); vwo-2024-tv1 vraag 23 (raakt ook); vwo-2026-tv1 vraag 21 (1 p)
-- **D1.6-01-c** (toepassen) Ik kan uit procentuele veranderingen van prijs en hoeveelheid bepalen of de vraag prijselastisch of prijsinelastisch is, zoals bij tabak. — vwo-2021-tv2 vraag 2 (1 p); vwo-2023-tv2 vraag 12 (1 p)
-### D1.7-01 — Ik kan de inkomenselasticiteit als segmentelasticiteit berekenen en de uitkomst interpreteren.
+- **D1.6-01-c** (toepassen) Ik kan uit procentuele veranderingen van prijs en hoeveelheid bepalen of de vraag prijselastisch of prijsinelastisch is, zoals bij tabak. — vwo-2023-tv2 vraag 12 (1 p)
+### D1.7-01 — Ik kan de inkomenselasticiteit berekenen en de uitkomst interpreteren.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
@@ -92,28 +92,28 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 - **D1.10-01-a** (begrijpen) Ik kan uitleggen waarom de aanbodlijn van één aanbieder stijgt: hij biedt pas bij een hogere prijs extra eenheden aan. — niet getoetst
 - **D1.10-01-b** (toepassen) Ik kan de aangeboden hoeveelheid van één aanbieder bij een gegeven prijs bepalen met de aanbodlijn of de aanbodfunctie. — niet getoetst
 - **D1.10-01-c** (toepassen) Ik kan de individuele aanbodlijn tekenen uit een tabel of aanbodfunctie, met prijs verticaal en hoeveelheid horizontaal. — niet getoetst
-### D1.11-01 — Ik kan grafisch de collectieve aanbodlijn afleiden uit de individuele aanbodlijnen door de hoeveelheden per prijs horizontaal op te tellen.
+### D1.11-01 — Ik kan grafisch de collectieve aanbodlijn afleiden uit de individuele aanbodlijnen.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 1 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
 - **D1.11-01-a** (begrijpen) Ik kan uitleggen dat de collectief aangeboden hoeveelheid per prijs de som van alle aanbieders is: horizontaal optellen. — vwo-2024-tv1 vraag 22 (1 p)
 - **D1.11-01-b** (toepassen) Ik kan in een grafiek de collectieve aanbodlijn tekenen door bij meerdere prijzen de hoeveelheden horizontaal op te tellen, inclusief de knik. — niet getoetst
 - **D1.11-01-c** (analyseren) Ik kan verklaren waarom de collectieve aanbodlijn na de knik vlakker loopt: meer aanbieders reageren op een prijsstijging. — niet getoetst
-### D1.12-01 — Ik kan grafisch bepalen hoe de collectieve aanbodlijn verschuift door prijzen van productiefactoren, technische ontwikkeling of het aantal aanbieders.
+### D1.12-01 — Ik kan grafisch bepalen hoe de collectieve aanbodlijn parallel verschuift door prijzen van productiefactoren, technische ontwikkeling of aantal aanbieders.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 2 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 2 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 1 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
 - **D1.12-01-a** (begrijpen) Ik kan uitleggen waarom hogere prijzen van productiefactoren, zoals lonen en energie, minder aanbod geven en technische ontwikkeling meer. — vwo-2021-tv3 vraag 13 (2 p); vwo-2023-tv1 vraag 17 (1 p); vwo-2025-tv1 vraag 10 (1 p)
 - **D1.12-01-b** (toepassen) Ik kan bepalen of de collectieve aanbodlijn naar links of rechts verschuift door productiefactorprijzen, technische ontwikkeling of het aantal aanbieders. — vwo-2021-tv2 vraag 22 (1 p); vwo-2022-tv1 vraag 9 (raakt ook); vwo-2023-tv1 vraag 17 (1 p); vwo-2025-tv2 vraag 14 (raakt ook)
-- **D1.12-01-c** (toepassen) Ik kan in een gegeven grafiek de nieuwe collectieve aanbodlijn aan de juiste kant van de oorspronkelijke lijn tekenen. — niet getoetst
-### D1.13-01 — Ik kan bepalen hoe de collectieve aanbodlijn verschuift door een heffing of subsidie, in een grafiek en in de aanbodfunctie.
+- **D1.12-01-c** (toepassen) Ik kan in een gegeven grafiek de nieuwe collectieve aanbodlijn evenwijdig aan de oorspronkelijke lijn tekenen, aan de juiste kant. — niet getoetst
+### D1.13-01 — Ik kan een heffing of subsidie, zoals accijns per product, verwerken in de collectieve aanbodlijn, in een grafiek en in de aanbodfunctie.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
 - **D1.13-01-a** (begrijpen) Ik kan uitleggen waarom een heffing de aanbodlijn naar links en een subsidie naar rechts verschuift, vanuit de kosten. — vwo-2024-tv1 vraag 5 (raakt ook); vwo-2025-tv2 vraag 27 (raakt ook); vwo-2026-tv1 vraag 20 (raakt ook)
 - **D1.13-01-b** (begrijpen) Ik kan vergelijken hoe de aanbodlijn verschuift bij een vast bedrag per product en bij een percentage van de prijs. — niet getoetst
 - **D1.13-01-c** (toepassen) Ik kan de nieuwe aanbodlijn tekenen na een heffing of subsidie, per product of als percentage van de prijs. — vwo-2024-tv1 vraag 2 (raakt ook); vwo-2025-tv2 vraag 4 (raakt ook); vwo-2025-tv2 vraag 4 (raakt ook)
-- **D1.13-01-d** (toepassen) Ik kan de nieuwe aanbodfunctie bepalen na een heffing of subsidie, bijvoorbeeld van Qa = 2p − 10 naar Qa = 2(p − 1) − 10. — vwo-2024-tv1 vraag 3 (raakt ook)
+- **D1.13-01-d** (toepassen) Ik kan een heffing of subsidie verwerken in de aanbodfunctie, bijvoorbeeld van Qa = 2p − 10 met € 1 accijns naar Qa = 2(p − 1) − 10. — vwo-2024-tv1 vraag 3 (raakt ook)
 ### D1.14-01 — Ik kan met prijs (p), afzet (q) en totale opbrengst (TO) de omzet en veranderingen daarvan bepalen.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 2 p · vwo-2022-tv2: 1 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 2 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 1 p · vwo-2026-tv1: 0 p
@@ -214,7 +214,7 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 
 Punten: vwo-2021-tv1: 3 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 3 p · vwo-2022-tv2: 2 p · vwo-2022-tv3: 3 p · vwo-2023-tv1: 2 p · vwo-2023-tv2: 4 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 2 p · vwo-2025-tv1: 3 p · vwo-2025-tv2: 3 p · vwo-2026-tv1: 3 p
 
-- **D2.2-02-a** (toepassen) Ik kan met een prijsafzetfunctie en kostenfunctie de MO-functie, de winstmaximaliserende afzet (MO = MK) en de bijbehorende prijs berekenen. — vwo-2021-tv1 vraag 15 (1 p); vwo-2021-tv1 vraag 15 (1 p); vwo-2021-tv1 vraag 15 (1 p); vwo-2021-tv1 vraag 16 (raakt ook); vwo-2022-tv1 vraag 27 (1 p); vwo-2022-tv1 vraag 27 (1 p); vwo-2022-tv1 vraag 27 (1 p); vwo-2022-tv2 vraag 18 (raakt ook); vwo-2022-tv2 vraag 19 (1 p); vwo-2022-tv2 vraag 19 (1 p); vwo-2022-tv3 vraag 2 (1 p); vwo-2022-tv3 vraag 2 (1 p); vwo-2022-tv3 vraag 2 (1 p); vwo-2023-tv1 vraag 4 (1 p); vwo-2023-tv1 vraag 4 (1 p); vwo-2023-tv2 vraag 13 (1 p); vwo-2023-tv2 vraag 13 (1 p); vwo-2023-tv2 vraag 27 (1 p); vwo-2023-tv2 vraag 27 (1 p); vwo-2024-tv2 vraag 1 (raakt ook); vwo-2024-tv2 vraag 18 (1 p); vwo-2024-tv2 vraag 18 (1 p); vwo-2024-tv2 vraag 19 (raakt ook); vwo-2025-tv1 vraag 14 (1 p); vwo-2025-tv1 vraag 14 (1 p); vwo-2025-tv1 vraag 14 (1 p); vwo-2025-tv2 vraag 2 (1 p); vwo-2025-tv2 vraag 2 (1 p); vwo-2025-tv2 vraag 4 (1 p); vwo-2026-tv1 vraag 2 (raakt ook); vwo-2026-tv1 vraag 3 (1 p); vwo-2026-tv1 vraag 3 (1 p); vwo-2026-tv1 vraag 3 (1 p)
+- **D2.2-02-a** (toepassen) Ik kan met een prijsafzetfunctie en kostenfunctie de MO-functie, de winstmaximaliserende afzet (MO = MK) en de bijbehorende prijs berekenen. — vwo-2021-tv1 vraag 15 (1 p); vwo-2021-tv1 vraag 15 (1 p); vwo-2021-tv1 vraag 15 (1 p); vwo-2022-tv1 vraag 27 (1 p); vwo-2022-tv1 vraag 27 (1 p); vwo-2022-tv1 vraag 27 (1 p); vwo-2022-tv2 vraag 18 (raakt ook); vwo-2022-tv2 vraag 19 (1 p); vwo-2022-tv2 vraag 19 (1 p); vwo-2022-tv3 vraag 2 (1 p); vwo-2022-tv3 vraag 2 (1 p); vwo-2022-tv3 vraag 2 (1 p); vwo-2023-tv1 vraag 4 (1 p); vwo-2023-tv1 vraag 4 (1 p); vwo-2023-tv2 vraag 13 (1 p); vwo-2023-tv2 vraag 13 (1 p); vwo-2023-tv2 vraag 27 (1 p); vwo-2023-tv2 vraag 27 (1 p); vwo-2024-tv2 vraag 1 (raakt ook); vwo-2024-tv2 vraag 18 (1 p); vwo-2024-tv2 vraag 18 (1 p); vwo-2024-tv2 vraag 19 (raakt ook); vwo-2025-tv1 vraag 14 (1 p); vwo-2025-tv1 vraag 14 (1 p); vwo-2025-tv1 vraag 14 (1 p); vwo-2025-tv2 vraag 2 (1 p); vwo-2025-tv2 vraag 2 (1 p); vwo-2025-tv2 vraag 4 (1 p); vwo-2026-tv1 vraag 2 (raakt ook); vwo-2026-tv1 vraag 3 (1 p); vwo-2026-tv1 vraag 3 (1 p); vwo-2026-tv1 vraag 3 (1 p)
 - **D2.2-02-b** (toepassen) Ik kan in een grafiek de winstmaximaliserende afzet bepalen, de prijs aflezen op de prijsafzetlijn en de maximale winst als oppervlakte tonen. — vwo-2024-tv2 vraag 20 (raakt ook); vwo-2025-tv1 vraag 12 (raakt ook); vwo-2025-tv1 vraag 13 (raakt ook); vwo-2025-tv2 vraag 5 (raakt ook)
 - **D2.2-02-c** (analyseren) Ik kan analyseren hoe prijs en afzet van een prijszetter afwijken van volkomen concurrentie (p > MK, minder afzet) en dat verklaren. — niet getoetst
 ### D2.3-01 — Ik kan nagaan onder welke voorwaarden een monopolist prijsdiscriminatie kan toepassen.
@@ -291,7 +291,7 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 3 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 1 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 3 p · vwo-2024-tv2: 1 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 2 p · vwo-2026-tv1: 2 p
 
-- **D3.9-01-a** (toepassen) Ik kan in een marktgrafiek na een heffing evenwichtsprijs, hoeveelheid en de prijs na afdracht voor de aanbieder bepalen. — vwo-2021-tv2 vraag 2 (raakt ook); vwo-2023-tv1 vraag 18 (1 p); vwo-2023-tv1 vraag 18 (raakt ook); vwo-2024-tv1 vraag 2 (1 p); vwo-2024-tv1 vraag 2 (raakt ook); vwo-2024-tv1 vraag 3 (raakt ook); vwo-2025-tv2 vraag 27 (1 p); vwo-2025-tv2 vraag 27 (1 p); vwo-2026-tv1 vraag 20 (1 p); vwo-2026-tv1 vraag 20 (1 p)
+- **D3.9-01-a** (toepassen) Ik kan in een marktgrafiek na een heffing evenwichtsprijs, hoeveelheid en de prijs na afdracht voor de aanbieder bepalen. — vwo-2023-tv1 vraag 18 (1 p); vwo-2023-tv1 vraag 18 (raakt ook); vwo-2024-tv1 vraag 2 (1 p); vwo-2024-tv1 vraag 2 (raakt ook); vwo-2024-tv1 vraag 3 (raakt ook); vwo-2025-tv2 vraag 27 (1 p); vwo-2025-tv2 vraag 27 (1 p); vwo-2026-tv1 vraag 20 (1 p); vwo-2026-tv1 vraag 20 (1 p)
 - **D3.9-01-b** (toepassen) Ik kan na een heffing consumentensurplus, producentensurplus, belastingopbrengst en verloren surplus (dead weight loss) berekenen. — vwo-2024-tv1 vraag 4 (1 p); vwo-2024-tv2 vraag 20 (raakt ook)
 - **D3.9-01-c** (analyseren) Ik kan uit vraaglijn en aanbodlijn afleiden welk deel van de heffing vragers en welk deel aanbieders dragen. — vwo-2021-tv3 vraag 14 (1 p); vwo-2021-tv3 vraag 14 (1 p); vwo-2021-tv3 vraag 15 (1 p); vwo-2024-tv1 vraag 2 (1 p); vwo-2024-tv2 vraag 20 (1 p)
 - **D3.9-01-d** (analyseren) Ik kan verklaren waarom een heffing het totale surplus verkleint: ruil valt weg waarbij betalingsbereidheid hoger is dan de aanbiedprijs. — niet getoetst
@@ -473,37 +473,44 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 
 - **F1.2-02-a** (onthouden) Ik kan in een spelboom de beslissingsknopen per speler, de takken als keuzes en de eindpunten met pay-offs benoemen. — niet getoetst
 - **F1.2-02-b** (toepassen) Ik kan uit een context een spelboom tekenen met de volgorde van zetten, keuzes per speler en pay-offs per eindpunt. — niet getoetst
-- **F1.2-02-c** (toepassen) Ik kan uit een spelboom aflezen welke pay-offs de spelers krijgen bij een reeks keuzes. — vwo-2021-tv1 vraag 16 (raakt ook); vwo-2023-tv2 vraag 20 (raakt ook); vwo-2024-tv2 vraag 5 (raakt ook); vwo-2024-tv2 vraag 5 (raakt ook); vwo-2026-tv1 vraag 5 (raakt ook)
+- **F1.2-02-c** (toepassen) Ik kan uit een spelboom aflezen welke pay-offs de spelers krijgen bij een reeks keuzes. — vwo-2024-tv2 vraag 5 (raakt ook); vwo-2026-tv1 vraag 5 (raakt ook)
 ### F1.3-01 — Ik kan een spelsituatie indelen als simultaan, sequentieel of herhaald (simultaan) spel en daarbij de passende weergave kiezen.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 1 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
-- **F1.3-01-a** (begrijpen) Ik kan het verschil uitleggen tussen simultaan (tegelijk kiezen), sequentieel (na elkaar, met zichtbare eerdere zet) en herhaald simultaan spel. — vwo-2022-tv1 vraag 14 (raakt ook)
+- **F1.3-01-a** (begrijpen) Ik kan het verschil uitleggen tussen simultaan (tegelijk kiezen), sequentieel (na elkaar, met zichtbare eerdere zet) en herhaald simultaan spel. — niet getoetst
 - **F1.3-01-b** (begrijpen) Ik kan een spelsituatie classificeren als simultaan, sequentieel of herhaald (simultaan) spel, op volgorde en aantal keren kiezen. — vwo-2021-tv3 vraag 29 (raakt ook); vwo-2022-tv1 vraag 14 (1 p); vwo-2024-tv2 vraag 3 (raakt ook)
 - **F1.3-01-c** (toepassen) Ik kan bepalen of een spelsituatie in een pay-off matrix of spelboom weergegeven moet worden, passend bij het soort spel. — niet getoetst
-### F1.4-01 — Ik kan aangeven wanneer een Nash-evenwicht optreedt en nagaan of een uitkomst van een spel een Nash-evenwicht is.
+### F1.4-01 — Ik kan uitleggen wat het Nash-evenwicht inhoudt.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
 - **F1.4-01-a** (begrijpen) Ik kan uitleggen dat een Nash-evenwicht een uitkomst is waarbij geen speler zijn pay-off verhoogt door eenzijdig af te wijken. — vwo-2024-tv1 vraag 25 (raakt ook); vwo-2025-tv2 vraag 20 (raakt ook)
 - **F1.4-01-b** (toepassen) Ik kan met de beste-antwoordmethode in een pay-off matrix bepalen of een uitkomst een Nash-evenwicht is. — vwo-2021-tv1 vraag 5 (raakt ook); vwo-2021-tv1 vraag 17 (raakt ook); vwo-2021-tv2 vraag 3 (raakt ook); vwo-2024-tv1 vraag 24 (raakt ook); vwo-2025-tv1 vraag 29 (raakt ook)
 - **F1.4-01-c** (begrijpen) Ik kan bij een uitkomst zonder Nash-evenwicht uitleggen welke speler eenzijdig wil afwijken en welke hogere pay-off hij zo bereikt. — niet getoetst
-### F1.5-01 — Ik kan in een gevangenendilemma de dominante strategieën en het Nash-evenwicht bepalen en uitleggen waarom dat evenwicht suboptimaal is.
+### F1.5-01 — Ik kan bepalen of er sprake is van een gevangenendilemma en uitleggen waarom het Nash-evenwicht hier suboptimaal is.
 
-Punten: vwo-2021-tv1: 1 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 2 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 2 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 2 p · vwo-2025-tv2: 2 p · vwo-2026-tv1: 2 p
+Punten: vwo-2021-tv1: 1 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 1 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 2 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 2 p · vwo-2025-tv2: 2 p · vwo-2026-tv1: 2 p
 
 - **F1.5-01-a** (begrijpen) Ik kan uitleggen dat een strategie dominant is als die voor een speler de hoogste pay-off oplevert, wat de ander ook kiest. — vwo-2021-tv1 vraag 5 (raakt ook); vwo-2021-tv2 vraag 3 (raakt ook); vwo-2024-tv1 vraag 24 (raakt ook); vwo-2024-tv1 vraag 25 (raakt ook); vwo-2024-tv2 vraag 3 (raakt ook); vwo-2025-tv1 vraag 15 (raakt ook); vwo-2025-tv2 vraag 20 (raakt ook); vwo-2026-tv1 vraag 17 (1 p)
-- **F1.5-01-b** (toepassen) Ik kan in de pay-off matrix van een gevangenendilemma voor elke speler de dominante strategie en het Nash-evenwicht bepalen. — vwo-2021-tv2 vraag 3 (raakt ook); vwo-2021-tv2 vraag 3 (1 p); vwo-2022-tv1 vraag 4 (1 p); vwo-2024-tv1 vraag 24 (1 p); vwo-2024-tv2 vraag 3 (raakt ook); vwo-2025-tv2 vraag 20 (1 p); vwo-2025-tv2 vraag 20 (1 p)
+- **F1.5-01-b** (toepassen) Ik kan in de pay-off matrix van een gevangenendilemma voor elke speler de dominante strategie en het Nash-evenwicht bepalen. — vwo-2021-tv2 vraag 3 (raakt ook); vwo-2021-tv2 vraag 3 (1 p); vwo-2022-tv1 vraag 4 (raakt ook); vwo-2024-tv1 vraag 24 (1 p); vwo-2024-tv2 vraag 3 (raakt ook); vwo-2025-tv2 vraag 20 (1 p); vwo-2025-tv2 vraag 20 (1 p)
 - **F1.5-01-c** (begrijpen) Ik kan de pay-offs in het Nash-evenwicht vergelijken met de coöperatieve uitkomst en uitleggen waarom het evenwicht suboptimaal is. — vwo-2021-tv1 vraag 17 (1 p); vwo-2022-tv1 vraag 4 (1 p); vwo-2024-tv1 vraag 24 (raakt ook); vwo-2025-tv1 vraag 15 (raakt ook); vwo-2026-tv1 vraag 17 (1 p)
-- **F1.5-01-d** (begrijpen) Ik kan een gevangenendilemma herkennen, zoals twee concurrenten die meer reclame maken: dominante strategieën en slechtere uitkomst dan samenwerken. — vwo-2024-tv1 vraag 24 (1 p); vwo-2025-tv1 vraag 15 (1 p); vwo-2025-tv1 vraag 15 (1 p); vwo-2026-tv1 vraag 17 (raakt ook); vwo-2026-tv1 vraag 17 (raakt ook)
-### F1.6-01 — Ik kan in een spel waarin niet elke speler een dominante strategie heeft het Nash-evenwicht of de Nash-evenwichten bepalen.
+- **F1.5-01-d** (begrijpen) Ik kan in een context, zoals twee concurrenten met meer reclame, een gevangenendilemma herkennen: beide hebben een dominante strategie en de uitkomst is voor beide slechter dan samenwerken. — vwo-2024-tv1 vraag 24 (1 p); vwo-2025-tv1 vraag 15 (1 p); vwo-2025-tv1 vraag 15 (1 p); vwo-2026-tv1 vraag 17 (raakt ook); vwo-2026-tv1 vraag 17 (raakt ook)
+### F1.6-01 — Ik kan het Nash-evenwicht bepalen in een simultaan spel, in een gevangenendilemma of in een spel zonder gevangenendilemma.
 
-Punten: vwo-2021-tv1: 3 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 1 p · vwo-2025-tv1: 3 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
+Punten: vwo-2021-tv1: 3 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 1 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 1 p · vwo-2025-tv1: 3 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
-- **F1.6-01-a** (toepassen) Ik kan in een pay-off matrix per speler bepalen of die wel of geen dominante strategie heeft. — vwo-2021-tv1 vraag 5 (2 p); vwo-2021-tv2 vraag 3 (1 p); vwo-2022-tv1 vraag 4 (raakt ook); vwo-2024-tv2 vraag 3 (1 p); vwo-2025-tv1 vraag 29 (1 p); vwo-2025-tv2 vraag 20 (raakt ook)
+- **F1.6-01-a** (toepassen) Ik kan in een pay-off matrix per speler bepalen of die wel of geen dominante strategie heeft. — vwo-2021-tv1 vraag 5 (2 p); vwo-2021-tv2 vraag 3 (1 p); vwo-2022-tv1 vraag 4 (1 p); vwo-2024-tv2 vraag 3 (1 p); vwo-2025-tv1 vraag 29 (1 p); vwo-2025-tv2 vraag 20 (raakt ook)
 - **F1.6-01-b** (toepassen) Ik kan het Nash-evenwicht bepalen als één speler een dominante strategie heeft, via het beste antwoord van de ander daarop. — vwo-2022-tv1 vraag 4 (raakt ook)
 - **F1.6-01-c** (toepassen) Ik kan met de beste-antwoordmethode alle Nash-evenwichten bepalen in een spel zonder dominante strategieën, ook bij meer dan één evenwicht. — vwo-2021-tv1 vraag 17 (1 p); vwo-2025-tv1 vraag 28 (1 p); vwo-2025-tv1 vraag 28 (1 p)
 - **F1.6-01-d** (begrijpen) Ik kan uitleggen waarom bij meerdere Nash-evenwichten uit de pay-off matrix alleen niet volgt welke uitkomst optreedt. — vwo-2021-tv1 vraag 17 (raakt ook)
+### F1.6-02 — Ik kan het Nash-evenwicht bepalen in een sequentieel spel door in de spelboom terug te redeneren vanaf de eindpunten.
+
+Punten: vwo-2021-tv1: 2 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 1 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 2 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 1 p
+
+- **F1.6-02-a** (toepassen) Ik kan in een spelboom bij elke laatste beslissingsknoop bepalen welke keuze de speler maakt door de pay-offs te vergelijken. — vwo-2021-tv1 vraag 16 (1 p); vwo-2023-tv2 vraag 20 (raakt ook); vwo-2024-tv2 vraag 5 (1 p); vwo-2026-tv1 vraag 5 (raakt ook)
+- **F1.6-02-b** (toepassen) Ik kan door terugredeneren vanaf de eindpunten het Nash-evenwicht van een sequentieel spel bepalen, met de strategie van elke speler en de pay-offs. — vwo-2021-tv1 vraag 16 (raakt ook); vwo-2021-tv1 vraag 16 (1 p); vwo-2023-tv2 vraag 20 (1 p); vwo-2024-tv2 vraag 5 (raakt ook); vwo-2024-tv2 vraag 5 (1 p); vwo-2026-tv1 vraag 5 (1 p)
+- **F1.6-02-c** (begrijpen) Ik kan uitleggen waarom de eerste speler rekening houdt met het beste antwoord van de ander, en waarom de uitkomst daardoor kan afwijken van zijn hoogste pay-off. — vwo-2021-tv1 vraag 16 (raakt ook); vwo-2022-tv1 vraag 14 (raakt ook); vwo-2024-tv2 vraag 5 (raakt ook)
 ### F1.7-01 — Ik kan analyseren hoe zelfbinding als alternatief voor de dominante strategie de pay-offs en de keuzes van de spelers verandert.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 1 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
@@ -523,8 +530,8 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
-- **F1.9-01-a** (begrijpen) Ik kan uitleggen hoe gedrag in eerdere perioden, zoals afspraken nakomen of bedriegen, een reputatie opbouwt die anderen verwachtingen geeft. — niet getoetst
-- **F1.9-01-b** (toepassen) Ik kan bepalen hoe de pay-offs in een volgende periode veranderen als een speler reputatie verliest of versterkt, zoals na bedrog. — vwo-2026-tv1 vraag 5 (raakt ook)
+- **F1.9-01-a** (begrijpen) Ik kan uitleggen hoe gedrag in eerdere perioden, zoals afspraken nakomen of bedriegen, een reputatie opbouwt die anderen verwachtingen geeft. — vwo-2026-tv1 vraag 5 (raakt ook)
+- **F1.9-01-b** (toepassen) Ik kan bepalen hoe de pay-offs in een volgende periode veranderen als een speler reputatie verliest of versterkt, zoals na bedrog. — niet getoetst
 - **F1.9-01-c** (analyseren) Ik kan afleiden hoe het belang van reputatie voor latere pay-offs de keuze nu verandert, bijvoorbeeld waarom bedrog niet loont. — niet getoetst
 ### F1.10-01 — Ik kan analyseren hoe herhalen van een simultaan spel de evenwichten verandert, door pay-offs van samenwerken en afwijken te vergelijken.
 
@@ -535,10 +542,10 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 - **F1.10-01-c** (analyseren) Ik kan uit die totale pay-offs afleiden of samenwerken in het herhaalde spel een evenwicht kan zijn, in het eenmalige niet. — niet getoetst
 ### F1.11-01 — Ik kan in een sequentieel spel analyseren of een dreiging geloofwaardig is en hoe zelfbinding een ongeloofwaardige dreiging geloofwaardig maakt.
 
-Punten: vwo-2021-tv1: 2 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 1 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 1 p · vwo-2024-tv1: 2 p · vwo-2024-tv2: 2 p · vwo-2025-tv1: 1 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 1 p
+Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 1 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 2 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 1 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
 - **F1.11-01-a** (begrijpen) Ik kan uitleggen dat een dreiging alleen geloofwaardig is als uitvoeren ervan op het moment van kiezen echt de beste keuze is. — vwo-2022-tv1 vraag 4 (raakt ook); vwo-2022-tv2 vraag 8 (1 p)
-- **F1.11-01-b** (toepassen) Ik kan in een spelboom door terugredeneren bepalen welke keuzes spelers maken en of een dreiging geloofwaardig is, zoals een prijzenoorlog. — vwo-2021-tv1 vraag 16 (1 p); vwo-2021-tv1 vraag 16 (1 p); vwo-2023-tv2 vraag 20 (1 p); vwo-2024-tv1 vraag 25 (1 p); vwo-2024-tv1 vraag 25 (1 p); vwo-2024-tv2 vraag 5 (1 p); vwo-2024-tv2 vraag 5 (1 p); vwo-2026-tv1 vraag 5 (1 p)
+- **F1.11-01-b** (toepassen) Ik kan in een spelboom door terugredeneren bepalen welke keuzes spelers maken en of een dreiging geloofwaardig is, zoals een prijzenoorlog. — vwo-2024-tv1 vraag 25 (1 p); vwo-2024-tv1 vraag 25 (1 p)
 - **F1.11-01-c** (toepassen) Ik kan de pay-offs in de spelboom bepalen na zelfbinding van de dreigende speler, bijvoorbeeld investeren in overcapaciteit. — niet getoetst
 - **F1.11-01-d** (analyseren) Ik kan uit de aangepaste spelboom afleiden hoe zelfbinding de dreiging geloofwaardig maakt en zo keuze en uitkomst verandert. — vwo-2025-tv1 vraag 16 (1 p)
 ### F1.12-01 — Ik kan in een langdurige relatie de afruil tussen binding en flexibiliteit toepassen: wat binding oplevert en aan flexibiliteit kost.
@@ -739,9 +746,9 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 1 p · vwo-2022-
 - **H1.1-03-d** (begrijpen) Ik kan uitleggen waarom bij gelijke afzetprijzen loonstijging boven productiviteitsstijging de loonkosten per eenheid product en de AIQ verhoogt. — vwo-2021-tv3 vraag 9 (raakt ook); vwo-2021-tv3 vraag 22 (1 p); vwo-2022-tv1 vraag 16 (2 p); vwo-2022-tv2 vraag 16 (raakt ook); vwo-2024-tv1 vraag 28 (raakt ook); vwo-2025-tv2 vraag 23 (1 p); vwo-2026-tv1 vraag 22 (1 p)
 ### H1.2-01 — Ik kan met de reële kringloop (Y = C + I + O + E – M) het evenwicht op de goederenmarkt beschrijven en doorrekenen.
 
-Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 1 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 3 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 2 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 1 p
+Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 1 p · vwo-2022-tv1: 1 p · vwo-2022-tv2: 3 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 2 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 1 p
 
-- **H1.2-01-a** (begrijpen) Ik kan uitleggen dat bestedingen van de een inkomen van een ander zijn, dus bij evenwicht Y = C + I + O + E – M. — vwo-2021-tv2 vraag 13 (1 p); vwo-2021-tv2 vraag 13 (raakt ook); vwo-2021-tv2 vraag 15 (raakt ook); vwo-2021-tv3 vraag 22 (1 p); vwo-2022-tv2 vraag 22 (2 p); vwo-2022-tv2 vraag 25 (1 p); vwo-2023-tv2 vraag 4 (1 p); vwo-2026-tv1 vraag 22 (raakt ook)
+- **H1.2-01-a** (begrijpen) Ik kan uitleggen dat bestedingen van de een inkomen van een ander zijn, dus bij evenwicht Y = C + I + O + E – M. — vwo-2021-tv2 vraag 13 (1 p); vwo-2021-tv2 vraag 13 (raakt ook); vwo-2021-tv2 vraag 15 (raakt ook); vwo-2021-tv3 vraag 22 (1 p); vwo-2022-tv1 vraag 14 (1 p); vwo-2022-tv2 vraag 22 (2 p); vwo-2022-tv2 vraag 25 (1 p); vwo-2023-tv2 vraag 4 (1 p); vwo-2026-tv1 vraag 22 (raakt ook)
 - **H1.2-01-b** (toepassen) Ik kan een kringloopschema invullen met inkomens- en bestedingsstromen tussen gezinnen, bedrijven, overheid en buitenland. — vwo-2026-tv1 vraag 23 (1 p)
 - **H1.2-01-c** (toepassen) Ik kan met Y = C + I + O + E – M een ontbrekende grootheid berekenen, zoals investeringen. — vwo-2023-tv2 vraag 1 (1 p); vwo-2023-tv2 vraag 2 (raakt ook); vwo-2024-tv2 vraag 6 (raakt ook); vwo-2025-tv1 vraag 18 (raakt ook); vwo-2026-tv1 vraag 23 (raakt ook)
 ### H1.2-02 — Ik kan met de financiële kringloop (S = I + (O – B) + (E – M)) het evenwicht op de vermogensmarkt beschrijven en het saldo lopende rekening berekenen als nationaal spaarsaldo.
@@ -903,13 +910,13 @@ Punten: vwo-2021-tv1: 2 p · vwo-2021-tv2: 2 p · vwo-2021-tv3: 0 p · vwo-2022-
 - **H4.6-02-b** (toepassen) Ik kan de te betalen inkomstenbelasting berekenen uit bruto-inkomen, aftrekposten, bijtellingen, tarieftabel en heffingskortingen. — vwo-2021-tv1 vraag 26 (2 p); vwo-2022-tv2 vraag 15 (1 p); vwo-2022-tv2 vraag 15 (1 p); vwo-2022-tv3 vraag 25 (1 p); vwo-2022-tv3 vraag 25 (1 p); vwo-2022-tv3 vraag 25 (1 p); vwo-2022-tv3 vraag 26 (raakt ook); vwo-2025-tv2 vraag 28 (1 p); vwo-2025-tv2 vraag 28 (1 p); vwo-2025-tv2 vraag 28 (1 p)
 - **H4.6-02-c** (toepassen) Ik kan de belastingwig berekenen als verschil tussen loonkosten voor de werkgever en nettoloon van de werknemer. — vwo-2024-tv1 vraag 10 (1 p)
 - **H4.6-02-d** (begrijpen) Ik kan uitleggen waarom een aftrekpost bij hoger marginaal tarief meer belasting bespaart, een vaste heffingskorting voor iedereen evenveel. — vwo-2021-tv1 vraag 29 (raakt ook); vwo-2021-tv2 vraag 5 (1 p); vwo-2021-tv2 vraag 5 (1 p)
-### H4.6-03 — Ik kan belastingen indelen naar wat belast wordt en de prijs inclusief belasting over de toegevoegde waarde (btw) en accijns berekenen.
+### H4.6-03 — Ik kan belastingen indelen naar wat belast wordt en de prijs inclusief belasting over de toegevoegde waarde (btw) berekenen
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
 - **H4.6-03-a** (begrijpen) Ik kan een belasting indelen als belasting op arbeidsinkomen, vermogen, winst van vennootschappen of indirecte belasting zoals btw en accijns. — niet getoetst
 - **H4.6-03-b** (begrijpen) Ik kan het verschil uitleggen tussen directe belasting (bij wie inkomen of vermogen heeft) en indirecte belasting (via de prijs). — niet getoetst
-- **H4.6-03-c** (toepassen) Ik kan de consumentenprijs berekenen uit prijs exclusief belasting, accijns (vast per eenheid) en btw (percentage over prijs inclusief accijns). — vwo-2021-tv2 vraag 2 (raakt ook)
+- **H4.6-03-c** (toepassen) Ik kan de consumentenprijs berekenen uit een prijs zonder btw en het btw-percentage. — vwo-2021-tv2 vraag 2 (raakt ook)
 - **H4.6-03-d** (begrijpen) Ik kan uitleggen waarom indirecte belastingen degressief kunnen uitwerken, doordat lage inkomens een groter deel van hun inkomen besteden. — niet getoetst
 ### H4.7-01 — Ik kan uitkeringen en toeslagen in een context indelen naar hun functie: herverdeling, verzekering of beide.
 
@@ -933,22 +940,22 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 1 p · vwo-2022-
 - **H5.1-02-b** (begrijpen) Ik kan uitleggen waarom de loonstijging bij een krappe arbeidsmarkt groter is dan bij een ruime arbeidsmarkt. — vwo-2021-tv3 vraag 22 (1 p); vwo-2022-tv1 vraag 19 (2 p); vwo-2022-tv2 vraag 3 (2 p); vwo-2022-tv2 vraag 16 (1 p); vwo-2024-tv2 vraag 29 (raakt ook)
 - **H5.1-02-c** (onthouden) Ik kan flexwerk, zoals uitzendwerk, en werken als zzp omschrijven als vormen van arbeid naast een vast dienstverband. — niet getoetst
 - **H5.1-02-d** (begrijpen) Ik kan uitleggen welke voordelen flexwerk en zzp voor werkgevers hebben en welke risico's voor werkenden. — vwo-2022-tv1 vraag 18 (1 p); vwo-2022-tv1 vraag 18 (1 p); vwo-2025-tv2 vraag 22 (1 p); vwo-2025-tv2 vraag 22 (1 p); vwo-2025-tv2 vraag 24 (raakt ook)
-### H5.2-01 — Ik kan werkloosheid in een context indelen als structurele werkloosheid (frictie, mismatch of institutioneel) of als conjuncturele werkloosheid.
+### H5.2-01 — Ik kan werkloosheid in een context indelen als structurele werkloosheid (frictie, seizoens, kwantitatief en kwalitatief) of als conjuncturele werkloosheid.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
-- **H5.2-01-a** (onthouden) Ik kan conjuncturele werkloosheid omschrijven als werkloosheid door te lage bestedingen in laagconjunctuur, structurele als werkloosheid bij normale conjunctuur. — vwo-2022-tv3 vraag 6 (raakt ook)
-- **H5.2-01-b** (onthouden) Ik kan frictiewerkloosheid, werkloosheid door mismatch en institutionele werkloosheid noemen als vormen van structurele werkloosheid. — niet getoetst
-- **H5.2-01-c** (begrijpen) Ik kan werkloosheid in een context, zoals schoolverlaters die een baan zoeken, indelen als frictie-, mismatch-, institutionele of conjuncturele werkloosheid. — niet getoetst
+- **H5.2-01-a** (onthouden) Ik kan conjuncturele werkloosheid omschrijven als werkloosheid door te lage bestedingen in laagconjunctuur, structurele als werkloosheid bij normale conjunctuur. — vwo-2022-tv3 vraag 6 (raakt ook); vwo-2024-tv2 vraag 11 (raakt ook)
+- **H5.2-01-b** (onthouden) Ik kan frictie-, seizoens-, kwantitatieve en kwalitatieve structurele werkloosheid noemen als vormen van structurele werkloosheid. — niet getoetst
+- **H5.2-01-c** (begrijpen) Ik kan werkloosheid in een context, zoals schoolverlaters die een baan zoeken, indelen als frictie-, seizoens-, kwantitatieve of kwalitatieve structurele of conjuncturele werkloosheid. — niet getoetst
 - **H5.2-01-d** (toepassen) Ik kan met gegevens over werkloosheid en vacatures bepalen of de werkloosheid vooral structureel of vooral conjunctureel is. — niet getoetst
-### H5.3-01 — Ik kan structurele werkloosheid in een context verklaren uit zoekgedrag, mismatch en institutionele oorzaken zoals minimumloon en uitkeringen.
+### H5.3-01 — Ik kan structurele werkloosheid in een context verklaren uit zoekgedrag (frictiewerkloosheid), seizoensschommelingen in de vraag naar arbeid (seizoenswerkloosheid), een slechte aansluiting van vaardigheden, beroepen of regio's (kwalitatieve structurele werkloosheid) en een tekort aan arbeidsplaatsen (kwantitatieve structurele werkloosheid), en daarbij institutionele oorzaken zoals het minimumloon en uitkeringen betrekken.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 1 p · vwo-2022-tv3: 2 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
-- **H5.3-01-a** (begrijpen) Ik kan uitleggen hoe de zoektijd van werkzoekenden en werkgevers tot frictiewerkloosheid leidt, ook bij evenveel vacatures als werklozen. — niet getoetst
-- **H5.3-01-b** (begrijpen) Ik kan uitleggen hoe een mismatch tussen gevraagde en aangeboden vaardigheden, beroepen of regio's werkloosheid naast vacatures geeft. — vwo-2024-tv2 vraag 11 (raakt ook)
-- **H5.3-01-c** (begrijpen) Ik kan uitleggen hoe een hoge uitkering ten opzichte van het loon de prikkel om te zoeken verzwakt en structurele werkloosheid vergroot. — vwo-2022-tv3 vraag 24 (2 p)
-- **H5.3-01-d** (toepassen) Ik kan in een arbeidsmarktgrafiek bij een minimumloon boven het evenwichtsloon de werkloosheid bepalen als verschil tussen arbeidsaanbod en arbeidsvraag. — vwo-2022-tv2 vraag 5 (raakt ook); vwo-2022-tv2 vraag 6 (1 p)
+- **H5.3-01-a** (begrijpen) Ik kan uitleggen hoe de zoektijd van werkzoekenden en werkgevers tot frictiewerkloosheid leidt, ook bij evenveel vacatures als werklozen, en hoe seizoensschommelingen in de vraag naar arbeid (zoals in de bouw) tot seizoenswerkloosheid leiden. — niet getoetst
+- **H5.3-01-b** (begrijpen) Ik kan uitleggen hoe een slechte aansluiting van vaardigheden, beroepen of regio's leidt tot kwalitatieve structurele werkloosheid: werkloosheid naast vacatures. — niet getoetst
+- **H5.3-01-c** (begrijpen) Ik kan uitleggen hoe een hoge uitkering ten opzichte van het loon de prikkel om werk te zoeken of te aanvaarden verzwakt en structurele werkloosheid vergroot. — vwo-2022-tv3 vraag 24 (2 p)
+- **H5.3-01-d** (toepassen) Ik kan in een arbeidsmarktgrafiek bij een minimumloon boven het evenwichtsloon de kwantitatieve structurele werkloosheid bepalen als verschil tussen arbeidsaanbod en arbeidsvraag. — vwo-2022-tv2 vraag 5 (raakt ook); vwo-2022-tv2 vraag 6 (1 p); vwo-2024-tv2 vraag 11 (raakt ook)
 ## I Goede tijden, slechte tijden
 
 ### I1.1-01 — Ik kan begrippen voor de conjunctuur berekenen en in een context gebruiken: groei en niveau van het bruto binnenlands product (bbp), output gap, werkloosheid en werkgelegenheid.
@@ -969,10 +976,10 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 - **I1.1-02-d** (toepassen) Ik kan bepalen of de reële rente positief of negatief is bij gegeven nominale rente en inflatie. — niet getoetst
 ### I1.2-01 — Ik kan met de output gap, de bestedingen en de werkloosheid bepalen of een economie in hoogconjunctuur of laagconjunctuur verkeert.
 
-Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 1 p · vwo-2022-tv2: 1 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 1 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
+Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 1 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 1 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
-- **I1.2-01-a** (begrijpen) Ik kan uitleggen dat potentiële productie (Y*) het structurele aanbod op lange termijn is en feitelijke productie (Y) door vraag bepaald wordt. — vwo-2022-tv1 vraag 14 (1 p); vwo-2022-tv2 vraag 22 (raakt ook); vwo-2022-tv2 vraag 23 (raakt ook); vwo-2022-tv2 vraag 25 (1 p); vwo-2022-tv3 vraag 29 (raakt ook); vwo-2023-tv1 vraag 11 (raakt ook); vwo-2024-tv2 vraag 8 (raakt ook); vwo-2024-tv2 vraag 12 (raakt ook); vwo-2025-tv1 vraag 20 (raakt ook); vwo-2025-tv1 vraag 25 (raakt ook); vwo-2025-tv2 vraag 12 (raakt ook); vwo-2026-tv1 vraag 25 (raakt ook)
-- **I1.2-01-b** (onthouden) Ik kan natuurlijke werkloosheid omschrijven als de structurele werkloosheid (frictie, mismatch, institutioneel) die bij potentiële productie en constante inflatie hoort. — vwo-2024-tv2 vraag 11 (1 p)
+- **I1.2-01-a** (begrijpen) Ik kan uitleggen dat potentiële productie (Y*) het structurele aanbod op lange termijn is en feitelijke productie (Y) door vraag bepaald wordt. — vwo-2022-tv2 vraag 22 (raakt ook); vwo-2022-tv2 vraag 23 (raakt ook); vwo-2022-tv2 vraag 25 (1 p); vwo-2022-tv3 vraag 29 (raakt ook); vwo-2023-tv1 vraag 11 (raakt ook); vwo-2024-tv2 vraag 8 (raakt ook); vwo-2024-tv2 vraag 12 (raakt ook); vwo-2025-tv1 vraag 20 (raakt ook); vwo-2025-tv1 vraag 25 (raakt ook); vwo-2025-tv2 vraag 12 (raakt ook); vwo-2026-tv1 vraag 25 (raakt ook)
+- **I1.2-01-b** (onthouden) Ik kan natuurlijke werkloosheid omschrijven als de structurele werkloosheid (frictie, seizoens, kwantitatief en kwalitatief) die bij potentiële productie en constante inflatie hoort. — vwo-2024-tv2 vraag 11 (1 p)
 - **I1.2-01-c** (begrijpen) Ik kan uitleggen waarom bij overbesteding (output gap > 0) de werkloosheid onder de structurele ligt, bij onderbesteding (< 0) erboven. — niet getoetst
 - **I1.2-01-d** (toepassen) Ik kan uit gegevens over Y en Y*, bestedingen of werkloosheid bepalen of er hoogconjunctuur of laagconjunctuur is. — vwo-2022-tv2 vraag 22 (raakt ook); vwo-2022-tv3 vraag 21 (raakt ook)
 ### I1.3-01 — Ik kan in een context bepalen welke welvaartsverliezen schommelingen in de inflatie, het inkomen en de werkloosheid veroorzaken.
@@ -999,10 +1006,10 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 - **I1.4-02-d** (begrijpen) Ik kan uit de reële rente concluderen of een spaarder of lener er in koopkracht op vooruit of achteruit gaat. — niet getoetst
 ### I1.5-01 — Ik kan bepalen of de conjunctuur met monetair beleid of begrotingsbeleid wordt beïnvloed en via welke bestedingen dat werkt.
 
-Punten: vwo-2021-tv1: 1 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 1 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 2 p · vwo-2023-tv1: 1 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 1 p · vwo-2024-tv2: 2 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 1 p
+Punten: vwo-2021-tv1: 1 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 1 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 2 p · vwo-2023-tv1: 1 p · vwo-2023-tv2: 1 p · vwo-2024-tv1: 1 p · vwo-2024-tv2: 2 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 1 p
 
 - **I1.5-01-a** (begrijpen) Ik kan het verschil aangeven tussen monetair beleid (de centrale bank stuurt de rente) en begrotingsbeleid (de overheid past uitgaven en belastingen aan). — niet getoetst
-- **I1.5-01-b** (begrijpen) Ik kan uitleggen via welke bestedingen elk middel werkt: rente via consumptie en investeringen, begrotingsbeleid via overheidsbestedingen en besteedbaar inkomen. — vwo-2021-tv1 vraag 24 (raakt ook); vwo-2021-tv1 vraag 29 (1 p); vwo-2021-tv2 vraag 18 (raakt ook); vwo-2021-tv3 vraag 27 (1 p); vwo-2022-tv2 vraag 6 (raakt ook); vwo-2022-tv3 vraag 14 (1 p); vwo-2022-tv3 vraag 15 (1 p); vwo-2023-tv1 vraag 11 (1 p); vwo-2023-tv2 vraag 4 (raakt ook); vwo-2023-tv2 vraag 20 (raakt ook); vwo-2024-tv1 vraag 9 (raakt ook); vwo-2024-tv1 vraag 10 (raakt ook); vwo-2024-tv1 vraag 12 (1 p); vwo-2024-tv2 vraag 7 (raakt ook); vwo-2024-tv2 vraag 7 (raakt ook); vwo-2024-tv2 vraag 8 (raakt ook); vwo-2024-tv2 vraag 28 (1 p); vwo-2024-tv2 vraag 28 (1 p); vwo-2025-tv1 vraag 24 (raakt ook); vwo-2026-tv1 vraag 15 (raakt ook); vwo-2026-tv1 vraag 15 (1 p)
+- **I1.5-01-b** (begrijpen) Ik kan uitleggen via welke bestedingen elk middel werkt: rente via consumptie en investeringen, begrotingsbeleid via overheidsbestedingen en besteedbaar inkomen. — vwo-2021-tv1 vraag 24 (raakt ook); vwo-2021-tv1 vraag 29 (1 p); vwo-2021-tv2 vraag 18 (raakt ook); vwo-2021-tv3 vraag 27 (1 p); vwo-2022-tv2 vraag 6 (raakt ook); vwo-2022-tv3 vraag 14 (1 p); vwo-2022-tv3 vraag 15 (1 p); vwo-2023-tv1 vraag 11 (1 p); vwo-2023-tv2 vraag 4 (raakt ook); vwo-2023-tv2 vraag 20 (1 p); vwo-2024-tv1 vraag 9 (raakt ook); vwo-2024-tv1 vraag 10 (raakt ook); vwo-2024-tv1 vraag 12 (1 p); vwo-2024-tv2 vraag 7 (raakt ook); vwo-2024-tv2 vraag 7 (raakt ook); vwo-2024-tv2 vraag 8 (raakt ook); vwo-2024-tv2 vraag 28 (1 p); vwo-2024-tv2 vraag 28 (1 p); vwo-2025-tv1 vraag 24 (raakt ook); vwo-2026-tv1 vraag 15 (raakt ook); vwo-2026-tv1 vraag 15 (1 p)
 - **I1.5-01-c** (toepassen) Ik kan bij een beschreven maatregel met bedragen bepalen welke bestedingscategorie als eerste verandert, in welke richting en hoeveel euro. — niet getoetst
 ### I1.5-02 — Ik kan in een context bepalen welke gevolgen de timing en dosering van actieve begrotingspolitiek en monetair beleid hebben.
 
@@ -1010,7 +1017,7 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 
 - **I1.5-02-a** (begrijpen) Ik kan uitleggen welke vertragingen er zijn tussen conjunctuurprobleem en effect van beleid: signaleren, besluiten en doorwerking op bestedingen. — niet getoetst
 - **I1.5-02-b** (begrijpen) Ik kan uitleggen waarom beleid dat pas in de volgende conjunctuurfase werkt de schommeling kan versterken in plaats van dempen. — niet getoetst
-- **I1.5-02-c** (begrijpen) Ik kan uitleggen wat de gevolgen zijn van een te zware dosering (oververhitting, inflatie, krimp) en een te lichte (te weinig effect). — vwo-2024-tv2 vraag 28 (raakt ook); vwo-2024-tv2 vraag 28 (raakt ook)
+- **I1.5-02-c** (begrijpen) Ik kan uitleggen wat de gevolgen zijn van een te zware dosering (oververhitting, inflatie, krimp) en een te lichte (te weinig effect). — vwo-2023-tv2 vraag 20 (raakt ook); vwo-2024-tv2 vraag 28 (raakt ook); vwo-2024-tv2 vraag 28 (raakt ook)
 - **I1.5-02-d** (toepassen) Ik kan met een tijdlijn bepalen of een maatregel op tijd en goed gedoseerd werkte en wat dat voor productie of inflatie betekende. — niet getoetst
 ### I2.1-01 — Ik kan begrotingsbeleid indelen als stimulerend of verkrappend en, gegeven de conjunctuurfase, als anticyclisch of procyclisch.
 
@@ -1097,7 +1104,7 @@ Punten: vwo-2021-tv1: 5 p · vwo-2021-tv2: 7 p · vwo-2021-tv3: 3 p · vwo-2022-
 
 - **I3.8-01-a** (toepassen) Ik kan een prijs of bedrag omrekenen met een wisselkoers, bijvoorbeeld euro per dollar, naar een andere munt. — vwo-2021-tv1 vraag 20 (raakt ook); vwo-2021-tv1 vraag 20 (1 p); vwo-2021-tv2 vraag 11 (2 p); vwo-2021-tv2 vraag 12 (1 p); vwo-2021-tv2 vraag 14 (1 p); vwo-2021-tv2 vraag 15 (1 p); vwo-2022-tv3 vraag 16 (1 p); vwo-2023-tv2 vraag 17 (1 p); vwo-2023-tv2 vraag 17 (1 p); vwo-2024-tv1 vraag 13 (1 p); vwo-2024-tv1 vraag 13 (1 p); vwo-2024-tv1 vraag 17 (1 p); vwo-2025-tv2 vraag 13 (1 p); vwo-2025-tv2 vraag 13 (1 p)
 - **I3.8-01-b** (toepassen) Ik kan uit veranderingen van binnenlands en buitenlands prijspeil en wisselkoers bepalen of de concurrentiepositie verbetert of verslechtert. — vwo-2021-tv1 vraag 22 (1 p); vwo-2021-tv2 vraag 15 (raakt ook); vwo-2021-tv3 vraag 9 (1 p); vwo-2021-tv3 vraag 12 (raakt ook); vwo-2021-tv3 vraag 22 (raakt ook); vwo-2021-tv3 vraag 29 (1 p); vwo-2022-tv1 vraag 10 (raakt ook); vwo-2022-tv1 vraag 14 (raakt ook); vwo-2022-tv2 vraag 16 (raakt ook); vwo-2022-tv3 vraag 6 (raakt ook); vwo-2023-tv2 vraag 20 (1 p); vwo-2025-tv1 vraag 20 (raakt ook); vwo-2026-tv1 vraag 24 (1 p)
-- **I3.8-01-c** (begrijpen) Ik kan uitleggen waarom depreciatie (appreciatie) via goedkopere (duurdere) export en duurdere (goedkopere) import het saldo lopende rekening vergroot (verkleint) en het saldo financiële rekening in dezelfde richting meebeweegt. — vwo-2021-tv1 vraag 19 (1 p); vwo-2021-tv1 vraag 20 (raakt ook); vwo-2021-tv1 vraag 22 (raakt ook); vwo-2021-tv1 vraag 22 (raakt ook); vwo-2021-tv1 vraag 28 (2 p); vwo-2021-tv2 vraag 14 (1 p); vwo-2021-tv2 vraag 15 (1 p); vwo-2021-tv2 vraag 15 (raakt ook); vwo-2021-tv3 vraag 22 (raakt ook); vwo-2021-tv3 vraag 26 (raakt ook); vwo-2021-tv3 vraag 29 (1 p); vwo-2021-tv3 vraag 29 (raakt ook); vwo-2022-tv2 vraag 24 (2 p); vwo-2022-tv3 vraag 6 (1 p); vwo-2022-tv3 vraag 6 (raakt ook); vwo-2022-tv3 vraag 14 (raakt ook); vwo-2023-tv1 vraag 6 (1 p); vwo-2023-tv2 vraag 19 (2 p); vwo-2025-tv1 vraag 20 (1 p); vwo-2025-tv2 vraag 16 (raakt ook); vwo-2026-tv1 vraag 24 (raakt ook)
+- **I3.8-01-c** (begrijpen) Ik kan uitleggen waarom depreciatie (appreciatie) via goedkopere (duurdere) export en duurdere (goedkopere) import het saldo lopende rekening vergroot (verkleint) en het saldo financiële rekening in dezelfde richting meebeweegt. — vwo-2021-tv1 vraag 19 (1 p); vwo-2021-tv1 vraag 20 (raakt ook); vwo-2021-tv1 vraag 22 (raakt ook); vwo-2021-tv1 vraag 22 (raakt ook); vwo-2021-tv1 vraag 28 (2 p); vwo-2021-tv2 vraag 14 (1 p); vwo-2021-tv2 vraag 15 (1 p); vwo-2021-tv2 vraag 15 (raakt ook); vwo-2021-tv3 vraag 22 (raakt ook); vwo-2021-tv3 vraag 26 (raakt ook); vwo-2021-tv3 vraag 29 (1 p); vwo-2021-tv3 vraag 29 (raakt ook); vwo-2022-tv1 vraag 14 (raakt ook); vwo-2022-tv2 vraag 24 (2 p); vwo-2022-tv3 vraag 6 (1 p); vwo-2022-tv3 vraag 6 (raakt ook); vwo-2022-tv3 vraag 14 (raakt ook); vwo-2023-tv1 vraag 6 (1 p); vwo-2023-tv2 vraag 19 (2 p); vwo-2025-tv1 vraag 20 (1 p); vwo-2025-tv2 vraag 16 (raakt ook); vwo-2026-tv1 vraag 24 (raakt ook)
 ### I3.8-02 — Ik kan in een context bepalen hoe een verandering van de nominale rente via het kapitaalverkeer de wisselkoers beïnvloedt.
 
 Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 3 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 1 p · vwo-2023-tv1: 2 p · vwo-2023-tv2: 2 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 1 p · vwo-2025-tv2: 1 p · vwo-2026-tv1: 1 p
@@ -1151,10 +1158,10 @@ Punten: vwo-2021-tv1: 1 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 - **I4.1-03-c** (toepassen) Ik kan in het Keynesiaanse kruis de verschuiving van de bestedingslijn tekenen bij ander vertrouwen of begrotingsbeleid en het evenwichtsinkomen bepalen. — niet getoetst
 ### I4.2-01 — Ik kan de IS-curve (evenwichtscurve van de goederenmarkt) gebruiken en het dalende verband tussen reële rente en inkomen verklaren.
 
-Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 1 p · vwo-2024-tv1: 1 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 2 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 2 p
+Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 1 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 0 p · vwo-2023-tv1: 0 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 1 p · vwo-2024-tv2: 0 p · vwo-2025-tv1: 2 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 2 p
 
 - **I4.2-01-a** (onthouden) Ik kan de IS-curve omschrijven als combinaties van inkomen (horizontaal) en reële rente (verticaal) waarbij de goederenmarkt in evenwicht is. — niet getoetst
-- **I4.2-01-b** (begrijpen) Ik kan uitleggen waarom de IS-curve daalt: bij lagere (hogere) reële rente stijgen (dalen) consumptie en investeringen, dus het evenwichtsinkomen. — vwo-2021-tv2 vraag 18 (1 p); vwo-2021-tv3 vraag 27 (raakt ook); vwo-2022-tv3 vraag 27 (raakt ook); vwo-2023-tv2 vraag 20 (1 p); vwo-2024-tv1 vraag 12 (raakt ook); vwo-2024-tv1 vraag 20 (1 p); vwo-2024-tv1 vraag 20 (raakt ook); vwo-2024-tv2 vraag 28 (raakt ook); vwo-2024-tv2 vraag 28 (raakt ook); vwo-2025-tv1 vraag 23 (raakt ook); vwo-2025-tv1 vraag 24 (1 p); vwo-2026-tv1 vraag 12 (1 p); vwo-2026-tv1 vraag 12 (1 p)
+- **I4.2-01-b** (begrijpen) Ik kan uitleggen waarom de IS-curve daalt: bij lagere (hogere) reële rente stijgen (dalen) consumptie en investeringen, dus het evenwichtsinkomen. — vwo-2021-tv2 vraag 18 (1 p); vwo-2021-tv3 vraag 27 (raakt ook); vwo-2022-tv3 vraag 27 (raakt ook); vwo-2024-tv1 vraag 12 (raakt ook); vwo-2024-tv1 vraag 20 (1 p); vwo-2024-tv1 vraag 20 (raakt ook); vwo-2024-tv2 vraag 28 (raakt ook); vwo-2024-tv2 vraag 28 (raakt ook); vwo-2025-tv1 vraag 23 (raakt ook); vwo-2025-tv1 vraag 24 (1 p); vwo-2026-tv1 vraag 12 (1 p); vwo-2026-tv1 vraag 12 (1 p)
 - **I4.2-01-c** (toepassen) Ik kan bij een verandering van de reële rente het nieuwe evenwichtsinkomen bepalen uit een IS-grafiek of IS-vergelijking. — vwo-2025-tv1 vraag 24 (1 p); vwo-2026-tv1 vraag 13 (raakt ook); vwo-2026-tv1 vraag 13 (raakt ook)
 ### I4.2-02 — Ik kan bepalen hoe een verandering van de autonome bestedingen de evenwichtscurve van de goederenmarkt (IS-curve) verschuift.
 
@@ -1197,7 +1204,7 @@ Punten: vwo-2021-tv1: 1 p · vwo-2021-tv2: 3 p · vwo-2021-tv3: 0 p · vwo-2022-
 Punten: vwo-2021-tv1: 1 p · vwo-2021-tv2: 2 p · vwo-2021-tv3: 0 p · vwo-2022-tv1: 0 p · vwo-2022-tv2: 0 p · vwo-2022-tv3: 1 p · vwo-2023-tv1: 1 p · vwo-2023-tv2: 0 p · vwo-2024-tv1: 0 p · vwo-2024-tv2: 1 p · vwo-2025-tv1: 0 p · vwo-2025-tv2: 0 p · vwo-2026-tv1: 0 p
 
 - **I4.5-01-a** (onthouden) Ik kan conjuncturele werkloosheid omschrijven als werkloosheid boven de structurele (natuurlijke) werkloosheid door een tekort aan bestedingen. — niet getoetst
-- **I4.5-01-b** (begrijpen) Ik kan uitleggen waarom conjuncturele werkloosheid toeneemt bij een negatievere output gap: bij lagere productie is minder arbeid nodig. — vwo-2021-tv1 vraag 24 (1 p); vwo-2021-tv2 vraag 16 (2 p); vwo-2022-tv1 vraag 14 (raakt ook); vwo-2022-tv3 vraag 6 (1 p); vwo-2023-tv1 vraag 11 (1 p); vwo-2024-tv2 vraag 8 (1 p)
+- **I4.5-01-b** (begrijpen) Ik kan uitleggen waarom conjuncturele werkloosheid toeneemt bij een negatievere output gap: bij lagere productie is minder arbeid nodig. — vwo-2021-tv1 vraag 24 (1 p); vwo-2021-tv2 vraag 16 (2 p); vwo-2022-tv3 vraag 6 (1 p); vwo-2023-tv1 vraag 11 (1 p); vwo-2024-tv2 vraag 8 (1 p)
 - **I4.5-01-c** (toepassen) Ik kan conjuncturele werkloosheid berekenen als feitelijke min structurele werkloosheid en bepalen of die bij de output gap toe- of afneemt. — niet getoetst
 ### I4.6-01 — Ik kan de opvattingen van Keynesianen en monetaristen over de effectiviteit van begrotingsbeleid en monetair beleid verbinden met de helling van de investeringen-besparingencurve (IS-curve) en de verschuiving van de curve van de monetaire beleidsregel (MB-curve).
 
@@ -1212,4 +1219,4 @@ Punten: vwo-2021-tv1: 0 p · vwo-2021-tv2: 0 p · vwo-2021-tv3: 0 p · vwo-2022-
 
 - **I4.6-02-a** (begrijpen) Ik kan uitleggen dat zonder perfecte loon- en prijsflexibiliteit (Keynesianen en monetaristen) de GA-curve niet verticaal is, zodat Y kan afwijken van Y*. — vwo-2021-tv2 vraag 17 (raakt ook); vwo-2024-tv1 vraag 26 (2 p); vwo-2024-tv2 vraag 13 (raakt ook)
 - **I4.6-02-b** (begrijpen) Ik kan uitleggen dat bij perfecte loon- en prijsflexibiliteit (neo- en nieuw-klassieken) de GA-curve verticaal is en Y gelijk is aan Y*. — vwo-2024-tv1 vraag 26 (raakt ook); vwo-2024-tv2 vraag 13 (1 p); vwo-2024-tv2 vraag 13 (1 p)
-- **I4.6-02-c** (toepassen) Ik kan in een grafiek met een stijgende of verticale GA-curve het effect van budgettaire of monetaire vraagstimulering op inkomen en inflatie bepalen. — vwo-2021-tv2 vraag 16 (raakt ook); vwo-2022-tv3 vraag 29 (2 p); vwo-2023-tv2 vraag 20 (raakt ook); vwo-2024-tv1 vraag 18 (raakt ook); vwo-2024-tv2 vraag 13 (raakt ook); vwo-2025-tv2 vraag 25 (raakt ook)
+- **I4.6-02-c** (toepassen) Ik kan in een grafiek met een stijgende of verticale GA-curve het effect van budgettaire of monetaire vraagstimulering op inkomen en inflatie bepalen. — vwo-2021-tv2 vraag 16 (raakt ook); vwo-2022-tv3 vraag 29 (2 p); vwo-2024-tv1 vraag 18 (raakt ook); vwo-2024-tv2 vraag 13 (raakt ook); vwo-2025-tv2 vraag 25 (raakt ook)

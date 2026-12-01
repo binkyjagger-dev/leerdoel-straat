@@ -81,8 +81,8 @@
       "unit_id": "D1.3",
       "source_quote": "Het verband tussen de individuele vraaglijn en de collectieve vraaglijn",
       "goal": {
-        "text_expert": "De leerling kan de collectieve vraaglijn afleiden uit de individuele vraaglijnen door de gevraagde hoeveelheden per prijs op te tellen.",
-        "text_student": "Ik kan de collectieve vraaglijn afleiden uit de individuele vraaglijnen door de hoeveelheden per prijs op te tellen.",
+        "text_expert": "De leerling kan de collectieve vraaglijn afleiden uit de individuele vraaglijnen.",
+        "text_student": "Ik kan de collectieve vraaglijn afleiden uit de individuele vraaglijnen.",
         "bloom": "analyseren"
       },
       "criteria": [
@@ -108,19 +108,23 @@
           "bloom_verb": "afleiden"
         }
       ],
-      "status": "pass",
+      "concepts": [
+        "individuele vraaglijn",
+        "collectieve vraaglijn"
+      ],
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-01: method clause dropped from the goal (only this goal and D1.11-01, no general rule); criteria unchanged. Concepts added (base had none)."
+      },
+      "status": "pass"
     },
     {
       "group_id": "D1.4a-01",
       "unit_id": "D1.4a",
       "source_quote": "Het verband tussen de betalingsbereidheid van alle vragers en het verloop van de collectieve vraaglijn",
       "goal": {
-        "text_expert": "De leerling kan grafisch het verloop van de collectieve vraaglijn afleiden uit de betalingsbereidheden van alle vragers.",
-        "text_student": "Ik kan grafisch het verloop van de collectieve vraaglijn afleiden uit de betalingsbereidheden van alle vragers.",
+        "text_expert": "De leerling kan het verloop van de collectieve vraaglijn afleiden uit de betalingsbereidheden van alle vragers en dat verloop uitleggen.",
+        "text_student": "Ik kan het verloop van de collectieve vraaglijn afleiden uit de betalingsbereidheden van alle vragers en dat verloop uitleggen.",
         "bloom": "analyseren"
       },
       "criteria": [
@@ -153,11 +157,15 @@
           "bloom_verb": "afleiden"
         }
       ],
-      "status": "pass",
+      "concepts": [
+        "betalingsbereidheid",
+        "collectieve vraaglijn"
+      ],
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-02: goal widened to deriving and explaining the course of the collective demand curve (wording from the instruction; \"grafisch\" dropped because the goal now also covers explaining, criteria b-d stay graphic); criteria unchanged. Concepts added."
+      },
+      "status": "pass"
     },
     {
       "group_id": "D1.4b-01",
@@ -202,8 +210,8 @@
       "unit_id": "D1.5",
       "source_quote": "Prijselasticiteit (alleen segmentelasticiteit) als een maat voor de relatieve verandering van de gevraagde hoeveelheid als gevolg van een relatieve prijsverandering",
       "goal": {
-        "text_expert": "De leerling kan de prijselasticiteit van de vraag als segmentelasticiteit berekenen en de uitkomst interpreteren.",
-        "text_student": "Ik kan de prijselasticiteit van de vraag als segmentelasticiteit berekenen en de uitkomst interpreteren.",
+        "text_expert": "De leerling kan de prijselasticiteit van de vraag berekenen en de uitkomst interpreteren.",
+        "text_student": "Ik kan de prijselasticiteit van de vraag berekenen en de uitkomst interpreteren.",
         "bloom": "toepassen"
       },
       "criteria": [
@@ -236,11 +244,17 @@
           "bloom_verb": "interpreteren"
         }
       ],
-      "status": "pass",
+      "concepts": [
+        "Prijselasticiteit",
+        "segmentelasticiteit",
+        "gevraagde hoeveelheid",
+        "relatieve prijsverandering"
+      ],
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-03: \"als segmentelasticiteit\" dropped from the goal; criterion b keeps \"segmentelasticiteit\" as the syllabus limit; criteria unchanged. Concepts added."
+      },
+      "status": "pass"
     },
     {
       "group_id": "D1.6-01",
@@ -285,8 +299,8 @@
       "unit_id": "D1.7",
       "source_quote": "Inkomenselasticiteit (alleen segmentelasticiteit) als een maat voor de relatieve verandering van de gevraagde hoeveelheid als gevolg van een relatieve inkomensverandering",
       "goal": {
-        "text_expert": "De leerling kan de inkomenselasticiteit als segmentelasticiteit berekenen en de uitkomst interpreteren.",
-        "text_student": "Ik kan de inkomenselasticiteit als segmentelasticiteit berekenen en de uitkomst interpreteren.",
+        "text_expert": "De leerling kan de inkomenselasticiteit berekenen en de uitkomst interpreteren.",
+        "text_student": "Ik kan de inkomenselasticiteit berekenen en de uitkomst interpreteren.",
         "bloom": "toepassen"
       },
       "criteria": [
@@ -319,11 +333,17 @@
           "bloom_verb": "interpreteren"
         }
       ],
-      "status": "pass",
+      "concepts": [
+        "Inkomenselasticiteit",
+        "segmentelasticiteit",
+        "gevraagde hoeveelheid",
+        "relatieve inkomensverandering"
+      ],
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-03: \"als segmentelasticiteit\" dropped from the goal; criterion b keeps \"segmentelasticiteit\" as the syllabus limit; criteria unchanged. Concepts added."
+      },
+      "status": "pass"
     },
     {
       "group_id": "D1.8-01",
@@ -489,8 +509,8 @@
       "unit_id": "D1.11",
       "source_quote": "Het verband tussen de individuele aanbodlijn en de collectieve aanbodlijn.",
       "goal": {
-        "text_expert": "De leerling kan grafisch de collectieve aanbodlijn afleiden uit de individuele aanbodlijnen door de aangeboden hoeveelheden per prijs horizontaal op te tellen.",
-        "text_student": "Ik kan grafisch de collectieve aanbodlijn afleiden uit de individuele aanbodlijnen door de hoeveelheden per prijs horizontaal op te tellen.",
+        "text_expert": "De leerling kan grafisch de collectieve aanbodlijn afleiden uit de individuele aanbodlijnen.",
+        "text_student": "Ik kan grafisch de collectieve aanbodlijn afleiden uit de individuele aanbodlijnen.",
         "bloom": "analyseren"
       },
       "criteria": [
@@ -516,19 +536,23 @@
           "bloom_verb": "verklaren"
         }
       ],
-      "status": "pass",
+      "concepts": [
+        "individuele aanbodlijn",
+        "collectieve aanbodlijn"
+      ],
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-04: method clause dropped from the goal (only this goal and D1.3-01, no general rule); criteria unchanged. Concepts added."
+      },
+      "status": "pass"
     },
     {
       "group_id": "D1.12-01",
       "unit_id": "D1.12",
       "source_quote": "De verschuiving van de collectieve aanbodlijn als gevolg van een verandering van de prijzen van productiefactoren, technische ontwikkeling en aantal aanbieders",
       "goal": {
-        "text_expert": "De leerling kan grafisch bepalen hoe de collectieve aanbodlijn verschuift door een verandering van de prijzen van productiefactoren, technische ontwikkeling of het aantal aanbieders.",
-        "text_student": "Ik kan grafisch bepalen hoe de collectieve aanbodlijn verschuift door prijzen van productiefactoren, technische ontwikkeling of het aantal aanbieders.",
+        "text_expert": "De leerling kan grafisch bepalen hoe de collectieve aanbodlijn parallel verschuift door een verandering van de prijzen van productiefactoren, technische ontwikkeling of het aantal aanbieders.",
+        "text_student": "Ik kan grafisch bepalen hoe de collectieve aanbodlijn parallel verschuift door prijzen van productiefactoren, technische ontwikkeling of aantal aanbieders.",
         "bloom": "toepassen"
       },
       "criteria": [
@@ -548,25 +572,31 @@
         },
         {
           "criterion_id": "D1.12-01-c",
-          "text_expert": "Tekent in een gegeven grafiek de nieuwe collectieve aanbodlijn aan de juiste kant van de oorspronkelijke lijn.",
-          "text_student": "Ik kan in een gegeven grafiek de nieuwe collectieve aanbodlijn aan de juiste kant van de oorspronkelijke lijn tekenen.",
+          "text_expert": "Tekent in een gegeven grafiek de nieuwe collectieve aanbodlijn evenwijdig aan de oorspronkelijke lijn, aan de juiste kant.",
+          "text_student": "Ik kan in een gegeven grafiek de nieuwe collectieve aanbodlijn evenwijdig aan de oorspronkelijke lijn tekenen, aan de juiste kant.",
           "bloom": "toepassen",
           "bloom_verb": "tekenen"
         }
       ],
-      "status": "pass",
+      "concepts": [
+        "collectieve aanbodlijn",
+        "prijzen van productiefactoren",
+        "technische ontwikkeling",
+        "aantal aanbieders"
+      ],
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-05: mirrors D1.4b-01: goal says \"parallel verschuift\", criterion c draws the new line \"evenwijdig aan de oorspronkelijke lijn, aan de juiste kant\". This goes beyond the syllabus text of D1.12 (which does not say parallel) on the teacher's ruling. Criteria a, b unchanged. Concepts added."
+      },
+      "status": "pass"
     },
     {
       "group_id": "D1.13-01",
       "unit_id": "D1.13",
       "source_quote": "De verschuiving van de collectieve aanbodlijn als gevolg van heffingen of subsidies",
       "goal": {
-        "text_expert": "De leerling kan de verschuiving van de collectieve aanbodlijn als gevolg van een heffing of subsidie bepalen, in een grafiek en in de aanbodfunctie.",
-        "text_student": "Ik kan bepalen hoe de collectieve aanbodlijn verschuift door een heffing of subsidie, in een grafiek en in de aanbodfunctie.",
+        "text_expert": "De leerling kan een heffing of subsidie, zoals accijns als heffing per product, verwerken in de collectieve aanbodlijn, in een grafiek en in de aanbodfunctie.",
+        "text_student": "Ik kan een heffing of subsidie, zoals accijns per product, verwerken in de collectieve aanbodlijn, in een grafiek en in de aanbodfunctie.",
         "bloom": "toepassen"
       },
       "criteria": [
@@ -593,17 +623,22 @@
         },
         {
           "criterion_id": "D1.13-01-d",
-          "text_expert": "Bepaalt de nieuwe aanbodfunctie na een heffing of subsidie, bijvoorbeeld van Qa = 2p − 10 na een accijns van € 1 per product naar Qa = 2(p − 1) − 10.",
-          "text_student": "Ik kan de nieuwe aanbodfunctie bepalen na een heffing of subsidie, bijvoorbeeld van Qa = 2p − 10 naar Qa = 2(p − 1) − 10.",
+          "text_expert": "Verwerkt een heffing of subsidie in de aanbodfunctie, bijvoorbeeld van Qa = 2p − 10 na een accijns van € 1 per product naar Qa = 2(p − 1) − 10.",
+          "text_student": "Ik kan een heffing of subsidie verwerken in de aanbodfunctie, bijvoorbeeld van Qa = 2p − 10 met € 1 accijns naar Qa = 2(p − 1) − 10.",
           "bloom": "toepassen",
-          "bloom_verb": "bepalen"
+          "bloom_verb": "verwerken"
         }
       ],
-      "status": "pass",
+      "concepts": [
+        "collectieve aanbodlijn",
+        "heffingen",
+        "subsidies"
+      ],
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-06 + fb-10 (D1.13-01 part): goal and criterion d use \"verwerken\" (toepassen, economie-119); goal names accijns as the example of a levy per product (fb-10: excise moved from H4.6-03 to here), criterion d keeps the accijns example. Criteria a-c unchanged. \"accijns\" is not in the concept pool (G8), so it is not listed under concepts. Concepts added."
+      },
+      "status": "pass"
     },
     {
       "group_id": "D1.14-01",
@@ -2612,8 +2647,8 @@
       "unit_id": "F1.4",
       "source_quote": "Het optreden van een Nash-evenwicht.",
       "goal": {
-        "text_expert": "De leerling kan aangeven wanneer een Nash-evenwicht optreedt en nagaan of een gegeven uitkomst van een spel een Nash-evenwicht is.",
-        "text_student": "Ik kan aangeven wanneer een Nash-evenwicht optreedt en nagaan of een uitkomst van een spel een Nash-evenwicht is.",
+        "text_expert": "De leerling kan uitleggen wat het Nash-evenwicht inhoudt.",
+        "text_student": "Ik kan uitleggen wat het Nash-evenwicht inhoudt.",
         "bloom": "toepassen"
       },
       "criteria": [
@@ -2639,19 +2674,22 @@
           "bloom_verb": "uitleggen"
         }
       ],
-      "status": "pass",
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-07: goal_expert literal from the item. Criteria a, b, c unchanged (ids, wording, levels); they still fit the new goal (a = what it means, b = determining whether an outcome is one, c = explaining unilateral deviation). Per the ruling b stays here, so the computed goal Bloom remains toepassen. Concepts: only 'Nash-evenwicht' is admissible (leaf has no concept list; pay-off matrix is not in the F1.4/F1 text)."
+      },
+      "concepts": [
+        "Nash-evenwicht"
+      ],
+      "status": "pass"
     },
     {
       "group_id": "F1.5-01",
       "unit_id": "F1.5",
       "source_quote": "Het optreden van een gevangenendilemma waarin sprake is van een dominante strategie voor de spelers met daarbij het suboptimale Nash evenwicht.",
       "goal": {
-        "text_expert": "De leerling kan in een gevangenendilemma de dominante strategieën van de spelers en het Nash-evenwicht bepalen en uitleggen waarom dat evenwicht suboptimaal is.",
-        "text_student": "Ik kan in een gevangenendilemma de dominante strategieën en het Nash-evenwicht bepalen en uitleggen waarom dat evenwicht suboptimaal is.",
+        "text_expert": "De leerling kan bepalen of er sprake is van een gevangenendilemma en uitleggen waarom het Nash-evenwicht hier suboptimaal is.",
+        "text_student": "Ik kan bepalen of er sprake is van een gevangenendilemma en uitleggen waarom het Nash-evenwicht hier suboptimaal is.",
         "bloom": "toepassen"
       },
       "criteria": [
@@ -2678,25 +2716,30 @@
         },
         {
           "criterion_id": "F1.5-01-d",
-          "text_expert": "Herkent in een context (bijvoorbeeld twee concurrenten die beide hun reclamebudget verhogen) een gevangenendilemma aan de combinatie van dominante strategieën en een uitkomst die voor beide spelers slechter is dan samenwerken.",
-          "text_student": "Ik kan een gevangenendilemma herkennen, zoals twee concurrenten die meer reclame maken: dominante strategieën en slechtere uitkomst dan samenwerken.",
+          "text_expert": "Herkent in een context (bijvoorbeeld twee concurrenten die beide hun reclamebudget verhogen) een gevangenendilemma aan twee kenmerken: beide spelers hebben een dominante strategie, en de uitkomst die daaruit volgt is voor beide spelers slechter dan samenwerken.",
+          "text_student": "Ik kan in een context, zoals twee concurrenten met meer reclame, een gevangenendilemma herkennen: beide hebben een dominante strategie en de uitkomst is voor beide slechter dan samenwerken.",
           "bloom": "begrijpen",
           "bloom_verb": "herkennen"
         }
       ],
-      "status": "pass",
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 2,
+        "generator_notes": "fb-08: goal_expert literal from the item. Criteria a, b, c unchanged. Round 2 (verifier J2 on d): d back to the base performance and level, herkennen at begrijpen (classifying a new example = begrijpen, economie-002), with both features named explicitly in text_expert (dominant strategies for both players; an outcome worse for both than cooperating) so the student text can keep them (J6). Concept Nash evenwicht spelled as printed in the F1.5 text."
+      },
+      "concepts": [
+        "gevangenendilemma",
+        "dominante strategie",
+        "Nash evenwicht"
+      ],
+      "status": "pass"
     },
     {
       "group_id": "F1.6-01",
       "unit_id": "F1.6",
       "source_quote": "Een spelsituatie waarbij niet altijd een dominante strategie aanwezig is.",
       "goal": {
-        "text_expert": "De leerling kan in een spel waarin niet elke speler een dominante strategie heeft het Nash-evenwicht of de Nash-evenwichten bepalen.",
-        "text_student": "Ik kan in een spel waarin niet elke speler een dominante strategie heeft het Nash-evenwicht of de Nash-evenwichten bepalen.",
+        "text_expert": "De leerling kan bepalen wat het Nash-evenwicht is in een simultaan spel, in een gevangenendilemma of in een spel waar geen gevangenendilemma is.",
+        "text_student": "Ik kan het Nash-evenwicht bepalen in een simultaan spel, in een gevangenendilemma of in een spel zonder gevangenendilemma.",
         "bloom": "toepassen"
       },
       "criteria": [
@@ -2729,11 +2772,57 @@
           "bloom_verb": "uitleggen"
         }
       ],
-      "status": "pass",
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-09: goal_expert literal from the item (colleague's text without the sequential game, typo 'simulataan' -> 'simultaan'). Criteria a-d unchanged (ids, wording, levels): they cover games with and without dominant strategies in a pay-off matrix, which is the simultaneous case the goal now names; the prisoner's-dilemma case is F1.5's own focus. Concepts: 'Nash-evenwicht' and 'gevangenendilemma' are not admissible for F1.6 (not in the F1.6/F1 text, leaf has no concept list), so only 'dominante strategie' and 'spelsituatie'."
+      },
+      "concepts": [
+        "dominante strategie",
+        "spelsituatie"
+      ],
+      "status": "pass"
+    },
+    {
+      "group_id": "F1.6-02",
+      "unit_id": "F1.6",
+      "source_quote": "Een spelsituatie waarbij niet altijd een dominante strategie aanwezig is.",
+      "goal": {
+        "text_expert": "De leerling kan bepalen wat het Nash-evenwicht is in een sequentieel spel door in de spelboom terug te redeneren vanaf de eindpunten.",
+        "text_student": "Ik kan het Nash-evenwicht bepalen in een sequentieel spel door in de spelboom terug te redeneren vanaf de eindpunten.",
+        "bloom": "toepassen"
+      },
+      "criteria": [
+        {
+          "criterion_id": "F1.6-02-a",
+          "text_expert": "Bepaalt in een gegeven spelboom van een sequentieel spel bij elke laatste beslissingsknoop welke keuze de speler die daar aan zet is maakt, door de pay-offs van de eindpunten te vergelijken.",
+          "text_student": "Ik kan in een spelboom bij elke laatste beslissingsknoop bepalen welke keuze de speler maakt door de pay-offs te vergelijken.",
+          "bloom": "toepassen",
+          "bloom_verb": "bepalen"
+        },
+        {
+          "criterion_id": "F1.6-02-b",
+          "text_expert": "Bepaalt door terugredeneren vanaf de eindpunten het Nash-evenwicht van een sequentieel spel: de strategie van elke speler en de pay-offs die bij de uitkomst horen.",
+          "text_student": "Ik kan door terugredeneren vanaf de eindpunten het Nash-evenwicht van een sequentieel spel bepalen, met de strategie van elke speler en de pay-offs.",
+          "bloom": "toepassen",
+          "bloom_verb": "bepalen"
+        },
+        {
+          "criterion_id": "F1.6-02-c",
+          "text_expert": "Legt uit waarom de speler die als eerste kiest bij zijn keuze rekening houdt met het beste antwoord van de andere speler, en waarom de uitkomst daardoor kan afwijken van het eindpunt met de hoogste pay-off voor de eerste speler.",
+          "text_student": "Ik kan uitleggen waarom de eerste speler rekening houdt met het beste antwoord van de ander, en waarom de uitkomst daardoor kan afwijken van zijn hoogste pay-off.",
+          "bloom": "begrijpen",
+          "bloom_verb": "uitleggen"
+        }
+      ],
+      "concepts": [
+        "spelsituatie",
+        "strategie"
+      ],
+      "provenance": {
+        "generated_round": 1,
+        "generator_notes": "fb-09 add: new group F1.6-02 (Nash equilibrium in a sequential game, terugredeneren). Goal opens with the colleague's wording 'De leerling kan bepalen wat het Nash-evenwicht is in een sequentieel spel'. Distinct from F1.2-02 (drawing/reading a spelboom: here the tree is given and the performance is finding the equilibrium) and F1.3-01 (classifying the kind of game: here the game is given as sequential). Highest level toepassen (subdomein ceiling, economie-001; no verband/oorzaak-gevolg in the specification, so no analyseren). Concepts: 'sequentieel spel', 'spelboom' and 'Nash-evenwicht' are NOT admissible for F1.6 under G8 (not in the F1.6/F1 text, leaf has no concept list); used admissible terms 'spelsituatie' and 'strategie' only."
+      },
+      "status": "pass"
     },
     {
       "group_id": "F1.7-01",
@@ -4866,11 +4955,20 @@
           "bloom_verb": "uitleggen"
         }
       ],
-      "status": "pass",
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "Not targeted by feedback: expert fields copied unchanged from the base; concepts added (G8)."
+      },
+      "concepts": [
+        "gemiddeld tarief",
+        "marginaal tarief",
+        "Progressief",
+        "degressief",
+        "belastingstelsel",
+        "Vlaktaks",
+        "Heffingskortingen"
+      ],
+      "status": "pass"
     },
     {
       "group_id": "H4.6-02",
@@ -4911,19 +5009,27 @@
           "bloom_verb": "uitleggen"
         }
       ],
-      "status": "pass",
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "Not targeted by feedback: expert fields copied unchanged from the base; concepts added (G8)."
+      },
+      "concepts": [
+        "Heffingskortingen",
+        "Aftrekposten",
+        "bijtellingen",
+        "Belastingwig",
+        "marginaal tarief",
+        "Belasting op inkomen uit arbeid"
+      ],
+      "status": "pass"
     },
     {
       "group_id": "H4.6-03",
       "unit_id": "H4.6",
       "source_quote": "Indirecte belastingen, zoals de btw en de accijnzen",
       "goal": {
-        "text_expert": "De leerling kan belastingen indelen naar wat belast wordt (inkomen uit arbeid, vermogen, winst van vennootschappen of bestedingen) en de prijs inclusief indirecte belastingen zoals de belasting over de toegevoegde waarde (btw) en accijnzen berekenen.",
-        "text_student": "Ik kan belastingen indelen naar wat belast wordt en de prijs inclusief belasting over de toegevoegde waarde (btw) en accijns berekenen.",
+        "text_expert": "De leerling kan belastingen indelen naar wat belast wordt (inkomen uit arbeid, vermogen, winst van vennootschappen of bestedingen) en de prijs inclusief belasting over de toegevoegde waarde (btw) berekenen.",
+        "text_student": "Ik kan belastingen indelen naar wat belast wordt en de prijs inclusief belasting over de toegevoegde waarde (btw) berekenen",
         "bloom": "toepassen"
       },
       "criteria": [
@@ -4943,8 +5049,8 @@
         },
         {
           "criterion_id": "H4.6-03-c",
-          "text_expert": "Berekent de consumentenprijs uit een prijs exclusief belasting, een accijns (vast bedrag per eenheid) en de btw (percentage over de prijs inclusief accijns).",
-          "text_student": "Ik kan de consumentenprijs berekenen uit prijs exclusief belasting, accijns (vast per eenheid) en btw (percentage over prijs inclusief accijns).",
+          "text_expert": "Berekent de consumentenprijs (prijs inclusief btw) uit een gegeven prijs exclusief btw en het btw-percentage.",
+          "text_student": "Ik kan de consumentenprijs berekenen uit een prijs zonder btw en het btw-percentage.",
           "bloom": "toepassen",
           "bloom_verb": "berekenen"
         },
@@ -4956,11 +5062,20 @@
           "bloom_verb": "uitleggen"
         }
       ],
-      "status": "pass",
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-10 (H4.6-03 part only; D1.13-01 is handled elsewhere): goal and criterion c now about btw only; the price including excise is covered via D1.13-01 (levy per product, zoals accijns). Criterion a keeps accijnzen as an example of an indirect tax (ruling); b and d unchanged. economie-010: accijnzen stays covered as an illustration in a. source_quote unchanged."
+      },
+      "concepts": [
+        "Belasting op inkomen uit arbeid",
+        "Belasting op vermogen",
+        "Vennootschapsbelasting",
+        "Indirecte belastingen",
+        "btw",
+        "accijnzen",
+        "degressief"
+      ],
+      "status": "pass"
     },
     {
       "group_id": "H4.7-01",
@@ -5088,8 +5203,8 @@
       "unit_id": "H5.2",
       "source_quote": "Structurele werkloosheid, waaronder frictiewerkloosheid",
       "goal": {
-        "text_expert": "De leerling kan werkloosheid in een context indelen als structurele werkloosheid (waaronder frictiewerkloosheid, werkloosheid door mismatch en institutionele werkloosheid) of als conjuncturele werkloosheid.",
-        "text_student": "Ik kan werkloosheid in een context indelen als structurele werkloosheid (frictie, mismatch of institutioneel) of als conjuncturele werkloosheid.",
+        "text_expert": "De leerling kan werkloosheid in een context indelen als structurele werkloosheid (frictiewerkloosheid, seizoenswerkloosheid, kwantitatieve structurele werkloosheid of kwalitatieve structurele werkloosheid) of als conjuncturele werkloosheid.",
+        "text_student": "Ik kan werkloosheid in een context indelen als structurele werkloosheid (frictie, seizoens, kwantitatief en kwalitatief) of als conjuncturele werkloosheid.",
         "bloom": "toepassen"
       },
       "criteria": [
@@ -5102,15 +5217,15 @@
         },
         {
           "criterion_id": "H5.2-01-b",
-          "text_expert": "Noemt frictiewerkloosheid, werkloosheid door mismatch en werkloosheid door institutionele oorzaken als vormen van structurele werkloosheid.",
-          "text_student": "Ik kan frictiewerkloosheid, werkloosheid door mismatch en institutionele werkloosheid noemen als vormen van structurele werkloosheid.",
+          "text_expert": "Noemt frictiewerkloosheid, seizoenswerkloosheid, kwantitatieve structurele werkloosheid en kwalitatieve structurele werkloosheid als soorten structurele werkloosheid.",
+          "text_student": "Ik kan frictie-, seizoens-, kwantitatieve en kwalitatieve structurele werkloosheid noemen als vormen van structurele werkloosheid.",
           "bloom": "onthouden",
           "bloom_verb": "noemen"
         },
         {
           "criterion_id": "H5.2-01-c",
-          "text_expert": "Deelt werkloosheid in een context (bijv. ontslagen door dalende afzet, schoolverlaters die een baan zoeken, werklozen met verouderde vaardigheden) in als frictiewerkloosheid, werkloosheid door mismatch, institutionele werkloosheid of conjuncturele werkloosheid.",
-          "text_student": "Ik kan werkloosheid in een context, zoals schoolverlaters die een baan zoeken, indelen als frictie-, mismatch-, institutionele of conjuncturele werkloosheid.",
+          "text_expert": "Deelt werkloosheid in een context (bijv. ontslagen door dalende afzet, schoolverlaters die een baan zoeken, bouwvakkers zonder werk in de winter, werklozen met verouderde vaardigheden naast openstaande vacatures, een blijvend tekort aan arbeidsplaatsen) in als frictiewerkloosheid, seizoenswerkloosheid, kwantitatieve structurele werkloosheid of kwalitatieve structurele werkloosheid of conjuncturele werkloosheid.",
+          "text_student": "Ik kan werkloosheid in een context, zoals schoolverlaters die een baan zoeken, indelen als frictie-, seizoens-, kwantitatieve of kwalitatieve structurele of conjuncturele werkloosheid.",
           "bloom": "begrijpen",
           "bloom_verb": "indelen"
         },
@@ -5122,56 +5237,64 @@
           "bloom_verb": "bepalen"
         }
       ],
-      "status": "pass",
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-11, decision economie-120 (supersedes economie-011): kinds of structural unemployment are now frictiewerkloosheid, seizoenswerkloosheid, kwantitatieve en kwalitatieve structurele werkloosheid; mismatch and institutionele werkloosheid removed as kinds. Goal, b and c changed; a and d unchanged (a's definition of structurele werkloosheid as werkloosheid that remains at normal conjunctuur matches economie-120). Same terms as H5.3-01 and I1.2-01. Concepts: seizoenswerkloosheid and kwantitatieve/kwalitatieve structurele werkloosheid are not admissible under G8 (not in the leaf or subdomein text, no concept pool), so they appear only in the texts, not in `concepts`."
+      },
+      "concepts": [
+        "Structurele werkloosheid",
+        "frictiewerkloosheid",
+        "Conjuncturele werkloosheid"
+      ],
+      "status": "pass"
     },
     {
       "group_id": "H5.3-01",
       "unit_id": "H5.3",
       "source_quote": "Verklaringen structurele en frictiewerkloosheid",
       "goal": {
-        "text_expert": "De leerling kan structurele werkloosheid, waaronder frictiewerkloosheid, in een context verklaren uit zoekgedrag, mismatch en institutionele oorzaken zoals het minimumloon en uitkeringen.",
-        "text_student": "Ik kan structurele werkloosheid in een context verklaren uit zoekgedrag, mismatch en institutionele oorzaken zoals minimumloon en uitkeringen.",
+        "text_expert": "De leerling kan structurele werkloosheid in een context verklaren uit zoekgedrag (frictiewerkloosheid), seizoensschommelingen in de vraag naar arbeid (seizoenswerkloosheid), een gebrekkige aansluiting tussen gevraagde en aangeboden vaardigheden, beroepen of regio's (kwalitatieve structurele werkloosheid) en een tekort aan arbeidsplaatsen (kwantitatieve structurele werkloosheid), en daarbij institutionele oorzaken zoals het minimumloon en uitkeringen betrekken.",
+        "text_student": "Ik kan structurele werkloosheid in een context verklaren uit zoekgedrag (frictiewerkloosheid), seizoensschommelingen in de vraag naar arbeid (seizoenswerkloosheid), een slechte aansluiting van vaardigheden, beroepen of regio's (kwalitatieve structurele werkloosheid) en een tekort aan arbeidsplaatsen (kwantitatieve structurele werkloosheid), en daarbij institutionele oorzaken zoals het minimumloon en uitkeringen betrekken.",
         "bloom": "toepassen"
       },
       "criteria": [
         {
           "criterion_id": "H5.3-01-a",
-          "text_expert": "Legt uit hoe de zoektijd van werkzoekenden en werkgevers tot frictiewerkloosheid leidt, ook als er evenveel vacatures als werklozen zijn.",
-          "text_student": "Ik kan uitleggen hoe de zoektijd van werkzoekenden en werkgevers tot frictiewerkloosheid leidt, ook bij evenveel vacatures als werklozen.",
+          "text_expert": "Legt uit hoe de zoektijd van werkzoekenden en werkgevers tot frictiewerkloosheid leidt, ook als er evenveel vacatures als werklozen zijn, en hoe seizoensschommelingen in de vraag naar arbeid (bijv. in de bouw of het toerisme) tot seizoenswerkloosheid leiden.",
+          "text_student": "Ik kan uitleggen hoe de zoektijd van werkzoekenden en werkgevers tot frictiewerkloosheid leidt, ook bij evenveel vacatures als werklozen, en hoe seizoensschommelingen in de vraag naar arbeid (zoals in de bouw) tot seizoenswerkloosheid leiden.",
           "bloom": "begrijpen",
           "bloom_verb": "uitleggen"
         },
         {
           "criterion_id": "H5.3-01-b",
-          "text_expert": "Legt uit hoe een mismatch tussen gevraagde en aangeboden vaardigheden, beroepen of regio's leidt tot werkloosheid naast openstaande vacatures.",
-          "text_student": "Ik kan uitleggen hoe een mismatch tussen gevraagde en aangeboden vaardigheden, beroepen of regio's werkloosheid naast vacatures geeft.",
+          "text_expert": "Legt uit hoe een gebrekkige aansluiting tussen gevraagde en aangeboden vaardigheden, beroepen of regio's leidt tot kwalitatieve structurele werkloosheid: werkloosheid naast openstaande vacatures.",
+          "text_student": "Ik kan uitleggen hoe een slechte aansluiting van vaardigheden, beroepen of regio's leidt tot kwalitatieve structurele werkloosheid: werkloosheid naast vacatures.",
           "bloom": "begrijpen",
           "bloom_verb": "uitleggen"
         },
         {
           "criterion_id": "H5.3-01-c",
           "text_expert": "Legt uit hoe een hoge uitkering ten opzichte van het loon de prikkel om werk te zoeken of te aanvaarden verzwakt en zo de structurele werkloosheid vergroot.",
-          "text_student": "Ik kan uitleggen hoe een hoge uitkering ten opzichte van het loon de prikkel om te zoeken verzwakt en structurele werkloosheid vergroot.",
+          "text_student": "Ik kan uitleggen hoe een hoge uitkering ten opzichte van het loon de prikkel om werk te zoeken of te aanvaarden verzwakt en structurele werkloosheid vergroot.",
           "bloom": "begrijpen",
           "bloom_verb": "uitleggen"
         },
         {
           "criterion_id": "H5.3-01-d",
-          "text_expert": "Bepaalt in een grafiek van de arbeidsmarkt bij een minimumloon boven het evenwichtsloon de werkloosheid als het verschil tussen het arbeidsaanbod en de arbeidsvraag bij dat loon.",
-          "text_student": "Ik kan in een arbeidsmarktgrafiek bij een minimumloon boven het evenwichtsloon de werkloosheid bepalen als verschil tussen arbeidsaanbod en arbeidsvraag.",
+          "text_expert": "Bepaalt in een grafiek van de arbeidsmarkt bij een minimumloon boven het evenwichtsloon de kwantitatieve structurele werkloosheid als het verschil tussen het arbeidsaanbod en de arbeidsvraag bij dat loon.",
+          "text_student": "Ik kan in een arbeidsmarktgrafiek bij een minimumloon boven het evenwichtsloon de kwantitatieve structurele werkloosheid bepalen als verschil tussen arbeidsaanbod en arbeidsvraag.",
           "bloom": "toepassen",
           "bloom_verb": "bepalen"
         }
       ],
-      "status": "pass",
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 3,
+        "generator_notes": "fb-12 (round 3), decision economie-120: seizoenswerkloosheid added to criterion a (explained from seasonal swings in labour demand, e.g. bouw, toerisme) and named in the goal alongside frictiewerkloosheid, kwalitatieve and kwantitatieve structurele werkloosheid, with the same terms as H5.2-01. a keeps its id (still explains the search/seasonal kinds); b, c, d expert text unchanged; group stays at 4 criteria. Earlier: fb-11 (economie-120 supersedes economie-011; mismatch no longer a kind; minimumloon and uitkeringen remain institutional causes, not a kind). economie-006 still applies. Concepts: only 'frictiewerkloosheid' is admissible under G8 (verbatim in the leaf text); seizoenswerkloosheid and the other kinds are not in the pool."
+      },
+      "concepts": [
+        "frictiewerkloosheid"
+      ],
+      "status": "pass"
     },
     {
       "group_id": "I1.1-01",
@@ -5282,8 +5405,8 @@
         },
         {
           "criterion_id": "I1.2-01-b",
-          "text_expert": "Omschrijft natuurlijke werkloosheid als de structurele werkloosheid (frictie, mismatch en institutionele oorzaken) die hoort bij potentiële productie en constante inflatie.",
-          "text_student": "Ik kan natuurlijke werkloosheid omschrijven als de structurele werkloosheid (frictie, mismatch, institutioneel) die bij potentiële productie en constante inflatie hoort.",
+          "text_expert": "Omschrijft natuurlijke werkloosheid als de structurele werkloosheid (frictiewerkloosheid, seizoenswerkloosheid, kwantitatieve en kwalitatieve structurele werkloosheid) die hoort bij potentiële productie en constante inflatie.",
+          "text_student": "Ik kan natuurlijke werkloosheid omschrijven als de structurele werkloosheid (frictie, seizoens, kwantitatief en kwalitatief) die bij potentiële productie en constante inflatie hoort.",
           "bloom": "onthouden",
           "bloom_verb": "omschrijven"
         },
@@ -5302,11 +5425,23 @@
           "bloom_verb": "bepalen"
         }
       ],
-      "status": "pass",
       "provenance": {
-        "generator_notes": "rebuilt from runs/20261012-2220-economie-vwo-2026-run2/output/leerdoelgroepen_eco_v2.csv",
-        "restored": "2026-11-15 from output/leerdoelgroepen_eco_v2.csv (via koppel 10_criteria.json, identical); concepts not in CSV"
-      }
+        "generated_round": 1,
+        "generator_notes": "fb-11, decision economie-120 (supersedes economie-011): criterion b lists the new kinds of structural unemployment (frictiewerkloosheid, seizoenswerkloosheid, kwantitatieve en kwalitatieve structurele werkloosheid), same terms as H5.2-01; nothing else changed. economie-013: 'output gap' kept as printed. Concepts: the new kinds are not admissible under G8 and are left out of `concepts`."
+      },
+      "concepts": [
+        "Structureel aanbod op lange termijn",
+        "potentiële productie",
+        "Geaggregeerde vraag",
+        "feitelijke productie",
+        "Natuurlijke werkloosheid",
+        "structurele werkloosheid",
+        "constante inflatie",
+        "output gap",
+        "Hoogconjunctuur",
+        "Laagconjunctuur"
+      ],
+      "status": "pass"
     },
     {
       "group_id": "I1.3-01",

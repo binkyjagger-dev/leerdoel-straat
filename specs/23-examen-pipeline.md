@@ -79,3 +79,40 @@ bank size (exams), paths.
 
 Paths not contents in prompts. The orchestrator never writes a link, quote or point.
 Keep every intermediate file. Exam text never leaves the run folder.
+
+## 6. Rebind to a revised criteria run (decided 2026-12-01)
+
+**Why.** Decision 20 §5.3 rebuilds the whole bank for new criteria. A *revision* run
+(specs/03 §6) keeps every criterion id and writes, per criterion it touched, whether the
+meaning stayed the same. Re-judging 13 exams to move a handful of links wastes ~200
+agent calls and puts verified links at risk. For a revision run the bank is **rebound**
+instead; a fresh `/generate` run still needs `--rebuild`.
+
+`/examen --rebind --to <revision_run> --subject <s>`; only when `runs/<revision_run>/run.json`
+has `mode: revision` and `base_run` equal to the bank's `criteria_run`.
+
+**Scope** (deterministic, `bank_rebind.py prepare`) — a scorepunt is re-judged when:
+- RB-a its `criterion_id` or an `also_touches` id is `changed` in `05_revision_meaning.json`
+  or retired in `00_feedback.json`;
+- RB-b a `new` criterion ranks in the top 5 of its candidates (E2 recomputed against the
+  revised criteria).
+- RB-c it belongs to a question with an RB-a or RB-b scorepunt (the points of one question are judged together).
+Every other link moves unchanged: its criterion tests the same thing.
+
+**Steps** (`R` = `runs/<id>-examen-<s>-rebind`):
+1. `bank_rebind.py prepare <s> --to <revision_run> R`: `run.json` (`criteria_run` = the
+   revision run, `rebind_from` = the old one), `20_criteria.json`, `20_source_units.json`,
+   the units and `text/` of every bank exam (from the runs in `added_by_run`),
+   `22_candidates.json` for all of them, `rebind_scope.json` (scorepunten + reason), and
+   `21_exam_units.json` cut down to the opgaven that hold a scope scorepunt.
+2. E3–E5 on those opgaven as usual (EP2, whole-exam sums, is skipped: the run holds part of each exam; RB1 checks it at apply) (judges A/B per opgave, merge, checks, verifier on the
+   scope scorepunten, one repair round). Decisions snapshot as in E1b; no intake.
+3. `bank_rebind.py apply R`: the old bank is copied to `examenbank.<old criteria_run>/`
+   (kept, committed); per exam, scope scorepunten take the new link, all others keep
+   theirs; `criteria_run` moves to the revision run in the register, every links and
+   labels file; `criteria.json`/`source_units.json` are replaced. RB3: a mechanism card (E8) of a
+   re-judged vraag takes the vraag's new primary criteria; its mechanism text is not touched. RB1: every exam still
+   sums to `max_score`; RB2: every linked id exists in the new criteria.
+4. `kennis.py rebind <s>` moves misconception cards to the new criteria version (cards
+   whose criteria no longer exist → `vervallen`), `kennis.py merge <s>` (mechanismen.json),
+   `bank_export.py <s>`.

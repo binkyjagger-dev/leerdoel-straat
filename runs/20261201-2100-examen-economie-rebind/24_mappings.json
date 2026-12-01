@@ -1,0 +1,3490 @@
+{
+  "links": [
+    {
+      "scorepunt_id": "vwo-2026-tv1-q1-s1",
+      "question_id": "vwo-2026-tv1-q1",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "exam_id": "vwo-2026-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F2.4-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F2.4-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "F2.4-01-a",
+      "group_id": "F2.4-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Ga in je antwoord in op een voorbeeld van maatschappelijke kosten van het gebruik van diesel.",
+      "also_touches": [
+        "F2.4-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q1-s2",
+      "question_id": "vwo-2026-tv1-q1",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "exam_id": "vwo-2026-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F2.4-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F2.4-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "F2.4-01-a",
+      "group_id": "F2.4-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat het gebruik van diesel leidt tot maatschappelijke kosten.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q2-s1",
+      "question_id": "vwo-2026-tv1-q2",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "exam_id": "vwo-2026-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.16-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.14-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.16-01-c",
+      "group_id": "D1.16-01",
+      "alt_criterion": "D1.14-01-b",
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken de totale vaste (constante) kosten.",
+      "also_touches": [
+        "D2.2-02-a"
+      ],
+      "answer_checked": true,
+      "confidence": "low",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: D1.14-01-b"
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q2-s2",
+      "question_id": "vwo-2026-tv1-q2",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "exam_id": "vwo-2026-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.16-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.16-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.16-01-c",
+      "group_id": "D1.16-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken de totale vaste (constante) kosten.",
+      "also_touches": [
+        "D1.19-01-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q3-s1",
+      "question_id": "vwo-2026-tv1-q3",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "exam_id": "vwo-2026-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Afleiden van MO uit GO = -2Q + 100: eerste deel van D2.2-02-a.",
+      "status": "proposed",
+      "criterion_id": "D2.2-02-a",
+      "group_id": "D2.2-02",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken de procentuele prijsstijging van een ticket door de keuze voor biobrandstof.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q3-s2",
+      "question_id": "vwo-2026-tv1-q3",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "exam_id": "vwo-2026-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: MO = MKbio geeft Q = 19: winstmaximaliserende afzet, D2.2-02-a; D1.21-01-d terecht als raakt-ook.",
+      "status": "proposed",
+      "criterion_id": "D2.2-02-a",
+      "group_id": "D2.2-02",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken de procentuele prijsstijging van een ticket door de keuze voor biobrandstof.",
+      "also_touches": [
+        "D1.21-01-d"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q3-s3",
+      "question_id": "vwo-2026-tv1-q3",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "exam_id": "vwo-2026-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Prijs 62 uit de prijsafzetfunctie en procentuele stijging t.o.v. 58: de prijsbepaling is D2.2-02-a, alleen de procentstap is domein A (085), dus koppelen terecht. F1.6-02-c (RB-b) speelt hier niet.",
+      "status": "proposed",
+      "criterion_id": "D2.2-02-a",
+      "group_id": "D2.2-02",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken de procentuele prijsstijging van een ticket door de keuze voor biobrandstof.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q4-s1",
+      "question_id": "vwo-2026-tv1-q4",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "exam_id": "vwo-2026-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D3.7-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D3.3-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D3.7-01-a",
+      "group_id": "D3.7-01",
+      "alt_criterion": "D3.3-01-a",
+      "bloom": "begrijpen",
+      "bloom_verb": "arceren",
+      "quote": "Arceer in figuur 1 van de uitwerkbijlage de vlakken die deze verandering van het totale surplus bij winstmaximalisatie weergeven.",
+      "also_touches": [
+        "D3.3-01-a",
+        "D3.6-01-a"
+      ],
+      "answer_checked": true,
+      "confidence": "low",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: D3.3-01-a"
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q4-s2",
+      "question_id": "vwo-2026-tv1-q4",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "exam_id": "vwo-2026-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D3.7-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D3.3-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D3.7-01-a",
+      "group_id": "D3.7-01",
+      "alt_criterion": "D3.3-01-a",
+      "bloom": "begrijpen",
+      "bloom_verb": "arceren",
+      "quote": "Arceer in figuur 1 van de uitwerkbijlage de vlakken die deze verandering van het totale surplus bij winstmaximalisatie weergeven.",
+      "also_touches": [
+        "D3.3-01-a",
+        "D3.6-01-a"
+      ],
+      "answer_checked": true,
+      "confidence": "low",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: D3.3-01-a"
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q5-s1",
+      "question_id": "vwo-2026-tv1-q5",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "exam_id": "vwo-2026-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.6-02-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.6-02-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Speluitkomst (snellere boot; diesel) uit de spelboom: Nash-evenwicht door terugredeneren, F1.6-02-b; geen dreiging of zelfbinding, F1.11-01-b (oud) past niet. Toepassen per economie-094 ('geef aan' van een uit gegevens bepaalde speluitkomst); de MB2-twijfel op 'aangeven' is daarmee beslist.",
+      "status": "proposed",
+      "criterion_id": "F1.6-02-b",
+      "group_id": "F1.6-02",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "aangeven",
+      "quote": "Geef aan: - wat de speluitkomst is in 2026;",
+      "also_touches": [
+        "F1.2-02-c",
+        "F1.6-02-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "werkwoord 'aangeven' = onthouden/begrijpen volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q5-s2",
+      "question_id": "vwo-2026-tv1-q5",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "exam_id": "vwo-2026-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.8-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.8-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Afwijken van de sociale norm geeft reputatieschade of lagere afzet: sociale norm als niet-financiele kost (F1.8-01-a), F1.9-01-a terecht als raakt-ook. Begrijpen klopt (conclusie gegeven).",
+      "status": "proposed",
+      "criterion_id": "F1.8-01-a",
+      "group_id": "F1.8-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aangeven",
+      "quote": "dat de winst van Solo in 2027 zal dalen als gevolg van het afwijken van de sociale norm.",
+      "also_touches": [
+        "F1.9-01-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv1-q15-s1",
+      "question_id": "vwo-2021-tv1-q15",
+      "opgave_id": "vwo-2021-tv1-o4",
+      "exam_id": "vwo-2021-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D2.2-02-a",
+      "group_id": "D2.2-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon met behulp van een berekening aan dat IC 11 euro vraagt voor een liter verf bij de gegeven prijs van Farbo.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv1-q15-s2",
+      "question_id": "vwo-2021-tv1-q15",
+      "opgave_id": "vwo-2021-tv1-o4",
+      "exam_id": "vwo-2021-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D2.2-02-a",
+      "group_id": "D2.2-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon met behulp van een berekening aan dat IC 11 euro vraagt voor een liter verf bij de gegeven prijs van Farbo.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv1-q15-s3",
+      "question_id": "vwo-2021-tv1-q15",
+      "opgave_id": "vwo-2021-tv1-o4",
+      "exam_id": "vwo-2021-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D2.2-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D2.2-02-a",
+      "group_id": "D2.2-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon met behulp van een berekening aan dat IC 11 euro vraagt voor een liter verf bij de gegeven prijs van Farbo.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv1-q16-s1",
+      "question_id": "vwo-2021-tv1-q16",
+      "opgave_id": "vwo-2021-tv1-o4",
+      "exam_id": "vwo-2021-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.6-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.6-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: cv-punt 1 = Farbo's beste reactie bij elke prijs van IC (laatste knopen): terugredeneren in de spelboom, geen dreiging of zelfbinding, dus F1.6-02 in plaats van oude F1.11-01-b terecht. Begrijpen klopt: de conclusie ('niet zinvol de prijs aan te passen') staat in de vraag (economie-087).",
+      "status": "proposed",
+      "criterion_id": "F1.6-02-a",
+      "group_id": "F1.6-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "verklaren",
+      "quote": "Verklaar met behulp van de spelboom dat het voor IC gezien de doelstelling niet zinvol is om de prijs",
+      "also_touches": [
+        "F1.6-02-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv1-q16-s2",
+      "question_id": "vwo-2021-tv1-q16",
+      "opgave_id": "vwo-2021-tv1-o4",
+      "exam_id": "vwo-2021-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.6-02-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.6-02-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: cv-punt 2 = IC kiest p = 11,00 met de hoogste TW gegeven Farbo's reacties: evenwicht door terugredeneren; F1.6-02-c terecht als raakt-ook. Geen geloofwaardigheidsvraag, F1.11 past niet meer. Begrijpen (conclusie gegeven, 087).",
+      "status": "proposed",
+      "criterion_id": "F1.6-02-b",
+      "group_id": "F1.6-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "verklaren",
+      "quote": "Verklaar met behulp van de spelboom dat het voor IC gezien de doelstelling niet zinvol is om de prijs",
+      "also_touches": [
+        "F1.6-02-c"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv1-q17-s1",
+      "question_id": "vwo-2021-tv1-q17",
+      "opgave_id": "vwo-2021-tv1-o4",
+      "exam_id": "vwo-2021-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.6-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.6-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "F1.6-01-c",
+      "group_id": "F1.6-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "benoemen",
+      "quote": "Benoem daarbij beide Nash- evenwichten.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "medium",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "werkwoord 'benoemen' = onthouden volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv1-q17-s2",
+      "question_id": "vwo-2021-tv1-q17",
+      "opgave_id": "vwo-2021-tv1-o4",
+      "exam_id": "vwo-2021-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.5-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.5-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "F1.5-01-c",
+      "group_id": "F1.5-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "beargumenteren",
+      "quote": "Beargumenteer of het spel volgens deze matrix voor beide spelers een optimaal resultaat kan opleveren.",
+      "also_touches": [
+        "F1.6-01-d"
+      ],
+      "answer_checked": true,
+      "confidence": "medium",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "werkwoord 'beargumenteren' = evalueren volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv1-q18-s1",
+      "question_id": "vwo-2021-tv1-q18",
+      "opgave_id": "vwo-2021-tv1-o4",
+      "exam_id": "vwo-2021-tv1",
+      "points": 2,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.9-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.9-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.9-01-c",
+      "group_id": "D1.9-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "beargumenteren",
+      "quote": "Welke van de vier prijsafzetfuncties laat zien dat de bedoelde effecten van de marketingcampagne kunnen zijn bereikt? Beargumenteer je keuze",
+      "also_touches": [
+        "D1.4b-01-b",
+        "D1.5-01-d"
+      ],
+      "answer_checked": true,
+      "confidence": "medium",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "werkwoord 'beargumenteren' = evalueren volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q1-s1",
+      "question_id": "vwo-2021-tv2-q1",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "exam_id": "vwo-2021-tv2",
+      "points": 2,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.9-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.9-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.9-01-a",
+      "group_id": "D1.9-01",
+      "alt_criterion": "D1.9-01-b",
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Zijn de andere producten uit het assortiment van Jan en Willem gemiddeld genomen vooral complementaire goederen of vooral substitutiegoederen van friet?",
+      "also_touches": [
+        "D1.9-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "low",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: D1.9-01-b"
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q2-s1",
+      "question_id": "vwo-2021-tv2-q2",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "exam_id": "vwo-2021-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.14-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.14-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Punt = nettoprijs 2/1,20 en afzet uit TO/p (5.390): kern is q uit TO en p. Bloom begrijpen volgt economie-088 ('toon met een berekening aan'). Let op: raakt-ook H4.6-03-c past na v3 (alleen btw, prijs incl. btw berekenen) niet meer: dit is een frietheffing en een terugrekening naar de nettoprijs; D3.9-01-a (prijs die de aanbieder na afdracht overhoudt, stond in de oude koppeling) is de betere raakt-ook.",
+      "status": "proposed",
+      "criterion_id": "D1.14-01-b",
+      "group_id": "D1.14-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon dit aan door middel van een berekening van de prijselasticiteit van de vraag naar friet van Willem’s cafetaria.",
+      "also_touches": [
+        "H4.6-03-c"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "bloom A: begrijpen / B: toepassen"
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q2-s2",
+      "question_id": "vwo-2021-tv2-q2",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "exam_id": "vwo-2021-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.5-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.5-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Procentuele afname van de afzet (-25,8%) is de eerste stap van de segmentelasticiteit uit procentuele veranderingen; geen losse rekenstap in de zin van economie-085. Begrijpen per 088.",
+      "status": "proposed",
+      "criterion_id": "D1.5-01-b",
+      "group_id": "D1.5-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon dit aan door middel van een berekening van de prijselasticiteit van de vraag naar friet van Willem’s cafetaria.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "bloom A: begrijpen / B: toepassen"
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q2-s3",
+      "question_id": "vwo-2021-tv2-q2",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "exam_id": "vwo-2021-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.5-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.5-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Ev = -25,77/20 = -1,29 en conclusie elastisch: de berekening is D1.5-01-b, de indeling D1.6-01-a staat als raakt-ook (D1.6-01-c, de oude koppeling, was ook verdedigbaar). Begrijpen per 088.",
+      "status": "proposed",
+      "criterion_id": "D1.5-01-b",
+      "group_id": "D1.5-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon dit aan door middel van een berekening van de prijselasticiteit van de vraag naar friet van Willem’s cafetaria.",
+      "also_touches": [
+        "D1.6-01-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "bloom A: begrijpen / B: toepassen"
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q3-s1",
+      "question_id": "vwo-2021-tv2-q3",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "exam_id": "vwo-2021-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.6-01-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.6-01-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "F1.6-01-a",
+      "group_id": "F1.6-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "toelichten",
+      "quote": "Zal op basis van de gegeven matrix de consumptie van friet afnemen als gevolg van de heffing?",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "medium",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "werkwoord 'toelichten' = begrijpen/analyseren volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q3-s2",
+      "question_id": "vwo-2021-tv2-q3",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "exam_id": "vwo-2021-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.6-01-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.4-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "F1.6-01-a",
+      "group_id": "F1.6-01",
+      "alt_criterion": "F1.4-01-b",
+      "bloom": "toepassen",
+      "bloom_verb": "toelichten",
+      "quote": "Zal op basis van de gegeven matrix de consumptie van friet afnemen als gevolg van de heffing?",
+      "also_touches": [
+        "F1.5-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "low",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: F1.4-01-b; werkwoord 'toelichten' = begrijpen/analyseren volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q4-s1",
+      "question_id": "vwo-2021-tv2-q4",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "exam_id": "vwo-2021-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.4b-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.4b-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.4b-01-b",
+      "group_id": "D1.4b-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de stelling van de onderzoekers uit.",
+      "also_touches": [
+        "D1.4a-01-d"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q4-s2",
+      "question_id": "vwo-2021-tv2-q4",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "exam_id": "vwo-2021-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.19-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.19-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.19-01-c",
+      "group_id": "D1.19-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de stelling van de onderzoekers uit.",
+      "also_touches": [
+        "D1.20-01-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q5-s1",
+      "question_id": "vwo-2021-tv2-q5",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "exam_id": "vwo-2021-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "H4.6-02-d",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "H4.6-02-d",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "H4.6-02-d",
+      "group_id": "H4.6-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit welke van beide fiscale prikkels het beste stuurt richting de gewenste verandering van het assortiment.",
+      "also_touches": [
+        "H4.6-02-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q5-s2",
+      "question_id": "vwo-2021-tv2-q5",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "exam_id": "vwo-2021-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "H4.6-02-d",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "H4.6-02-d",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "H4.6-02-d",
+      "group_id": "H4.6-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit welke van beide fiscale prikkels het beste stuurt richting de gewenste verandering van het assortiment.",
+      "also_touches": [
+        "H4.6-02-a"
+      ],
+      "answer_checked": true,
+      "confidence": "medium",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "bloom A: begrijpen / B: toepassen"
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q1-s1",
+      "question_id": "vwo-2022-tv1-q1",
+      "opgave_id": "vwo-2022-tv1-o1",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.9-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.9-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.9-01-c",
+      "group_id": "D1.9-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "bepalen",
+      "quote": "Bepaal met behulp van een berekening of het doel van uitgeverij Amador wordt bereikt.",
+      "also_touches": [
+        "D1.2-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q1-s2",
+      "question_id": "vwo-2022-tv1-q1",
+      "opgave_id": "vwo-2022-tv1-o1",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": null,
+          "bloom": "toepassen",
+          "quote_valid": false,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": null,
+          "bloom": "toepassen",
+          "quote_valid": false,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": null,
+      "group_id": null,
+      "alt_criterion": null,
+      "bloom": null,
+      "bloom_verb": null,
+      "quote": null,
+      "also_touches": [],
+      "answer_checked": false,
+      "confidence": null,
+      "confidence_judged": null,
+      "unlinked_reason": "no_criterion",
+      "note": "Marktaandeel als percentage van de totale afzet berekenen en met 45% vergelijken: zuivere rekenstap, geen criterium noemt marktaandeel; vaardigheid uit domein A (geen criteria), lijn economie-085.; Marktaandeel berekenen heeft geen criterium (precedent economie-067 punt 4: buiten syllabus tenzij voor de marktvorm) en is verder een zuivere procentberekening (economie-085: vaardigheid uit domein A, geen criteria)."
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q2-s1",
+      "question_id": "vwo-2022-tv1-q2",
+      "opgave_id": "vwo-2022-tv1-o1",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.9-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.9-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.9-01-c",
+      "group_id": "D1.9-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "verklaren",
+      "quote": "Verklaar op basis van de vraagvergelijking(en) of beide spellen complementaire of substitueerbare goederen zijn.",
+      "also_touches": [
+        "D1.9-01-a",
+        "D1.9-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "medium",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "werkwoord 'verklaren' = begrijpen/analyseren volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q3-s1",
+      "question_id": "vwo-2022-tv1-q3",
+      "opgave_id": "vwo-2022-tv1-o1",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.14-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.14-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.14-01-b",
+      "group_id": "D1.14-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon met een berekening aan dat het getal bij x in figuur 1 gelijk is aan afgerond 103,8.",
+      "also_touches": [
+        "D1.9-01-c"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q3-s2",
+      "question_id": "vwo-2022-tv1-q3",
+      "opgave_id": "vwo-2022-tv1-o1",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.14-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.14-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.14-01-b",
+      "group_id": "D1.14-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon met een berekening aan dat het getal bij x in figuur 1 gelijk is aan afgerond 103,8.",
+      "also_touches": [
+        "D1.14-01-d"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q4-s1",
+      "question_id": "vwo-2022-tv1-q4",
+      "opgave_id": "vwo-2022-tv1-o1",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.6-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.5-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Punt beloont alleen dat Badlands een dominante strategie heeft (104,6 > 100, 97,9 > 92,5) en dat de dreiging daarom geloofwaardig is: F1.6-01-a dekt precies de dominantie van een speler. F1.5-01-b (judge B, oude koppeling) is verdedigbaar omdat het spel een gevangenendilemma is, maar het Nash-evenwicht zit in punt 2. Figuur 1 is een matrix, geen spelboom: F1.6-02 en F1.11-01-b niet van toepassing; F1.11-01-a als raakt-ook terecht.",
+      "status": "proposed",
+      "criterion_id": "F1.6-01-a",
+      "group_id": "F1.6-01",
+      "alt_criterion": "F1.5-01-b",
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de stelling van de analist uit. Motiveer het antwoord met behulp van relevante getallen uit figuur 1.",
+      "also_touches": [
+        "F1.11-01-a"
+      ],
+      "answer_checked": true,
+      "confidence": "medium",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: F1.5-01-b"
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q4-s2",
+      "question_id": "vwo-2022-tv1-q4",
+      "opgave_id": "vwo-2022-tv1-o1",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.5-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.5-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Punt = Amadors beste antwoord (96,3 > 91,7) en een evenwicht met lagere omzet voor beiden dan de uitgangssituatie: suboptimaal t.o.v. de cooperatieve uitkomst = F1.5-01-c; F1.6-01-b als raakt-ook. Matrix, geen sequentieel spel: F1.6-02-c (RB-b-kandidaat) past niet.",
+      "status": "proposed",
+      "criterion_id": "F1.5-01-c",
+      "group_id": "F1.5-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de stelling van de analist uit. Motiveer het antwoord met behulp van relevante getallen uit figuur 1.",
+      "also_touches": [
+        "F1.5-01-b",
+        "F1.6-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q5-s1",
+      "question_id": "vwo-2022-tv1-q5",
+      "opgave_id": "vwo-2022-tv1-o1",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.15-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.15-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.15-01-c",
+      "group_id": "D1.15-01",
+      "alt_criterion": "D1.15-01-a",
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat de waarden van de prijselasticiteiten uit tabel 1 het advies van de analist ondersteunen.",
+      "also_touches": [
+        "D1.15-01-a",
+        "D1.6-01-a",
+        "D2.3-02-c"
+      ],
+      "answer_checked": true,
+      "confidence": "low",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: D1.15-01-a"
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q5-s2",
+      "question_id": "vwo-2022-tv1-q5",
+      "opgave_id": "vwo-2022-tv1-o1",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.15-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.15-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.15-01-c",
+      "group_id": "D1.15-01",
+      "alt_criterion": "D1.15-01-a",
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat de waarden van de prijselasticiteiten uit tabel 1 het advies van de analist ondersteunen.",
+      "also_touches": [
+        "D1.15-01-a",
+        "D1.6-01-a",
+        "D2.3-02-c"
+      ],
+      "answer_checked": true,
+      "confidence": "low",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: D1.15-01-a"
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q10-s1",
+      "question_id": "vwo-2022-tv1-q10",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I3.8-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I3.8-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I3.8-01-b",
+      "group_id": "I3.8-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg beide stellingen uit. Motiveer het antwoord met behulp van relevante getallen uit tabel 1.",
+      "also_touches": [
+        "H1.2-03-c"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q10-s2",
+      "question_id": "vwo-2022-tv1-q10",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": null,
+          "bloom": "begrijpen",
+          "quote_valid": false,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": null,
+          "bloom": "begrijpen",
+          "quote_valid": false,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": null,
+      "group_id": null,
+      "alt_criterion": null,
+      "bloom": null,
+      "bloom_verb": null,
+      "quote": null,
+      "also_touches": [],
+      "answer_checked": false,
+      "confidence": null,
+      "confidence_judged": null,
+      "unlinked_reason": "no_criterion",
+      "note": "buiten huidige syllabus: openheid/afhankelijkheid van het buitenland (handel t.o.v. bbp); procentuele verandering = vaardigheid uit domein A; openheid van de economie (handel t.o.v. bbp) als maat voor afhankelijkheid; geen criterium in de huidige syllabus"
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q11-s1",
+      "question_id": "vwo-2022-tv1-q11",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.23-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.23-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.23-01-b",
+      "group_id": "D1.23-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon met behulp van een berekening aan dat VU na invoering van de importheffing geen batterijen uit Cinai zal importeren.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q11-s2",
+      "question_id": "vwo-2022-tv1-q11",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.23-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.23-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.23-01-a",
+      "group_id": "D1.23-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon met behulp van een berekening aan dat VU na invoering van de importheffing geen batterijen uit Cinai zal importeren.",
+      "also_touches": [
+        "D1.22-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q12-s1",
+      "question_id": "vwo-2022-tv1-q12",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.22-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.22-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.22-01-b",
+      "group_id": "D1.22-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken met hoeveel miljard VU$ het saldo lopende rekening van de VU met Cinai zal verbeteren als gevolg van de importheffing.",
+      "also_touches": [
+        "D3.10-02-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q12-s2",
+      "question_id": "vwo-2022-tv1-q12",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "H1.2-03-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "H1.2-03-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "H1.2-03-c",
+      "group_id": "H1.2-03",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken met hoeveel miljard VU$ het saldo lopende rekening van de VU met Cinai zal verbeteren als gevolg van de importheffing.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q13-s1",
+      "question_id": "vwo-2022-tv1-q13",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": null,
+          "bloom": "begrijpen",
+          "quote_valid": false,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": null,
+          "bloom": "begrijpen",
+          "quote_valid": false,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": null,
+      "group_id": null,
+      "alt_criterion": null,
+      "bloom": null,
+      "bloom_verb": null,
+      "quote": null,
+      "also_touches": [],
+      "answer_checked": false,
+      "confidence": null,
+      "confidence_judged": null,
+      "unlinked_reason": "no_criterion",
+      "note": "buiten huidige syllabus: omzeilen van protectie via directe investeringen (internationale handelspolitiek); omzeilen van een importheffing via directe investeringen (internationale handel/protectionisme); geen criterium in de huidige syllabus"
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q13-s2",
+      "question_id": "vwo-2022-tv1-q13",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "H1.2-03-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "H1.2-03-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "H1.2-03-a",
+      "group_id": "H1.2-03",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg beide beweringen van de economen uit.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q13-s3",
+      "question_id": "vwo-2022-tv1-q13",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "H1.2-03-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "H1.2-03-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "H1.2-03-a",
+      "group_id": "H1.2-03",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg beide beweringen van de economen uit.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q14-s1",
+      "question_id": "vwo-2022-tv1-q14",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.3-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.3-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Punt = Cinai reageert met tegenmaatregelen 'waardoor er sprake is van een sequentieel spel': de volgorde van zetten herkennen. Geen spelboom of terugredeneren; F1.6-02-c (eerste speler moet het beste antwoord van de ander meewegen) raakt de hele vraag en staat terecht als raakt-ook, maar is niet wat dit punt beloont.",
+      "status": "proposed",
+      "criterion_id": "F1.3-01-b",
+      "group_id": "F1.3-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "verklaring geven",
+      "quote": "Geef een verklaring voor de mening van de economen.",
+      "also_touches": [
+        "F1.6-02-c"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q14-s2",
+      "question_id": "vwo-2022-tv1-q14",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "H1.2-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I1.2-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Zwakke maar verdedigbare koppeling: route 1 (duurdere producten, lagere C, lager bbp) is bestedingen = productie (H1.2-01-a; I1.2-01-a van judge B is even dun). Route 2 (prijspeil omhoog, concurrentiepositie slechter, export daalt) is I3.8-01-b, dat terecht als raakt-ook staat. Laag blijft passend.",
+      "status": "proposed",
+      "criterion_id": "H1.2-01-a",
+      "group_id": "H1.2-01",
+      "alt_criterion": "I1.2-01-a",
+      "bloom": "begrijpen",
+      "bloom_verb": "verklaring geven",
+      "quote": "Geef een verklaring voor de mening van de economen.",
+      "also_touches": [
+        "I3.8-01-b",
+        "I3.8-01-c"
+      ],
+      "answer_checked": true,
+      "confidence": "low",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: I1.2-01-a"
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q14-s3",
+      "question_id": "vwo-2022-tv1-q14",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "exam_id": "vwo-2022-tv1",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I2.2-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I2.2-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Minder belastingontvangsten en meer uitkeringen bij krimp, financieringstekort loopt op: automatische stabilisatoren, I2.2-01-b. Begrijpen klopt.",
+      "status": "proposed",
+      "criterion_id": "I2.2-01-b",
+      "group_id": "I2.2-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "verklaring geven",
+      "quote": "Geef een verklaring voor de mening van de economen.",
+      "also_touches": [
+        "I2.3-01-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2023-tv2-q17-s1",
+      "question_id": "vwo-2023-tv2-q17",
+      "opgave_id": "vwo-2023-tv2-o4",
+      "exam_id": "vwo-2023-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I3.8-01-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I3.8-01-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I3.8-01-a",
+      "group_id": "I3.8-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken de wisselkoers van de dollar in yen voor de depreciatie.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2023-tv2-q17-s2",
+      "question_id": "vwo-2023-tv2-q17",
+      "opgave_id": "vwo-2023-tv2-o4",
+      "exam_id": "vwo-2023-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I3.8-01-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I3.8-01-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I3.8-01-a",
+      "group_id": "I3.8-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken de wisselkoers van de dollar in yen voor de depreciatie.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2023-tv2-q18-s1",
+      "question_id": "vwo-2023-tv2-q18",
+      "opgave_id": "vwo-2023-tv2-o4",
+      "exam_id": "vwo-2023-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I3.8-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I3.8-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I3.8-02-a",
+      "group_id": "I3.8-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit hoe het rentebeleid van de JCB leidt tot een depreciatie van de yen ten opzichte van de dollar.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2023-tv2-q18-s2",
+      "question_id": "vwo-2023-tv2-q18",
+      "opgave_id": "vwo-2023-tv2-o4",
+      "exam_id": "vwo-2023-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I3.8-02-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I3.8-02-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I3.8-02-b",
+      "group_id": "I3.8-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit hoe het rentebeleid van de JCB leidt tot een depreciatie van de yen ten opzichte van de dollar.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2023-tv2-q19-s1",
+      "question_id": "vwo-2023-tv2-q19",
+      "opgave_id": "vwo-2023-tv2-o4",
+      "exam_id": "vwo-2023-tv2",
+      "points": 2,
+      "judges": {
+        "A": {
+          "criterion_id": "I3.8-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I3.8-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I3.8-01-c",
+      "group_id": "I3.8-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de stelling van de woordvoerder uit.",
+      "also_touches": [
+        "I1.4-01-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2023-tv2-q20-s1",
+      "question_id": "vwo-2023-tv2-q20",
+      "opgave_id": "vwo-2023-tv2-o4",
+      "exam_id": "vwo-2023-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.6-02-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.6-02-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Punt = beste reactie FED na elke keuze JCB (104 > 100; 100 > 62,5), daarna kiest JCB ruim (100 > 75): terugredeneren naar het Nash-evenwicht = F1.6-02-b; geen dreiging of zelfbinding, F1.11-01-b (oud) past niet. Toepassen klopt: welk evenwicht staat niet in de vraag (087/094).",
+      "status": "proposed",
+      "criterion_id": "F1.6-02-b",
+      "group_id": "F1.6-02",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "aantonen",
+      "quote": "Leg de conclusies uit en gebruik getallen uit de spelboom voor het aantonen van het Nash-evenwicht.",
+      "also_touches": [
+        "F1.6-02-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2023-tv2-q20-s2",
+      "question_id": "vwo-2023-tv2-q20",
+      "opgave_id": "vwo-2023-tv2-o4",
+      "exam_id": "vwo-2023-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I1.5-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I1.5-02-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Rente omlaag, bestedingen omhoog = I1.5-01-b; de inflatiestap (stimuleren in hoogconjunctuur) is I1.5-02-c, terecht als raakt-ook. De oude koppeling I4.2-01-b (IS-curve) was zwakker. Laag blijft passend omdat het punt twee criteria half dekt.",
+      "status": "proposed",
+      "criterion_id": "I1.5-01-b",
+      "group_id": "I1.5-01",
+      "alt_criterion": "I1.5-02-c",
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de conclusies uit en gebruik getallen uit de spelboom voor het aantonen van het Nash-evenwicht.",
+      "also_touches": [
+        "I1.5-02-c"
+      ],
+      "answer_checked": true,
+      "confidence": "low",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: I1.5-02-c"
+    },
+    {
+      "scorepunt_id": "vwo-2023-tv2-q20-s3",
+      "question_id": "vwo-2023-tv2-q20",
+      "opgave_id": "vwo-2023-tv2-o4",
+      "exam_id": "vwo-2023-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I3.8-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I3.8-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Binnenlands prijspeil stijgt t.o.v. buitenlands, concurrentiepositie verslechtert: I3.8-01-b. Begrijpen klopt (conclusie in de vraag, 087).",
+      "status": "proposed",
+      "criterion_id": "I3.8-01-b",
+      "group_id": "I3.8-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de conclusies uit en gebruik getallen uit de spelboom voor het aantonen van het Nash-evenwicht.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q1-s1",
+      "question_id": "vwo-2024-tv2-q1",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.23-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.23-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.23-01-b",
+      "group_id": "D1.23-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken de prijs van een boodschappenpakket als Civitas monopolist is en de sociale norm hanteert.",
+      "also_touches": [
+        "D2.2-02-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q2-s1",
+      "question_id": "vwo-2024-tv2-q2",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.23-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.23-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.23-01-b",
+      "group_id": "D1.23-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon met een berekening aan dat de winst van Lucrum in de cel linksboven € 440.000 bedraagt.",
+      "also_touches": [
+        "D2.2-02-a",
+        "F1.2-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q2-s2",
+      "question_id": "vwo-2024-tv2-q2",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.19-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.19-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.19-01-a",
+      "group_id": "D1.19-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aantonen",
+      "quote": "Toon met een berekening aan dat de winst van Lucrum in de cel linksboven € 440.000 bedraagt.",
+      "also_touches": [
+        "D1.16-01-c",
+        "F1.2-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q3-s1",
+      "question_id": "vwo-2024-tv2-q3",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.6-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.6-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "F1.6-01-a",
+      "group_id": "F1.6-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de conclusie van de manager van Lucrum uit.",
+      "also_touches": [
+        "F1.2-01-c",
+        "F1.5-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q3-s2",
+      "question_id": "vwo-2024-tv2-q3",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.8-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.8-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "F1.8-01-c",
+      "group_id": "F1.8-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de conclusie van de manager van Lucrum uit.",
+      "also_touches": [
+        "F1.3-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q3-s3",
+      "question_id": "vwo-2024-tv2-q3",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.8-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.8-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "F1.8-01-c",
+      "group_id": "F1.8-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de conclusie van de manager van Lucrum uit.",
+      "also_touches": [
+        "F1.2-01-c",
+        "F1.5-01-c"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q4-s1",
+      "question_id": "vwo-2024-tv2-q4",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D2.3-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D2.3-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D2.3-01-c",
+      "group_id": "D2.3-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "beargumenteren",
+      "quote": "Beargumenteer of het plan van de directeur voldoet aan de twee voorwaarden van prijsdiscriminatie.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "medium",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "werkwoord 'beargumenteren' = evalueren volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q4-s2",
+      "question_id": "vwo-2024-tv2-q4",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D2.3-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D2.3-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D2.3-01-c",
+      "group_id": "D2.3-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "beargumenteren",
+      "quote": "Beargumenteer of het plan van de directeur voldoet aan de twee voorwaarden van prijsdiscriminatie.",
+      "also_touches": [
+        "D2.3-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "medium",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "werkwoord 'beargumenteren' = evalueren volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q5-s1",
+      "question_id": "vwo-2024-tv2-q5",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.6-02-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.6-02-a",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Punt = keuze van de gemeente bij elk prijsvoorstel (150.000 < 180.000 enz.): de keuze bij elke laatste beslissingsknoop = F1.6-02-a. Geen dreiging. Toepassen klopt: uitkomst open, met gegevens bepaald (087/094); de MB2-twijfel op 'uitleggen' is door 087 beslist.",
+      "status": "proposed",
+      "criterion_id": "F1.6-02-a",
+      "group_id": "F1.6-02",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit welke uitkomst tot stand zal komen. Noem daarbij getallen uit de spelboom.",
+      "also_touches": [
+        "F1.2-02-c",
+        "F1.6-02-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "werkwoord 'uitleggen' = begrijpen volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q5-s2",
+      "question_id": "vwo-2024-tv2-q5",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "F1.6-02-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "F1.6-02-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Punt = Civitas kiest kleine marge (45.000), uitkomst kleine marge/deal: Nash-evenwicht door terugredeneren = F1.6-02-b. Toepassen per 087/094.",
+      "status": "proposed",
+      "criterion_id": "F1.6-02-b",
+      "group_id": "F1.6-02",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit welke uitkomst tot stand zal komen. Noem daarbij getallen uit de spelboom.",
+      "also_touches": [
+        "F1.6-02-c"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "werkwoord 'uitleggen' = begrijpen volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q11-s1",
+      "question_id": "vwo-2024-tv2-q11",
+      "opgave_id": "vwo-2024-tv2-o3",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I1.2-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I1.2-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Y0 = Y* en natuurlijke werkloosheid uit te weinig arbeidsplaatsen, vakbondsmacht of minimumloon: natuurlijke = structurele werkloosheid incl. kwantitatieve (I1.2-01-b na economie-120). Begrijpen klopt (conclusie gegeven). H5.3-01 heeft geen blad voor een verbale verklaring van kwantitatieve structurele werkloosheid (alleen -d in een grafiek), zie findings.",
+      "status": "proposed",
+      "criterion_id": "I1.2-01-b",
+      "group_id": "I1.2-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "verklaren",
+      "quote": "Geef een verklaring dat er in de uitgangssituatie (Y0) sprake is van natuurlijke werkloosheid.",
+      "also_touches": [
+        "H5.2-01-a",
+        "H5.3-01-d"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q12-s1",
+      "question_id": "vwo-2024-tv2-q12",
+      "opgave_id": "vwo-2024-tv2-o3",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I4.4-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I1.2-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I4.4-01-b",
+      "group_id": "I4.4-01",
+      "alt_criterion": "I1.2-01-a",
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat de laagconjunctuur leidt tot een lagere inflatie en een lagere productie.",
+      "also_touches": [
+        "I1.2-01-a",
+        "I4.4-01-d"
+      ],
+      "answer_checked": true,
+      "confidence": "low",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: I1.2-01-a"
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q12-s2",
+      "question_id": "vwo-2024-tv2-q12",
+      "opgave_id": "vwo-2024-tv2-o3",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I4.4-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I4.4-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I4.4-01-b",
+      "group_id": "I4.4-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat de laagconjunctuur leidt tot een lagere inflatie en een lagere productie.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q13-s1",
+      "question_id": "vwo-2024-tv2-q13",
+      "opgave_id": "vwo-2024-tv2-o3",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I4.6-02-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I4.6-02-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I4.6-02-b",
+      "group_id": "I4.6-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "aangeven",
+      "quote": "Geef aan welke curve anders had moeten worden getekend en leg uit hoe deze curve zal verlopen.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q13-s2",
+      "question_id": "vwo-2024-tv2-q13",
+      "opgave_id": "vwo-2024-tv2-o3",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I4.6-02-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I4.6-02-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I4.6-02-b",
+      "group_id": "I4.6-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Geef aan welke curve anders had moeten worden getekend en leg uit hoe deze curve zal verlopen.",
+      "also_touches": [
+        "I4.6-02-c"
+      ],
+      "answer_checked": true,
+      "confidence": "medium",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "bloom A: toepassen / B: begrijpen"
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q14-s1",
+      "question_id": "vwo-2024-tv2-q14",
+      "opgave_id": "vwo-2024-tv2-o3",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "E1.5-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "E1.5-02-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "E1.5-02-a",
+      "group_id": "E1.5-02",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de stelling van de regeringsleiders uit.",
+      "also_touches": [
+        "E1.5-02-d",
+        "E2.2-01-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q14-s2",
+      "question_id": "vwo-2024-tv2-q14",
+      "opgave_id": "vwo-2024-tv2-o3",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "E2.2-01-d",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "E2.2-01-d",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "E2.2-01-d",
+      "group_id": "E2.2-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg de stelling van de regeringsleiders uit.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q15-s1",
+      "question_id": "vwo-2024-tv2-q15",
+      "opgave_id": "vwo-2024-tv2-o3",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I4.4-02-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I4.4-02-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I4.4-02-c",
+      "group_id": "I4.4-02",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "tekenen",
+      "quote": "Teken in de uitwerkbijlage de verschuivingen van de relevante curven tot en met het moment dat de output gap weer nul wordt.",
+      "also_touches": [
+        "I4.3-02-a",
+        "I4.3-02-c"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q15-s2",
+      "question_id": "vwo-2024-tv2-q15",
+      "opgave_id": "vwo-2024-tv2-o3",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I4.4-02-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I4.4-02-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I4.4-02-c",
+      "group_id": "I4.4-02",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "tekenen",
+      "quote": "Teken in de uitwerkbijlage de verschuivingen van de relevante curven tot en met het moment dat de output gap weer nul wordt.",
+      "also_touches": [
+        "I4.3-02-a",
+        "I4.3-02-c"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q15-s3",
+      "question_id": "vwo-2024-tv2-q15",
+      "opgave_id": "vwo-2024-tv2-o3",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "I4.4-02-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "I4.4-02-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "I4.4-02-c",
+      "group_id": "I4.4-02",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "invullen",
+      "quote": "Vul in de tabel in de uitwerkbijlage de reële rente (r) en de inflatie (π) in bij een output gap van nul.",
+      "also_touches": [
+        "I4.4-02-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q22-s1",
+      "question_id": "vwo-2024-tv2-q22",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "G1.1-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "G1.1-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": "pass: Risico = verwachte schade (250.000 x 0,05 tegen 1.250.000 x 0,02): G1.1-01-b. Toepassen klopt: de klantengroep is open en volgt uit een berekening (087).",
+      "status": "proposed",
+      "criterion_id": "G1.1-01-b",
+      "group_id": "G1.1-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "verklaren",
+      "quote": "Bij welke van de twee klantengroepen is het risico voor de verzekeraar het hoogst? Verklaar je antwoord.",
+      "also_touches": [
+        "G4.2-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "medium",
+      "unlinked_reason": null,
+      "note": "werkwoord 'verklaren' = begrijpen/analyseren volgens tabel"
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q23-s1",
+      "question_id": "vwo-2024-tv2-q23",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "G3.2-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "G3.2-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "G3.2-01-c",
+      "group_id": "G3.2-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat er bij overige ondernemingen sprake is van een principaal- agentprobleem en bij zzp’ers niet.",
+      "also_touches": [
+        "G3.2-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q23-s2",
+      "question_id": "vwo-2024-tv2-q23",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "G3.2-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "G3.2-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "G3.2-01-c",
+      "group_id": "G3.2-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat er bij overige ondernemingen sprake is van een principaal- agentprobleem en bij zzp’ers niet.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q23-s3",
+      "question_id": "vwo-2024-tv2-q23",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "G3.2-01-b",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "G3.2-01-c",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "G3.2-01-b",
+      "group_id": "G3.2-01",
+      "alt_criterion": "G3.2-01-c",
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat er bij overige ondernemingen sprake is van een principaal- agentprobleem en bij zzp’ers niet.",
+      "also_touches": [
+        "G3.2-01-c"
+      ],
+      "answer_checked": true,
+      "confidence": "low",
+      "confidence_judged": "low",
+      "unlinked_reason": null,
+      "note": "B: G3.2-01-c"
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q24-s1",
+      "question_id": "vwo-2024-tv2-q24",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "G4.4-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "G4.4-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "G4.4-01-a",
+      "group_id": "G4.4-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat de preventie-eisen het risico op averechtse selectie verminderen.",
+      "also_touches": [
+        "G4.2-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q24-s2",
+      "question_id": "vwo-2024-tv2-q24",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "G4.4-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "G4.4-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "G4.4-01-a",
+      "group_id": "G4.4-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat de preventie-eisen het risico op averechtse selectie verminderen.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q25-s1",
+      "question_id": "vwo-2024-tv2-q25",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.4b-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.4b-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.4b-01-a",
+      "group_id": "D1.4b-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat een eigen risico leidt tot zowel een verschuiving van de vraaglijn als een verschuiving langs de vraaglijn van de cyberrisicoverzekering.",
+      "also_touches": [
+        "D1.4b-01-b",
+        "G4.5-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q25-s2",
+      "question_id": "vwo-2024-tv2-q25",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "D1.4b-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "D1.4b-01-a",
+          "bloom": "begrijpen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "D1.4b-01-a",
+      "group_id": "D1.4b-01",
+      "alt_criterion": null,
+      "bloom": "begrijpen",
+      "bloom_verb": "uitleggen",
+      "quote": "Leg uit dat een eigen risico leidt tot zowel een verschuiving van de vraaglijn als een verschuiving langs de vraaglijn van de cyberrisicoverzekering.",
+      "also_touches": [],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q26-s1",
+      "question_id": "vwo-2024-tv2-q26",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "G4.5-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "G4.5-01-c",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "G4.5-01-c",
+      "group_id": "G4.5-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken de hoogte van de winst.",
+      "also_touches": [
+        "G4.2-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q26-s2",
+      "question_id": "vwo-2024-tv2-q26",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "G4.2-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "G4.2-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "G4.2-01-b",
+      "group_id": "G4.2-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken de hoogte van de winst.",
+      "also_touches": [
+        "D1.16-01-c",
+        "G1.1-01-b"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q26-s3",
+      "question_id": "vwo-2024-tv2-q26",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "exam_id": "vwo-2024-tv2",
+      "points": 1,
+      "judges": {
+        "A": {
+          "criterion_id": "G4.2-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        },
+        "B": {
+          "criterion_id": "G4.2-01-b",
+          "bloom": "toepassen",
+          "quote_valid": true,
+          "repaired": false
+        }
+      },
+      "verifier": null,
+      "status": "proposed",
+      "criterion_id": "G4.2-01-b",
+      "group_id": "G4.2-01",
+      "alt_criterion": null,
+      "bloom": "toepassen",
+      "bloom_verb": "berekenen",
+      "quote": "Bereken de hoogte van de winst.",
+      "also_touches": [
+        "D1.19-01-a"
+      ],
+      "answer_checked": true,
+      "confidence": "high",
+      "confidence_judged": "high",
+      "unlinked_reason": null,
+      "note": null
+    }
+  ],
+  "findings": [
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2026-tv1-q4-s1",
+      "criterion_id": "D3.7-01-a",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2026-tv1-q4-s2",
+      "criterion_id": "D3.7-01-a",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2021-tv1-q15-s1",
+      "criterion_id": "D2.2-02-a",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2021-tv1-q15-s2",
+      "criterion_id": "D2.2-02-a",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2021-tv1-q15-s3",
+      "criterion_id": "D2.2-02-a",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2021-tv1-q16-s1",
+      "criterion_id": "F1.6-02-a",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2021-tv1-q16-s2",
+      "criterion_id": "F1.6-02-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen boven criterium",
+      "scorepunt_id": "vwo-2021-tv1-q17-s2",
+      "criterion_id": "F1.5-01-c",
+      "points": 1,
+      "note": "examen toepassen, criterium begrijpen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2021-tv2-q2-s1",
+      "criterion_id": "D1.14-01-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2021-tv2-q2-s2",
+      "criterion_id": "D1.5-01-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2021-tv2-q2-s3",
+      "criterion_id": "D1.5-01-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2021-tv2-q4-s1",
+      "criterion_id": "D1.4b-01-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2021-tv2-q4-s2",
+      "criterion_id": "D1.19-01-c",
+      "points": 1,
+      "note": "examen begrijpen, criterium analyseren"
+    },
+    {
+      "finding": "buiten huidige syllabus",
+      "scorepunt_id": "vwo-2022-tv1-q1-s2",
+      "criterion_id": null,
+      "points": 1,
+      "note": "Marktaandeel als percentage van de totale afzet berekenen en met 45% vergelijken: zuivere rekenstap, geen criterium noemt marktaandeel; vaardigheid uit domein A (geen criteria), lijn economie-085.; Marktaandeel berekenen heeft geen criterium (precedent economie-067 punt 4: buiten syllabus tenzij voor de marktvorm) en is verder een zuivere procentberekening (economie-085: vaardigheid uit domein A, geen criteria)."
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2022-tv1-q3-s1",
+      "criterion_id": "D1.14-01-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2022-tv1-q3-s2",
+      "criterion_id": "D1.14-01-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2022-tv1-q4-s1",
+      "criterion_id": "F1.6-01-a",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2022-tv1-q5-s1",
+      "criterion_id": "D1.15-01-c",
+      "points": 1,
+      "note": "examen begrijpen, criterium analyseren"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2022-tv1-q5-s2",
+      "criterion_id": "D1.15-01-c",
+      "points": 1,
+      "note": "examen begrijpen, criterium analyseren"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2022-tv1-q10-s1",
+      "criterion_id": "I3.8-01-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "buiten huidige syllabus",
+      "scorepunt_id": "vwo-2022-tv1-q10-s2",
+      "criterion_id": null,
+      "points": 1,
+      "note": "buiten huidige syllabus: openheid/afhankelijkheid van het buitenland (handel t.o.v. bbp); procentuele verandering = vaardigheid uit domein A; openheid van de economie (handel t.o.v. bbp) als maat voor afhankelijkheid; geen criterium in de huidige syllabus"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2022-tv1-q11-s1",
+      "criterion_id": "D1.23-01-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "buiten huidige syllabus",
+      "scorepunt_id": "vwo-2022-tv1-q13-s1",
+      "criterion_id": null,
+      "points": 1,
+      "note": "buiten huidige syllabus: omzeilen van protectie via directe investeringen (internationale handelspolitiek); omzeilen van een importheffing via directe investeringen (internationale handel/protectionisme); geen criterium in de huidige syllabus"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2023-tv2-q20-s3",
+      "criterion_id": "I3.8-01-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2024-tv2-q2-s1",
+      "criterion_id": "D1.23-01-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2024-tv2-q2-s2",
+      "criterion_id": "D1.19-01-a",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2024-tv2-q3-s1",
+      "criterion_id": "F1.6-01-a",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2024-tv2-q3-s2",
+      "criterion_id": "F1.8-01-c",
+      "points": 1,
+      "note": "examen begrijpen, criterium analyseren"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2024-tv2-q3-s3",
+      "criterion_id": "F1.8-01-c",
+      "points": 1,
+      "note": "examen begrijpen, criterium analyseren"
+    },
+    {
+      "finding": "examen boven criterium",
+      "scorepunt_id": "vwo-2024-tv2-q11-s1",
+      "criterion_id": "I1.2-01-b",
+      "points": 1,
+      "note": "examen begrijpen, criterium onthouden"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2024-tv2-q23-s1",
+      "criterion_id": "G3.2-01-c",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    },
+    {
+      "finding": "examen onder criterium",
+      "scorepunt_id": "vwo-2024-tv2-q23-s2",
+      "criterion_id": "G3.2-01-c",
+      "points": 1,
+      "note": "examen begrijpen, criterium toepassen"
+    }
+  ]
+}

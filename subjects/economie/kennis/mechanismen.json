@@ -1,6 +1,6 @@
 {
   "subject": "economie",
-  "built_at": "2026-11-29",
+  "built_at": "2026-12-01",
   "exams": [
     {
       "exam": "vwo-2021-tv1",
@@ -398,10 +398,11 @@
       "vraag": 16,
       "points": 2,
       "group_ids": [
-        "F1.11-01"
+        "F1.6-02"
       ],
       "criteria": [
-        "F1.11-01-b"
+        "F1.6-02-a",
+        "F1.6-02-b"
       ],
       "p_value": null,
       "rit": null,
@@ -741,13 +742,11 @@
       "points": 3,
       "group_ids": [
         "D1.14-01",
-        "D1.5-01",
-        "D1.6-01"
+        "D1.5-01"
       ],
       "criteria": [
         "D1.14-01-b",
-        "D1.5-01-b",
-        "D1.6-01-c"
+        "D1.5-01-b"
       ],
       "p_value": null,
       "rit": null,
@@ -2128,11 +2127,12 @@
       "vraag": 4,
       "points": 2,
       "group_ids": [
-        "F1.5-01"
+        "F1.5-01",
+        "F1.6-01"
       ],
       "criteria": [
-        "F1.5-01-b",
-        "F1.5-01-c"
+        "F1.5-01-c",
+        "F1.6-01-a"
       ],
       "p_value": null,
       "rit": null,
@@ -2369,12 +2369,12 @@
       "points": 3,
       "group_ids": [
         "F1.3-01",
-        "I1.2-01",
+        "H1.2-01",
         "I2.2-01"
       ],
       "criteria": [
         "F1.3-01-b",
-        "I1.2-01-a",
+        "H1.2-01-a",
         "I2.2-01-b"
       ],
       "p_value": null,
@@ -5184,13 +5184,13 @@
       "vraag": 20,
       "points": 3,
       "group_ids": [
-        "F1.11-01",
-        "I4.2-01",
+        "F1.6-02",
+        "I1.5-01",
         "I3.8-01"
       ],
       "criteria": [
-        "F1.11-01-b",
-        "I4.2-01-b",
+        "F1.6-02-b",
+        "I1.5-01-b",
         "I3.8-01-b"
       ],
       "p_value": null,
@@ -6247,10 +6247,11 @@
       "vraag": 5,
       "points": 2,
       "group_ids": [
-        "F1.11-01"
+        "F1.6-02"
       ],
       "criteria": [
-        "F1.11-01-b"
+        "F1.6-02-a",
+        "F1.6-02-b"
       ],
       "p_value": null,
       "rit": null,
@@ -8365,11 +8366,11 @@
       "vraag": 5,
       "points": 2,
       "group_ids": [
-        "F1.11-01",
+        "F1.6-02",
         "F1.8-01"
       ],
       "criteria": [
-        "F1.11-01-b",
+        "F1.6-02-b",
         "F1.8-01-a"
       ],
       "p_value": 0.75,

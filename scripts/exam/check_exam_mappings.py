@@ -93,8 +93,10 @@ def main(argv: list[str]) -> None:
         if l["confidence_judged"] != exp:
             rep.fail("EC2", f"{tag}: confidence_judged {l['confidence_judged']} != computed {exp}")
 
-    # EP2
+    # EP2 (a rebind run holds only the affected opgaven; bank_rebind.py apply checks whole exams, RB1)
     for eid, ex in units.exams.items():
+        if run.get("rebind_from"):
+            continue
         if per_exam[eid] != ex["max_score"]:
             rep.fail("EP2", f"{eid}: linked + unlinked points = {per_exam[eid]}, max_score {ex['max_score']}")
 

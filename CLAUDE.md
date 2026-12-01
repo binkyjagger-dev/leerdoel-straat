@@ -36,7 +36,7 @@ docs/             HANDLEIDING.md (one-page tutorial, Dutch) · HANDLEIDING-toets
 .claude/agents/   method-ingest mapping-judge mapping-verifier exercise-judge   (methode-straat; intake is shared, mapping mode)
 .claude/agents/   exam-ingest exam-judge exam-mechanist (E8)   (examen-straat; intake exam mode, mapping-verifier exam mode) · item-labeller (E7 exam mode, /toets T4 toets mode) · misconcept-proposer (T1b) toets-planner toets-writer toets-solver toets-verifier (toets-straat)
 scripts/mapping/  ocr_pdf ocr_images docx_text validate_method candidates gradation check_mappings export_mappings compare_baseline · part B: ex_candidates ex_merge check_ex_mappings export_exercises · koppel_extend (/koppel --extend, specs/13 §5)
-scripts/exam/     exam_text validate_exam exam_candidates exam_merge check_exam_mappings bank_add bank_export exam_sample (ecommon = shared helpers, reuses scripts/mapping) · E7: label_merge (--fields) check_labels bank_labels_add profile_build (lcommon) · specs/36: exam_metrics (B/metrics/) house_rules · specs/38 E8: tia_import (B/tia/) check_mechanisms
+scripts/exam/     exam_text validate_exam exam_candidates exam_merge check_exam_mappings bank_add bank_export exam_sample bank_rebind (/examen --rebind to a revision run, specs/23 §6) (ecommon = shared helpers, reuses scripts/mapping) · E7: label_merge (--fields) check_labels bank_labels_add profile_build (lcommon) · specs/36: exam_metrics (B/metrics/) house_rules · specs/38 E8: tia_import (B/tia/) check_mechanisms
 scripts/toets/    kennis (specs/38: validate review merge report scope check-proposals set-focus record-use vocabulary mechanism-add) · patterns (catalogue) form_build validate_toets (order|blueprint|items|verification) · T2: blueprint_check blueprint_report blueprint_apply · T3: exam_examples items_check calc_check figures overlap_check · T4: student_build (--check-unchanged) solver_compare realized · specs/38: misconcept_cards misconcept_check variants_report blind_compare (kcommon; checks take --file for variants) · T6: export_toets (docmodel: md + python-docx) toetsbank_add (+ --history) · reuse_copy · specs/36: tasks (shared with exam_metrics) house_checks (IT8–IT11, RB, --budget) (tcommon toetsrun shares nlnum = shared helpers)
 subjects/<vak>/examenbank/  (examen-straat) register.json + links/<exam>.json + output/ — bound to one criteria run; see specs/25
 input/examens-<vak>/<jaar TVn>/  CvTE exam PDFs (-o opgaven, -c correctievoorschrift, -b bijlage); not committed
@@ -100,6 +100,13 @@ python3 tests/run_kennis_fixture.py                  # exercise the specs/38 kno
 - Literal colleague text can collide with G2 (a fifth criterion) and with ids used downstream; ask per case (new group vs merge; keep a criterion vs retire it) and show the number of exam/koppel links it carries.
 - Student-language repeatedly dropped a qualifier (J6: "seizoens-", "of te aanvaarden", "van werkzoekenden en werkgevers"), as in runs 1–4.
 - The revision run's JSON (04_groups_student.json, 00_feedback.json, 05_*) is force-added to git: later rebinding of the exam bank needs it, and earlier runs lost theirs.
+
+## Lessons from the economie bank rebind to v3 (2026-12-01)
+- First `/examen --rebind` (specs/23 §6): 22 of 692 scorepunten in scope (2 RB-a, 8 RB-b, 12 RB-c), 9 opgaven, 18 judges + 1 verifier, 22/22 pass, no repair. 16 links changed; the six spelboom points moved from F1.11-01-b to the new F1.6-02. Full rebuild would have been ~200 agent calls.
+- RB-c (whole question) matters: RB-b alone put q5-s2 in scope without q5-s1.
+- EP2 (whole-exam sums) cannot run on a partial run; skipped in rebind, checked as RB1 at apply.
+- Mechanism cards carry the vraag's primary criteria; apply syncs them (RB3), then `kennis.py merge`. Dated backups (links/labels `*.<date>.json`) must not be rewritten.
+- Open: 2021-II v2 s1 keeps also_touches H4.6-03-c although v3 limits it to btw (verifier finding, no points); decision proposed on explaining kwantitatieve structurele werkloosheid in H5.3. No fixture test for bank_rebind yet.
 
 ## Methode-straat ground rules (specs/10–15, decided 2026-10-22)
 - Links are criterion × paragraph; judges output treatment (explains/practises/mentions) + verbatim quote (≤ 25 words); the gradation is computed from book order (first explains = leert). Never let an agent set gradations.

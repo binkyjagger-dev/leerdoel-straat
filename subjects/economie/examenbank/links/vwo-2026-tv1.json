@@ -1,6 +1,6 @@
 {
   "exam_id": "vwo-2026-tv1",
-  "criteria_run": "20261012-2220-economie-vwo-2026-run2",
+  "criteria_run": "20261201-1700-economie-vwo-2026-rev3",
   "run_id": "20261115-1902-examen-economie",
   "scorepunten": [
     {
@@ -106,8 +106,8 @@
       "bloom_verb": "berekenen",
       "quote": "Bereken de procentuele prijsstijging van een ticket door de keuze voor biobrandstof.",
       "confidence": "high",
-      "verifier": "pass: MO-functie afleiden uit de prijsafzetfunctie = D2.2-02-a.",
-      "note": null
+      "verifier": "pass: Afleiden van MO uit GO = -2Q + 100: eerste deel van D2.2-02-a.",
+      "note": "[rebind 20261201-2100-examen-economie-rebind]"
     },
     {
       "scorepunt_id": "vwo-2026-tv1-q3-s2",
@@ -128,8 +128,8 @@
       "bloom_verb": "berekenen",
       "quote": "Bereken de procentuele prijsstijging van een ticket door de keuze voor biobrandstof.",
       "confidence": "high",
-      "verifier": null,
-      "note": null
+      "verifier": "pass: MO = MKbio geeft Q = 19: winstmaximaliserende afzet, D2.2-02-a; D1.21-01-d terecht als raakt-ook.",
+      "note": "[rebind 20261201-2100-examen-economie-rebind]"
     },
     {
       "scorepunt_id": "vwo-2026-tv1-q3-s3",
@@ -148,8 +148,8 @@
       "bloom_verb": "berekenen",
       "quote": "Bereken de procentuele prijsstijging van een ticket door de keuze voor biobrandstof.",
       "confidence": "high",
-      "verifier": null,
-      "note": null
+      "verifier": "pass: Prijs 62 uit de prijsafzetfunctie en procentuele stijging t.o.v. 58: de prijsbepaling is D2.2-02-a, alleen de procentstap is domein A (085), dus koppelen terecht. F1.6-02-c (RB-b) speelt hier niet.",
+      "note": "[rebind 20261201-2100-examen-economie-rebind]"
     },
     {
       "scorepunt_id": "vwo-2026-tv1-q4-s1",
@@ -205,17 +205,18 @@
       "scorepunt_seq": 1,
       "scorepunt_kind": "bullet",
       "points": 1,
-      "criterion_id": "F1.11-01-b",
-      "group_id": "F1.11-01",
+      "criterion_id": "F1.6-02-b",
+      "group_id": "F1.6-02",
       "also_touches": [
-        "F1.2-02-c"
+        "F1.2-02-c",
+        "F1.6-02-a"
       ],
       "bloom": "toepassen",
       "bloom_verb": "aangeven",
       "quote": "Geef aan: - wat de speluitkomst is in 2026;",
-      "confidence": "medium",
-      "verifier": "pass: Speluitkomst bepalen in spelboom 1 door terugredeneren = F1.11-01-b, toepassen.",
-      "note": "werkwoord 'aangeven' = onthouden/begrijpen volgens tabel"
+      "confidence": "high",
+      "verifier": "pass: Speluitkomst (snellere boot; diesel) uit de spelboom: Nash-evenwicht door terugredeneren, F1.6-02-b; geen dreiging of zelfbinding, F1.11-01-b (oud) past niet. Toepassen per economie-094 ('geef aan' van een uit gegevens bepaalde speluitkomst); de MB2-twijfel op 'aangeven' is daarmee beslist.",
+      "note": "werkwoord 'aangeven' = onthouden/begrijpen volgens tabel [rebind 20261201-2100-examen-economie-rebind]"
     },
     {
       "scorepunt_id": "vwo-2026-tv1-q5-s2",
@@ -230,14 +231,14 @@
       "criterion_id": "F1.8-01-a",
       "group_id": "F1.8-01",
       "also_touches": [
-        "F1.9-01-b"
+        "F1.9-01-a"
       ],
       "bloom": "begrijpen",
       "bloom_verb": "aangeven",
       "quote": "dat de winst van Solo in 2027 zal dalen als gevolg van het afwijken van de sociale norm.",
       "confidence": "high",
-      "verifier": null,
-      "note": null
+      "verifier": "pass: Afwijken van de sociale norm geeft reputatieschade of lagere afzet: sociale norm als niet-financiele kost (F1.8-01-a), F1.9-01-a terecht als raakt-ook. Begrijpen klopt (conclusie gegeven).",
+      "note": "[rebind 20261201-2100-examen-economie-rebind]"
     },
     {
       "scorepunt_id": "vwo-2026-tv1-q6-s1",
@@ -1265,5 +1266,6 @@
       "verifier": "pass: Conclusie geen moral hazard (schade door klimaat, eigen belang bij het huis) = G4.5-01-a toegepast; toepassen.",
       "note": "werkwoord 'uitleggen' = begrijpen volgens tabel"
     }
-  ]
+  ],
+  "rebind_run": "20261201-2100-examen-economie-rebind"
 }

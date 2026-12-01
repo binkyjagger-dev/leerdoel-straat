@@ -1,0 +1,183 @@
+{
+  "revision_run": "20261201-1700-economie-vwo-2026-rev3",
+  "base_run": "20261012-2220-economie-vwo-2026-run2",
+  "top": 5,
+  "criteria": {
+    "D1.12-01-c": "changed",
+    "F1.6-02-a": "new",
+    "F1.6-02-b": "new",
+    "F1.6-02-c": "new",
+    "H4.6-03-c": "changed",
+    "H5.2-01-b": "changed",
+    "H5.2-01-c": "changed",
+    "H5.3-01-a": "changed",
+    "I1.2-01-b": "changed"
+  },
+  "scorepunten": [
+    {
+      "scorepunt_id": "vwo-2021-tv1-q16-s1",
+      "opgave_id": "vwo-2021-tv1-o4",
+      "reasons": [
+        "RB-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv1-q16-s2",
+      "opgave_id": "vwo-2021-tv1-o4",
+      "reasons": [
+        "RB-c same question vwo-2021-tv1-q16"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q2-s1",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "reasons": [
+        "RB-a H4.6-03-c changed"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q2-s2",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "reasons": [
+        "RB-c same question vwo-2021-tv2-q2"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2021-tv2-q2-s3",
+      "opgave_id": "vwo-2021-tv2-o1",
+      "reasons": [
+        "RB-c same question vwo-2021-tv2-q2"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q14-s1",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "reasons": [
+        "RB-b F1.6-02-c new, rank 4"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q14-s2",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "reasons": [
+        "RB-c same question vwo-2022-tv1-q14"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q14-s3",
+      "opgave_id": "vwo-2022-tv1-o3",
+      "reasons": [
+        "RB-c same question vwo-2022-tv1-q14"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q4-s1",
+      "opgave_id": "vwo-2022-tv1-o1",
+      "reasons": [
+        "RB-c same question vwo-2022-tv1-q4"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2022-tv1-q4-s2",
+      "opgave_id": "vwo-2022-tv1-o1",
+      "reasons": [
+        "RB-b F1.6-02-c new, rank 2"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2023-tv2-q20-s1",
+      "opgave_id": "vwo-2023-tv2-o4",
+      "reasons": [
+        "RB-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2023-tv2-q20-s2",
+      "opgave_id": "vwo-2023-tv2-o4",
+      "reasons": [
+        "RB-c same question vwo-2023-tv2-q20"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2023-tv2-q20-s3",
+      "opgave_id": "vwo-2023-tv2-o4",
+      "reasons": [
+        "RB-c same question vwo-2023-tv2-q20"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q11-s1",
+      "opgave_id": "vwo-2024-tv2-o3",
+      "reasons": [
+        "RB-a I1.2-01-b changed"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q22-s1",
+      "opgave_id": "vwo-2024-tv2-o5",
+      "reasons": [
+        "RB-b F1.6-02-c new, rank 5"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q5-s1",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "reasons": [
+        "RB-c same question vwo-2024-tv2-q5"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2024-tv2-q5-s2",
+      "opgave_id": "vwo-2024-tv2-o1",
+      "reasons": [
+        "RB-b F1.6-02-c new, rank 4"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q3-s1",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "reasons": [
+        "RB-b F1.6-02-c new, rank 3"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q3-s2",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "reasons": [
+        "RB-c same question vwo-2026-tv1-q3"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q3-s3",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "reasons": [
+        "RB-c same question vwo-2026-tv1-q3"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q5-s1",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "reasons": [
+        "RB-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "scorepunt_id": "vwo-2026-tv1-q5-s2",
+      "opgave_id": "vwo-2026-tv1-o1",
+      "reasons": [
+        "RB-c same question vwo-2026-tv1-q5"
+      ]
+    }
+  ],
+  "opgaven": [
+    "vwo-2021-tv1-o4",
+    "vwo-2021-tv2-o1",
+    "vwo-2022-tv1-o1",
+    "vwo-2022-tv1-o3",
+    "vwo-2023-tv2-o4",
+    "vwo-2024-tv2-o1",
+    "vwo-2024-tv2-o3",
+    "vwo-2024-tv2-o5",
+    "vwo-2026-tv1-o1"
+  ]
+}
