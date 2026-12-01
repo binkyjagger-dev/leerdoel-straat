@@ -5,7 +5,8 @@ Usage:
   validate.py source_units <01_source_units.json>
   validate.py plan         <02_plan.json> <01_source_units.json>
   validate.py groups       <groups.json>  <01_source_units.json> [<02_plan.json>]
-  validate.py verification <05_verification.json> <groups.json>
+  validate.py verification <05_verification.json> <groups.json> [--partial]
+               (--partial: groups without a verdict are allowed, e.g. a revision run, specs/03 §6)
 
 Rules: S1, S2, S3, P1, G1, G2, G7, G8 (see specs/04-verification.md). Bloom rules are in bloom_check.py.
 """
@@ -146,7 +147,7 @@ def check_groups(path: str, units_path: str, plan_path: str | None = None) -> Re
     return rep
 
 
-def check_verification(path: str, groups_path: str) -> Report:
+def check_verification(path: str, groups_path: str, *flags: str) -> Report:
     rep = Report("validate:verification")
     ver, grp = load_json(path), load_json(groups_path)
     for e in validate_schema(ver, "verification.schema.json"):
@@ -155,8 +156,11 @@ def check_verification(path: str, groups_path: str) -> Report:
         return rep
     gids = {g["group_id"] for g in grp["groups"]}
     judged = {v["group_id"] for v in ver["groups"]}
-    for gid in gids - judged:
-        rep.fail("S1", f"group {gid} has no verdict")
+    if "--partial" in flags:
+        rep.info("S1", f"partial: {len(judged)} of {len(gids)} groups judged")
+    else:
+        for gid in gids - judged:
+            rep.fail("S1", f"group {gid} has no verdict")
     for gid in judged - gids:
         rep.fail("S1", f"verdict for unknown group {gid}")
     verdicts = Counter(v["verdict"] for v in ver["groups"])

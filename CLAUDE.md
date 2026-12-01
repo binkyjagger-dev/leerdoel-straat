@@ -28,7 +28,7 @@ subjects/<vak>/toetsbank/  (toets-straat) register.json toetsen/ contexts.json o
 subjects/<vak>/kennis/  (specs/38) misconcepten.json mechanismen.json (merged) mechanismen_vak.json oude_toetsen.json reviews/ output/ — written only by scripts/toets/kennis.py; examenbank/mechanismen/<exam>.json (E8) + examenbank/tia/<exam>.json
 schemas/          JSON schemas per artefact
 data/             rule files (Bloom verbs, student-language rules)
-scripts/          validate.py bloom_check.py student_language_check.py coverage.py merge_groups.py apply_verdicts.py export.py decisions.py verb_table.py glossary.py
+scripts/          validate.py bloom_check.py student_language_check.py coverage.py merge_groups.py apply_verdicts.py export.py decisions.py verb_table.py glossary.py revise.py (/generate --revise: feedback on a finished run, ids kept, specs/03 §6)
 subjects/<vak>/   profile.md (human) + decisions.json (straat, via decisions.py) + bloom_verbs.json (optional, via verb_table.py) + glossary.json (optional, via glossary.py) — see specs/06
 docs/             HANDLEIDING.md (one-page tutorial, Dutch) · HANDLEIDING-toets.md (toets-straat, step by step for non-technical teachers)
 .claude/agents/   ingest intake planner generator student-language verifier
@@ -93,6 +93,13 @@ python3 tests/run_kennis_fixture.py                  # exercise the specs/38 kno
 - `validate.py verification` on a partial file reports "has no verdict" for every out-of-scope group; add a `--partial` flag.
 - L3 fired 352 times; formula criteria and enumerations cannot stay under 20 words. Count a formula as one word or make the limit a subject setting.
 - An intake proposal can require a straat change to be executable (019 → `source.concept_corrections`). Intake should flag that so the orchestrator pauses for the build before planning.
+
+## Lessons from revision run economie v3 (colleague feedback, 2026-12-01)
+- First `/generate --revise` (specs/03 §6): 12 remarks → 15 groups changed, 1 new (F1.6-02), all ids kept, 147 groups byte-identical (RV1). Verifier round 1 15/17 pass; four verify rounds in total because a teacher ruling (seizoenswerkloosheid) came after round 2.
+- A remark on one goal can contradict an answered decision that other groups follow (H5.2 → economie-011 also in H5.3 and I1.2). Search the base run for the term before the read-back and ask whether to widen.
+- Literal colleague text can collide with G2 (a fifth criterion) and with ids used downstream; ask per case (new group vs merge; keep a criterion vs retire it) and show the number of exam/koppel links it carries.
+- Student-language repeatedly dropped a qualifier (J6: "seizoens-", "of te aanvaarden", "van werkzoekenden en werkgevers"), as in runs 1–4.
+- The revision run's JSON (04_groups_student.json, 00_feedback.json, 05_*) is force-added to git: later rebinding of the exam bank needs it, and earlier runs lost theirs.
 
 ## Methode-straat ground rules (specs/10–15, decided 2026-10-22)
 - Links are criterion × paragraph; judges output treatment (explains/practises/mentions) + verbatim quote (≤ 25 words); the gradation is computed from book order (first explains = leert). Never let an agent set gradations.

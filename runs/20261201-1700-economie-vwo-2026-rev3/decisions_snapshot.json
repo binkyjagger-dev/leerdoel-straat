@@ -1,0 +1,2256 @@
+{
+  "subject": "economie",
+  "taken_at": "2026-12-01T15:07:25Z",
+  "decisions": [
+    {
+      "id": "economie-001",
+      "status": "answered",
+      "question": "Welk werkwoord bepaalt het Bloom-plafond per specificatie: de aanhef van het subdomein ('De kandidaat kan in contexten herkennen en toepassen') of het werkwoord van het domein ('De kandidaat kan analyseren …')?",
+      "effective_answer": "Subdomein-aanhef bepaalt het plafond (toepassen), maar analyseren is toegestaan waar de specificatie zelf een verband of oorzaak-gevolg vraagt ('de invloed van … op …', 'het verband tussen …', 'de samenhang tussen …').",
+      "provisional": false,
+      "applies_to": [
+        "planner",
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-002",
+      "status": "answered",
+      "question": "Is 'herkennen in een context' een criterium op het niveau onthouden (zoals de werkwoordenlijst nu zegt) of op begrijpen (classificeren van een nieuw voorbeeld, zoals Anderson & Krathwohl het lezen)?",
+      "effective_answer": "Begrijpen: 'herkennen in een context' is het classificeren van een nieuw voorbeeld. Alleen het herkennen van een definitie of term zonder context blijft onthouden.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "E1.2",
+        "F2.1",
+        "G1.1",
+        "G1.2",
+        "G2.1",
+        "G2.2",
+        "G3.2"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-003",
+      "status": "answered",
+      "question": "Wat verstaan we onder een 'normaal goed' bij de inkomenselasticiteit: 0 < Ey < 1 (naast inferieur en luxe), of alles met Ey > 0 (met primair/luxe als subtypen)?",
+      "effective_answer": "Normaal goed = 0 < Ey < 1, als categorie naast inferieur (Ey < 0) en luxe (Ey > 1).",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "D1.8"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-004",
+      "status": "answered",
+      "question": "Hoe onderscheiden we 'onvolledige informatie' van 'asymmetrische informatie' in G2.2: onvolledig = beide partijen missen informatie (tegenover asymmetrisch = één partij weet meer), of onvolledig als overkoepelende term waarvan asymmetrisch een bijzondere vorm is?",
+      "effective_answer": "Contrast: onvolledige informatie = beide partijen missen informatie; asymmetrische informatie = één partij weet meer dan de andere.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "G2.1",
+        "G2.2"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-005",
+      "status": "answered",
+      "question": "De syllabustekst van I4.2 zegt 'stijging van autonome bestedingen (bijvoorbeeld door lagere autonome consumptie …)'. Behandelen we dit als drukfout ('hogere') en formuleren we de leerdoelen economisch correct, of citeren we de syllabus letterlijk?",
+      "effective_answer": "Drukfout: criteria economisch correct formuleren ('hogere autonome consumptie'); de bronfout wordt in het dekkingsrapport genoteerd en source_quote blijft letterlijk.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "I4.2"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-006",
+      "status": "answered",
+      "question": "Specificaties die in de syllabus alleen een kopregel zijn (H4.3 'Inkomensverdeling …', H5.3 'Soorten werkloosheid …') zijn in run 1 ingevuld met gangbare lesstof (bij H5.3: zoek-/frictie-, mismatch- en institutionele verklaringen). Is die invulling akkoord, of wil je per kopregel zelf aangeven welke inhoud erbij hoort (in het vakprofiel)?",
+      "effective_answer": "Gangbare lesstof invullen bij kopregel-specificaties; de docent controleert achteraf via de twijfellijst, waar deze eenheden gemarkeerd worden.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "H4.3",
+        "H5.3"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-007",
+      "status": "answered",
+      "question": "Moet elke leerdoelgroep minstens één criterium op toepassen hebben, omdat de subdomein-aanhef zegt 'in contexten herkennen en toepassen', of mogen eenvoudige eindtermen (definities, feitelijke uitspraken) op begrijpen eindigen?",
+      "effective_answer": "Ondergrens toepassen, behalve bij zuiver feitelijke/institutionele eindtermen; die markeren in de twijfellijst. De aanhef 'in contexten … toepassen' vraagt om gebruik in een context, maar een toepassen-criterium forceren bij een feit levert kunstmatige criteria op.",
+      "provisional": false,
+      "applies_to": [
+        "planner",
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-008",
+      "status": "answered",
+      "question": "Als hetzelfde mechanisme of dezelfde handeling in twee eindtermen voorkomt, hoort die dan bij één eindterm (en de andere verwijst er hooguit kort naar als opstap), of mag het in beide als volwaardig criterium terugkomen?",
+      "effective_answer": "Eén eigenaar: de meest specifieke eindterm bezit de handeling; de andere eindterm heeft hooguit één opstapcriterium in andere woorden, en dekking van een bullet via een andere eindterm wordt in het dekkingsrapport vermeld. Dat sluit aan bij wat de controleur in run 1 adviseerde.",
+      "provisional": false,
+      "applies_to": [
+        "planner",
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "F1.4",
+        "F1.6",
+        "F1.7",
+        "F1.11",
+        "F1.9",
+        "F1.10",
+        "G4.1",
+        "G4.2",
+        "G5.1",
+        "G5.2",
+        "E1.8",
+        "E2.2",
+        "E1.4",
+        "E1.5",
+        "I1.5",
+        "I2.1",
+        "H2.2",
+        "H2.4",
+        "D1.13",
+        "D3.9",
+        "E1.3",
+        "G1.2",
+        "I3.4",
+        "I3.5"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-009",
+      "status": "answered",
+      "question": "Hoe streng lezen we de syllabusmarkeringen (1) 'alleen grafische onderbouwing' en (2) 'alleen rekenkundige onderbouwing': mogen er bij die eindtermen dan géén criteria in de andere vorm staan?",
+      "effective_answer": "Strikt: alleen criteria in de aangegeven vorm. De markering beperkt wat de leerling moet kunnen; een criterium daarbuiten zou meer vragen dan de syllabus.",
+      "provisional": false,
+      "applies_to": [
+        "planner",
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "D1.4a",
+        "D1.4b",
+        "D1.7",
+        "D1.11",
+        "D1.12",
+        "D2.1",
+        "H2.2"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-010",
+      "status": "answered",
+      "question": "Moeten voorbeelden die de syllabus geeft met 'bijvoorbeeld', 'zoals' of 'te denken valt aan' elk in een criterium terugkomen, of zijn het illustraties waaruit de straat mag kiezen?",
+      "effective_answer": "Illustraties: minstens één voorbeeld gebruiken, de rest mag; ontbreken telt niet als gat. 'Bijvoorbeeld' is in CvTE-taal niet limitatief, en volledige dekking zou criteria overladen.",
+      "provisional": false,
+      "applies_to": [
+        "planner",
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "E1.4",
+        "E1.7",
+        "F1.11",
+        "F1.12",
+        "G3.2",
+        "G4.5",
+        "H3.1",
+        "H3.2",
+        "H4.5",
+        "H4.6",
+        "I3.3",
+        "I3.8",
+        "I4.2"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-012",
+      "status": "answered",
+      "question": "Mogen afkortingen en symbolen (TO, TK, GTK, MK, MO, GO, p/q, bbp, Y*, IS/MB/GA) in de leerlingzinnen blijven staan, en zo ja in welke notatie?",
+      "effective_answer": "Ja, maar bij eerste gebruik in een groep voluit met afkorting tussen haakjes; notatie zoals de syllabus (p en q, GO, GTK, TO). Houdt de zinnen leesbaar zonder dat leerlingen de examennotatie missen.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "student-language",
+        "verifier"
+      ],
+      "affects_units": [
+        "D1.14",
+        "D1.16",
+        "D1.17",
+        "D1.18",
+        "D1.19",
+        "D1.20",
+        "D1.21",
+        "D2.2",
+        "D3.6",
+        "E2.2",
+        "H1.1",
+        "H2.3",
+        "H3.2",
+        "H3.5",
+        "I3.1",
+        "I3.3",
+        "I3.5",
+        "I3.7",
+        "I3.9",
+        "I4.2",
+        "I4.3",
+        "I4.4",
+        "I4.6"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-013",
+      "status": "answered",
+      "question": "Gebruiken we de Engelse termen uit de syllabus (moral hazard, pay-off matrix, dead weight loss, output gap, break-even, learning-by-doing, animal spirits) of Nederlandse equivalenten (moreel risico, uitbetalingsmatrix, welvaartsverlies)?",
+      "effective_answer": "Syllabusterm overal, precies zoals gedrukt. Zo herkennen leerlingen de term in het examen en blijft het consistent over eindtermen.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "student-language",
+        "verifier"
+      ],
+      "affects_units": [
+        "D1.20",
+        "D3.6",
+        "F1.2",
+        "F1.7",
+        "F1.8",
+        "F1.9",
+        "G3.2",
+        "G4.5",
+        "H2.3",
+        "I1.1",
+        "I1.2",
+        "I4.1",
+        "I4.5",
+        "E1.4",
+        "E1.5"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-014",
+      "status": "answered",
+      "question": "Passen we de regel van besluit economie-005 (drukfout: criteria economisch correct, bronfout melden in het dekkingsrapport, citaat letterlijk) voortaan op elke duidelijke drukfout in de syllabus toe, zonder het per geval te vragen?",
+      "effective_answer": "Ja, algemene regel: economisch correct formuleren, citaat letterlijk, melden in het dekkingsrapport. Geen van deze gevallen verandert de economische inhoud.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "I4.1",
+        "H2.3",
+        "I4.6",
+        "H3.2",
+        "F1.9"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-015",
+      "status": "answered",
+      "question": "Moet bij het verband tussen individuele aanbodlijn en MK-lijn (D1.18) de ondergrens worden genoemd (de aanbodlijn begint bij het minimum van de GVK of GTK), of volstaat 'het stijgende deel van de MK-lijn' omdat GVK niet in de syllabus staat?",
+      "effective_answer": "Optie 3: Geen ondergrens; uitgaan van een overal stijgende MK-lijn en die aanname expliciet noemen",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "D1.18",
+        "D2.2"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-016",
+      "status": "answered",
+      "question": "Hoe schrijven we 'IS' (uit het Engelse investment-saving) bij eerste gebruik voluit volgens economie-012: als letterlijke vertaling ('investeringen-besparingencurve (IS-curve)'), als betekenisomschrijving ('IS-curve (evenwichtscurve van de goederenmarkt)') of allebei?",
+      "effective_answer": "Optie 2: Betekenisomschrijving: 'IS-curve (evenwichtscurve van de goederenmarkt)'. Die zegt een leerling meer dan de vertaling en sluit aan op de definitie in de syllabus.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "student-language",
+        "verifier"
+      ],
+      "affects_units": [
+        "I4.2",
+        "I4.3",
+        "I4.6"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-017",
+      "status": "answered",
+      "question": "Welke gradaties krijgt een koppeling criterium–paragraaf, en hoe wordt 'leert' bepaald?",
+      "effective_answer": "Vier gradaties (leert, herhaalt, oefent, noemt); leert = eerste paragraaf in boekvolgorde die het criterium uitlegt, precies één per criterium; bij uitleg in twee delen: eerste = leert, tweede = herhaalt met opmerking 'breidt uit'.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "methode-straat"
+    },
+    {
+      "id": "economie-018",
+      "status": "answered",
+      "question": "Hoeveel onafhankelijke beoordelaars per koppeling?",
+      "effective_answer": "Twee onafhankelijke beoordelaars (A en B) per koppeling; overeenstemming en citaatgeldigheid bepalen de zekerheid.",
+      "provisional": false,
+      "applies_to": [
+        "verifier"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "methode-straat"
+    },
+    {
+      "id": "economie-019",
+      "status": "answered",
+      "question": "Nulmeting met de hand vóór of parallel aan de bouw, en op welk materiaal?",
+      "effective_answer": "Nulmeting door de docent op LWEO lesbrief Vraag en aanbod, hoofdstuk 1 en 2; de straat wordt parallel gebouwd en daartegen gemeten.",
+      "provisional": false,
+      "applies_to": [
+        "verifier"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "methode-straat"
+    },
+    {
+      "id": "economie-020",
+      "status": "answered",
+      "question": "Welke id's zijn de sleutel voor criteria in de koppelingen?",
+      "effective_answer": "Criterium-id's uit de leerdoel-straat (bijv. D1.16-01-c) als vaste sleutel; Doelstellr-id's in een vertaaltabel.",
+      "provisional": false,
+      "applies_to": [
+        "exporter"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "methode-straat"
+    },
+    {
+      "id": "economie-021",
+      "status": "answered",
+      "question": "Aparte repo of dezelfde repo?",
+      "effective_answer": "Zelfde repo; één /koppel-command naast /generate; specs 10–15.",
+      "provisional": false,
+      "applies_to": [
+        "exporter"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "methode-straat"
+    },
+    {
+      "id": "economie-022",
+      "status": "answered",
+      "question": "Hoe lang mag een opgeslagen citaat zijn en wordt methodetekst bewaard?",
+      "effective_answer": "Citaten maximaal 25 woorden; de methodetekst blijft in de run-map (git-ignored) en komt nooit in de uitvoer.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "methode-straat"
+    },
+    {
+      "id": "economie-023",
+      "status": "answered",
+      "question": "Waar wordt de boekvolgorde (boekjes, leerjaren) vastgelegd?",
+      "effective_answer": "In het methodeprofiel (subjects/<vak>/methodes/<methode>/profile.md), door de docent.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "methode-straat"
+    },
+    {
+      "id": "economie-024",
+      "status": "answered",
+      "question": "Welke criteria verwachten we in deze lesbrief (Vraag en aanbod, H1–H2), zodat alleen die als 'gat' tellen als ze niet uitgelegd worden?",
+      "effective_answer": "Alleen D1.1–D1.15 en D1.22–D1.24 zijn in scope; koppelingen naar andere criteria (bijv. D2.1 vanuit §1.1) worden wel bewaard, maar het ontbreken ervan telt niet als gat ('niet in dit boekje')",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-026",
+      "status": "answered",
+      "question": "Heffingen en subsidies (D1.13) worden in H1–H2 nergens uitgelegd maar komen wel voor in Transfer- en Zelftestopgaven; is dat een gat in deze lesbrief of hoort de uitleg in een latere lesbrief?",
+      "effective_answer": "Gat in deze lesbrief: D1.13 blijft in scope en komt in het gatenrapport als 'alleen geoefend'",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "D1.13"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-027",
+      "status": "answered",
+      "question": "Hoe behandelen we in deel A (uitleg per paragraaf) de opgaven en de paragrafen Transfer en Zelftest, die vrijwel geen lopende tekst hebben?",
+      "effective_answer": "Deel A alleen op uitlegtekst; Transfer en Zelftest gaan uit de scope van deel A (gemeld als 'alleen opgaven, zie deel B'); opgaven tellen pas in deel B",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "H1.6",
+        "H1.7",
+        "H2.4",
+        "H2.5"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-028",
+      "status": "answered",
+      "question": "Mogen de volgende methodetermen bij het koppelen als gelijk aan de syllabusterm tellen (woordenlijst voor deze methode)?",
+      "effective_answer": "Alle paren overnemen, ook kostprijs → prijzen van productiefactoren en technische ontwikkeling (D1.12 telt dan als uitgelegd)",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "D1.1",
+        "D1.4b",
+        "D1.9",
+        "D1.10",
+        "D1.11",
+        "D1.12",
+        "D1.14",
+        "D1.22",
+        "D1.23",
+        "D1.24"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-029",
+      "status": "answered",
+      "question": "De lesbrief is gescand en de figuren zijn bij het inlezen verloren gegaan: telt een uitleg die vooral in een figuur zit als 'uitleg' als de lopende tekst beschrijft wat de figuur laat zien?",
+      "effective_answer": "Ja: als de tekst beschrijft wat de figuur laat zien, telt het als uitleg, met de opmerking 'uitleg via figuur, niet gecontroleerd op het paginabeeld'",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "D1.3",
+        "D1.4a",
+        "D1.4b",
+        "D1.5",
+        "D1.6",
+        "D1.7",
+        "D1.8",
+        "D1.10",
+        "D1.11",
+        "D1.12",
+        "D1.23",
+        "D1.24"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-030",
+      "status": "answered",
+      "question": "Hoe tellen kaders en de cartoonteksten in de marge, nu kaders in de scan niet meer van de lopende tekst te onderscheiden zijn?",
+      "effective_answer": "Alle doorlopende zinnen gelden als lopende tekst; cartoon- en figuurresten (hoofdletterfragmenten, losse getallen) tellen nooit als bewijs, hoogstens als 'noemt'",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "H1.1",
+        "H1.2",
+        "H1.3",
+        "H1.4",
+        "H1.5",
+        "H2.1",
+        "H2.2",
+        "H2.3"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-031",
+      "status": "answered",
+      "question": "Klopt het dat Vraag en aanbod lesbrief nummer 2 is in jullie volgorde (na Levensloop), zodat we dat als boekvolgorde vastleggen?",
+      "effective_answer": "Ja, nummer 2 (ik vul het ook in het methodeprofiel in)",
+      "provisional": false,
+      "applies_to": [
+        "exporter"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-032",
+      "status": "answered",
+      "question": "Tellen de hoofdstukinleidingen en de lijsten 'Leerdoelen – Kennen/Kunnen' aan het eind van elk hoofdstuk mee bij het koppelen?",
+      "effective_answer": "Niet koppelen; wel gebruiken als controlelijst voor de controleur (een 'Kunnen'-punt zonder koppeling wordt gemeld)",
+      "provisional": false,
+      "applies_to": [
+        "verifier"
+      ],
+      "affects_units": [
+        "H1",
+        "H2"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-033",
+      "status": "answered",
+      "question": "De lesbrief gebruikt 'normale goederen' als verzamelnaam (Ey > 0) met daaronder primaire en luxe goederen, terwijl wij volgens economie-003 normaal = 0 < Ey < 1 hanteren: telt §2.3 dan toch als uitleg ('leert') voor D1.8?",
+      "effective_answer": "Wel uitleg, maar D1.8-01-a (indeling met grenswaarden) apart melden als 'methode wijkt af van definitie' in het gatenrapport",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "D1.8",
+        "D1.7"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-034",
+      "status": "answered",
+      "question": "Telt een paragraaf die een begrip invoert en in dezelfde passage het gevolg in het voorbeeld laat zien (definitie + één zin gevolg, of tekst die een figuur beschrijft) als uitleg ('leert') voor het bijbehorende begrijpen- of toepassen-criterium?",
+      "effective_answer": "Optie 1: het boek legt deze stof juist zo uit (begrip + voorbeeld), en een leerling leert het hier. Als 'gat' melden zou een leemte suggereren die er niet is. 'deels' houdt zichtbaar wat ontbreekt.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "D1.1",
+        "D1.4a",
+        "D1.10",
+        "D1.23"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-035",
+      "status": "answered",
+      "question": "Opgave 2.20b-g (Transfer §2.4) oefent de prijselasticiteit van het aanbod (Ea): formule, teken, berekening, elastisch/inelastisch en korte vs lange termijn. Geen enkel criterium dekt Ea. Hoe behandelen we deze opgaven?",
+      "effective_answer": "Optie 1: geen eindterm vraagt Ea. Analoog koppelen zou de dekking van D1.5/D1.6 te hoog laten lijken.",
+      "provisional": false,
+      "applies_to": [
+        "verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "D1.5",
+        "D1.6"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-036",
+      "status": "answered",
+      "question": "Tellen opgaven over de oorzaken van een hoge of lage prijselasticiteit (substituten, noodzakelijkheid, termijn) als oefening van D1.6-01-b?",
+      "effective_answer": "Optie 1: D1.6-01-b vraagt uitleg van 'relatief sterker/minder sterk'. Een antwoord dat alleen een oorzaak noemt, oefent dat niet.",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "verifier"
+      ],
+      "affects_units": [
+        "D1.6"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-037",
+      "status": "answered",
+      "question": "Het drempelinkomen (aflezen, berekenen, statement) komt terug in 2.17d, 2.18c, 2.19a en 2.22.8 en staat in de boeklijst 'Kennen' van H2. Geen criterium noemt het. Buiten syllabus laten of koppelen aan D1.8-01-b (luxe goed herkennen)?",
+      "effective_answer": "Optie 1: berekenen of aflezen van het drempelinkomen is geen indelen van een goed. Een vraag die wel indeelt (2.18b) is al gekoppeld.",
+      "provisional": false,
+      "applies_to": [
+        "verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "D1.8"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-038",
+      "status": "answered",
+      "question": "Mogen opgaven met een collectieve (markt)vraag- of aanbodfunctie meetellen als oefening van de criteria voor de individuele lijn (D1.2-01-b/c, D1.10-01-b/c: aflezen, invullen, tekenen)?",
+      "effective_answer": "Optie 1: de syllabus kent geen apart criterium voor werken met een gegeven collectieve functie, en de leerling oefent dezelfde handeling.",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "D1.2",
+        "D1.10"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-039",
+      "status": "answered",
+      "question": "Waar horen opgaven die de maximale betalingsbereidheid of minimale leveringsbereidheid laten aflezen of berekenen als snijpunt met de prijsas (Qv = 0 / Qa = 0)?",
+      "effective_answer": "Optie 1: de handeling is aflezen of oplossen bij Qv = 0 / Qa = 0 in de lijn of functie. Het begrip omschrijven of het verloop uitleggen vraagt de opgave niet.",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "verifier"
+      ],
+      "affects_units": [
+        "D1.1",
+        "D1.2",
+        "D1.10"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-040",
+      "status": "answered",
+      "question": "Welke criteria verwachten we in hoofdstuk 3 en 4, zodat ze aan de bestaande scope (D1.1–D1.15, D1.22–D1.24) worden toegevoegd en als 'gat' tellen als ze niet uitgelegd worden?",
+      "effective_answer": "A: D1.16, D1.17, D1.19, D1.20, D1.21, F2.4, G5.1 en G5.2 toevoegen; D1.18, D2.2, D3.9 en E1 niet (koppelingen blijven bewaard)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "D1.16",
+        "D1.17",
+        "D1.18",
+        "D1.19",
+        "D1.20",
+        "D1.21",
+        "D2.2",
+        "D3.9",
+        "F2.4",
+        "G5.1",
+        "G5.2"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-041",
+      "status": "answered",
+      "question": "Hoe koppelen we de kostenbegrippen uit §3.1–§3.2 die geen criterium hebben (GCK, GVK, proportioneel/progressief/degressief variabele kosten, schaalvoordelen, afschrijven, stoppen als de prijs onder de GVK ligt)?",
+      "effective_answer": "Aan D1.16/D1.17 alleen als het antwoord TK, TVK, TCK of GTK gebruikt of oplevert (bijv. GTK = GCK + GVK); alleen GCK/GVK of de soort variabele kosten = buiten syllabus; de stopregel (prijs < GVK) aan D1.18-01-c (buiten scope, koppeling blijft)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "D1.16",
+        "D1.17",
+        "D1.18",
+        "H3.1",
+        "H3.2",
+        "H3.3",
+        "H3.4"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-042",
+      "status": "answered",
+      "question": "Hoe behandelen we de onderwerpen uit H4 die geen (duidelijk) criterium hebben: mvo/people-planet-profit/circulaire economie, eindwaarde en contante waarde, en aandeel/dividend/beurskoers/obligatiekoers?",
+      "effective_answer": "Per onderwerp: mvo/circulair en eindwaarde/contante waarde buiten syllabus (verrijking, gemeld); rendement en koers van een obligatie of aandeel aan G5.2-01-c; verwachtingen die de vraag naar aandelen veranderen aan D1.4b-01-b/D1.24",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "H4.1",
+        "H4.3",
+        "H4.5",
+        "E1.1",
+        "G5.2",
+        "D1.4b",
+        "D1.24"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-043",
+      "status": "answered",
+      "question": "Tellen uitleg en opgaven over een heffing of subsidie bij de vragers (de vraaglijn verschuift) mee voor D1.13, dat alleen de verschuiving van de aanbodlijn noemt?",
+      "effective_answer": "Aan D1.13 koppelen met opmerking 'vraagzijde'",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "D1.13",
+        "D1.4b",
+        "D1.24",
+        "D3.9",
+        "H4.2",
+        "H4.4",
+        "H4.5"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-044",
+      "status": "answered",
+      "question": "Mogen de volgende methodetermen uit H3–H4 bij het koppelen gelijkstaan aan de term in het criterium (aanvulling op de woordenlijst van economie-028)?",
+      "effective_answer": "Alle paren overnemen; de regel kostprijs → D1.12 uit 028 alleen laten gelden als de kostprijs verandert door productiefactoren of techniek, niet bij een heffing of subsidie",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "D1.12",
+        "D1.13",
+        "D1.16",
+        "D1.17",
+        "D1.19",
+        "D1.20",
+        "D3.9"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-045",
+      "status": "answered",
+      "question": "Hoe behandelen we de opgaven en tabellen uit H3–H4 waarvan de tekst niet met het paginabeeld is gecontroleerd of deels onleesbaar is?",
+      "effective_answer": "Gewoon koppelen op vraag en antwoord, met opmerking 'tekst niet op paginabeeld gecontroleerd'; de controleur neemt ze mee in de steekproef",
+      "provisional": false,
+      "applies_to": [
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "H3.2",
+        "H4.3",
+        "H4.5"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-046",
+      "status": "answered",
+      "question": "Opgaven laten kosten-, opbrengst- en marginale lijnen tekenen (TCK, TVK, TK, GVK, GCK, GTK, TO, MO, MK, P = GO = MO). Geen criterium vraagt zulke lijnen te tekenen. Wanneer koppelen we zo'n tekenopdracht aan het rekencriterium (D1.16-01-c, D1.17-01-b, D1.14-01-b)?",
+      "effective_answer": "Optie 2: een tekenopdracht voor een kosten-, opbrengst- of marginale lijn altijd koppelen aan het rekencriterium van de grootheid (D1.14-01-b, D1.16-01-c, D1.17-01-b), ook als de waarden al bekend zijn (tabelwaarden, constante TCK, P = GO = MO). Rekenkundig en grafisch werken met de grootheid zijn allebei van toepassing; tekenen is niet buiten syllabus.",
+      "provisional": false,
+      "applies_to": [
+        "exercise-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "D1.14",
+        "D1.16",
+        "D1.17",
+        "D1.21",
+        "H3.1",
+        "H3.2",
+        "H3.4"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-047",
+      "status": "answered",
+      "question": "'Opstellen' en 'samenstellen' staan in de werkwoordtabel bij creëren. In H3–H4 betekent 'stel de TK-/TO-/TW-functie op' of 'stel de nieuwe aanbodfunctie op' steeds invullen volgens het geleerde model (TK = TVK + TCK, TO = p × q, Qa' = a(P − heffing) + b). Mag dat als toepassen tellen, zonder dat de zekerheid daalt?",
+      "effective_answer": "Optie 1: bij het koppelen telt 'opstellen/samenstellen van een functie volgens het geleerde model' (TK = TVK + TCK, TO = p × q, Qa' = a(P − heffing) + b) als toepassen. De MB2-waarschuwing blijft zichtbaar, maar verlaagt de zekerheid niet. Geen regel in subjects/economie/bloom_verbs.json; /generate verandert niet.",
+      "provisional": false,
+      "applies_to": [
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "D1.13",
+        "D1.14",
+        "D1.16",
+        "D1.17",
+        "D1.19"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-048",
+      "status": "answered",
+      "question": "Bij een vaste prijs (P = GO = MO, prijsnemer) bepalen opgaven de maximale winst via MO = MK en TW = TO − TK. Koppelen we aan D1.21-01-b/D1.19-01-a (in scope), aan D2.2-01-b/c (buiten scope, p = MK bij volkomen concurrentie), of aan beide?",
+      "effective_answer": "Optie 1: de leerling voert beide prestaties uit; D1.21-01-b is de in-scope prestatie, D2.2 blijft zichtbaar voor de lesbrief Marktvormen.",
+      "provisional": false,
+      "applies_to": [
+        "exercise-judge",
+        "mapping-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "D1.19",
+        "D1.21",
+        "D2.2",
+        "H3.2",
+        "H3.3",
+        "H3.4"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-049",
+      "status": "answered",
+      "question": "economie-042 koppelt verwachtingen die de vraag naar aandelen veranderen aan D1.4b-01-b/D1.24. Opgaven vragen ook naar de leveringsbereidheid van de bezitters van aandelen of obligaties (de aanbodkant). Geen criterium noemt dat: D1.12-01-b kent alleen productiefactoren, techniek en het aantal aanbieders. Hoe koppelen we die?",
+      "effective_answer": "Optie 3: het gevolg voor de koers is marktevenwicht (D1.24); de verschuiving van het aanbod zelf heeft geen eindterm, en koppelen aan D1.12 zou de dekking te hoog laten lijken.",
+      "provisional": false,
+      "applies_to": [
+        "exercise-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "D1.12",
+        "D1.24",
+        "H4.3",
+        "H4.4",
+        "H4.5"
+      ],
+      "scope": "lweo-economie-vwo-vraag-en-aanbod-2023"
+    },
+    {
+      "id": "economie-050",
+      "status": "answered",
+      "question": "Welke criteria verwachten we in deze lesbrief (Levensloop, H1–H3), zodat alleen die als 'gat' tellen als ze niet uitgelegd worden?",
+      "effective_answer": "Optie 1: A: E1.1, E1.2, E1.3, E1.7, E1.8, F1.2 (zonder de spelboomgroep F1.2-02), F1.3, F1.4, F1.5, F1.6, F1.8, F1.9, F1.10, F2.3, G1.1, G1.2, G2.1, G2.2, G4.1–G4.5, H4.1, H4.2, H4.4, H4.5, H4.6 en H4.7 in scope; groep F1.2-02 uitgesloten; koppelingen naar andere criteria blijven bewaard",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-051",
+      "status": "answered",
+      "question": "Hoe koppelen we stof uit de lesbrief waarvoor geen criterium in de CE-syllabus bestaat?",
+      "effective_answer": "Optie 1: Per onderwerp: schaarste, opofferingskosten, functies van geld, gewone budgetlijn en verbanden buiten syllabus (gemeld als 'geen eindterm'); intertemporele budgetlijn aan E1.1/E1.2 als rente of consumptie nu/later een rol speelt; sociale verzekering/voorziening aan H4.7-01-b/c alleen als de vraag herverdeling of verzekering bepaalt; vennootschapsbelasting aan H4.6-03-a (soort belasting) en H4.6-01-a (gemiddeld tarief berekenen)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "E1.1",
+        "E1.2",
+        "H4.6",
+        "H4.7"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-052",
+      "status": "answered",
+      "question": "Telt de 'bindende afspraak' uit §1.4 (maffiaregel, contract met boeteclausule tussen beide spelers) als zelfbinding (F1.7)?",
+      "effective_answer": "Optie 1: Aan F1.7-01-b/c koppelen (pay-offs aanpassen na een afspraak met straf en de nieuwe uitkomst afleiden) met opmerking 'tweezijdige afspraak'; F1.7-01-a/d niet; F1.7 dan in scope",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "F1.7",
+        "F1.8"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-053",
+      "status": "answered",
+      "question": "Telt de 80/20-ratio uit §2.2 als 'percentielenratio' (H4.1-02)?",
+      "effective_answer": "Optie 2: Als gelijk behandelen: 80/20-ratio = percentielenratio (woordenlijstregel); alle vier criteria kunnen gekoppeld worden",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "H4.1"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-054",
+      "status": "answered",
+      "question": "Telt de uitleg in §3.1 over transactiekosten door asymmetrische informatie als uitleg van G2.1 (transactiekosten door onvolledige informatie)?",
+      "effective_answer": "Optie 3: Gelijk behandelen: asymmetrische en onvolledige informatie tellen allebei voor G2.1",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "G2.1",
+        "G2.2"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-055",
+      "status": "answered",
+      "question": "Telt het berekenen van de premie als 'kans op schade × gemiddeld schadebedrag' (§3.2, opgave 3.6) als berekenen van de verwachte schade (G1.1-01-b) en van het resultaat van de verzekeraar (G4.2-01-b)?",
+      "effective_answer": "Optie 1: Ja: de premieformule telt voor G1.1-01-b en, waar het resultaat van de verzekeraar wordt berekend, voor G4.2-01-b; G4.2-01-a alleen als premie en verwachte schade echt vergeleken worden",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "G1.1",
+        "G4.1",
+        "G4.2"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-056",
+      "status": "answered",
+      "question": "Telt een paragraaf die een begrip in één of twee zinnen invoert en het gevolg in een voorbeeld laat zien als uitleg ('leert') voor het bijbehorende criterium?",
+      "effective_answer": "Optie 1: Ja: begrip + gevolg in de lopende tekst telt als 'leert', met opmerking 'deels' als een deel van het criterium ontbreekt",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "E1.3",
+        "E1.7",
+        "F1.10",
+        "G1.2",
+        "H4.6"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-057",
+      "status": "answered",
+      "question": "Hoe behandelen we de paragrafen Transfer (1.5, 2.4, 3.4) en Zelftest (1.6, 2.5, 3.5), die vrijwel geen lopende tekst hebben?",
+      "effective_answer": "Optie 1: Deel A alleen op uitlegtekst; Transfer en Zelftest gaan uit de scope van deel A (gemeld als 'alleen opgaven, zie deel B'); hun opgaven tellen in deel B",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-058",
+      "status": "answered",
+      "question": "Wat telt als uitleg naast de lopende tekst: beschreven figuren, cartoons, het inleidende kader 'Lemons problem' (§3.1) en de Leerdoelen-lijsten aan het eind van elk hoofdstuk?",
+      "effective_answer": "Optie 1: Zoals bij Vraag en aanbod: een figuur telt als de lopende tekst beschrijft wat ze laat zien (opmerking 'uitleg via figuur'); kaders zoals 'Lemons problem' tellen als lopende tekst; cartoons hoogstens als 'noemt'; Leerdoelen-lijsten niet koppelen, wel als controlelijst voor de controleur",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-059",
+      "status": "answered",
+      "question": "Mogen de volgende methodetermen bij het koppelen gelijkstaan aan de term in het criterium (woordenlijst voor deze lesbrief)?",
+      "effective_answer": "Optie 1: Alle paren overnemen; 'te belasten inkomen' als synoniem bij §2.1 (belastbaar inkomen); 'belastingvoordeel' blijft zonder paragraaf en telt alleen via de opgaven (H4.6-02-d)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier",
+        "method-ingest"
+      ],
+      "affects_units": [
+        "E1.1",
+        "E1.2",
+        "E1.3",
+        "G1.2",
+        "G2.2",
+        "G4.1",
+        "G4.2",
+        "G4.3",
+        "G4.4",
+        "G4.5",
+        "H4.2",
+        "H4.6",
+        "H4.7"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-060",
+      "status": "answered",
+      "question": "Telt 'collectieve dwang' / 'collectieve verzekering' uit §3.2 en §3.3 (in deze lesbrief: wettelijk verplicht verzekerd) ook voor G4.4-01-d (collectieve verzekering, bijv. via de werkgever), of alleen voor G4.4-01-c (verplicht voorschrijven)?",
+      "effective_answer": "Optie 1: Alleen G4.4-01-c: 'collectieve dwang' is verplichting; G4.4-01-d blijft 'alleen genoemd' (de werkgeversvariant staat niet in de lesbrief)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "G4.4"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-061",
+      "status": "answered",
+      "question": "Hoe melden we criteria die de Leerdoelen-lijst (Kunnen) van de lesbrief wel noemt, maar die de lopende tekst niet uitlegt?",
+      "effective_answer": "Optie 1: Gat laten staan, met opmerking 'wel in Leerdoelen van de lesbrief' in het gatenrapport (geen koppeling)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "H4.5",
+        "G4.1"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-062",
+      "status": "answered",
+      "question": "Telt de kwartielverhouding uit opgave 2.25 (inkomensaandeel 1e kwartiel ten opzichte van 4e kwartiel, tabel 2.13) ook als percentielenratio (H4.1-02), net als de 80/20-ratio volgens economie-053?",
+      "effective_answer": "Optie 1: Ja: elke verhouding van inkomensaandelen van een hoge en een lage groep (80/20, kwartielen, decielen) telt als percentielenratio; woordenlijstregel uitbreiden",
+      "provisional": false,
+      "applies_to": [
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "H4.1"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-063",
+      "status": "answered",
+      "question": "Welk Bloom-niveau krijgt een deelvraag met \"leg uit\", \"licht toe\" of \"verklaar\" waarvan het antwoord een geleerde procedure op gegevens uitvoert (beste-antwoordmethode in een matrix, soort stelsel uit gemiddelde tarieven, wel of niet claimen met een bonus-malustabel)?",
+      "effective_answer": "Optie 1: Begrijpen als de conclusie in de vraag gegeven is (\"leg uit dat ...\"); toepassen als de leerling de uitkomst zelf met gegevens bepaalt (regel van de verificateur)",
+      "provisional": false,
+      "applies_to": [
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-064",
+      "status": "answered",
+      "question": "Welke criteria verwachten we in deze lesbrief (Marktgedrag, H1–H4), zodat alleen die als 'gat' tellen als ze niet uitgelegd worden?",
+      "effective_answer": "A: D1.18, D1.21, D2.1, D2.2, F1.2 (inclusief spelboomgroep F1.2-02), F1.3, F1.4, F1.5, F1.6, F1.7, F1.10, F1.11, F1.12 en G3.4 in scope; koppelingen naar andere criteria blijven bewaard",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "lweo-economie-vwo-marktgedrag-2023"
+    },
+    {
+      "id": "economie-065",
+      "status": "answered",
+      "question": "Nemen we de algemene koppelregels die voor Levensloop en Vraag en aanbod zijn beantwoord ongewijzigd over voor Marktgedrag?",
+      "effective_answer": "Alle genoemde besluiten (047, 051, 052, 056, 057, 058, 061, 063, 038, 041, 043, 044, 046) met hun antwoord overnemen voor Marktgedrag",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "lweo-economie-vwo-marktgedrag-2023"
+    },
+    {
+      "id": "economie-066",
+      "status": "answered",
+      "question": "Aan welk criterium koppelen we uitleg en opgaven die de winstmaximaliserende afzet binnen een marktvorm bepalen met MO = MK: aan D2.2 (winstmaximalisatie per marktvorm), aan D1.21 (MO en MK algemeen) of aan beide?",
+      "effective_answer": "D2.2 is eigenaar zodra de marktvorm de prijs of de prijsafzetfunctie bepaalt; D1.21 alleen bij vragen over de regel zelf (uitleggen waarom MO = MK, meer of minder produceren bij gegeven MO en MK, effect van een kostenverandering: D1.21-01-a/c/d)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "H1.2",
+        "H1.2.1",
+        "H1.3",
+        "H1.4",
+        "H1.5",
+        "H1.6",
+        "H2.2",
+        "H2.3",
+        "H2.4",
+        "H3.2",
+        "H3.4",
+        "H3.5",
+        "H3.6",
+        "H4.2",
+        "H4.3",
+        "H4.5",
+        "H4.6"
+      ],
+      "scope": "lweo-economie-vwo-marktgedrag-2023"
+    },
+    {
+      "id": "economie-067",
+      "status": "answered",
+      "question": "Hoe koppelen we de rekenregels en begrippen uit Marktgedrag die geen eigen criterium hebben (afgeleide/differentieerregel, maximale omzet, kostendekking, marktaandeel, restvraag, langetermijnevenwicht na toetreding)?",
+      "effective_answer": "Per onderwerp zoals in de context voorgesteld (1–6)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "H1.1",
+        "H1.2",
+        "H1.2.1",
+        "H1.3",
+        "H1.6",
+        "H2.1",
+        "H2.2",
+        "H2.3",
+        "H2.4",
+        "H3.1",
+        "H3.4",
+        "H3.5",
+        "H3.6",
+        "H4.2",
+        "H4.3",
+        "H4.6"
+      ],
+      "scope": "lweo-economie-vwo-marktgedrag-2023"
+    },
+    {
+      "id": "economie-068",
+      "status": "answered",
+      "question": "Hoe koppelen we kartelvorming, boetes van de toezichthouder en het tegenhouden van toetreders (§3.3–3.6, §4.3–4.6) aan de speltheorie- en toezichtcriteria?",
+      "effective_answer": "Per onderwerp zoals in de context voorgesteld (1–8)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "H3.2",
+        "H3.3",
+        "H3.4",
+        "H3.5",
+        "H3.6",
+        "H4.3",
+        "H4.4",
+        "H4.5",
+        "H4.6"
+      ],
+      "scope": "lweo-economie-vwo-marktgedrag-2023"
+    },
+    {
+      "id": "economie-069",
+      "status": "answered",
+      "question": "Telt de 'productdifferentiatie' van een monopolist in §4.2 (eerst hardcover, daarna paperback en e-book voor klanten met een lagere betalingsbereidheid) als uitleg van prijsdiscriminatie (D2.3)?",
+      "effective_answer": "Aan D2.3-01-c koppelen als 'noemt' (prijsverschil naar betalingsbereidheid, zonder de voorwaarden)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "H4.2",
+        "H4.5",
+        "H4.6"
+      ],
+      "scope": "lweo-economie-vwo-marktgedrag-2023"
+    },
+    {
+      "id": "economie-070",
+      "status": "answered",
+      "question": "Mogen de volgende methodetermen bij het koppelen gelijkstaan aan de term in het criterium (woordenlijst voor de lesbrief Marktgedrag)?",
+      "effective_answer": "Alle paren overnemen",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": "lweo-economie-vwo-marktgedrag-2023"
+    },
+    {
+      "id": "economie-071",
+      "status": "open",
+      "question": "economie-068 noemt bij (1) 'kartel als gevangenendilemma' de opgaven 3.13f-h, 3.19 en 3.24e, en bij (2) 3.14c-d voor G3.4-01-c. Een deel van die deelvragen gaat niet over wel/niet aan de afspraak houden of over de rol van de toezichthouder: 3.13f (pay-offs berekenen), 3.19 (definitie kartel), 3.24e (argument 'kartelvorming kan ontstaan'), 3.14c (verwachte boete). Geldt de opgavenlijst in het besluit per deelvraag, of alleen het onderwerp?",
+      "effective_answer": "Optie 1: anders telt een definitievraag of een losse kansberekening als oefening van een begrijpen/analyseren-criterium, en lijken F1.5, F1.11 en G3.4 vaker geoefend dan ze zijn.",
+      "provisional": true,
+      "applies_to": [
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "F1.5",
+        "F1.11",
+        "G3.4"
+      ],
+      "scope": "lweo-economie-vwo-marktgedrag-2023"
+    },
+    {
+      "id": "economie-072",
+      "status": "answered",
+      "question": "Welk Bloom-niveau krijgt een juist/onjuist-bewering over een regel of begrip (bijv. 'maximale winst bij MO = MK' in 1.21.6, 2.12.4 en 4.11.3), waarbij het antwoordmodel een korte toelichting geeft?",
+      "effective_answer": "Optie 1: Onthouden (herkennen van een juiste uitspraak), ook als het antwoordmodel een toelichting geeft",
+      "provisional": false,
+      "applies_to": [
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "D1.21",
+        "D2.1",
+        "F1.3",
+        "F1.4",
+        "F1.5"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-073",
+      "status": "answered",
+      "question": "Welke criteria verwachten we daarnaast in hoofdstuk 4 (Vermogen), zodat ze als 'gat' tellen als ze niet uitgelegd worden?",
+      "effective_answer": "Optie A: E1.6, G5.1, G5.2, H4.3, I1.1 (zonder groep I1.1-01) en I1.4 (zonder groep I1.4-02) toevoegen; E1.4, E1.5, E2.1 en H1.1 niet (koppelingen blijven bewaard)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "E1.4",
+        "E1.6",
+        "G5.1",
+        "G5.2",
+        "H4.3",
+        "I1.1",
+        "I1.4"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-074",
+      "status": "answered",
+      "question": "Hoe melden we criteria uit de nieuwe eenheden waarvan de inhoud nergens in de lesbrief staat?",
+      "effective_answer": "Optie 1: Gat laten staan, met opmerking 'wordt in een andere lesbrief verwacht' bij G5.1, I1.1-02, I1.4-01 en E1.6-01-d (geen koppeling)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "G5.1",
+        "G5.2",
+        "I1.1",
+        "I1.4",
+        "E1.6",
+        "H4.3"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-075",
+      "status": "answered",
+      "question": "Aan welk criterium koppelen we rekenen en uitleggen met de reële waarde, nu de lesbrief reële waarde en koopkracht gelijkstelt?",
+      "effective_answer": "Optie 1: E1.6-01-c is de eigenaar van elke berekening met nominaal en prijsindexcijfer; I1.4-01-b komt er als tweede koppeling bij als het om de waarde van een geldbedrag bij inflatie gaat (spaargeld, vermogen), niet bij lonen of nationaal inkomen; uitleggen waarom de waarde daalt aan I1.4-01-a",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "E1.6",
+        "I1.4"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-076",
+      "status": "answered",
+      "question": "Telt het vergelijken van een rentepercentage met de inflatie als oefening van het criterium over de reële rente, ook al gebruikt de lesbrief die term niet?",
+      "effective_answer": "Optie 2: Nee: alleen aan I1.4-01-a of E1.6; I1.1-02-c en -d blijven allebei een gat",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "I1.1"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-077",
+      "status": "answered",
+      "question": "Hoe koppelen we de stof uit hoofdstuk 4 waarvoor geen of geen duidelijk criterium bestaat?",
+      "effective_answer": "Optie 1: Per onderwerp zoals in de context voorgesteld (1-7)",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "E1.2",
+        "G5.2",
+        "H1.1",
+        "H4.3",
+        "I1.1"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-078",
+      "status": "answered",
+      "question": "Koppelen we belastingberekeningen in box 2 en box 3 aan de criteria over de inkomstenbelasting?",
+      "effective_answer": "Optie 1: Berekeningen aan H4.6-02-b met opmerking 'deels: box 2/3, zonder aftrekposten en heffingskortingen'; indelen in boxen en soorten belasting aan H4.6-03-a; vergelijken van tarieven (4.14b) en het marginale tarief (4.31) aan H4.6-01-a",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "H4.6"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-079",
+      "status": "answered",
+      "question": "Tellen vragen over de verdeling van vermogen ook als oefening van de criteria die over inkomensongelijkheid gaan?",
+      "effective_answer": "Optie 1: Alleen aan H4.3-01-c (of -b bij een verklaring); H4.1 en H4.4 blijven voor inkomen; 4.17b (nivellerend op de vermogensverdeling) krijgt 'geen eindterm'",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "H4.1",
+        "H4.3",
+        "H4.4"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-080",
+      "status": "answered",
+      "question": "Mogen de volgende methodetermen bij het koppelen gelijkstaan aan de term in het criterium (woordenlijst voor hoofdstuk 4 van deze lesbrief)?",
+      "effective_answer": "Optie 1: Alle paren overnemen",
+      "provisional": false,
+      "applies_to": [
+        "mapping-judge",
+        "exercise-judge",
+        "mapping-verifier",
+        "method-ingest"
+      ],
+      "affects_units": [
+        "E1.6",
+        "G5.1",
+        "G5.2",
+        "H4.1",
+        "H4.3",
+        "H4.6",
+        "I1.1",
+        "I1.4"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-081",
+      "status": "open",
+      "question": "Deelvraag 4.25.II: koppelen we die aan de berekening in het antwoordmodel of aan de reële waarde in een foute optie?",
+      "effective_answer": "Optie 2: het antwoordmodel laat zien wat de vraag oefent, en de reële waarde blijft zichtbaar via de eigenaar.",
+      "provisional": true,
+      "applies_to": [
+        "exercise-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "E1.2",
+        "E1.6",
+        "I1.4"
+      ],
+      "scope": "lweo-economie-vwo-levensloop-2025"
+    },
+    {
+      "id": "economie-082",
+      "status": "answered",
+      "question": "Voor welke syllabusversie zijn de drie examens geschreven, zodat dat bij elk examen in de examenbank vermeld wordt?",
+      "effective_answer": "Optie 1: per examen het examenjaar noemen: 2025-I en 2025-II 'geschreven voor de CE-syllabus economie vwo 2025', 2026-I 'geschreven voor de CE-syllabus economie vwo 2026 (versie 2)'; alle drie gekoppeld aan syllabus 2026 versie 2, met de opmerking dat 2025 alleen redactioneel verschilt (gewijzigd: p. 19 domein H1-H2 en p. 24 I3.9, I4.1-I4.3).",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2025-tv1",
+        "vwo-2025-tv2",
+        "vwo-2026-tv1"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-083",
+      "status": "answered",
+      "question": "Koppelen we een scorepunt aan een criterium als het examen een begrip of model zelf in de context uitlegt (bijvoorbeeld de dekkingsgraad of de inkomenstoets) en de gevraagde prestatie een mechanisme of berekening uit de syllabus is?",
+      "effective_answer": "Optie 1: de prestatie telt. Koppelen aan het criterium waarvan het scorepunt de prestatie (mechanisme, berekening, analyse) vraagt, ook als het begrip of model alleen in het examen staat (bijv. dekkingsgraad, inkomenstoets, lumpsum); het begrip uit de context gaat in de notitie.",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2025-tv1-q5",
+        "vwo-2025-tv1-q9",
+        "vwo-2025-tv1-q10",
+        "vwo-2025-tv1-q11",
+        "vwo-2025-tv1-q16",
+        "vwo-2025-tv1-q29",
+        "vwo-2025-tv2-q13",
+        "vwo-2025-tv2-q14",
+        "vwo-2025-tv2-q17",
+        "vwo-2025-tv2-q28",
+        "vwo-2025-tv2-q29",
+        "vwo-2026-tv1-q22",
+        "vwo-2026-tv1-q25",
+        "vwo-2026-tv1-q26"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-084",
+      "status": "answered",
+      "question": "Hoe koppelen we scorepunten waarvan de prestatie zelf geen eindterm heeft, maar wel lijkt op een criterium (een andere elasticiteit, de soort variabele kosten)?",
+      "effective_answer": "Analoog koppelen (antwoord docent: 'Dit is een variant van elasticiteiten en eigenlijk een impliciete toepassing ervan'). 2026-I v9 (rente-elasticiteit van de geldvraag) koppelen aan het meest verwante elasticiteitscriterium (D1.5-D1.9, voorgesteld D1.5); 2025-II v1 (degressief/proportioneel/progressief variabele kosten) koppelen aan het meest verwante kostencriterium (D1.16/D1.17). Notitie 'analoog: geen eigen eindterm'. Bindt exam-judge, mapping-verifier, exporter.",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2026-tv1-q9",
+        "vwo-2025-tv2-q1"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-085",
+      "status": "answered",
+      "question": "Hoe koppelen we scorepunten die alleen een algemene rekenstap belonen (procentuele verandering, een uitkomst omrekenen) zonder eigen economische prestatie?",
+      "effective_answer": "Optie 1: koppelen aan het criterium van de grootheid die berekend wordt als die er is (TCK aan D1.16, prijs uit het evenwicht aan D2.2/D1.24, wisselkoers aan I3.8); alleen de zuivere rekenstap (procentuele verandering, omrekenen) niet koppelen, met de notitie 'vaardigheid uit domein A (geen criteria)'.",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2025-tv1-q14",
+        "vwo-2025-tv1-q27",
+        "vwo-2026-tv1-q3",
+        "vwo-2026-tv1-q19",
+        "vwo-2025-tv2-q13"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-086",
+      "status": "answered",
+      "question": "Hoe koppelen we een scorepunt dat gelijkwaardig meerdere criteria toetst, of waarvan de alternatieve antwoordroutes onder verschillende criteria vallen?",
+      "effective_answer": "Optie 1: een criterium per scorepunt (het element met het meeste gewicht, of de eerste route in het correctievoorschrift), de andere criteria als 'raakt ook' (0 punten).",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2025-tv1-q5",
+        "vwo-2025-tv1-q10",
+        "vwo-2025-tv1-q19",
+        "vwo-2025-tv2-q3",
+        "vwo-2025-tv2-q13",
+        "vwo-2025-tv2-q16",
+        "vwo-2025-tv2-q20",
+        "vwo-2025-tv2-q26",
+        "vwo-2026-tv1-q22",
+        "vwo-2026-tv1-q23"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-087",
+      "status": "answered",
+      "question": "Welk Bloom-niveau krijgt een scorepunt bij een examenvraag met 'leg uit', 'motiveer', 'beargumenteer' of 'geef een verklaring'?",
+      "effective_answer": "Optie 1: regel van economie-063 ook voor examens: 'leg uit / motiveer / beargumenteer / geef een verklaring' = begrijpen als de conclusie in de vraag staat; toepassen als de leerling de uitkomst zelf met gegevens of een model bepaalt; 'Analyseer' blijft analyseren. Bindt exam-judge, mapping-verifier, item-labeller.",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-088",
+      "status": "answered",
+      "question": "Welk Bloom-niveau krijgen teken-, arceer- en 'toon met een berekening aan'-vragen in het examen?",
+      "effective_answer": "Optie 3: arceren en 'toon met een berekening aan' op begrijpen; tekenen (ook een verschuiving uit een gegeven oorzaak, 2025-I v19, 2026-I v13) op toepassen. Bindt exam-judge, mapping-verifier, item-labeller.",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2025-tv1-q13",
+        "vwo-2025-tv1-q19",
+        "vwo-2025-tv2-q4",
+        "vwo-2025-tv2-q5",
+        "vwo-2025-tv2-q19",
+        "vwo-2025-tv2-q28",
+        "vwo-2026-tv1-q4",
+        "vwo-2026-tv1-q13"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-089",
+      "status": "answered",
+      "question": "Mogen de volgende termen uit de examens bij het koppelen gelijkstaan aan de term in de syllabus of het criterium (woordenlijst voor alle examens)?",
+      "effective_answer": "Optie 1: alle nieuwe paren vastleggen voor alle examens (zonder scope) en de lesbriefparen 'ruilen over de tijd' = 'intertemporele ruil', 'schijventarief' = 'tarieftabel', 'adverse selection' = 'averechtse selectie' ook voor de examens laten gelden.",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "vwo-2025-tv1-q13",
+        "vwo-2025-tv1-q21",
+        "vwo-2025-tv1-q24",
+        "vwo-2025-tv1-q27",
+        "vwo-2025-tv2-q6",
+        "vwo-2025-tv2-q7",
+        "vwo-2025-tv2-q24",
+        "vwo-2025-tv2-q28",
+        "vwo-2026-tv1-q2",
+        "vwo-2026-tv1-q5",
+        "vwo-2026-tv1-q22"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-090",
+      "status": "answered",
+      "question": "Tellen 'Bron 1' en 'Matrix 1' in de tekst van opgave 4 van 2025-II als informatiebronnen van die vragen?",
+      "effective_answer": "Optie 2: nee, 'Bron 1' en 'Matrix 1' in 2025-II opgave 4 zijn opgavetekst; geen informatiebronnen (sources blijft leeg); beoordelaars citeren ze als opgavetekst.",
+      "provisional": false,
+      "applies_to": [
+        "exam-ingest",
+        "exam-judge",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2025-tv2-q17",
+        "vwo-2025-tv2-q18",
+        "vwo-2025-tv2-q19",
+        "vwo-2025-tv2-q20",
+        "vwo-2025-tv2-q21"
+      ],
+      "scope": "vwo-2025-tv2"
+    },
+    {
+      "id": "economie-091",
+      "status": "answered",
+      "question": "De uitwerkbijlage van 2025-I ontbreekt in de invoer: koppelen we de teken- en arceervragen op de vraag- en correctietekst, of voegt u het bestand nog toe?",
+      "effective_answer": "Optie 1: doorgaan op vraag- en correctietekst met de notitie 'uitwerkbijlage niet in de invoer' (2025-I v13, v19); het bestand vw-1022-a-25-1-u.pdf later toevoegen.",
+      "provisional": false,
+      "applies_to": [
+        "exam-ingest",
+        "exam-judge",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2025-tv1-q13",
+        "vwo-2025-tv1-q19"
+      ],
+      "scope": "vwo-2025-tv1"
+    },
+    {
+      "id": "economie-092",
+      "status": "answered",
+      "question": "Koppelen we examenpunten over contante waarde (disconteren van een toekomstig bedrag) analoog aan het spaarcriterium met samengestelde interest, of telt contante waarde voor de examens als 'buiten huidige syllabus'?",
+      "effective_answer": "Analoog koppelen aan E1.2-01-c met de notitie 'analoog: contante waarde, geen eigen eindterm' (zoals nu, lijn van economie-084)",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2025-tv1-q9",
+        "vwo-2025-tv1-q11"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-093",
+      "status": "answered",
+      "question": "Welk Bloom-niveau krijgen de punten van een 'leg uit of / leg uit welk effect / leidt X tot meer of minder? Leg uit'-vraag met twee scorepunten: toepassen voor beide punten, of toepassen alleen voor het punt dat de conclusie draagt en begrijpen voor de mechanismestap? En blijven classificatievragen met open conclusie ('Is dit een collectief goed?', 'stroom of voorraad?', 'is er sprake van verzonken kosten?') op begrijpen?",
+      "effective_answer": "Per scorepunt: het punt dat de (open) conclusie draagt = toepassen, mechanismestappen = begrijpen (zoals 22 §3 voor Analyseer-vragen); classificatievragen blijven begrijpen",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2025-tv1-q2",
+        "vwo-2025-tv1-q20",
+        "vwo-2025-tv1-q23",
+        "vwo-2025-tv1-q24",
+        "vwo-2025-tv2-q16",
+        "vwo-2026-tv1-q6",
+        "vwo-2026-tv1-q14",
+        "vwo-2026-tv1-q24",
+        "vwo-2026-tv1-q25",
+        "vwo-2026-tv1-q29"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-094",
+      "status": "answered",
+      "question": "Welk Bloom-niveau krijgt een 'noem' of 'geef aan' waarvan het antwoord eerst met gegevens bepaald moet worden (Nash-evenwichten uit een matrix, de speluitkomst uit een spelboom, de evenwichtsrente uit een grafiek)?",
+      "effective_answer": "Toepassen als het genoemde antwoord met een geleerde procedure uit gegevens van de vraag bepaald moet worden; onthouden alleen bij een feit of begrip zonder gegevens",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2025-tv1-q24",
+        "vwo-2025-tv1-q28",
+        "vwo-2026-tv1-q5"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-095",
+      "status": "answered",
+      "question": "Hoe koppelen we scorepunten die vragen dat meer concurrentie (marktwerking, vergelijkingssites, meer aanbieders) aanbieders dwingt efficiënter te werken of kosten en prijzen te verlagen?",
+      "effective_answer": "Alleen het prijseffect van minder marktmacht koppelen (D2.1-01-d); kostenefficiëntie door concurrentiedruk blijft 'buiten huidige syllabus'",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2025-tv1-q5",
+        "vwo-2025-tv1-q10",
+        "vwo-2025-tv2-q14"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-096",
+      "status": "answered",
+      "question": "Mag een scorepunt een reken- of tussenstap vragen die bij een in de order uitgesloten succescriterium hoort, als die stap de invoer is voor een wel gekozen criterium (bijv. gemiddeld tarief berekenen om progressief/degressief te bepalen, inflatie uit de cpi berekenen voor koopkracht)?",
+      "effective_answer": "1: ja, als invoerstap; het punt hoort bij het gekozen criterium",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "planner",
+        "verifier"
+      ],
+      "affects_units": null,
+      "scope": null
+    },
+    {
+      "id": "economie-097",
+      "status": "answered",
+      "question": "Hoe tellen we stappen in de blueprint, en wie beslist als beide labellers minder stappen tellen dan gepland?",
+      "effective_answer": "1: de planner telt bij T2 al volgens de knopdefinitie (parallelle delen = 1 stap); bij T5 gelden de labels en gaat een afwijking naar de verantwoording",
+      "provisional": false,
+      "applies_to": [
+        "item-labeller",
+        "planner",
+        "verifier"
+      ],
+      "affects_units": null,
+      "scope": null
+    },
+    {
+      "id": "economie-098",
+      "status": "answered",
+      "question": "Mag de schrijver een tussenstap noemen (om afronding of de basis eenduidig te maken) als de order route 'zelf vinden' vraagt?",
+      "effective_answer": "1: nee; geef een algemene regel ('rond tussenuitkomsten af op één decimaal', 'ga uit van het belastbaar inkomen') zonder de stap te noemen",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "item-labeller"
+      ],
+      "affects_units": null,
+      "scope": null
+    },
+    {
+      "id": "economie-099",
+      "status": "answered",
+      "question": "Welke SOLO-waarde geldt als de planner een vraag multistructureel plant, maar de labellers volgens de knopdefinitie relationeel kiezen omdat de vraag gegevens uit twee bronnen of uit een eerdere vraag verbindt?",
+      "effective_answer": "1: de planner past de SOLO-definitie al bij T2 toe (meerdere bronnen of een eerdere uitkomst = relationeel); bij T5 gelden de labels en gaat een afwijking naar de verantwoording",
+      "provisional": false,
+      "applies_to": [
+        "item-labeller",
+        "planner",
+        "verifier"
+      ],
+      "affects_units": null,
+      "scope": null
+    },
+    {
+      "id": "economie-100",
+      "status": "open",
+      "question": "Welk patroon telt bij de gerealiseerde aandelen (34_realized.json) als de verifier bij V4 een ander patroon vaststelt dan de labellers (na R)?",
+      "effective_answer": "1",
+      "provisional": true,
+      "applies_to": [
+        "item-labeller",
+        "planner",
+        "verifier"
+      ],
+      "affects_units": null,
+      "scope": null
+    },
+    {
+      "id": "economie-101",
+      "status": "open",
+      "question": "Telt de knop noise als ruis wanneer de intro of een gebruikte informatiebron gegevens bevat die deze vraag niet gebruikt, maar een andere vraag van de opgave wel (of die keuzemogelijkheden van een andere vraag zijn)?",
+      "effective_answer": "Nee: alleen gegevens die geen enkele vraag van de opgave gebruikt, of ruis in de eigen lead/taak of in een bron die de vraag gebruikt",
+      "provisional": true,
+      "applies_to": [
+        "planner",
+        "item-labeller",
+        "verifier"
+      ],
+      "affects_units": [
+        "O1-V3",
+        "O2-V6",
+        "O4-V15"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-102",
+      "status": "open",
+      "question": "Telt een begrip uit de syllabus dat de opgave (opnieuw of met een eigen definitie) uitlegt, zoals 'In deze opgave is de grijze druk …', als new_concept ja?",
+      "effective_answer": "Nee: new_concept ja alleen voor een begrip buiten de syllabus dat in de vraag of bron wordt uitgelegd; de planner kiest daar zulke begrippen voor",
+      "provisional": true,
+      "applies_to": [
+        "planner",
+        "generator",
+        "item-labeller",
+        "verifier"
+      ],
+      "affects_units": [
+        "O1-V3",
+        "O3-V12"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-103",
+      "status": "open",
+      "question": "Wie beslist over new_concept als beide labellers 'nee' kiezen bij een begrip dat in geen succescriterium staat, dat de opgave omschrijft en dat de leerling in het antwoord moet toepassen (ook als alleen de rekenregel nodig is)?",
+      "effective_answer": "Een R-labeller beslist met de knopdefinitie zodra de verifier een V5-oordeel geeft dat tegen beide labellers ingaat",
+      "provisional": true,
+      "applies_to": [
+        "item-labeller",
+        "verifier",
+        "planner"
+      ],
+      "affects_units": [
+        "O3-V12"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-104",
+      "status": "answered",
+      "question": "Welke syllabusvermelding krijgen de tien examens van 2021 tot en met 2024 in de examenbank, nu ze allemaal geschreven zijn vóór de syllabus 2026 waaraan ze gekoppeld worden?",
+      "effective_answer": "Per examen het examenjaar noemen ('geschreven voor de CE-syllabus economie vwo <jaar>'), gekoppeld aan syllabus 2026 versie 2, met de opmerking dat de verschillen niet tegen de oude syllabus zijn nagelopen en dat 2021-2022 in het macrodeel een ouder model gebruiken",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2021-tv1",
+        "vwo-2021-tv2",
+        "vwo-2021-tv3",
+        "vwo-2022-tv1",
+        "vwo-2022-tv2",
+        "vwo-2022-tv3",
+        "vwo-2023-tv1",
+        "vwo-2023-tv2",
+        "vwo-2024-tv1",
+        "vwo-2024-tv2"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-105",
+      "status": "answered",
+      "question": "Hoe koppelen we scorepunten uit de examens van 2021 en 2022 die een model of begrip toetsen dat de syllabus 2026 niet (meer) noemt, zoals de verkeersvergelijking van Fisher, het prijspeilmodel met geaggregeerde vraag en aanbod, de conjunctuurklok en de armen van de Europese begrotingsregels?",
+      "effective_answer": "Prestatie telt: koppelen als het gevraagde mechanisme in een huidig criterium staat (bijv. hogere inflatieverwachting duwt het aanbod omhoog = I4.4, consumentenvertrouwen = I4.2, meer geld via lagere rente naar meer bestedingen = I3.5), met de notitie 'ouder model in examen'; buiten huidige syllabus als het punt het oude model zelf vraagt (rekenen met MV = PT, omloopsnelheid, de armen van de begrotingsregels, achterlopende indicator)",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2021-tv2-q16",
+        "vwo-2021-tv2-q19",
+        "vwo-2021-tv2-q20",
+        "vwo-2022-tv2-q23",
+        "vwo-2022-tv3-q11",
+        "vwo-2022-tv3-q12",
+        "vwo-2022-tv3-q17",
+        "vwo-2022-tv3-q27",
+        "vwo-2022-tv3-q28",
+        "vwo-2022-tv3-q29",
+        "vwo-2022-tv3-q30"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-106",
+      "status": "answered",
+      "question": "Aan welk criterium koppelen we de opgave over overbevissing (een visgrond waar iedereen mag vissen), nu de syllabus dit niet als eigen begrip noemt?",
+      "effective_answer": "Het overbevissingsmechanisme (individueel tegenover collectief belang) aan F2.2, de heffing en het quotum als middel om het effect te internaliseren aan F2.4; notitie 'analoog: gemeenschappelijke hulpbron'",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2023-tv1-q16",
+        "vwo-2023-tv1-q17",
+        "vwo-2023-tv1-q18",
+        "vwo-2023-tv1-q19"
+      ],
+      "scope": "vwo-2023-tv1"
+    },
+    {
+      "id": "economie-107",
+      "status": "answered",
+      "question": "Koppelen we vragen waarvan de gegevens of het antwoord alleen in een figuur, tabel of uitwerkbijlage als afbeelding staan op de vraag- en correctietekst, of krijgen de beoordelaars daarvoor de pagina als plaatje?",
+      "effective_answer": "Op vraag- en correctietekst koppelen (het correctievoorschrift beschrijft het antwoord meestal in woorden); alleen voor de zes teken- en arceervragen en voor tabellen zonder getallen in de tekst de pagina als plaatje meegeven; notitie 'figuur alleen als afbeelding'",
+      "provisional": false,
+      "applies_to": [
+        "exam-ingest",
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2021-tv3-q16",
+        "vwo-2023-tv2-q9",
+        "vwo-2023-tv2-q23",
+        "vwo-2024-tv1-q4",
+        "vwo-2024-tv1-q21",
+        "vwo-2024-tv2-q15",
+        "vwo-2024-tv2-q20"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-108",
+      "status": "answered",
+      "question": "Mogen de volgende termen uit de examens 2021-2024 bij het koppelen gelijkstaan aan de term in de syllabus of het criterium (woordenlijst voor alle examens)?",
+      "effective_answer": "Alle paren vastleggen voor alle examens (zonder scope), 'loonquote' en 'devaluatie' met de opmerking 'alleen als zoekterm, niet gelijk in betekenis'",
+      "provisional": false,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier"
+      ],
+      "affects_units": [
+        "vwo-2021-tv1-q9",
+        "vwo-2021-tv1-q19",
+        "vwo-2021-tv1-q20",
+        "vwo-2021-tv1-q22",
+        "vwo-2021-tv1-q25",
+        "vwo-2021-tv3-q21",
+        "vwo-2021-tv3-q22",
+        "vwo-2021-tv3-q23",
+        "vwo-2021-tv3-q24",
+        "vwo-2021-tv3-q25",
+        "vwo-2022-tv1-q14",
+        "vwo-2022-tv1-q15",
+        "vwo-2022-tv1-q16",
+        "vwo-2022-tv1-q17",
+        "vwo-2022-tv1-q18",
+        "vwo-2022-tv1-q19",
+        "vwo-2022-tv3-q11",
+        "vwo-2022-tv3-q12",
+        "vwo-2022-tv3-q13",
+        "vwo-2022-tv3-q29",
+        "vwo-2022-tv3-q30",
+        "vwo-2023-tv1-q1",
+        "vwo-2023-tv2-q16",
+        "vwo-2024-tv1-q4"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-109",
+      "status": "open",
+      "question": "Welk Bloom-niveau krijgt een scorepunt bij een examenvraag met 'Onderbouw' (de stelling, de conclusie, de bewering)?",
+      "effective_answer": "Optie 1: 'Onderbouw de conclusie' vraagt hetzelfde als 'beargumenteer' met een gegeven conclusie. Zo krijgen punten van dezelfde vraag ook hetzelfde niveau.",
+      "provisional": true,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2021-tv2-q15",
+        "vwo-2021-tv3-q14"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-110",
+      "status": "open",
+      "question": "Koppelen we scorepunten die uitleggen hoe een depreciatie of appreciatie de rente- en aflossingslasten van schulden in vreemde valuta verandert (en wat dat betekent voor winst, investeringen of overheidsgaranties)?",
+      "effective_answer": "Optie 1: het omrekenen van de schuld naar eigen valuta is de kern. De notitie laat zien dat het criterium hier analoog wordt gebruikt.",
+      "provisional": true,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2021-tv2-q11",
+        "vwo-2021-tv2-q12",
+        "vwo-2021-tv2-q15"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-111",
+      "status": "open",
+      "question": "Koppelen we scorepunten over wat de premie van een pensioen in een kapitaaldekkingsstelsel bepaalt (rendement/rente, levensverwachting en uitkeringsduur, opbouwduur) aan bestaande criteria, of zijn ze buiten huidige syllabus?",
+      "effective_answer": "Optie 1: de factoren werken via het vermogen dat een deelnemer zelf opbouwt (E2.1-02-b) en via de samengestelde interest (E1.2-01-c). Een vaste keuze maakt het puntengewicht vergelijkbaar tussen examens.",
+      "provisional": true,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2021-tv1-q11",
+        "vwo-2021-tv1-q14",
+        "vwo-2021-tv3-q6",
+        "vwo-2021-tv3-q8"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-112",
+      "status": "open",
+      "question": "Welk Bloom-niveau krijgt een 'Toon met een berekening aan óf …'-vraag, waarbij de uitkomst niet in de vraag staat (2022-II v5: 'Toon met een berekening aan of het armoedeprobleem … wordt verminderd')?",
+      "effective_answer": "Optie 1: de leerling bepaalt de uitkomst zelf; dat is het onderscheid dat 087 en 093 al maken.",
+      "provisional": true,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2022-tv2-q5"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-113",
+      "status": "open",
+      "question": "Welk Bloom-niveau krijgt een examenpunt waarin de leerling uit voorwaarden of opties die in de context staan, kiest welke het probleem vermindert ('leg uit welke voorwaarde', 'geef aan welke voorwaarde')?",
+      "effective_answer": "Optie 1: de conclusie staat niet in de vraag en de leerling moet het mechanisme op de context toepassen; dat is de lijn van economie-087/093.",
+      "provisional": true,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "item-labeller"
+      ],
+      "affects_units": [
+        "vwo-2023-tv1-q12",
+        "vwo-2023-tv1-q13",
+        "vwo-2023-tv1-q14"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-114",
+      "status": "open",
+      "question": "Hoe koppelen we examenpunten die een oorzaak van (een verandering van) de prijselasticiteit van de vraag vragen, zoals meer welvaart of het verdwijnen van concurrenten waardoor de vraag minder prijselastisch wordt?",
+      "effective_answer": "Optie 1: economie-084 koppelt varianten van elasticiteiten al analoog; zo blijft het punt in de examenbank zichtbaar.",
+      "provisional": true,
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "vwo-2024-tv1-q23",
+        "vwo-2023-tv1-q3"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-115",
+      "status": "answered",
+      "question": "Nemen we het mechanisme 'causale keten met tussenschakels doortrekken' op als vakmechanisme voor economie?",
+      "effective_answer": "opnemen als vakmechanisme",
+      "provisional": false,
+      "applies_to": [
+        "mechanisms"
+      ],
+      "affects_units": null,
+      "scope": null
+    },
+    {
+      "id": "economie-116",
+      "status": "answered",
+      "question": "Nemen we het mechanisme 'begrip toetsen aan de voorwaarden in de situatie' op als vakmechanisme voor economie?",
+      "effective_answer": "opnemen als vakmechanisme",
+      "provisional": false,
+      "applies_to": [
+        "mechanisms"
+      ],
+      "affects_units": null,
+      "scope": null
+    },
+    {
+      "id": "economie-117",
+      "status": "answered",
+      "question": "Nemen we het mechanisme 'het model op de context leggen' op als vakmechanisme voor economie?",
+      "effective_answer": "opnemen als vakmechanisme",
+      "provisional": false,
+      "applies_to": [
+        "mechanisms"
+      ],
+      "affects_units": null,
+      "scope": null
+    },
+    {
+      "id": "economie-118",
+      "status": "answered",
+      "question": "Wat doen we met drie losse mechanismevoorstellen van elk één vraag?",
+      "effective_answer": "onder veranderde voorwaarde doorrekenen",
+      "provisional": false,
+      "applies_to": [
+        "mechanisms"
+      ],
+      "affects_units": null,
+      "scope": null
+    },
+    {
+      "id": "economie-119",
+      "status": "answered",
+      "question": "Op welk Bloom-niveau staat het werkwoord 'verwerken' (een heffing of subsidie verwerken in de aanbodlijn of aanbodfunctie)?",
+      "effective_answer": "toepassen (akkoord docent 2026-12-01 op voorstel bij feedback D1.13; 'verwerken' = een heffing of subsidie in de aanbodlijn of aanbodfunctie verwerken)",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "student-language",
+        "verifier",
+        "exam-judge",
+        "mapping-judge",
+        "exercise-judge"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "scope": null
+    },
+    {
+      "id": "economie-120",
+      "status": "answered",
+      "question": "Wat valt onder 'structurele werkloosheid': alle niet-conjuncturele werkloosheid (frictie, mismatch én institutionele oorzaken zoals minimumloon en uitkeringen), of alleen langdurige mismatch, met frictie als aparte soort?",
+      "effective_answer": "Indeling collega's (feedback 2026-12-01, akkoord docent): structurele werkloosheid = alle niet-conjuncturele werkloosheid, met als soorten frictiewerkloosheid, seizoenswerkloosheid, kwantitatieve structurele werkloosheid en kwalitatieve structurele werkloosheid. Mismatch en institutionele werkloosheid zijn geen aparte soorten meer; institutionele oorzaken (zoals minimumloon en uitkeringen) blijven als oorzaken genoemd waar de eindterm dat vraagt. Geldt overal gelijk: H5.2, H5.3 en I1.2.",
+      "provisional": false,
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "H5.2",
+        "H5.3",
+        "I1.2",
+        "I4.5"
+      ],
+      "scope": null
+    }
+  ]
+}

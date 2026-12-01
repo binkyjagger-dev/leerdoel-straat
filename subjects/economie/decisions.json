@@ -333,7 +333,7 @@
         "I1.2",
         "I4.5"
       ],
-      "status": "answered",
+      "status": "superseded",
       "answer": "Breed: structureel = alle niet-conjuncturele werkloosheid, met frictie, mismatch en institutionele oorzaken als vormen. Dat volgt de letterlijke tekst van H5.2 en sluit aan op natuurlijke werkloosheid in I1.2.",
       "answered_by": "Martijn",
       "answered_at": "2026-10-12T20:34:09Z",
@@ -3637,6 +3637,65 @@
       "raised_by": "ingest",
       "supersedes": null,
       "scope": null
+    },
+    {
+      "id": "economie-119",
+      "question": "Op welk Bloom-niveau staat het werkwoord 'verwerken' (een heffing of subsidie verwerken in de aanbodlijn of aanbodfunctie)?",
+      "context": "Feedback collega (ROED) op D1.13-01, 2026-12-01: 'Is bepalen het juiste werkwoord of zit het meer in verwerken?'. 'verwerken' staat niet in de werkwoordentabel; het is een procedure op gegeven gegevens (aanbodfunctie aanpassen, lijn verschuiven).",
+      "options": [
+        "toepassen",
+        "begrijpen"
+      ],
+      "proposed": "toepassen",
+      "impact": "low",
+      "applies_to": [
+        "generator",
+        "student-language",
+        "verifier",
+        "exam-judge",
+        "mapping-judge",
+        "exercise-judge"
+      ],
+      "affects_units": [
+        "*"
+      ],
+      "status": "answered",
+      "answer": "toepassen (akkoord docent 2026-12-01 op voorstel bij feedback D1.13; 'verwerken' = een heffing of subsidie in de aanbodlijn of aanbodfunctie verwerken)",
+      "answered_by": "user",
+      "answered_at": "2026-12-01T15:07:18Z",
+      "source_run": "20261201-1700-economie-vwo-2026-rev3",
+      "raised_by": "intake",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-120",
+      "question": "Wat valt onder 'structurele werkloosheid': alle niet-conjuncturele werkloosheid (frictie, mismatch én institutionele oorzaken zoals minimumloon en uitkeringen), of alleen langdurige mismatch, met frictie als aparte soort?",
+      "context": "De syllabus is hier niet eenduidig: H5.2 zegt 'Structurele werkloosheid, waaronder frictiewerkloosheid', H5.3 spreekt van 'structurele en frictiewerkloosheid' als twee, en I1.2 definieert natuurlijke werkloosheid als structurele werkloosheid bij potentiële productie. Run 1 definieerde structureel in H5.2 als 'langdurige mismatch' en noemde in H5.3 ook institutionele oorzaken structureel; de controleur markeerde dat als inconsistent. Raakt 4 eindtermen en de juistheid van de criteria.",
+      "options": [
+        "Breed: structureel = alle niet-conjuncturele werkloosheid, met frictie, mismatch en institutionele oorzaken als vormen (volgt H5.2 en I1.2)",
+        "Smal: structureel = mismatch (kwalitatief/regionaal); frictie en institutionele werkloosheid apart",
+        "Breed in H5.2/I1.2, maar in H5.3 frictie apart behandelen zoals de kop doet"
+      ],
+      "proposed": "Breed: structureel = alle niet-conjuncturele werkloosheid, met frictie, mismatch en institutionele oorzaken als vormen. Dat volgt de letterlijke tekst van H5.2 en sluit aan op natuurlijke werkloosheid in I1.2.",
+      "impact": "medium",
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "H5.2",
+        "H5.3",
+        "I1.2",
+        "I4.5"
+      ],
+      "status": "answered",
+      "answer": "Indeling collega's (feedback 2026-12-01, akkoord docent): structurele werkloosheid = alle niet-conjuncturele werkloosheid, met als soorten frictiewerkloosheid, seizoenswerkloosheid, kwantitatieve structurele werkloosheid en kwalitatieve structurele werkloosheid. Mismatch en institutionele werkloosheid zijn geen aparte soorten meer; institutionele oorzaken (zoals minimumloon en uitkeringen) blijven als oorzaken genoemd waar de eindterm dat vraagt. Geldt overal gelijk: H5.2, H5.3 en I1.2.",
+      "answered_by": "user",
+      "answered_at": "2026-12-01T15:07:19Z",
+      "source_run": "20261201-1700-economie-vwo-2026-rev3",
+      "raised_by": "intake",
+      "supersedes": "economie-011"
     }
   ]
 }

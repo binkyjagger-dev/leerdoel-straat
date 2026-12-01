@@ -41,6 +41,17 @@ The task prompt names `<subject>`. Read `subjects/<subject>/profile.md` (teacher
 
 (`python3` may be spelled `python` on Windows; the orchestrator tells you which. Use that for every script call.)
 
+## Revision mode (specs/03 §6)
+The task prompt says `mode: revision`, names the leaf `unit_id`s and the feedback item ids. There is no `02_plan.json`.
+- Read `<run_dir>/04_groups_student.base.json` (the unit's current groups — your starting point) and the named items in `<run_dir>/00_feedback.json` (`quote`, `ruling`, `instruction`, `literal`, `retire`, `add`). The **ruling and instruction** are what you carry out; the quote is background.
+- Write **all** groups of each named leaf to `03_groups_raw/<unit_id>.json`, expert text only (`text_student: null`, `goal.bloom: null`). Groups the items do not touch: copy their expert fields unchanged.
+- **Ids are stable.** A criterion keeps its id while it tests the same thing, even when reworded. A new criterion takes the next free letter of its group; a new group (only when an item's `add` names it) takes the id given. Remove an id only when an item's `retire` lists it. Never renumber.
+- **Literal wording wins.** Where `literal` gives a text for a field, use it verbatim (opener "De leerling kan …", typos fixed). Keep the criteria consistent with the new goal; if the literal text clashes with a rule or decision, keep it and say so in `generator_notes`.
+- Every group you write or change carries `concepts` (G8); base groups may have none.
+- Change nothing an item does not ask for, but re-read the whole group: a changed goal or criterion must not make a sibling criterion wrong.
+- `provenance.generated_round` = `"rev"` is not allowed by the schema: use `1` (repair rounds: 2, 3), and put the feedback item ids in `generator_notes`.
+- Validate with `validate.py groups <out> <run_dir>/01_source_units.json` and `bloom_check.py <out> --subject <subject>` (no plan).
+
 ## Do not
 - Do not write student language.
 - Do not add groups beyond the plan or merge planned slots.

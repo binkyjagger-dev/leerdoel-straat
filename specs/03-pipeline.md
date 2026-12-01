@@ -146,7 +146,68 @@ groups stay in the CSV with `status = rejected` so the teacher sees them.
 }
 ```
 
-## 5. Portability to a product (later)
+## 6. Revision from teacher feedback (decided 2026-12-01)
+
+**Why.** Colleagues review a finished run and send remarks on named goals. By
+then the criterion ids are keys elsewhere (exam bank links, koppel runs,
+misconception cards, toetsbank), so a fresh `/generate` — which renumbers
+everything — is the wrong tool. A revision run changes only the groups the
+feedback names, keeps every id it can, and lists what the change touches
+downstream. Invoked as `/generate --revise <base_run> --feedback <file> --subject <s>`.
+
+**Files** (`R` = the new run folder, `run.json` has `mode: "revision"`, `base_run`):
+
+| File | Written by | Content |
+|---|---|---|
+| `01_source_units.json` | `revise.py prepare` | copy of the base run's |
+| `04_groups_student.base.json` | `revise.py prepare` | copy of the base run's groups, never edited |
+| `00_feedback.json` | orchestrator (transcription only) | one item per remark: literal quote, author, targets, proposal, the teacher's ruling — schema `feedback.schema.json` |
+| `03_groups_raw/<unit_id>.json` | generator (revision mode) | **all** groups of a revised unit, expert text |
+| `03_groups_raw.json`, `redo_student.rev.json` | `revise.py merge` | base expert text for untouched units + revised units; the changed group ids |
+| `04_groups_student.json` | student-language (changed ids only; rest copied from base) | as in any run |
+| `05_revision_meaning.json` | verifier | per criterion of a changed group: `same` (rewording) or `changed` (tests something else) |
+| `output/revisie_verwerking.md`, `output/revisie_gevolgen.md` | `revise.py report`, `revise.py ripple` | per item before/after; downstream uses of changed/new/retired criteria |
+
+**Steps.**
+1. *Prepare* (`revise.py prepare <base_run> R --subject s`): copies, `run.json`, decisions snapshot, effective verb table.
+2. *Transcribe and read back* — the human checkpoint of a revision run (replaces the intake). The orchestrator
+   reads the feedback file, transcribes every remark literally into `00_feedback.json` with the
+   target ids it found and a proposal, and reads the list back to the teacher before anything is
+   written. It also searches the base run for **other groups that use the same term or rule** (a
+   remark on one group may contradict a decision several groups follow) and puts those to the
+   teacher as well. Rulings go into the item (`ruling`, plus `targets` when the teacher widens the scope); a
+   ruling that changes a rule for the subject (a new verb level, superseding an answered decision)
+   is recorded through `decisions.py` and referenced by id. Nothing else writes `00_feedback.json`.
+3. *Revise* — agent `generator` in revision mode, one call per subdomein that has items, with the
+   item ids. It reads the unit's base groups and the items and writes all groups of the unit:
+   - **ids are stable.** A group or criterion keeps its id while it tests the same thing; a new
+     criterion takes the next free letter, a new group the next free number; an id is retired only when
+     the ruling says so, and a retired id is never reused. A group stays at 2–4 criteria (G2) — a
+     ruling that would need a fifth adds a group.
+   - **Literal text wins.** Where a colleague's wording is adopted, it is used verbatim (only the
+     opener normalised to "De leerling kan …" / "Ik kan …", typos fixed); a conflict with a rule
+     goes into `generator_notes`, not into a rewrite.
+   - Untouched groups of the unit are copied unchanged; revised groups carry `concepts` (G8).
+4. *Merge and validate* (`revise.py merge R`, then `validate.py groups` on the changed subset,
+   `bloom_check.py --write`). Then student-language for `redo_student.rev.json` only; a literal
+   student text from a ruling is used as is.
+5. *Check* (`revise.py check R`), deterministic:
+   - RV1 every group outside the revised units equals the base group.
+   - RV2 every base group id and criterion id is still present, unless retired by a ruling.
+   - RV3 new ids follow the conventions and reuse no retired id.
+   - RV4 every item with a ruling to change something has at least one changed target group.
+6. *Verify* — a fresh `verifier` on the changed groups and their unit siblings (J1–J9 as usual),
+   plus FB1: the group does what the ruling asked. It writes `05_revision_meaning.json`.
+   Repair loop as in §3 (max 2 rounds); `validate.py verification --partial`. Untouched groups
+   keep their base status.
+7. *Export* (`export.py R`), `revise.py report R`, `revise.py ripple R --subject s`.
+
+**Downstream is not rebound automatically.** The exam bank, koppel runs and kennis files stay bound
+to the base run. `revisie_gevolgen.md` lists, per criterion with meaning `changed`, `new` or
+`retired`, the exam links, koppel links and misconception cards that use it; the teacher decides per
+consumer whether to rebind and re-judge. A criterion with meaning `same` needs no re-judging.
+
+## 7. Portability to a product (later)
 
 What stays as-is when moving to the Agent SDK: `data/*.json`, `schemas/*.json`,
 `scripts/*.py`, the role prompts (body of each `.claude/agents/*.md`), the

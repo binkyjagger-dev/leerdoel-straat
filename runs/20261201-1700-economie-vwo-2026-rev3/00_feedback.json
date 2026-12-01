@@ -1,0 +1,228 @@
+{
+  "base_run": "20261012-2220-economie-vwo-2026-run2",
+  "subject": "economie",
+  "source_file": "input/feedback-economie/Kerndoelen mogelijke aanpassingen Domeinen H en I.docx",
+  "read_back_at": "2026-12-01",
+  "items": [
+    {
+      "fb_id": "fb-01",
+      "from": "ROED",
+      "quote": "D.1.3 Daar staat al in het leerdoel hoe men dit doet, wat niet nodig is bij het leerdoel.",
+      "targets": [
+        "D1.3-01"
+      ],
+      "kind": "instruction",
+      "literal": null,
+      "proposal": "De werkwijze ('door de hoeveelheden per prijs op te tellen') uit het leerdoel halen; criterium b noemt die al.",
+      "ruling": "Akkoord; alleen dit leerdoel en D1.11-01, geen algemene regel.",
+      "ruled_by": "docent",
+      "action": "change",
+      "instruction": "Goal only: drop the method clause ('door de gevraagde hoeveelheden per prijs op te tellen'); the goal states what the student can do, the criteria state how. Criteria unchanged."
+    },
+    {
+      "fb_id": "fb-02",
+      "from": "ROED",
+      "quote": "D.1.4A grafisch verloop afleiden is iets anders dan ook kunnen uitleggen. Het werkwoord in de vraag is te beperkt.",
+      "targets": [
+        "D1.4a-01"
+      ],
+      "kind": "instruction",
+      "literal": null,
+      "proposal": "Leerdoel: 'het verloop van de collectieve vraaglijn afleiden uit de betalingsbereidheden van alle vragers en uitleggen'.",
+      "ruling": "Akkoord.",
+      "ruled_by": "docent",
+      "action": "change",
+      "instruction": "Goal only: widen the verb so the goal covers both deriving the course of the collective demand curve from all buyers' willingness to pay and explaining it (criterion a explains). E.g. 'De leerling kan het verloop van de collectieve vraaglijn afleiden uit de betalingsbereidheden van alle vragers en dat verloop uitleggen.' Criteria unchanged."
+    },
+    {
+      "fb_id": "fb-03",
+      "from": "ROED",
+      "quote": "D1.5 en 1.7 Moet segmentelasticiteit in het leerdoel staan?",
+      "targets": [
+        "D1.5-01",
+        "D1.7-01"
+      ],
+      "kind": "question",
+      "literal": null,
+      "proposal": "Uit het leerdoel halen; in criterium b laten staan (de syllabus zegt 'alleen segmentelasticiteit').",
+      "ruling": "Akkoord.",
+      "ruled_by": "docent",
+      "action": "change",
+      "instruction": "Goal only, both groups: drop 'als segmentelasticiteit' from the goal. Keep 'segmentelasticiteit' in criterion b, which marks the syllabus limit. Criteria unchanged."
+    },
+    {
+      "fb_id": "fb-04",
+      "from": "ROED",
+      "quote": "D1.11-01 Daar staat al in het leerdoel hoe men dit doet, wat niet nodig is bij het leerdoel.",
+      "targets": [
+        "D1.11-01"
+      ],
+      "kind": "instruction",
+      "literal": null,
+      "proposal": "De werkwijze ('door … horizontaal op te tellen') uit het leerdoel halen.",
+      "ruling": "Akkoord; alleen dit leerdoel en D1.3-01, geen algemene regel.",
+      "ruled_by": "docent",
+      "action": "change",
+      "instruction": "Goal only: drop the method clause ('door de aangeboden hoeveelheden per prijs horizontaal op te tellen'). Criteria unchanged."
+    },
+    {
+      "fb_id": "fb-05",
+      "from": "ROED",
+      "quote": "D1.12 Ik mis het parallelle deel, staat niet in de syllabus, maar wordt bij de vraaglijn wel specifiek genoemd.",
+      "targets": [
+        "D1.12-01",
+        "D1.12-01-c"
+      ],
+      "kind": "instruction",
+      "literal": null,
+      "proposal": "In criterium c 'evenwijdig aan de oorspronkelijke lijn' toevoegen, zoals bij D1.4b-01-c.",
+      "ruling": "Gecontroleerd: 'evenwijdig'/'parallel' staat bij de aanbodlijn alleen in D1.13-01-b (heffing per product), niet bij de oorzaken van D1.12. Dus toevoegen zoals de collega aangeeft.",
+      "ruled_by": "docent",
+      "action": "change",
+      "instruction": "Mirror D1.4b-01 (demand side): goal says the collective supply curve shifts in parallel ('parallel verschuift'); criterion c draws the new collective supply curve 'evenwijdig aan de oorspronkelijke lijn, aan de juiste kant'. Same meaning otherwise. Note in generator_notes that this goes beyond the syllabus text on the teacher's ruling."
+    },
+    {
+      "fb_id": "fb-06",
+      "from": "ROED",
+      "quote": "D1.13 Is bepalen het juiste werkwoord of zit het meer in verwerken?",
+      "targets": [
+        "D1.13-01",
+        "D1.13-01-d"
+      ],
+      "kind": "question",
+      "literal": null,
+      "proposal": "Leerdoel en criterium d met 'verwerken' ('een heffing of subsidie verwerken in de aanbodlijn en de aanbodfunctie'), niveau toepassen.",
+      "ruling": "Akkoord.",
+      "ruled_by": "docent",
+      "decision_ids": [
+        "economie-119"
+      ],
+      "action": "change",
+      "instruction": "Goal and criterion d use the verb 'verwerken' (toepassen, economie-119): the goal becomes processing a levy or subsidy into the collective supply curve, in a graph and in the supply function; criterion d processes it into the supply function (bloom_verb 'verwerken'). See also fb-10 for this group."
+    },
+    {
+      "fb_id": "fb-07",
+      "from": "Duij",
+      "quote": "F1.4 Vervangen door: 'De leerling kan uitleggen wat het Nash-evenwicht inhoudt).",
+      "targets": [
+        "F1.4-01"
+      ],
+      "kind": "literal_text",
+      "literal": {
+        "F1.4-01": {
+          "goal_expert": "De leerling kan uitleggen wat het Nash-evenwicht inhoudt."
+        }
+      },
+      "proposal": "Tekst van de collega overnemen.",
+      "ruling": "Akkoord. F1.4-01-b ('bepalen of een uitkomst een Nash-evenwicht is') blijft onder F1.4 staan; geen koppelingen verhuizen. Het leerdoel komt dan op toepassen uit.",
+      "ruled_by": "docent",
+      "action": "change",
+      "instruction": "Goal_expert literal as given. Keep criteria a, b and c with their ids and meaning; adjust their wording only if the new goal makes them read oddly."
+    },
+    {
+      "fb_id": "fb-08",
+      "from": "Duij",
+      "quote": "F1.5 Vervangen door: 'De leerling kan bepalen of er sprake is van een gevangenendilemma en uitleggen waarom het Nash-evenwicht hier suboptimaal is.'",
+      "targets": [
+        "F1.5-01"
+      ],
+      "kind": "literal_text",
+      "literal": {
+        "F1.5-01": {
+          "goal_expert": "De leerling kan bepalen of er sprake is van een gevangenendilemma en uitleggen waarom het Nash-evenwicht hier suboptimaal is."
+        }
+      },
+      "proposal": "Tekst van de collega overnemen.",
+      "ruling": "Akkoord.",
+      "ruled_by": "docent",
+      "action": "change",
+      "instruction": "Goal_expert literal as given. Keep criteria a–d with their ids; criterion d (recognise a prisoner's dilemma) may be sharpened to 'bepalen of er sprake is van een gevangenendilemma' so it matches the goal, without changing what it tests."
+    },
+    {
+      "fb_id": "fb-09",
+      "from": "Duij",
+      "quote": "F1.6 Vervangen door: 'De leerling kan bepalen wat het Nash-evenwicht is (in zowel een simulataan als een sequentieel spel, in een gevangenendilemma of in een spel waar geen gevangenendilemma is.)'",
+      "targets": [
+        "F1.6-01"
+      ],
+      "kind": "literal_text",
+      "literal": {
+        "F1.6-01": {
+          "goal_expert": "De leerling kan bepalen wat het Nash-evenwicht is in een simultaan spel, in een gevangenendilemma of in een spel waar geen gevangenendilemma is."
+        }
+      },
+      "proposal": "F1.6-01 krijgt de tekst van de collega zonder 'sequentieel'; een nieuwe groep F1.6-02 gaat over het Nash-evenwicht in een sequentieel spel (G2: maximaal 4 criteria per groep).",
+      "ruling": "Nieuwe groep F1.6-02.",
+      "ruled_by": "docent",
+      "action": "change",
+      "add": [
+        "F1.6-02"
+      ],
+      "instruction": "F1.6-01: goal_expert literal as given (the colleague's text without the sequential game, typo 'simulataan' fixed); criteria a–d keep ids and meaning. New group F1.6-02: the student determines the Nash equilibrium of a sequential game (spelboom), by reasoning back from the end points (terugredeneren), including why the first mover's choice anticipates the other player's best response; 2–4 criteria, toepassen at most analyseren; distinct from F1.2-02 (drawing/reading a game tree) and F1.3-01 (classifying the kind of game). Use the colleague's wording 'De leerling kan bepalen wat het Nash-evenwicht is in een sequentieel spel …' for its goal. source_quote from the F1.6 unit text."
+    },
+    {
+      "fb_id": "fb-10",
+      "from": "onbekend",
+      "quote": "Leerdoel H4.6-03 · 3 van 3: 'Ik kan belastingen indelen naar wat belast wordt en de prijs inclusief belasting over de toegevoegde waarde (btw) en accijns berekenen' — Voorgestelde aanpassing: 'Ik kan belastingen indelen naar wat belast wordt en de prijs inclusief belasting over de toegevoegde waarde (btw) berekenen'",
+      "targets": [
+        "H4.6-03",
+        "H4.6-03-c",
+        "D1.13-01"
+      ],
+      "kind": "literal_text",
+      "literal": {
+        "H4.6-03": {
+          "goal_student": "Ik kan belastingen indelen naar wat belast wordt en de prijs inclusief belasting over de toegevoegde waarde (btw) berekenen"
+        }
+      },
+      "proposal": "Geen ander leerdoel laat de prijs inclusief accijns berekenen; D1.13-01 (heffing per product) is hetzelfde mechanisme.",
+      "ruling": "Via D1.13: leerdoel H4.6-03 en criterium c alleen over btw; D1.13-01 noemt in de leerlingtekst 'een heffing per product, zoals accijns'; in H4.6-03-a blijft accijns een voorbeeld van een indirecte belasting.",
+      "ruled_by": "docent",
+      "action": "change",
+      "instruction": "H4.6-03: goal (expert and student) about btw only, student goal literal as given; criterion c computes the consumer price from the price excluding btw and the btw percentage (no excise); criteria a, b, d unchanged (a keeps accijns as an example of an indirect tax). D1.13-01: make excise explicit as the example of a levy per product in the goal or in criterion c/d (expert and student text), so the excise duty stays covered."
+    },
+    {
+      "fb_id": "fb-11",
+      "from": "onbekend",
+      "quote": "Leerdoel H5.2-01: 'Ik kan werkloosheid in een context indelen als structurele werkloosheid (frictie, mismatch of institutioneel) of als conjuncturele werkloosheid.' — Voorgestelde aanpassing: 'Ik kan werkloosheid in een context indelen als structurele werkloosheid (frictie, seizoens, kwantitatief en kwalitatief) of als conjuncturele werkloosheid.'",
+      "targets": [
+        "H5.2-01",
+        "H5.3-01",
+        "I1.2-01"
+      ],
+      "kind": "literal_text",
+      "literal": {
+        "H5.2-01": {
+          "goal_student": "Ik kan werkloosheid in een context indelen als structurele werkloosheid (frictie, seizoens, kwantitatief en kwalitatief) of als conjuncturele werkloosheid."
+        }
+      },
+      "proposal": "Indeling van de collega overnemen (vervangt economie-011) en overal gelijk toepassen: ook H5.3-01 en I1.2-01-b.",
+      "ruling": "Vervangen door de indeling van de collega, overal gelijk (H5.2, H5.3, I1.2).",
+      "ruled_by": "docent",
+      "decision_ids": [
+        "economie-120"
+      ],
+      "action": "change",
+      "instruction": "Apply economie-120: kinds of structural unemployment are frictiewerkloosheid, seizoenswerkloosheid, kwantitatieve and kwalitatieve structurele werkloosheid; 'mismatch' and 'institutionele werkloosheid' are no longer kinds. H5.2-01: goal (student text literal as given) and criteria b and c use the new kinds. H5.3-01: goal and criteria name the new kinds where they name kinds; mismatch of skills/occupations/regions becomes kwalitatieve structurele werkloosheid; minimumloon and uitkeringen stay as causes (e.g. of kwantitatieve structurele werkloosheid), not as a kind. I1.2-01: criterion b lists the new kinds. Change nothing else in these groups."
+    },
+    {
+      "fb_id": "fb-12",
+      "from": "docent",
+      "quote": "Verifier ronde 2: seizoenswerkloosheid is door economie-120 een van de vier soorten structurele werkloosheid, maar geen leerdoel laat het verklaren (H5.2-01-c deelt het alleen in). Docent: 'voeg toe'.",
+      "targets": [
+        "H5.3-01",
+        "H5.3-01-a"
+      ],
+      "kind": "instruction",
+      "literal": null,
+      "proposal": "Seizoenswerkloosheid toevoegen aan H5.3-01-a (geen examen-, koppel- of kennisgebruik), niet als nieuwe groep.",
+      "ruling": "Toevoegen (docent 2026-12-01).",
+      "ruled_by": "docent",
+      "decision_ids": [
+        "economie-120"
+      ],
+      "action": "change",
+      "instruction": "H5.3-01: criterion a explains, besides how search time leads to frictiewerkloosheid, how seasonal swings in labour demand (e.g. construction, tourism) lead to seizoenswerkloosheid; the goal names seizoenswerkloosheid alongside the other kinds. Criteria b, c, d unchanged in expert text. Keep the group at 4 criteria."
+    }
+  ]
+}

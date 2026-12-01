@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Verifier's judgement per criterion of a revised group: same meaning as the base run, or changed (specs/03 §6)",
+  "type": "object",
+  "required": ["base_run", "criteria"],
+  "properties": {
+    "base_run": {"type": "string"},
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["criterion_id", "meaning", "note"],
+        "properties": {
+          "criterion_id": {"type": "string"},
+          "meaning": {"enum": ["same", "changed", "new"]},
+          "note": {"type": "string", "description": "one line: what changed in what is tested (Dutch)"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

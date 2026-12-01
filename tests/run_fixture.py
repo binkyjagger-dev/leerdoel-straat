@@ -55,6 +55,57 @@ def check_merge() -> bool:
     return all(checks.values())
 
 
+def check_revise(base: Path, s: str) -> bool:
+    """Revision mode (specs/03 §6): a reworded goal passes RV1–RV4; a dropped criterion without ruling fails RV2."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from common import load_json, save_json  # noqa: E402
+    rev = base.parent / "rev"
+    ok = run("revise prepare", f"{s}/revise.py", "prepare", str(base), str(rev), "--subject", "economie")
+    groups = load_json(rev / "04_groups_student.base.json")["groups"]
+    g = groups[0]
+    uid, gid = g["unit_id"], g["group_id"]
+    save_json(rev / "00_feedback.json", {
+        "base_run": base.name, "subject": "economie", "source_file": "fixture.docx", "read_back_at": "2026-12-01",
+        "items": [{"fb_id": "fb-01", "from": "XX", "quote": "Werkwijze hoort niet in het leerdoel.", "targets": [gid],
+                   "kind": "instruction", "literal": None, "proposal": None, "ruling": "Akkoord.", "ruled_by": "docent",
+                   "action": "change", "instruction": "Shorten the goal."}]})
+    ok &= run("revise validate", f"{s}/revise.py", "validate", str(rev))
+    unit = [json_copy(x) for x in groups if x["unit_id"] == uid]
+    for x in unit:
+        x["goal"]["text_student"] = None
+        for c in x["criteria"]:
+            c["text_student"] = None
+    unit[0]["goal"]["text_expert"] = "De leerling kan verklaren hoe het marktevenwicht ontstaat."
+    save_json(rev / "03_groups_raw" / f"{uid}.json", {"groups": unit})
+    ok &= run("revise merge", f"{s}/revise.py", "merge", str(rev))
+    redo = load_json(rev / "redo_student.rev.json")["group_ids"]
+    good = redo == [gid]
+    print(f"  {'ok  ' if good else 'FAIL'} only {gid} is marked changed ({redo})")
+    ok &= good
+    changed = json_copy(next(x for x in groups if x["group_id"] == gid))
+    changed["goal"]["text_expert"] = unit[0]["goal"]["text_expert"]
+    changed["goal"]["text_student"] = "Ik kan uitleggen hoe het marktevenwicht ontstaat."
+    save_json(rev / "04_groups_student.changed.json", {"groups": [changed]})
+    ok &= run("revise assemble", f"{s}/revise.py", "assemble", str(rev))
+    ok &= run("revise check (pass)", f"{s}/revise.py", "check", str(rev))
+    ok &= run("revise report", f"{s}/revise.py", "report", str(rev))
+    ok &= run("revise ripple", f"{s}/revise.py", "ripple", str(rev), "--subject", "economie")
+    # a criterion dropped without a ruling must fail RV2
+    cur = load_json(rev / "04_groups_student.json")
+    cur["groups"][0]["criteria"] = cur["groups"][0]["criteria"][:-1]
+    save_json(rev / "04_groups_student.json", cur)
+    r = subprocess.run([PY, f"{s}/revise.py", "check", str(rev)], cwd=ROOT, text=True, capture_output=True,
+                       encoding="utf-8", errors="replace")
+    bad = r.returncode != 0 and "RV2" in r.stdout
+    print(f"  {'ok  ' if bad else 'FAIL'} dropped criterion without ruling fails RV2")
+    return ok and bad
+
+
+def json_copy(x):
+    import json
+    return json.loads(json.dumps(x))
+
+
 def main() -> int:
     tmp = Path(tempfile.mkdtemp())
     r = tmp / "run"
@@ -80,6 +131,8 @@ def main() -> int:
     ok &= run("validate verification", f"{s}/validate.py", "verification", f"{r}/05_verification.round1.json", f"{r}/04_groups_student.json")
     ok &= run("apply_verdicts (repair expected)", f"{s}/apply_verdicts.py", str(r), "1", allow_fail=True)
     ok &= run("export", f"{s}/export.py", str(r))
+    ok &= run("validate verification --partial", f"{s}/validate.py", "verification", f"{r}/05_verification.round1.json", f"{r}/04_groups_student.json", "--partial")
+    ok &= check_revise(r, s)
     print()
     print("Output in", r / "output", ":", sorted(p.name for p in (r / "output").iterdir()))
     print("\nRESULT:", "OK" if ok else "FAILED")

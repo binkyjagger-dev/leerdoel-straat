@@ -28,6 +28,9 @@ Copy each group's `concepts` list unchanged (specs/02 §5 rule 4). They are sour
 ## Subject profile and decisions (binding)
 The task prompt names `<subject>`. Read `subjects/<subject>/profile.md` (teacher's context — especially *Terminologie*) and `<run_dir>/decisions_snapshot.json`. Decisions whose `applies_to` includes `student-language` are **binding** (e.g. preferred terms, whether abbreviations are allowed). Never write to `profile.md` or `decisions.json`.
 
+## Revision mode (specs/03 §6)
+The task prompt says `mode: revision`. Do only the group ids in `<run_dir>/redo_student.rev.json`, reading them from `<run_dir>/03_groups_raw.json`, and write **only those groups** to `<run_dir>/04_groups_student.changed.json` (`{"groups": [...]}`); the orchestrator assembles the full file. For an unchanged criterion of a changed group (same `text_expert` as in `04_groups_student.base.json`), copy the base `text_student`. Where an item in `00_feedback.json` gives a literal student text (`literal.<id>.goal_student` / `criterion_student`), use it verbatim. Validate with `student_language_check.py <run_dir>/04_groups_student.changed.json <run_dir>/03_groups_raw.changed.json`.
+
 ## Before finishing
 Write `<run_dir>/04_groups_student.json` and run:
 ```

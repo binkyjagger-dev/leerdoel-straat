@@ -1,0 +1,315 @@
+{
+  "base_run": "20261012-2220-economie-vwo-2026-run2",
+  "criteria": [
+    {
+      "criterion_id": "D1.3-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.3-01-b",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.3-01-c",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.4a-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.4a-01-b",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.4a-01-c",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.4a-01-d",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.5-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.5-01-b",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.5-01-c",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.5-01-d",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.7-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.7-01-b",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.7-01-c",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.7-01-d",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.11-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.11-01-b",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.11-01-c",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.12-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.12-01-b",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is aangepast."
+    },
+    {
+      "criterion_id": "D1.12-01-c",
+      "meaning": "changed",
+      "note": "Nieuwe eis: de nieuwe aanbodlijn moet evenwijdig aan de oorspronkelijke lijn getekend worden (fb-05), niet alleen aan de juiste kant."
+    },
+    {
+      "criterion_id": "D1.13-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd."
+    },
+    {
+      "criterion_id": "D1.13-01-b",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd."
+    },
+    {
+      "criterion_id": "D1.13-01-c",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd."
+    },
+    {
+      "criterion_id": "D1.13-01-d",
+      "meaning": "same",
+      "note": "Werkwoord 'bepalen' → 'verwerken' (economie-119, beide toepassen); zelfde handeling: heffing of subsidie in de aanbodfunctie verwerken; accijnsvoorbeeld nu ook in de leerlingtekst."
+    },
+    {
+      "criterion_id": "F1.4-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is letterlijk vervangen (fb-07)."
+    },
+    {
+      "criterion_id": "F1.4-01-b",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is letterlijk vervangen (fb-07)."
+    },
+    {
+      "criterion_id": "F1.4-01-c",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is letterlijk vervangen (fb-07)."
+    },
+    {
+      "criterion_id": "F1.5-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is letterlijk vervangen (fb-08)."
+    },
+    {
+      "criterion_id": "F1.5-01-b",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is letterlijk vervangen (fb-08)."
+    },
+    {
+      "criterion_id": "F1.5-01-c",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is letterlijk vervangen (fb-08)."
+    },
+    {
+      "criterion_id": "F1.5-01-d",
+      "meaning": "same",
+      "note": "Zelfde prestatie en niveau als de basis: een context als gevangenendilemma herkennen (begrijpen) aan dominante strategieën voor beide spelers en een uitkomst die voor beiden slechter is dan samenwerken; alleen de twee kenmerken explicieter verwoord."
+    },
+    {
+      "criterion_id": "F1.6-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is letterlijk vervangen (fb-09)."
+    },
+    {
+      "criterion_id": "F1.6-01-b",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is letterlijk vervangen (fb-09)."
+    },
+    {
+      "criterion_id": "F1.6-01-c",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is letterlijk vervangen (fb-09)."
+    },
+    {
+      "criterion_id": "F1.6-01-d",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd; alleen het leerdoel is letterlijk vervangen (fb-09)."
+    },
+    {
+      "criterion_id": "F1.6-02-a",
+      "meaning": "new",
+      "note": "Nieuw: in een spelboom van een sequentieel spel per laatste beslissingsknoop de keuze bepalen."
+    },
+    {
+      "criterion_id": "F1.6-02-b",
+      "meaning": "new",
+      "note": "Nieuw: het Nash-evenwicht van een sequentieel spel bepalen door terugredeneren, met strategieën en pay-offs."
+    },
+    {
+      "criterion_id": "F1.6-02-c",
+      "meaning": "new",
+      "note": "Nieuw: uitleggen waarom de eerste speler anticipeert op het beste antwoord van de ander en de uitkomst kan afwijken van zijn hoogste pay-off."
+    },
+    {
+      "criterion_id": "H4.6-01-a",
+      "meaning": "same",
+      "note": "Ongewijzigd (zustergroep of ongewijzigd criterium van een herziene groep)."
+    },
+    {
+      "criterion_id": "H4.6-01-b",
+      "meaning": "same",
+      "note": "Ongewijzigd (zustergroep of ongewijzigd criterium van een herziene groep)."
+    },
+    {
+      "criterion_id": "H4.6-01-c",
+      "meaning": "same",
+      "note": "Ongewijzigd (zustergroep of ongewijzigd criterium van een herziene groep)."
+    },
+    {
+      "criterion_id": "H4.6-02-a",
+      "meaning": "same",
+      "note": "Ongewijzigd (zustergroep of ongewijzigd criterium van een herziene groep)."
+    },
+    {
+      "criterion_id": "H4.6-02-b",
+      "meaning": "same",
+      "note": "Ongewijzigd (zustergroep of ongewijzigd criterium van een herziene groep)."
+    },
+    {
+      "criterion_id": "H4.6-02-c",
+      "meaning": "same",
+      "note": "Ongewijzigd (zustergroep of ongewijzigd criterium van een herziene groep)."
+    },
+    {
+      "criterion_id": "H4.6-02-d",
+      "meaning": "same",
+      "note": "Ongewijzigd (zustergroep of ongewijzigd criterium van een herziene groep)."
+    },
+    {
+      "criterion_id": "H4.6-03-a",
+      "meaning": "same",
+      "note": "Ongewijzigd (zustergroep of ongewijzigd criterium van een herziene groep)."
+    },
+    {
+      "criterion_id": "H4.6-03-b",
+      "meaning": "same",
+      "note": "Ongewijzigd (zustergroep of ongewijzigd criterium van een herziene groep)."
+    },
+    {
+      "criterion_id": "H4.6-03-d",
+      "meaning": "same",
+      "note": "Ongewijzigd (zustergroep of ongewijzigd criterium van een herziene groep)."
+    },
+    {
+      "criterion_id": "H4.6-03-c",
+      "meaning": "changed",
+      "note": "Smaller: consumentenprijs alleen uit prijs exclusief btw en btw-percentage; accijns (vast bedrag per eenheid, btw over prijs inclusief accijns) vervalt hier (fb-10, naar D1.13-01)."
+    },
+    {
+      "criterion_id": "H5.2-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd."
+    },
+    {
+      "criterion_id": "H5.2-01-b",
+      "meaning": "changed",
+      "note": "Andere soorten om te noemen: frictie-, seizoens-, kwantitatieve en kwalitatieve structurele werkloosheid in plaats van frictie, mismatch en institutioneel (economie-120)."
+    },
+    {
+      "criterion_id": "H5.2-01-c",
+      "meaning": "changed",
+      "note": "Andere indelingscategorieën (frictie, seizoens, kwantitatief, kwalitatief, conjunctureel in plaats van frictie, mismatch, institutioneel, conjunctureel) en extra contextvoorbeelden (economie-120)."
+    },
+    {
+      "criterion_id": "H5.2-01-d",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd."
+    },
+    {
+      "criterion_id": "H5.3-01-a",
+      "meaning": "changed",
+      "note": "Verbreed: naast frictiewerkloosheid door zoektijd moet de leerling nu ook uitleggen hoe seizoensschommelingen in de vraag naar arbeid tot seizoenswerkloosheid leiden (fb-12, economie-120)."
+    },
+    {
+      "criterion_id": "H5.3-01-b",
+      "meaning": "same",
+      "note": "Zelfde mechanisme (gebrekkige aansluiting van vaardigheden, beroepen of regio's geeft werkloosheid naast vacatures); 'mismatch' heet nu kwalitatieve structurele werkloosheid (economie-120)."
+    },
+    {
+      "criterion_id": "H5.3-01-c",
+      "meaning": "same",
+      "note": "Experttekst ongewijzigd; leerlingtekst noemt weer zoeken en aanvaarden van werk, zoals de expert- en basistekst."
+    },
+    {
+      "criterion_id": "H5.3-01-d",
+      "meaning": "same",
+      "note": "Zelfde grafische bepaling (arbeidsaanbod min arbeidsvraag bij minimumloon boven evenwichtsloon); de uitkomst heet nu kwantitatieve structurele werkloosheid (economie-120)."
+    },
+    {
+      "criterion_id": "I1.2-01-a",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd."
+    },
+    {
+      "criterion_id": "I1.2-01-c",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd."
+    },
+    {
+      "criterion_id": "I1.2-01-d",
+      "meaning": "same",
+      "note": "Tekst ongewijzigd."
+    },
+    {
+      "criterion_id": "I1.2-01-b",
+      "meaning": "changed",
+      "note": "De omschrijving van natuurlijke werkloosheid noemt andere soorten structurele werkloosheid (frictie, seizoens, kwantitatief, kwalitatief in plaats van frictie, mismatch, institutioneel)."
+    }
+  ]
+}
