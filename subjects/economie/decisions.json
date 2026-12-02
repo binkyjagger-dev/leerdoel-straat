@@ -3781,6 +3781,64 @@
       "raised_by": "intake",
       "supersedes": null,
       "scope": "lweo-economie-vwo-marktgedrag-2023"
+    },
+    {
+      "id": "economie-124",
+      "question": "Gelden afwijkingen van patroon, richting, route of Bloom die direct volgen uit een vraagtekst die de docent bij pauze V letterlijk dicteert, automatisch als geaccepteerde afwijking?",
+      "context": "Toets 20261129-1639: de gedicteerde taken van O1-V3 ('Toon met een berekening aan of'), O3-V11, O5-V15 en O5-V18 ('Leg uit of') zetten de geplande patronen P03/P01/P05/P06 om naar P09/P04 en de richting naar open. accepted_deviations noemt alleen richting en Bloom-mix. De gevolgen voor patroon, stappen en Bloom per scorepunt (economie-087/093) komen bij T5 terug als 'buiten tolerantie'.",
+      "options": [
+        "Ja: de planner zet bij het herplan na pauze V elk gevolg van een gedicteerde tekst (patroon, richting, route, Bloom) in accepted_deviations, en de verifier meldt het alleen als should",
+        "Nee: alleen wat de docent zelf noemt is geaccepteerd; de rest blijft een afwijking die naar de verantwoording gaat",
+        "De planner toont bij pauze V de gevolgen van elke gedicteerde tekst, en de docent bevestigt ze per stuk"
+      ],
+      "proposed": "Ja: de planner zet bij het herplan na pauze V elk gevolg van een gedicteerde tekst (patroon, richting, route, Bloom) in accepted_deviations, en de verifier meldt het alleen als should",
+      "impact": "medium",
+      "applies_to": [
+        "planner",
+        "verifier"
+      ],
+      "affects_units": [
+        "O1-V3",
+        "O3-V11",
+        "O5-V15",
+        "O5-V18"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261129-1639-toets-economie",
+      "raised_by": "verifier",
+      "supersedes": null,
+      "scope": null
+    },
+    {
+      "id": "economie-125",
+      "question": "Wat gebeurt er als de docent bij pauze V een vraag dicteert die de geplande misconceptiekaart niet kan vangen?",
+      "context": "O1-V1 ('Van welk stelsel is er sprake ...? Licht je antwoord toe.') draagt kaart E2.1-02-m1 (vergrijzing raakt ook kapitaaldekking). De vangvraag van de kaart vraagt per demografische ontwikkeling of er een financieringsprobleem ontstaat. De gedicteerde vraag vraagt dat niet, dus het misconceptie-antwoord krijgt het punt (V13 must).",
+      "options": [
+        "De planner ontkoppelt de kaart bij het herplan (misconcept null, met reden 'docenttekst')",
+        "De schrijver voegt een cv-regel toe die het punt weigert als de misconceptie in de toelichting staat",
+        "De planner zoekt een andere vraag in de opgave die de kaart wel kan vangen"
+      ],
+      "proposed": "De planner ontkoppelt de kaart bij het herplan (misconcept null, met reden 'docenttekst')",
+      "impact": "low",
+      "applies_to": [
+        "planner",
+        "verifier",
+        "kennis"
+      ],
+      "affects_units": [
+        "O1-V1"
+      ],
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "answered_at": null,
+      "source_run": "20261129-1639-toets-economie",
+      "raised_by": "verifier",
+      "supersedes": null,
+      "scope": null
     }
   ]
 }

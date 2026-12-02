@@ -60,7 +60,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O5-V15",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P1"
     },
     {
@@ -286,7 +294,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O5-V16",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P7"
     },
     {
@@ -402,7 +418,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O1-V3",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P10"
     },
     {
@@ -482,7 +506,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O1-V1",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P12"
     },
     {
@@ -524,7 +556,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O1-V2",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P13"
     },
     {
@@ -713,7 +753,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O5-V18",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P18"
     },
     {
@@ -774,7 +822,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O2-V7",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P20"
     },
     {
@@ -853,7 +909,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O3-V8",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P22"
     },
     {
@@ -967,7 +1031,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O3-V10",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P25"
     },
     {
@@ -1028,7 +1100,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O3-V9",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P27"
     },
     {
@@ -1143,7 +1223,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O3-V11",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P30"
     },
     {
@@ -1252,7 +1340,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O4-V14",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P33"
     },
     {
@@ -1361,7 +1457,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O4-V12",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P36"
     },
     {
@@ -1397,7 +1501,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O4-V13",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P37"
     },
     {
@@ -1439,7 +1551,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O5-V17",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P38"
     },
     {
@@ -1481,7 +1601,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O2-V6",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P39"
     },
     {
@@ -1517,7 +1645,15 @@
       "review_note": "alles goed",
       "replaces": null,
       "replaced_by": null,
-      "used_in": [],
+      "used_in": [
+        {
+          "toets_id": "20261129-1639-toets-economie",
+          "vraag_id": "O2-V5",
+          "catches": null,
+          "teacher": null,
+          "note": null
+        }
+      ],
       "from_proposal": "20261129-1639-toets-economie:P40"
     },
     {

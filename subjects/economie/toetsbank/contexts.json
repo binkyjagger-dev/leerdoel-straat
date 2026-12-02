@@ -102,6 +102,63 @@
       ],
       "level": "4vwo",
       "date": "2026-11-17"
+    },
+    {
+      "toets_id": "20261129-1639-toets-economie",
+      "opgave_id": "O1",
+      "title": "Pensioen in de schildersbranche",
+      "context_tags": [
+        "schildersbedrijf",
+        "bedrijfstakpensioen leerling-schilder",
+        "omslag en kapitaaldekking"
+      ],
+      "level": "4vwo",
+      "date": "2026-12-02"
+    },
+    {
+      "toets_id": "20261129-1639-toets-economie",
+      "opgave_id": "O2",
+      "title": "Fatma en de cao in de kinderopvang",
+      "context_tags": [
+        "kinderopvang",
+        "cao-overleg en koopkracht",
+        "aandelen spaargeld"
+      ],
+      "level": "4vwo",
+      "date": "2026-12-02"
+    },
+    {
+      "toets_id": "20261129-1639-toets-economie",
+      "opgave_id": "O3",
+      "title": "De armoedemonitor van Lindenhoven",
+      "context_tags": [
+        "gemeente",
+        "armoedemonitor en energietoeslag"
+      ],
+      "level": "4vwo",
+      "date": "2026-12-02"
+    },
+    {
+      "toets_id": "20261129-1639-toets-economie",
+      "opgave_id": "O4",
+      "title": "Bas gaat meer uren werken",
+      "context_tags": [
+        "ziekenhuis",
+        "verpleegkundige meer uren werken"
+      ],
+      "level": "4vwo",
+      "date": "2026-12-02"
+    },
+    {
+      "toets_id": "20261129-1639-toets-economie",
+      "opgave_id": "O5",
+      "title": "Sem en Noor kopen een huis",
+      "context_tags": [
+        "hypotheekadvies",
+        "eerste koopwoning jong stel"
+      ],
+      "level": "4vwo",
+      "date": "2026-12-02"
     }
   ]
 }

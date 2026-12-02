@@ -54,7 +54,9 @@ class Checker:
     def fail(self, code: str, msg: str, target: str | None = None, field: str | None = None, acceptable: bool = True) -> None:
         if acceptable and code in ("BP5", "BP6", "BP7", "BP8", "BP9", "BP11"):
             for a in self.accepted:
-                t_ok = target is None or a["target"] == target or target.startswith(a["target"] + "-")
+                # a vraag-level acceptance also covers its opgave's total (e.g. O1-V1 points → BP11 O1 points)
+                t_ok = (target is None or a["target"] == target or target.startswith(a["target"] + "-")
+                        or a["target"].startswith(target + "-"))
                 f_ok = field is None or a["field"] == field or a["field"].endswith("." + field)
                 if (target or field) and t_ok and f_ok:
                     self.rep.warn(code, f"{msg} — afwijking geaccepteerd door de docent ({a['target']} {a['field']})")

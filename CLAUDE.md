@@ -174,6 +174,14 @@ python3 tests/run_kennis_fixture.py                  # exercise the specs/38 kno
 - LB4 accepts only the question's own texts and the bronnen in its `sources` list; one labeller quoted bron 4, which the opgave names but q23 does not list. The labeller now gets the exact list of evidence texts.
 - Graphs and figures are images in the text layer: labellers read their values from the cv. Fine for labels; a writer's style example from such a vraag lacks the figure.
 
+## Lessons from toets run economie 1 (Toetsweek 2 – 4 VWO – Levensloop, specs/38 knowledge route, 2026-11-29/12-02)
+- First full knowledge-driven run on economie: pause K approved all 45 proposed cards (17 leerdoelen), pause V on 17 vragen. Final 5 opgaven, 18 vragen, 33 p, matrix exact; verifier round 1 13/18, round 2 18/18 (one repair round, 4 writers). Cost ≈ 75 agent calls.
+- Pause V answers changed the plan: one vraag dropped, three new, a 3-p vraag rewritten, a new opgave-opening vraag (17 → 18 vragen). `blueprint_apply` cannot add or remove vragen, so this went through `replan` + `n_vragen` in the order; the variant files keep the old ids, so `keuze.json` maps them ("Variant X van oude …"). Consider a renumbering-aware assemble step.
+- Teacher-dictated task texts cause plan deviations (direction open, Bloom 58/42, O1 5 p, n_tasks): accepted via `accept_deviation` entries. `blueprint_check` now lets a vraag-level acceptance cover its opgave's BP11 points. `n_tasks` is not a review field, so IT8 on a dictated task stays as a should finding (open decision: dictated texts accept their consequences automatically).
+- A writer silently added words to a dictated task to satisfy IT8; the verifier caught it. Tell writers: dictated texts are literal, checks yield.
+- Labellers applied *open* decisions' proposals (economie-101/102) and one cited a bedrijfseconomie decision; say "answered economie decisions only" in labeller prompts.
+- Removing a teacher-requested simplification sentence ("aftrek vereenvoudigd") made a tax vraag depend on the real-world cap (solver flagged 2023 rule; verifier: from 2025 capped at the second-schijf rate, answer stands). Realism notes in tax contexts need a year.
+
 ## Lessons from koppel run 1 (LWEO Vraag en aanbod H1–H2, 2026-10-22/23)
 - The source run's `04_groups_student.json` was gone (only `output/*.csv` is kept); `10_criteria.json` was rebuilt from the export CSV (script in the run folder). Keep the generate run's JSON, or make the CSV rebuild a straat script.
 - A lesbrief covers a fraction of the syllabus: `scope_criteria` (decision economie-024) is needed, otherwise ~140 groups land in the gap report and every paragraph gets 250–500 candidates.
