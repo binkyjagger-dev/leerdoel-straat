@@ -35,7 +35,7 @@ docs/             HANDLEIDING.md (one-page tutorial, Dutch) · HANDLEIDING-toets
 .claude/commands/ generate (/generate orchestrator) · koppel (/koppel orchestrator) · examen (/examen orchestrator, incl. E7 and --label) · toets (/toets; T0–T6)
 .claude/agents/   method-ingest mapping-judge mapping-verifier exercise-judge   (methode-straat; intake is shared, mapping mode)
 .claude/agents/   exam-ingest exam-judge exam-mechanist (E8)   (examen-straat; intake exam mode, mapping-verifier exam mode) · item-labeller (E7 exam mode, /toets T4 toets mode) · misconcept-proposer (T1b) toets-planner toets-writer toets-solver toets-verifier (toets-straat)
-scripts/mapping/  ocr_pdf ocr_images docx_text validate_method candidates gradation check_mappings export_mappings compare_baseline · part B: ex_candidates ex_merge check_ex_mappings export_exercises · koppel_extend (/koppel --extend, specs/13 §5) · koppel_rebind (/koppel --rebind to a revision run, specs/13 §6)
+scripts/mapping/  ocr_pdf ocr_images docx_text validate_method candidates gradation check_mappings export_mappings compare_baseline · part B: ex_candidates ex_merge check_ex_mappings export_exercises · koppel_extend (/koppel --extend, specs/13 §5) · koppel_rebind (/koppel --rebind to a revision run, specs/13 §6) · app_export (app upload CSV over generate + koppel runs, specs/15 §6)
 scripts/exam/     exam_text validate_exam exam_candidates exam_merge check_exam_mappings bank_add bank_export exam_sample bank_rebind (/examen --rebind to a revision run, specs/23 §6) (ecommon = shared helpers, reuses scripts/mapping) · E7: label_merge (--fields) check_labels bank_labels_add profile_build (lcommon) · specs/36: exam_metrics (B/metrics/) house_rules · specs/38 E8: tia_import (B/tia/) check_mechanisms
 scripts/toets/    kennis (specs/38: validate review merge report scope check-proposals set-focus record-use vocabulary mechanism-add) · patterns (catalogue) form_build validate_toets (order|blueprint|items|verification) · T2: blueprint_check blueprint_report blueprint_apply · T3: exam_examples items_check calc_check figures overlap_check · T4: student_build (--check-unchanged) solver_compare realized · specs/38: misconcept_cards misconcept_check variants_report blind_compare (kcommon; checks take --file for variants) · T6: export_toets (docmodel: md + python-docx) toetsbank_add (+ --history) · reuse_copy · specs/36: tasks (shared with exam_metrics) house_checks (IT8–IT11, RB, --budget) (tcommon toetsrun shares nlnum = shared helpers)
 subjects/<vak>/examenbank/  (examen-straat) register.json + links/<exam>.json + output/ — bound to one criteria run; see specs/25
@@ -114,6 +114,13 @@ python3 tests/run_kennis_fixture.py                  # exercise the specs/38 kno
 - Exercise judges read the earlier run's outcome for the same sub-questions although not asked to; add "do not open earlier runs" to every rebind judge prompt (done for the repair judges).
 - Marktgedrag's spelboom exercises (3.9c, 3.11f–h, 4.9c) moved from F1.11-01-b to F1.6-02; D1.12-01-c got its *leert* in H1.4. Levensloop has no sequential games: F1.6-02 stays a gap (open decision on scope).
 - Open: no fixture test for koppel_rebind; `steekproef*.md` still samples the whole run, not only the scope.
+
+## Lessons from the economie app upload (2026-12-02)
+- First `app_export.py` (specs/15 §6): v3 criteria + three LWEO v3 koppel runs → 1755 rows (235 explains-paragraph, 1194 exercise, 326 unlinked criteria). 12 `exercise-explainer` agents (one per chapter), 1 sample verifier, 3 question-repair agents.
+- Verbatim checks (AU2/AU3) let agents clean OCR answers without inventing text; 0 issues on 1003 sub-questions.
+- The sample verifier found 3/60 questions without the lead they need; a full pass then added leads to 251 of 1003. A sub-question's lead often sits in a sibling's text file (OCR split) — AU2 accepts siblings. "Could a student answer from the question alone" is not checked by a script; keep the repair pass.
+- 135 answer-key doubts (mostly "Zie figuur"; real errors e.g. Marktgedrag 3.21, V&A 1.26, Levensloop 4.15a). OCR drops superscripts (1,022³ → 1,0223): AU3 cannot catch it.
+- The CSV and explanations contain book text: kept in the run folder and the teacher's OneDrive, not committed.
 
 ## Methode-straat ground rules (specs/10–15, decided 2026-10-22)
 - Links are criterion × paragraph; judges output treatment (explains/practises/mentions) + verbatim quote (≤ 25 words); the gradation is computed from book order (first explains = leert). Never let an agent set gradations.
