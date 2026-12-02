@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Teacher feedback on a finished /generate run (specs/03 §6)",
+  "type": "object",
+  "required": ["base_run", "subject", "source_file", "items"],
+  "properties": {
+    "base_run": {"type": "string"},
+    "subject": {"type": "string"},
+    "source_file": {"type": "string", "description": "path of the feedback file as received"},
+    "read_back_at": {"type": ["string", "null"], "description": "date the list was read back to the teacher"},
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["fb_id", "from", "quote", "targets", "kind", "ruling", "action"],
+        "properties": {
+          "fb_id": {"type": "string", "pattern": "^fb-[0-9]{2,3}$"},
+          "from": {"type": "string", "description": "author as the file names them (initials), or 'onbekend'"},
+          "quote": {"type": "string", "description": "the remark, literally"},
+          "targets": {"type": "array", "minItems": 1, "items": {"type": "string"},
+            "description": "group or criterion ids the remark (or the teacher's widening) applies to"},
+          "kind": {"enum": ["literal_text", "instruction", "question"]},
+          "literal": {"type": ["object", "null"],
+            "description": "adopted wording per target id and field, e.g. {\"F1.4-01\": {\"goal_expert\": \"…\"}}"},
+          "proposal": {"type": ["string", "null"]},
+          "ruling": {"type": "string", "description": "the teacher's answer, as given"},
+          "ruled_by": {"type": "string"},
+          "decision_ids": {"type": "array", "items": {"type": "string"}},
+          "action": {"enum": ["change", "no_change"]},
+          "retire": {"type": "array", "items": {"type": "string"}, "description": "criterion/group ids the ruling retires"},
+          "add": {"type": "array", "items": {"type": "string"}, "description": "new group/criterion ids the ruling asks for"},
+          "instruction": {"type": ["string", "null"], "description": "what the generator must do, in English"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

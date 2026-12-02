@@ -1,0 +1,32 @@
+{
+  "subject": "economie",
+  "entries": [
+    {
+      "name": "causale keten met tussenschakels doortrekken",
+      "description": "Oorzaak en eindgevolg staan in de vraag; de leerling legt zelf de tussenliggende schakels, vaak via een tweede markt, groep of land. Het risico is een sprong die de dragende schakel overslaat.",
+      "example_skeleton": "Gegeven: een gebeurtenis en een beweerd gevolg op afstand. Gevraagd: leg uit hoe het een via het ander tot het gevolg leidt. Valkuil: de dragende schakel overslaan.",
+      "status": "active",
+      "source": "E8 economie 2021-2026 (9 voorstellen)",
+      "decision": "economie-115",
+      "added_at": "2026-11-29"
+    },
+    {
+      "name": "begrip toetsen aan de voorwaarden in de situatie",
+      "description": "De leerling beslist of een begrip van toepassing is door de voorwaarden ervan na te lopen in de context, ook als de context een verkeerd begrip uitlokt.",
+      "example_skeleton": "Gegeven: een situatie die op een bekend begrip lijkt. Gevraagd: is hier sprake van X? Valkuil: het uitgelokte begrip zonder de voorwaarden te toetsen.",
+      "status": "active",
+      "source": "E8 economie 2021-2026 (3 voorstellen)",
+      "decision": "economie-116",
+      "added_at": "2026-11-29"
+    },
+    {
+      "name": "het model op de context leggen",
+      "description": "De leerling bepaalt zelf welk model, welke rol of welke verklaringsroute bij de partijen en voorwaarden in de context hoort, voordat het model wordt toegepast.",
+      "example_skeleton": "Gegeven: een verhaal met partijen en voorwaarden. Gevraagd: verklaar met het juiste model. Valkuil: rollen of route verwisselen, of het standaardeffect geven terwijl de context een ander effect bepaalt.",
+      "status": "active",
+      "source": "E8 economie 2021-2026 (4 voorstellen)",
+      "decision": "economie-117",
+      "added_at": "2026-11-29"
+    }
+  ]
+}

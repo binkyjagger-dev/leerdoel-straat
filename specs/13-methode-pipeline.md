@@ -154,3 +154,30 @@ Steps (`scripts/mapping/koppel_extend.py`):
 | X5 | `mapping-verifier` with scope = new paragraphs + `delta` pairs → `15_verification.ext.json`; `koppel_extend.py merge-verification R` → `15_verification.json` (`prev` + `ext`); `check_mappings.py R --verification 15_verification.json`. Repair once as M5, R judgements as `13_judgements.R/<unit>.ext.json`. | |
 | X6 | Part B, when `P` had it: new chapters' exercises (if any) as M7–M9 for their paragraphs only; `ex_candidates.py` and `ex_merge.py` rerun over everything. When `scope_criteria` grew, the exercise verifier runs a **recall-only** pass for the added criteria over all sub-questions → `19_ex_verification.ext.json`, merged like X5; one repair round. Without new exercises and without scope growth, `P`'s part B is carried over and only recomputed. | |
 | X7 | Export as M6 (+ part B export). `steekproef.md` samples only links on new paragraphs and `delta` pairs; `steekproef_opgaven.md` only exercise links on `extend.new_subquestions` or on sub-questions of `extend.new_paragraphs` (`run.json` `extend`). | |
+
+## 6. Rebind to a revised criteria run (`--rebind --to <revision_run>`, decided 2026-12-01)
+
+The method counterpart of 23 §6. A finished run `P` whose `from_run` is the `base_run` of a revision run
+(specs/03 §6) is carried over to the revised criteria in a **new run** `R`; `P` stays untouched. Links on
+criteria whose meaning stayed the same move unchanged; only the affected pairs are judged again.
+
+**Scope** (`koppel_rebind.py`, deterministic; meaning from the revision run's `05_revision_meaning.json`,
+retired ids from its `00_feedback.json`):
+- Part A: a pair (paragraph × criterion) is re-judged when the criterion is `changed` or retired and `P` has a
+  judgement (A, B or R) for the pair (RK-a), or when the criterion is `new`, in `scope_criteria`, and in the
+  paragraph's candidates recomputed against the revised criteria (RK-b).
+- Part B: a sub-question is re-judged whole when one of its judgements (A, B or R) in `P` links a `changed` or
+  retired criterion (RK-a), or when a `new` criterion is in its top 5 of the recomputed `17_ex_candidates.json`
+  (RK-b).
+
+**Steps.**
+| # | What |
+|---|---|
+| K0 | `koppel_rebind.py prepare R P --to <revision_run>`: copy `P` as `koppel_extend prepare` does (run fields, `text/`, `input/`, units, notes, teacher review); `10_criteria.json` = the revision run's `04_groups_student.json`; `run.json` `from_run` = the revision run, `rebind: {prev_run, from_run_was}`; decisions snapshot; `candidates.py`; `12_rebind_scope.json` (part A pairs); judgement folders copied **without** the scope pairs (A, B and R), so the new judgements decide; `15_verification.json` → `15_verification.prev.json` without the scope pairs. |
+| K1 | `mapping-judge` A and B in delta mode per paragraph with scope pairs, listed criteria only, written to `13_judgements.<J>/<unit>.rb.json`. Then `gradation.py`, `check_mappings.py`. |
+| K2 | `mapping-verifier` on the scope pairs → `15_verification.ext.json`; `koppel_extend.py merge-verification R`; `check_mappings.py R --verification 15_verification.json`; one repair round (R as `<unit>.rb.json`). |
+| K3 | Part B: `koppel_rebind.py scope-b R` runs `ex_candidates.py`, writes `17_rebind_scope.json` and copies `18_ex_judgements.{A,B,R}` and `19_ex_verification.json` (→ `.prev`) without the scope sub-questions. `exercise-judge` A and B per paragraph for the listed sub-questions only → `18_ex_judgements.<J>/<paragraph>.rb.json`; `ex_merge.py`, `check_ex_mappings.py`; verifier on those sub-questions → `19_ex_verification.ext.json`, `merge-verification --part B`, one repair round. |
+| K4 | Export as M6 (+ part B). `koppel_rebind.py report R` → `output/herkoppeling.md`: per scope pair / sub-question the link in `P` and in `R`, and every *leert* that moved. |
+
+A teacher review entry (`16_teacher_review.json`) on a scope pair is kept and reported in K4, since the
+teacher judged the old wording.

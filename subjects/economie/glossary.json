@@ -589,6 +589,105 @@
       "scope": null,
       "decision": "economie-089",
       "added_at": "2026-11-15"
+    },
+    {
+      "term": "arbeidsinkomensquote",
+      "synonyms": [
+        "loonquote"
+      ],
+      "scope": null,
+      "decision": "economie-108",
+      "added_at": "2026-11-29"
+    },
+    {
+      "term": "depreciatie",
+      "synonyms": [
+        "devaluatie"
+      ],
+      "scope": null,
+      "decision": "economie-108",
+      "added_at": "2026-11-29"
+    },
+    {
+      "term": "begrotingstekort",
+      "synonyms": [
+        "financieringstekort"
+      ],
+      "scope": null,
+      "decision": "economie-108",
+      "added_at": "2026-11-29"
+    },
+    {
+      "term": "ruimer monetair beleid",
+      "synonyms": [
+        "ruimgeldpolitiek"
+      ],
+      "scope": null,
+      "decision": "economie-108",
+      "added_at": "2026-11-29"
+    },
+    {
+      "term": "verloren surplus",
+      "synonyms": [
+        "verlies aan economische doelmatigheid"
+      ],
+      "scope": null,
+      "decision": "economie-108",
+      "added_at": "2026-11-29"
+    },
+    {
+      "term": "loon- en prijsrigiditeit",
+      "synonyms": [
+        "loonstarheid"
+      ],
+      "scope": null,
+      "decision": "economie-108",
+      "added_at": "2026-11-29"
+    },
+    {
+      "term": "intertemporele ruil",
+      "synonyms": [
+        "ruilen over tijd"
+      ],
+      "scope": null,
+      "decision": "economie-108",
+      "added_at": "2026-11-29"
+    },
+    {
+      "term": "toezichthouder",
+      "synonyms": [
+        "mededingingsautoriteit"
+      ],
+      "scope": null,
+      "decision": "economie-108",
+      "added_at": "2026-11-29"
+    },
+    {
+      "term": "participatie",
+      "synonyms": [
+        "arbeidsdeelname"
+      ],
+      "scope": null,
+      "decision": "economie-108",
+      "added_at": "2026-11-29"
+    },
+    {
+      "term": "Gini-coëfficiënt",
+      "synonyms": [
+        "Ginicoëfficiënt"
+      ],
+      "scope": null,
+      "decision": "economie-108",
+      "added_at": "2026-11-29"
+    },
+    {
+      "term": "informatieasymmetrie",
+      "synonyms": [
+        "informatie-asymmetrie"
+      ],
+      "scope": null,
+      "decision": "economie-108",
+      "added_at": "2026-11-29"
     }
   ]
 }

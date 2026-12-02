@@ -27,6 +27,8 @@ FILE_RE = re.compile(r"^([a-z]{2})-(\d{4})-a-(\d{2})-(\d)-([ocbu])\.pdf$", re.I)
 PAGE_NO = re.compile(r"^(\d+( / \d+)?|einde|lees verder.*|►+)$")
 # page furniture of SSL/alleexamens.nl copies and a bare "2 / 13" page number (specs/36 metrics: no stray words)
 FOOTER_RE = re.compile(r"^(Beschikbaar gesteld door Stichting Studiebegeleiding Leiden|Voor alle eindexamens, zie www\.alleexamens\.nl|\d+ / \d+$)", re.I)
+# page header without year and tijdvak in SSL copies ("VW-1022-a-o")
+SHORT_CODE_RE = re.compile(r"^(VW|HA|VM)-\d{4}-a-[ocbu]$", re.I)
 POINTS_LINE = re.compile(r"^\d+p(\s+\d+)?$")
 CV_HEADS = {"Vraag", "Antwoord", "Scores", "Vraag Antwoord", "Vraag Antwoord Scores"}
 PER_ITEM = re.compile(r"^per\s+(juist|juiste|goed|correct)", re.I)
@@ -47,6 +49,9 @@ def pdf_lines(path: Path, issues: list, exam_id: str, code: str | None) -> tuple
     empty = 0
     for pno, page in enumerate(doc, start=1):
         text = page.get_text()
+        if "\n\n" not in text.strip() and len(text.strip()) >= 20:
+            # SSL/alleexamens.nl copies have no blank lines: paragraph breaks come from PyMuPDF's text blocks
+            text = "\n\n".join(b[4].strip("\n") for b in page.get_text("blocks") if b[6] == 0 and b[4].strip())
         if len(text.strip()) < 20 and page.get_images():
             empty += 1
             issues.append({"exam_id": exam_id, "unit_id": None,
@@ -62,7 +67,7 @@ def pdf_lines(path: Path, issues: list, exam_id: str, code: str | None) -> tuple
                 while i < len(lines) and PAGE_NO.match(lines[i].strip() or "x") and lines[i].strip():
                     i += 1
                 continue
-            if (PAGE_NO.match(s) and s.startswith(("lees", "►", "einde"))) or FOOTER_RE.match(s):
+            if (PAGE_NO.match(s) and s.startswith(("lees", "►", "einde"))) or FOOTER_RE.match(s) or SHORT_CODE_RE.match(s):
                 i += 1
                 continue
             out.append(lines[i])

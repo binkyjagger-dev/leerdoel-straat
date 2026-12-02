@@ -1,0 +1,371 @@
+{
+  "subquestions": [
+    {
+      "unit_id": "H1.1-opg1.1b",
+      "paragraph_id": "H1.1",
+      "reasons": [
+        "RK-b F1.6-02-a new, rank 2",
+        "RK-b F1.6-02-b new, rank 3",
+        "RK-b F1.6-02-c new, rank 4"
+      ]
+    },
+    {
+      "unit_id": "H1.1-opg1.2c",
+      "paragraph_id": "H1.1",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 5"
+      ]
+    },
+    {
+      "unit_id": "H1.1-opg1.4a",
+      "paragraph_id": "H1.1",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 5"
+      ]
+    },
+    {
+      "unit_id": "H1.2-opg1.8c",
+      "paragraph_id": "H1.2",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 4"
+      ]
+    },
+    {
+      "unit_id": "H1.2.1-opg1.12a",
+      "paragraph_id": "H1.2.1",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 2"
+      ]
+    },
+    {
+      "unit_id": "H1.3-opg1.14c",
+      "paragraph_id": "H1.3",
+      "reasons": [
+        "RK-a D1.12-01-c changed (A)",
+        "RK-a D1.12-01-c changed (B)"
+      ]
+    },
+    {
+      "unit_id": "H1.3-opg1.15e",
+      "paragraph_id": "H1.3",
+      "reasons": [
+        "RK-b F1.6-02-a new, rank 5"
+      ]
+    },
+    {
+      "unit_id": "H1.4-opg1.18d",
+      "paragraph_id": "H1.4",
+      "reasons": [
+        "RK-a D1.12-01-c changed (A)",
+        "RK-a D1.12-01-c changed (B)"
+      ]
+    },
+    {
+      "unit_id": "H1.6-opg1.33a",
+      "paragraph_id": "H1.6",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 4"
+      ]
+    },
+    {
+      "unit_id": "H2.2-opg2.5b",
+      "paragraph_id": "H2.2",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 3"
+      ]
+    },
+    {
+      "unit_id": "H2.2-opg2.7a",
+      "paragraph_id": "H2.2",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 4"
+      ]
+    },
+    {
+      "unit_id": "H3.1-opg3.2c",
+      "paragraph_id": "H3.1",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 3"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.10b",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 5"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.11d",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 2"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.11e",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-b new, rank 5",
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.11f",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.11g",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.11h",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.12a",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 5"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.7e",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.9a",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-a new, rank 4",
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.9b",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.9c",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H3.3-opg3.9d",
+      "paragraph_id": "H3.3",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H3.4-opg3.13h",
+      "paragraph_id": "H3.4",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 5"
+      ]
+    },
+    {
+      "unit_id": "H3.4-opg3.13i",
+      "paragraph_id": "H3.4",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 3"
+      ]
+    },
+    {
+      "unit_id": "H3.6-opg3.15.6",
+      "paragraph_id": "H3.6",
+      "reasons": [
+        "RK-b F1.6-02-b new, rank 5",
+        "RK-b F1.6-02-c new, rank 3"
+      ]
+    },
+    {
+      "unit_id": "H3.6-opg3.22b",
+      "paragraph_id": "H3.6",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 5"
+      ]
+    },
+    {
+      "unit_id": "H3.6-opg3.22c",
+      "paragraph_id": "H3.6",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H3.6-opg3.24d",
+      "paragraph_id": "H3.6",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 4"
+      ]
+    },
+    {
+      "unit_id": "H3.6-opg3.25b",
+      "paragraph_id": "H3.6",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 5"
+      ]
+    },
+    {
+      "unit_id": "H4.1-opg4.1b",
+      "paragraph_id": "H4.1",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 5"
+      ]
+    },
+    {
+      "unit_id": "H4.2-opg4.4a",
+      "paragraph_id": "H4.2",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 4"
+      ]
+    },
+    {
+      "unit_id": "H4.4-opg4.9a",
+      "paragraph_id": "H4.4",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H4.4-opg4.9b",
+      "paragraph_id": "H4.4",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 3"
+      ]
+    },
+    {
+      "unit_id": "H4.4-opg4.9c",
+      "paragraph_id": "H4.4",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H4.4-opg4.9e",
+      "paragraph_id": "H4.4",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 4"
+      ]
+    },
+    {
+      "unit_id": "H4.4-opg4.9f",
+      "paragraph_id": "H4.4",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H4.4-opg4.9g",
+      "paragraph_id": "H4.4",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H4.6-opg4.18c",
+      "paragraph_id": "H4.6",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    },
+    {
+      "unit_id": "H4.6-opg4.18d",
+      "paragraph_id": "H4.6",
+      "reasons": [
+        "RK-b F1.6-02-c new, rank 1"
+      ]
+    }
+  ],
+  "per_paragraph": {
+    "H1.1": [
+      "H1.1-opg1.1b",
+      "H1.1-opg1.2c",
+      "H1.1-opg1.4a"
+    ],
+    "H1.2": [
+      "H1.2-opg1.8c"
+    ],
+    "H1.2.1": [
+      "H1.2.1-opg1.12a"
+    ],
+    "H1.3": [
+      "H1.3-opg1.14c",
+      "H1.3-opg1.15e"
+    ],
+    "H1.4": [
+      "H1.4-opg1.18d"
+    ],
+    "H1.6": [
+      "H1.6-opg1.33a"
+    ],
+    "H2.2": [
+      "H2.2-opg2.5b",
+      "H2.2-opg2.7a"
+    ],
+    "H3.1": [
+      "H3.1-opg3.2c"
+    ],
+    "H3.3": [
+      "H3.3-opg3.10b",
+      "H3.3-opg3.11d",
+      "H3.3-opg3.11e",
+      "H3.3-opg3.11f",
+      "H3.3-opg3.11g",
+      "H3.3-opg3.11h",
+      "H3.3-opg3.12a",
+      "H3.3-opg3.7e",
+      "H3.3-opg3.9a",
+      "H3.3-opg3.9b",
+      "H3.3-opg3.9c",
+      "H3.3-opg3.9d"
+    ],
+    "H3.4": [
+      "H3.4-opg3.13h",
+      "H3.4-opg3.13i"
+    ],
+    "H3.6": [
+      "H3.6-opg3.15.6",
+      "H3.6-opg3.22b",
+      "H3.6-opg3.22c",
+      "H3.6-opg3.24d",
+      "H3.6-opg3.25b"
+    ],
+    "H4.1": [
+      "H4.1-opg4.1b"
+    ],
+    "H4.2": [
+      "H4.2-opg4.4a"
+    ],
+    "H4.4": [
+      "H4.4-opg4.9a",
+      "H4.4-opg4.9b",
+      "H4.4-opg4.9c",
+      "H4.4-opg4.9e",
+      "H4.4-opg4.9f",
+      "H4.4-opg4.9g"
+    ],
+    "H4.6": [
+      "H4.6-opg4.18c",
+      "H4.6-opg4.18d"
+    ]
+  }
+}

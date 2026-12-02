@@ -73,6 +73,8 @@ input/examens-<vak>/<dir per exam>/*-o.pdf  *-c.pdf  *-b.pdf     runs/<generate-
    current syllabus is a finding, and the exam's syllabus version is registered.
 3. The bank is bound to one criteria version; new criteria ⇒ a new bank, rebuilt by
    re-ingesting the exams (scripts) and re-running the judges.
+   Exception (2026-12-01): a *revision* run that keeps the criterion ids rebinds the bank
+   instead and re-judges only the affected scorepunten (23 §6).
 4. Output: CSV (+ xlsx when `openpyxl` is available) and Markdown.
 5. Bloom per scorepunt, with findings when the exam tests higher or lower than the
    criterion.

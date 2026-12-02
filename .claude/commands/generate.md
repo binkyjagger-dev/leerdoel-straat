@@ -73,6 +73,15 @@ Update `rounds_completed` in `run.json` after each round.
 ## 7. Report (≤ 10 lines)
 Units, groups, criteria, coverage %, verdict counts per round, decisions answered / still open, verb table (generic, or subject table + number of reclassified verbs), doubt-list size, output paths. Nothing else.
 
+## Revision mode: `--revise <base_run> --feedback <file>` (specs/03 §6)
+Use when colleagues send remarks on a finished run whose criterion ids are used downstream. Never run a fresh /generate for that. Steps (R = new run folder `runs/<YYYYMMDD-HHMM>-<slug>-rev`):
+1. `python3 scripts/revise.py prepare runs/<base_run> R --subject S`. Copy the feedback file to `input/feedback-<S>/` (git-ignored); read it (.docx: python-docx; look for comments and tracked changes too).
+2. **Transcribe and read back** (the checkpoint of this mode). Map each remark to the base ids. Look for other groups that use the same term or rule: a remark that contradicts an answered decision touches every group that follows it. Show the teacher the list with a proposal per remark, plus the widening questions, and ask (AskUserQuestion for real choices). Only then write `R/00_feedback.json` (schema `feedback.schema.json`: literal quotes, rulings as given, `instruction` in English for the generator, `retire`/`add` ids). A ruling that changes a subject rule goes through `decisions.py answer` (supersede) or `decisions.py add` + `answer`, then rerun `decisions.py snapshot S R`. A new verb level goes into the rule file (`data/bloom_verbs_nl.json`, or the subject table through `verb_table.py`), then `verb_table.py effective`. Validate: `revise.py validate R`.
+3. Agent `generator`, `mode: revision`, one call per subdomein with items (leaf ids + item ids), parallel. Then `revise.py merge R`, `validate.py groups R/03_groups_raw.changed.json R/01_source_units.json`, `bloom_check.py R/03_groups_raw.json --write --subject S`.
+4. Agent `student-language`, `mode: revision` → `R/04_groups_student.changed.json`; then `revise.py assemble R`; `student_language_check.py R/04_groups_student.json R/03_groups_raw.json`; `revise.py check R`.
+5. Fresh agent `verifier`, `mode: revision`, the changed groups and their unit siblings → `R/05_verification.round1.json` + `R/05_revision_meaning.json`; `validate.py verification … --partial`; `apply_verdicts.py R 1`. Repair as in step 5 above, only for the revised units (max 2 rounds; redo files `redo_student.rev.json` are rewritten by `merge`).
+6. `export.py R`, `revise.py report R`, `revise.py ripple R --subject S`. Report: items done, groups changed/new, criteria same/changed/new/retired, verdicts, downstream uses to decide on. Downstream (exam bank, koppel runs, kennis) is not rebound in this mode.
+
 ## Rules
 - Never paste file contents into agent prompts; pass paths.
 - Never edit goal/criteria text yourself. If something is wrong, re-run the responsible agent with the evidence.

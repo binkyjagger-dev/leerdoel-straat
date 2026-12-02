@@ -1,0 +1,3557 @@
+{
+  "toets_id": "20261129-1639-toets-economie",
+  "subject": "economie",
+  "criteria_run": "20261012-2220-economie-vwo-2026-run2",
+  "title": "Toetsweek 2 – 4 VWO – Levensloop",
+  "level": "4vwo",
+  "run_id": "20261129-1639-toets-economie",
+  "created_at": "2026-12-02",
+  "max_score": 33,
+  "reference": "bank-13-examens",
+  "opgaven": [
+    {
+      "opgave_id": "O1",
+      "title": "Pensioen in de schildersbranche",
+      "context": "Yara (19) is leerling-schilder bij Schildersbedrijf Van Dijk in Zwolle. Op haar loonstrook staan twee inhoudingen voor later: de premie voor de AOW en de premie voor het bedrijfstakpensioenfonds van de schilders. De opgavetekst beschrijft hoe het fonds werkt (het belegt de premies van de deelnemers en betaalt daaruit later hun pensioen), zonder het stelsel te noemen; ook bij de AOW noemt de tekst geen stelsel. Haar collega Gerrit is begin 2027 met pensioen gegaan en krijgt AOW en een pensioen van het fonds. De opgavetekst geeft het aantal AOW'ers en het aantal premiebetalers in 2027 en in 2040, de totale bevolking in die jaren, de AOW-uitkering per AOW'er (in beide jaren gelijk), de loonstijging en de prijsstijging van 2027 en Gerrits pensioen per maand voor en na de indexatie van 2027.",
+      "context_tags": [
+        "schildersbedrijf",
+        "bedrijfstakpensioen leerling-schilder",
+        "omslag en kapitaaldekking"
+      ],
+      "reused_from": null,
+      "intro": "Yara is leerling-schilder. Ze betaalt AOW-premie en premie aan het pensioenfonds van de schilders. Dat fonds belegt de premies van de deelnemers en betaalt daaruit later hun pensioen. Yara vreest de vergrijzing. Haar collega Gerrit is gepensioneerd. In 2027 stijgen de cao-lonen met 4,5%.\n\nTabel 1  Aantallen in miljoenen (2040: verwachting)\n\n| | 2027 | 2040 |\n|---|---|---|\n| inwoners | 18,2 | 19,0 |\n| AOW'ers | 3,6 | 4,5 |\n| premiebetalers | 9,0 | 8,6 |",
+      "data": {
+        "inw27": 18.2,
+        "inw40": 19.0,
+        "aow27": 3.6,
+        "aow40": 4.5,
+        "pb27": 9.0,
+        "pb40": 8.6,
+        "uitk": 16000,
+        "loon": 0.045,
+        "prijs": 0.032,
+        "pens_voor": 1250,
+        "claim_meer": 16
+      },
+      "sources": [],
+      "figures": [],
+      "vragen": [
+        {
+          "vraag_id": "O1-V1",
+          "number": 1,
+          "points": 1,
+          "lead": "",
+          "task": "Van welk stelsel is er sprake bij het pensioen van het schildersfonds? Licht je antwoord toe.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 1,
+            "model_answer": "Een voorbeeld van een juist antwoord is:\nEen kapitaaldekkingsstelsel, want het fonds belegt de premies van iedere deelnemer en betaalt daaruit later het pensioen van diezelfde deelnemer: iedere deelnemer bouwt een eigen vermogen op.",
+            "calc": [],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "text": "kapitaaldekkingsstelsel, met als toelichting dat iedere deelnemer met zijn eigen premies een vermogen opbouwt waaruit later zijn eigen pensioen wordt betaald",
+                "criterion_id": "E2.1-02-b",
+                "calc_ref": null
+              }
+            ],
+            "rules": [
+              "Als de toelichting stelt dat bij dit fonds door de vergrijzing de werkenden meer premie moeten betalen, geen scorepunt toekennen.",
+              "Als is geantwoord dat er sprake is van een omslagstelsel, omdat door de vergrijzing minder werkenden de pensioenen van meer gepensioneerden moeten betalen, geen scorepunt toekennen.",
+              "Voor een antwoord dat alleen de pijler of de soort pensioen noemt (bijvoorbeeld tweede pijler, aanvullend pensioen of het nieuwe pensioenstelsel) zonder de wijze van financiering, geen scorepunt toekennen.",
+              "Voor alleen de naam van het stelsel zonder toelichting geen scorepunt toekennen."
+            ],
+            "alternatives": [],
+            "follow_through": null
+          },
+          "variant_mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+          "trap": {
+            "card_id": "E2.1-02-m1",
+            "calc": [],
+            "wrong_shown": null,
+            "wrong_conclusion": "kapitaaldekkingsstelsel, maar door de vergrijzing moeten ook bij dit fonds de werkenden meer premie betalen",
+            "correct_conclusion": "kapitaaldekkingsstelsel: iedere deelnemer bouwt een eigen vermogen op",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P05",
+          "knobs": {
+            "solo": "unistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "1",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": null
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O1-V1",
+            "question_number": 1,
+            "opgave_id": "O1",
+            "first_of_opgave": true,
+            "points": 1,
+            "pattern": "P05",
+            "solo": "unistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "1",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": null,
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "begrijpen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "E2.1-02"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Van welk stelsel is er sprake bij het pensioen van het schildersfonds? Licht je antwoord toe.",
+              "solo": "Dat fonds belegt de premies van de deelnemers en betaalt daaruit later hun pensioen.",
+              "route": "Van welk stelsel is er sprake bij het pensioen van het schildersfonds? Licht je antwoord toe.",
+              "steps": "Dat fonds belegt de premies van de deelnemers en betaalt daaruit later hun pensioen.",
+              "sources": "Dat fonds belegt de premies van de deelnemers en betaalt daaruit later hun pensioen.",
+              "noise": "Dat fonds belegt de premies van de deelnemers en betaalt daaruit later hun pensioen.",
+              "claim": "Van welk stelsel is er sprake bij het pensioen van het schildersfonds?",
+              "new_concept": "Van welk stelsel is er sprake bij het pensioen van het schildersfonds?"
+            },
+            "repaired_fields": [],
+            "disagreements": {}
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "E2.1-02-b",
+              "group_id": "E2.1-02",
+              "bloom": "begrijpen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "E2.1-02-m1",
+          "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+          "catches": null
+        },
+        {
+          "vraag_id": "O1-V2",
+          "number": 2,
+          "points": 2,
+          "lead": "In deze opgave wordt de AOW alleen uit AOW-premie betaald: € 16.000 per AOW'er per jaar, in beide jaren.",
+          "task": "Bereken met hoeveel procent de gemiddelde AOW-premie per premiebetaler stijgt van 2027 tot 2040.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 2,
+            "model_answer": "Een voorbeeld van een juiste berekening is:\nPremie per premiebetaler in 2027: 3,6 miljoen AOW'ers maal € 16.000 gedeeld door 9,0 miljoen premiebetalers is € 6.400.\nPremie per premiebetaler in 2040: 4,5 miljoen AOW'ers maal € 16.000 gedeeld door 8,6 miljoen premiebetalers is € 8.372.\nDe premie stijgt van € 6.400 naar € 8.372, dat is een stijging van 30,8%.",
+            "calc": [
+              {
+                "name": "premie27",
+                "expr": "aow27 * uitk / pb27",
+                "round": 0,
+                "rounding": null,
+                "shown": "€ 6.400"
+              },
+              {
+                "name": "premie40",
+                "expr": "aow40 * uitk / pb40",
+                "round": 0,
+                "rounding": null,
+                "shown": "€ 8.372"
+              },
+              {
+                "name": "stijging_premie",
+                "expr": "(premie40 / premie27 - 1) * 100",
+                "round": 1,
+                "rounding": null,
+                "shown": "30,8%"
+              }
+            ],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "text": "AOW-premie per premiebetaler in 2027 (€ 6.400) en in 2040 (€ 8.372)",
+                "criterion_id": "E2.1-02-d",
+                "calc_ref": "premie40"
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "text": "procentuele stijging: 30,8%",
+                "criterion_id": "E2.1-02-d",
+                "calc_ref": "stijging_premie"
+              }
+            ],
+            "rules": [
+              "Als de AOW-uitgaven zijn gedeeld door het aantal inwoners in plaats van door het aantal premiebetalers, het eerste scorepunt niet toekennen.",
+              "Voor elke rekenfout 1 scorepunt in mindering brengen."
+            ],
+            "alternatives": [
+              "Ook goed: een berekening met het aantal AOW'ers per premiebetaler in 2027 en in 2040, omdat de uitkering per AOW'er gelijk blijft; kleine afrondingsverschillen goed rekenen."
+            ],
+            "follow_through": null
+          },
+          "variant_mechanism": "veranderde voorwaarde doorrekenen",
+          "trap": {
+            "card_id": "E2.1-02-m2",
+            "calc": [
+              {
+                "name": "t1_p27",
+                "expr": "aow27 * uitk / inw27",
+                "round": 0,
+                "rounding": null
+              },
+              {
+                "name": "t1_p40",
+                "expr": "aow40 * uitk / inw40",
+                "round": 0,
+                "rounding": null
+              },
+              {
+                "name": "t1_st",
+                "expr": "(t1_p40 / t1_p27 - 1) * 100",
+                "round": 1,
+                "rounding": null
+              }
+            ],
+            "wrong_shown": "19,7%",
+            "wrong_conclusion": null,
+            "correct_conclusion": null,
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P08",
+          "knobs": {
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O1-V2",
+            "question_number": 2,
+            "opgave_id": "O1",
+            "first_of_opgave": false,
+            "points": 2,
+            "pattern": "P08",
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "toepassen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "E2.1-02"
+              },
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "E2.1-02"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "medium",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Bereken met hoeveel procent de gemiddelde AOW-premie per premiebetaler stijgt van 2027 tot 2040.",
+              "solo": "Premie per premiebetaler in 2027: 3,6 miljoen AOW'ers maal € 16.000 gedeeld door 9,0 miljoen premiebetalers is € 6.400.",
+              "route": "Bereken met hoeveel procent de gemiddelde AOW-premie per premiebetaler stijgt van 2027 tot 2040.",
+              "direction": "Bereken met hoeveel procent de gemiddelde AOW-premie per premiebetaler stijgt van 2027 tot 2040.",
+              "steps": "AOW-premie per premiebetaler in 2027 (€ 6.400) en in 2040 (€ 8.372)",
+              "sources": "Tabel 1 Aantallen in miljoenen (2040: verwachting)",
+              "noise": "| inwoners | 18,2 | 19,0 |",
+              "claim": "Bereken met hoeveel procent de gemiddelde AOW-premie per premiebetaler stijgt van 2027 tot 2040.",
+              "new_concept": "In deze opgave wordt de AOW alleen uit AOW-premie betaald: € 16.000 per AOW'er per jaar, in beide jaren."
+            },
+            "repaired_fields": [],
+            "disagreements": {
+              "steps": {
+                "A": "3",
+                "B": "2"
+              }
+            }
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "E2.1-02-d",
+              "group_id": "E2.1-02",
+              "bloom": "toepassen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "E2.1-02-d",
+              "group_id": "E2.1-02",
+              "bloom": "toepassen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "E2.1-02-m2",
+          "mechanism": "veranderde voorwaarde doorrekenen",
+          "catches": null
+        },
+        {
+          "vraag_id": "O1-V3",
+          "number": 3,
+          "points": 2,
+          "lead": "In 2027 stegen de prijzen met 3,2%. Het fonds verhoogde Gerrits pensioen van € 1.250 per maand waardevast. Gerrit zegt: \"Welvaartsvast had ik ruim € 16 per maand meer.\"",
+          "task": "Toon met een berekening aan of Gerrit gelijk heeft.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 2,
+            "model_answer": "Een voorbeeld van een juist antwoord is:\nWaardevast verhogen gaat met de prijsstijging: € 1.250 maal 1,032 geeft een pensioen van € 1.290 per maand.\nWelvaartsvast verhogen gaat met de loonstijging: € 1.250 maal 1,045 geeft een pensioen van € 1.306,25 per maand.\nWelvaartsvast had Gerrit dus € 16,25 per maand meer gekregen. Dat is ruim € 16, dus Gerrit heeft gelijk.",
+            "calc": [
+              {
+                "name": "f_prijs",
+                "expr": "1 + prijs",
+                "round": 3,
+                "rounding": null,
+                "shown": "1,032"
+              },
+              {
+                "name": "pens_wv",
+                "expr": "pens_voor * f_prijs",
+                "round": 0,
+                "rounding": null,
+                "shown": "€ 1.290"
+              },
+              {
+                "name": "f_loon",
+                "expr": "1 + loon",
+                "round": 3,
+                "rounding": null,
+                "shown": "1,045"
+              },
+              {
+                "name": "pens_wf",
+                "expr": "pens_voor * f_loon",
+                "round": 2,
+                "rounding": null,
+                "shown": "€ 1.306,25"
+              },
+              {
+                "name": "verschil_pens",
+                "expr": "pens_wf - pens_wv",
+                "round": 2,
+                "rounding": null,
+                "shown": "€ 16,25"
+              }
+            ],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "text": "berekening van het waardevaste pensioen (€ 1.290) en van het welvaartsvaste pensioen (€ 1.306,25)",
+                "criterion_id": "E2.1-01-c",
+                "calc_ref": "pens_wf"
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "text": "inzicht dat welvaartsvast met de loonstijging en waardevast met de prijsstijging wordt verhoogd, met het verschil van € 16,25 en de conclusie dat Gerrit gelijk heeft",
+                "criterion_id": "E2.1-01-a",
+                "calc_ref": "verschil_pens"
+              }
+            ],
+            "rules": [
+              "Als het welvaartsvaste pensioen is berekend met de prijsstijging of het waardevaste pensioen met de loonstijging, geen scorepunten toekennen.",
+              "Voor een rekenfout 1 scorepunt in mindering brengen."
+            ],
+            "alternatives": [
+              "Ook goed: het verschil direct berekend als het verschil tussen loonstijging en prijsstijging maal het oude pensioen."
+            ],
+            "follow_through": null
+          },
+          "variant_mechanism": "veranderde voorwaarde doorrekenen",
+          "trap": {
+            "card_id": "E2.1-01-m1",
+            "calc": [
+              {
+                "name": "t3_wf",
+                "expr": "pens_voor * (1 + prijs)",
+                "round": 2,
+                "rounding": null
+              },
+              {
+                "name": "t3_vers",
+                "expr": "t3_wf - pens_wv",
+                "round": 2,
+                "rounding": null
+              }
+            ],
+            "wrong_shown": "€ 0,00",
+            "wrong_conclusion": "welvaartsvast had niets extra opgeleverd, dus Gerrit heeft geen gelijk",
+            "correct_conclusion": "welvaartsvast had ruim € 16 per maand meer opgeleverd, dus Gerrit heeft gelijk",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P03",
+          "knobs": {
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "ja",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O1-V3",
+            "question_number": 3,
+            "opgave_id": "O1",
+            "first_of_opgave": false,
+            "points": 2,
+            "pattern": "P09",
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "ja",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "begrijpen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "E2.1-01"
+              },
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "E2.1-01"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "medium",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Toon met een berekening aan of Gerrit gelijk heeft.",
+              "solo": "Welvaartsvast verhogen gaat met de loonstijging: € 1.250 maal 1,045 geeft een pensioen van € 1.306,25 per maand.",
+              "route": "Toon met een berekening aan of Gerrit gelijk heeft.",
+              "direction": "Toon met een berekening aan of Gerrit gelijk heeft.",
+              "steps": "Welvaartsvast had Gerrit dus € 16,25 per maand meer gekregen. Dat is ruim € 16, dus Gerrit heeft gelijk.",
+              "sources": "In 2027 stijgen de cao-lonen met 4,5%.",
+              "noise": "In 2027 stegen de prijzen met 3,2%. Het fonds verhoogde Gerrits pensioen van € 1.250 per maand waardevast.",
+              "claim": "Gerrit zegt: \"Welvaartsvast had ik ruim € 16 per maand meer.\"",
+              "new_concept": "Het fonds verhoogde Gerrits pensioen van € 1.250 per maand waardevast."
+            },
+            "repaired_fields": [
+              "noise"
+            ],
+            "disagreements": {
+              "steps": {
+                "A": "2",
+                "B": "3"
+              },
+              "noise": {
+                "A": "ja",
+                "B": "nee",
+                "R": "nee"
+              }
+            }
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "E2.1-01-c",
+              "group_id": "E2.1-01",
+              "bloom": "begrijpen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "E2.1-01-a",
+              "group_id": "E2.1-01",
+              "bloom": "begrijpen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "E2.1-01-m1",
+          "mechanism": "zelf de relevante gegevens kiezen",
+          "catches": null
+        }
+      ]
+    },
+    {
+      "opgave_id": "O2",
+      "title": "Fatma en de cao in de kinderopvang",
+      "context": "Fatma werkt als pedagogisch medewerker bij kinderdagverblijf De Speeltuin in Utrecht. Haar vakbond bereidt het overleg over de cao voor 2028 voor en vraagt leden hoe zij de prijsstijgingen van 2027 hebben gemerkt. Tabel 1 in de opgavetekst geeft voor 2027 per bestedingscategorie de prijsstijging, de wegingsfactor in de CPI (behalve voor de categorie Overig) en de wegingsfactor voor het gezin van Fatma (twee jonge kinderen, veel uitgaven aan kinderopvang, wonen en energie). Fatma's brutoloon steeg in 2027 met 3,0%. Fatma heeft begin 2027 een deel van haar spaargeld belegd in aandelen; de opgavetekst geeft de aankoopkoers, het dividend per aandeel over 2027, de koers eind 2027 en de CPI van 2026 en 2027.",
+      "context_tags": [
+        "kinderopvang",
+        "cao-overleg en koopkracht",
+        "aandelen spaargeld"
+      ],
+      "reused_from": null,
+      "intro": "Fatma werkt als pedagogisch medewerker bij kinderdagverblijf De Speeltuin in Utrecht. Haar vakbond bereidt het overleg over de cao voor 2028 voor. Fatma heeft twee jonge kinderen.\n\nTabel 1  Prijzen en wegingsfactoren in 2027\n\n| bestedingscategorie | prijsstijging | wegingsfactor CPI | wegingsfactor gezin van Fatma |\n|---|---|---|---|\n| kinderopvang | 9% | 0,02 | 0,20 |\n| wonen en energie | 5% | 0,29 | 0,35 |\n| voeding | 3% | 0,14 | 0,15 |\n| overig | 1% | … | 0,30 |\n\nDe CPI (2015 = 100) was 140,00 in 2026 en 143,64 in 2027.",
+      "data": {
+        "p_ko": 0.09,
+        "p_wo": 0.05,
+        "p_vo": 0.03,
+        "p_ov": 0.01,
+        "w_cpi_ko": 0.02,
+        "w_cpi_wo": 0.29,
+        "w_cpi_vo": 0.14,
+        "w_g_ko": 0.2,
+        "w_g_wo": 0.35,
+        "w_g_vo": 0.15,
+        "w_g_ov": 0.3,
+        "cpi_2026": 140.0,
+        "cpi_2027": 143.64,
+        "kk_daling_geg": 0.012,
+        "looneis_2028": 0.05,
+        "koers_aandeel_aankoop": 40.0,
+        "dividend_aandeel": 1.6,
+        "koers_aandeel_eind": 46.0
+      },
+      "sources": [],
+      "figures": [],
+      "vragen": [
+        {
+          "vraag_id": "O2-V4",
+          "number": 4,
+          "points": 1,
+          "lead": "",
+          "task": "Bereken de wegingsfactor die de CPI hanteert voor de categorie Overig.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 1,
+            "model_answer": "Een voorbeeld van een juist antwoord is:\nDe wegingsfactoren van de CPI zijn samen 1. Voor Overig blijft over: 1 min 0,02 min 0,29 min 0,14, dat is 0,55.",
+            "calc": [
+              {
+                "name": "w_cpi_ov_ber",
+                "expr": "1 - w_cpi_ko - w_cpi_wo - w_cpi_vo",
+                "round": 2,
+                "rounding": "half_up",
+                "shown": "0,55"
+              }
+            ],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "text": "berekening van de wegingsfactor van Overig in de CPI: de wegingsfactoren van de CPI zijn samen 1",
+                "criterion_id": "I1.1-02-a",
+                "calc_ref": "w_cpi_ov_ber"
+              }
+            ],
+            "rules": [
+              "Als de wegingsfactor van Overig voor het gezin van Fatma (0,30) als antwoord is gegeven, het scorepunt niet toekennen."
+            ],
+            "alternatives": [
+              "Ook goed: de wegingsfactor als percentage (55%)."
+            ],
+            "follow_through": null
+          },
+          "variant_mechanism": "rechtstreekse toepassing",
+          "trap": null,
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P08",
+          "knobs": {
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "1",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": null
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O2-V4",
+            "question_number": 4,
+            "opgave_id": "O2",
+            "first_of_opgave": true,
+            "points": 1,
+            "pattern": "P08",
+            "solo": "unistructureel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "1",
+            "sources": "in vraagtekst",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": null,
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "toepassen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "I1.1-02"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "medium",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Bereken de wegingsfactor die de CPI hanteert voor de categorie Overig.",
+              "solo": "de wegingsfactoren van de CPI zijn samen 1",
+              "route": "Bereken de wegingsfactor die de CPI hanteert voor de categorie Overig.",
+              "direction": "Bereken de wegingsfactor die de CPI hanteert voor de categorie Overig.",
+              "steps": "Voor Overig blijft over: 1 min 0,02 min 0,29 min 0,14, dat is 0,55.",
+              "sources": "Tabel 1  Prijzen en wegingsfactoren in 2027",
+              "noise": "De CPI (2015 = 100) was 140,00 in 2026 en 143,64 in 2027.",
+              "claim": "Bereken de wegingsfactor die de CPI hanteert voor de categorie Overig.",
+              "new_concept": "Bereken de wegingsfactor die de CPI hanteert voor de categorie Overig."
+            },
+            "repaired_fields": [],
+            "disagreements": {
+              "solo": {
+                "A": "multistructureel",
+                "B": "unistructureel"
+              }
+            }
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "I1.1-02-a",
+              "group_id": "I1.1-02",
+              "bloom": "toepassen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": null,
+          "mechanism": "rechtstreekse toepassing",
+          "catches": null
+        },
+        {
+          "vraag_id": "O2-V5",
+          "number": 5,
+          "points": 2,
+          "lead": "",
+          "task": "Leg uit dat het gezin van Fatma in 2027 meer koopkracht heeft verloren dan de CPI doet vermoeden.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 2,
+            "model_answer": "Een voorbeeld van een juist antwoord is:\n• De CPI weegt de prijsstijgingen met het bestedingspatroon van een gemiddeld huishouden. Het gezin van Fatma besteedt een groter deel van zijn geld aan kinderopvang en aan wonen en energie, de categorieën met de sterkste prijsstijging. Daardoor stijgt het prijspeil voor dit gezin sterker dan de CPI aangeeft.\n• Met hetzelfde inkomen kan het gezin daardoor minder goederen en diensten kopen dan de CPI doet vermoeden: de koopkracht daalt sterker.",
+            "calc": [],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "text": "het gezin van Fatma besteedt een groter deel van zijn geld dan het gemiddelde huishouden van de CPI aan de categorieën met de sterkste prijsstijging, dus het prijspeil stijgt voor dit gezin sterker",
+                "criterion_id": "I1.1-02-a",
+                "calc_ref": null
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "text": "bij een sterkere stijging van het prijspeil kan het gezin met hetzelfde inkomen minder kopen: de koopkracht daalt sterker",
+                "criterion_id": "I1.4-01-a",
+                "calc_ref": null
+              }
+            ],
+            "rules": [
+              "Als is uitgelegd dat het gezin van Fatma hogere wegingsfactoren heeft doordat de prijzen voor dit gezin sterker stijgen, en niet doordat het gezin een groter deel van zijn bestedingen aan deze categorieën uitgeeft, het eerste scorepunt niet toekennen.",
+              "Het tweede scorepunt alleen toekennen als de uitleg de sterkere stijging van het prijspeil koppelt aan wat het gezin met zijn inkomen kan kopen."
+            ],
+            "alternatives": [
+              "Ook goed: een uitleg met een berekening van de gewogen prijsstijging voor het gezin van Fatma, vergeleken met de stijging van de CPI; dit levert het eerste scorepunt op als de rol van de wegingsfactoren is uitgelegd."
+            ],
+            "follow_through": null
+          },
+          "variant_mechanism": "causale keten met tussenschakels doortrekken",
+          "trap": {
+            "card_id": "I1.1-02-m2",
+            "calc": [],
+            "wrong_shown": null,
+            "wrong_conclusion": "Het gezin heeft hogere wegingsfactoren voor kinderopvang en wonen omdat die prijzen voor dit gezin sterker stijgen.",
+            "correct_conclusion": "Het gezin besteedt een groter deel van zijn geld aan de categorieën met de sterkste prijsstijging.",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P01",
+          "knobs": {
+            "solo": "relationeel",
+            "route": "zelf vinden",
+            "direction": "gegeven",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O2-V5",
+            "question_number": 5,
+            "opgave_id": "O2",
+            "first_of_opgave": false,
+            "points": 2,
+            "pattern": "P01",
+            "solo": "relationeel",
+            "route": "zelf vinden",
+            "direction": "gegeven",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 2,
+            "bloom": "begrijpen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "I1.1-02"
+              },
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "I1.4-01"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Leg uit dat het gezin van Fatma in 2027 meer koopkracht heeft verloren dan de CPI doet vermoeden.",
+              "solo": "Daardoor stijgt het prijspeil voor dit gezin sterker dan de CPI aangeeft.",
+              "route": "Leg uit dat het gezin van Fatma in 2027 meer koopkracht heeft verloren dan de CPI doet vermoeden.",
+              "direction": "Leg uit dat het gezin van Fatma in 2027 meer koopkracht heeft verloren",
+              "steps": "bij een sterkere stijging van het prijspeil kan het gezin met hetzelfde inkomen minder kopen: de koopkracht daalt sterker",
+              "sources": "Tabel 1  Prijzen en wegingsfactoren in 2027",
+              "noise": "De CPI (2015 = 100) was 140,00 in 2026 en 143,64 in 2027.",
+              "claim": "Leg uit dat het gezin van Fatma in 2027 meer koopkracht heeft verloren dan de CPI doet vermoeden.",
+              "new_concept": "Leg uit dat het gezin van Fatma in 2027 meer koopkracht heeft verloren dan de CPI doet vermoeden.",
+              "builds_on": "Leg uit dat het gezin van Fatma in 2027 meer koopkracht heeft verloren dan de CPI doet vermoeden."
+            },
+            "repaired_fields": [],
+            "disagreements": {}
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "I1.1-02-a",
+              "group_id": "I1.1-02",
+              "bloom": "begrijpen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "I1.4-01-a",
+              "group_id": "I1.4-01",
+              "bloom": "begrijpen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "I1.1-02-m2",
+          "mechanism": "causale keten met tussenschakels doortrekken",
+          "catches": null
+        },
+        {
+          "vraag_id": "O2-V6",
+          "number": 6,
+          "points": 2,
+          "lead": "Volgens de vakbond daalde in 2027 de koopkracht van Fatma's brutoloon voor haar gezin met 1,2%. Elk gezin heeft een persoonlijke inflatie: de inflatie volgens het eigen bestedingspatroon. Voor 2028 eist de vakbond 5% loonstijging.",
+          "task": "Bereken met hoeveel procent het brutoloon van Fatma in 2027 is gestegen. Rond af op één decimaal.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 2,
+            "model_answer": "Een voorbeeld van een juist antwoord is:\n• De persoonlijke inflatie is de som van wegingsfactor maal prijsstijging: kinderopvang 0,20 × 9%, wonen en energie 0,35 × 5%, voeding 0,15 × 3%, overig 0,30 × 1%; samen 4,3%.\n• Het indexcijfer van de koopkracht is 98,8. Het indexcijfer van het brutoloon is dan 98,8 maal 104,3, gedeeld door 100, dat is 103,0. Het brutoloon is dus met 3,0% gestegen.",
+            "calc": [
+              {
+                "name": "infl_gezin",
+                "expr": "(w_g_ko * p_ko + w_g_wo * p_wo + w_g_vo * p_vo + w_g_ov * p_ov) * 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "4,3%"
+              },
+              {
+                "name": "infl_index",
+                "expr": "100 + infl_gezin",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "104,3"
+              },
+              {
+                "name": "kk_index",
+                "expr": "100 - kk_daling_geg * 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "98,8"
+              },
+              {
+                "name": "loon_index",
+                "expr": "kk_index * infl_index / 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "103,0"
+              },
+              {
+                "name": "loon_stijging",
+                "expr": "loon_index - 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "3,0%"
+              }
+            ],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "text": "berekening van de persoonlijke inflatie met de wegingsfactoren van het gezin van Fatma",
+                "criterion_id": "I1.1-02-a",
+                "calc_ref": "infl_gezin"
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "text": "berekening van de loonstijging uit de koopkrachtverandering en de persoonlijke inflatie (3,0%)",
+                "criterion_id": "I1.4-01-b",
+                "calc_ref": "loon_stijging"
+              }
+            ],
+            "rules": [
+              "Als de prijsstijging voor het gezin is berekend als het ongewogen gemiddelde van de prijsstijgingen in tabel 1, het eerste scorepunt niet toekennen.",
+              "Als de berekening is gemaakt met de wegingsfactoren van de CPI in plaats van die van het gezin van Fatma, het eerste scorepunt niet toekennen.",
+              "Als de loonstijging van 5% die de vakbond voor 2028 eist in de berekening is gebruikt, het tweede scorepunt niet toekennen."
+            ],
+            "alternatives": [
+              "Ook goed: de groeifactor van het loon berekenen als 0,988 × 1,043 en dat omzetten in een stijging in procenten; een stijging van 3,0% levert ook het tweede scorepunt op."
+            ],
+            "follow_through": null
+          },
+          "noise_data": [
+            "looneis_2028"
+          ],
+          "trap": {
+            "card_id": "I1.1-02-m1",
+            "calc": [
+              {
+                "name": "t5_infl",
+                "expr": "(p_ko + p_wo + p_vo + p_ov) / 4 * 100",
+                "round": 1,
+                "rounding": "half_up"
+              },
+              {
+                "name": "t5_loon_index",
+                "expr": "kk_index * (100 + t5_infl) / 100",
+                "round": 1,
+                "rounding": "half_up"
+              },
+              {
+                "name": "t5_stijging",
+                "expr": "t5_loon_index - 100",
+                "round": 1,
+                "rounding": "half_up"
+              }
+            ],
+            "wrong_shown": "3,2%",
+            "wrong_conclusion": null,
+            "correct_conclusion": null,
+            "cv_rule_index": 0
+          },
+          "variant_mechanism": "terugredeneren vanuit een uitkomst",
+          "new_concepts": [
+            "persoonlijke inflatie"
+          ],
+          "builds_on_vragen": [],
+          "pattern": "P08",
+          "knobs": {
+            "solo": "relationeel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "ja",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O2-V6",
+            "question_number": 6,
+            "opgave_id": "O2",
+            "first_of_opgave": false,
+            "points": 2,
+            "pattern": "P08",
+            "solo": "relationeel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "ja",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 2,
+            "bloom": "toepassen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "I1.1-02"
+              },
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "I1.4-01"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "medium",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Bereken met hoeveel procent het brutoloon van Fatma in 2027 is gestegen.",
+              "solo": "berekening van de loonstijging uit de koopkrachtverandering en de persoonlijke inflatie (3,0%)",
+              "route": "Bereken met hoeveel procent het brutoloon van Fatma in 2027 is gestegen. Rond af op één decimaal.",
+              "direction": "Bereken met hoeveel procent het brutoloon van Fatma in 2027 is gestegen.",
+              "steps": "berekening van de persoonlijke inflatie met de wegingsfactoren van het gezin van Fatma",
+              "sources": "Volgens de vakbond daalde in 2027 de koopkracht van Fatma's brutoloon voor haar gezin met 1,2%.",
+              "noise": "Voor 2028 eist de vakbond 5% loonstijging.",
+              "claim": "Bereken met hoeveel procent het brutoloon van Fatma in 2027 is gestegen.",
+              "new_concept": "Elk gezin heeft een persoonlijke inflatie: de inflatie volgens het eigen bestedingspatroon.",
+              "builds_on": "Bereken met hoeveel procent het brutoloon van Fatma in 2027 is gestegen."
+            },
+            "repaired_fields": [],
+            "disagreements": {
+              "steps": {
+                "A": "2",
+                "B": "3"
+              }
+            }
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "I1.1-02-a",
+              "group_id": "I1.1-02",
+              "bloom": "toepassen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "I1.4-01-b",
+              "group_id": "I1.4-01",
+              "bloom": "toepassen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "I1.1-02-m1",
+          "mechanism": "zelf de relevante gegevens kiezen",
+          "catches": null
+        },
+        {
+          "vraag_id": "O2-V7",
+          "number": 7,
+          "points": 3,
+          "lead": "Fatma kocht begin 2027 aandelen van een Nederlands bedrijf tegen een koers van € 40,00. Over 2027 ontving ze € 1,60 dividend per aandeel. Eind 2027 was de koers € 46,00.",
+          "task": "Ging Fatma met haar aandelen in 2027 in koopkracht vooruit? Bereken hiervoor het rendement uit dividend en koersverandering, daarna de CPI-inflatie en het reële rendement.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 3,
+            "model_answer": "Een voorbeeld van een juist antwoord is:\n• Het rendement is het dividend van € 1,60 plus de koersstijging van € 6,00, gedeeld door de aankoopkoers van € 40,00: dat is 19,0%.\n• De inflatie in 2027 is 143,64 gedeeld door 140,00, maal 100, min 100: dat is 2,6%. Het reële indexcijfer is 119,0 gedeeld door 102,6, maal 100: dat is 116,0. Het reële rendement is dus 16,0%.\n• Het reële rendement is positief. Fatma ging er met haar aandelen in koopkracht op vooruit.",
+            "calc": [
+              {
+                "name": "koersstijging_aandeel",
+                "expr": "koers_aandeel_eind - koers_aandeel_aankoop",
+                "round": 2,
+                "rounding": "half_up",
+                "shown": "€ 6,00"
+              },
+              {
+                "name": "rend_aandeel",
+                "expr": "(dividend_aandeel + koersstijging_aandeel) / koers_aandeel_aankoop * 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "19,0%"
+              },
+              {
+                "name": "inflatie_2027",
+                "expr": "(cpi_2027 / cpi_2026 - 1) * 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "2,6%"
+              },
+              {
+                "name": "nom_index_aandeel",
+                "expr": "100 + rend_aandeel",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "119,0"
+              },
+              {
+                "name": "prijs_index_2027",
+                "expr": "100 + inflatie_2027",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "102,6"
+              },
+              {
+                "name": "reeel_index_aandeel",
+                "expr": "nom_index_aandeel / prijs_index_2027 * 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "116,0"
+              },
+              {
+                "name": "reeel_rend_aandeel",
+                "expr": "reeel_index_aandeel - 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "16,0%"
+              }
+            ],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "text": "berekening van het rendement: dividend plus koersstijging ten opzichte van de aankoopkoers",
+                "criterion_id": "G5.2-01-c",
+                "calc_ref": "rend_aandeel"
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "text": "berekening van de inflatie uit de CPI en van het reële rendement als nominaal indexcijfer gedeeld door prijsindexcijfer",
+                "criterion_id": "E1.6-01-c",
+                "calc_ref": "reeel_rend_aandeel"
+              },
+              {
+                "seq": 3,
+                "points": 1,
+                "text": "conclusie uit het berekende reële rendement: Fatma ging er in koopkracht op vooruit",
+                "criterion_id": "I1.4-02-d",
+                "calc_ref": null
+              }
+            ],
+            "rules": [
+              "Afrondingsverschillen niet aanrekenen.",
+              "Als het rendement is berekend ten opzichte van de koers eind 2027 (€ 46,00) in plaats van de aankoopkoers, het eerste scorepunt niet toekennen.",
+              "Als het reële rendement is berekend door de inflatie van het rendement af te trekken, het tweede scorepunt niet toekennen.",
+              "Het derde scorepunt alleen toekennen als de conclusie volgt uit een berekend reëel rendement."
+            ],
+            "alternatives": [
+              "Ook goed: het reële rendement berekenen als de groeifactor van het vermogen gedeeld door de groeifactor van de prijzen; dit levert ook 16,0% op.",
+              "Ook goed: het reële indexcijfer berekenen met het prijsindexcijfer 143,64 / 140,00 × 100 zonder eerst de inflatie af te ronden."
+            ],
+            "follow_through": null
+          },
+          "variant_mechanism": "grondslag kiezen",
+          "trap": {
+            "card_id": "G5.2-01-m1",
+            "calc": [
+              {
+                "name": "t7_rend",
+                "expr": "(dividend_aandeel + koersstijging_aandeel) / koers_aandeel_eind * 100",
+                "round": 1,
+                "rounding": "half_up"
+              },
+              {
+                "name": "t7_index",
+                "expr": "(100 + t7_rend) / prijs_index_2027 * 100",
+                "round": 1,
+                "rounding": "half_up"
+              },
+              {
+                "name": "t7_reeel",
+                "expr": "t7_index - 100",
+                "round": 1,
+                "rounding": "half_up"
+              }
+            ],
+            "wrong_shown": "13,5%",
+            "wrong_conclusion": null,
+            "correct_conclusion": null,
+            "cv_rule_index": 1
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P07",
+          "knobs": {
+            "solo": "multistructureel",
+            "route": "gegeven",
+            "direction": "open",
+            "steps": "3",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O2-V7",
+            "question_number": 7,
+            "opgave_id": "O2",
+            "first_of_opgave": false,
+            "points": 3,
+            "pattern": "P09",
+            "solo": "relationeel",
+            "route": "gegeven",
+            "direction": "open",
+            "steps": "3",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 3,
+            "bloom": "toepassen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "G5.2-01"
+              },
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "E1.6-01"
+              },
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "I1.4-02"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Ging Fatma met haar aandelen in 2027 in koopkracht vooruit?",
+              "solo": "berekening van de inflatie uit de CPI en van het reële rendement als nominaal indexcijfer gedeeld door prijsindexcijfer",
+              "route": "Bereken hiervoor het rendement uit dividend en koersverandering, daarna de CPI-inflatie en het reële rendement.",
+              "direction": "Ging Fatma met haar aandelen in 2027 in koopkracht vooruit?",
+              "steps": "conclusie uit het berekende reële rendement: Fatma ging er in koopkracht op vooruit",
+              "sources": "Over 2027 ontving ze € 1,60 dividend per aandeel. Eind 2027 was de koers € 46,00.",
+              "noise": "De CPI (2015 = 100) was 140,00 in 2026 en 143,64 in 2027.",
+              "claim": "Ging Fatma met haar aandelen in 2027 in koopkracht vooruit?",
+              "new_concept": "Bereken hiervoor het rendement uit dividend en koersverandering, daarna de CPI-inflatie en het reële rendement.",
+              "builds_on": "Ging Fatma met haar aandelen in 2027 in koopkracht vooruit?"
+            },
+            "repaired_fields": [],
+            "disagreements": {}
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "G5.2-01-c",
+              "group_id": "G5.2-01",
+              "bloom": "toepassen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "E1.6-01-c",
+              "group_id": "E1.6-01",
+              "bloom": "toepassen"
+            },
+            {
+              "seq": 3,
+              "points": 1,
+              "criterion_id": "I1.4-02-d",
+              "group_id": "I1.4-02",
+              "bloom": "toepassen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "G5.2-01-m1",
+          "mechanism": "grondslag kiezen",
+          "catches": null
+        }
+      ]
+    },
+    {
+      "opgave_id": "O3",
+      "title": "De armoedemonitor van Lindenhoven",
+      "context": "De gemeenteraad van de (fictieve) gemeente Lindenhoven bespreekt de jaarlijkse armoedemonitor. Tabel 1 geeft de Gini-coëfficiënt van de besteedbare inkomens in Lindenhoven en in heel Nederland in 2022 en in 2026. Tabel 2 geeft per groep van 20% van de huishoudens (van arm naar rijk) het cumulatieve aandeel in het totale besteedbare inkomen en in het totale vermogen van Lindenhoven. Volgens de monitor heeft 9% van de huishoudens een negatief vermogen. De wethouder stelt een energietoeslag van €400 voor ieder huishouden voor; de opgavetekst geeft het besteedbaar inkomen van twee voorbeeldhuishoudens, A en B.",
+      "context_tags": [
+        "gemeente",
+        "armoedemonitor en energietoeslag"
+      ],
+      "reused_from": null,
+      "intro": "De gemeenteraad van de gemeente Lindenhoven bespreekt de armoedemonitor.\n\nTabel 1  Gini-coëfficiënt van het besteedbaar inkomen\n\n| | 2016 | 2020 | 2024 |\n|---|---|---|---|\n| Lindenhoven | 0,32 | 0,33 | 0,31 |\n| Nederland | 0,27 | 0,28 | 0,30 |\n\nDe cijfers in deze opgave zijn vereenvoudigd.\n\nTabel 2  Cumulatief aandeel in het totaal, Lindenhoven, 2024\n\n| huishoudens | inkomen | vermogen |\n|---|---|---|\n| armste 20% | 7% | 2% |\n| armste 40% | 19% | 7% |\n| armste 60% | 36% | 16% |\n| armste 80% | 59% | 36% |\n| alle | 100% | 100% |",
+      "data": {
+        "g20": 0.2,
+        "g40": 0.4,
+        "g60": 0.6,
+        "g80": 0.8,
+        "ink_c20": 0.07,
+        "ink_c40": 0.19,
+        "ink_c60": 0.36,
+        "ink_c80": 0.59,
+        "verm_c20": 0.02,
+        "verm_c40": 0.07,
+        "verm_c60": 0.16,
+        "verm_c80": 0.36,
+        "gini_l_2016": 0.32,
+        "gini_l_2020": 0.33,
+        "gini_l_2024": 0.31,
+        "gini_nl_2016": 0.27,
+        "gini_nl_2020": 0.28,
+        "gini_nl_2024": 0.3,
+        "ink_a": 20000,
+        "ink_b": 80000,
+        "toeslag": 400
+      },
+      "sources": [],
+      "figures": [],
+      "vragen": [
+        {
+          "vraag_id": "O3-V8",
+          "number": 8,
+          "points": 1,
+          "lead": "",
+          "task": "Waar is de inkomensongelijkheid tussen 2020 en 2024 toegenomen: in Lindenhoven, in Nederland of in beide? Licht je antwoord toe.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 1,
+            "model_answer": "Een voorbeeld van een juist antwoord is: alleen in Nederland, want daar is de Gini-coëfficiënt gestegen van 0,28 naar 0,30. In Lindenhoven is hij gedaald van 0,33 naar 0,31; dat Lindenhoven hoger ligt dan Nederland, zegt niets over de verandering.",
+            "calc": [],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "criterion_id": "H4.1-01-c",
+                "calc_ref": null,
+                "text": "alleen in Nederland, met als toelichting dat de Gini-coëfficiënt daar is gestegen en in Lindenhoven is gedaald"
+              }
+            ],
+            "rules": [
+              "Als Lindenhoven (of beide) is gekozen omdat de Gini-coëfficiënt van Lindenhoven hoger is dan die van Nederland, het scorepunt niet toekennen.",
+              "Voor een antwoord zonder juiste toelichting geen scorepunt toekennen."
+            ],
+            "alternatives": [],
+            "follow_through": null
+          },
+          "variant_mechanism": "zelf de relevante gegevens kiezen",
+          "trap": {
+            "card_id": "H4.1-01-m1",
+            "calc": [],
+            "wrong_shown": null,
+            "wrong_conclusion": "Lindenhoven, want de hoogste Gini-coëfficiënt",
+            "correct_conclusion": "alleen Nederland",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P05",
+          "knobs": {
+            "solo": "unistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "1",
+            "sources": "in vraagtekst",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": null
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O3-V8",
+            "question_number": 8,
+            "opgave_id": "O3",
+            "first_of_opgave": true,
+            "points": 1,
+            "pattern": "P05",
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "1",
+            "sources": "in vraagtekst",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": null,
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "begrijpen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "H4.1-01"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "medium",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Waar is de inkomensongelijkheid tussen 2020 en 2024 toegenomen: in Lindenhoven, in Nederland of in beide? Licht je antwoord toe.",
+              "solo": "alleen in Nederland, met als toelichting dat de Gini-coëfficiënt daar is gestegen en in Lindenhoven is gedaald",
+              "route": "Waar is de inkomensongelijkheid tussen 2020 en 2024 toegenomen: in Lindenhoven, in Nederland of in beide?",
+              "steps": "alleen in Nederland, met als toelichting dat de Gini-coëfficiënt daar is gestegen en in Lindenhoven is gedaald",
+              "sources": "Tabel 1  Gini-coëfficiënt van het besteedbaar inkomen",
+              "noise": "Lindenhoven | 0,32 | 0,33 | 0,31",
+              "claim": "Waar is de inkomensongelijkheid tussen 2020 en 2024 toegenomen: in Lindenhoven, in Nederland of in beide?",
+              "new_concept": "Waar is de inkomensongelijkheid tussen 2020 en 2024 toegenomen"
+            },
+            "repaired_fields": [],
+            "disagreements": {
+              "steps": {
+                "A": "2",
+                "B": "1"
+              }
+            }
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "H4.1-01-c",
+              "group_id": "H4.1-01",
+              "bloom": "begrijpen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "H4.1-01-m1",
+          "mechanism": "rechtstreekse toepassing",
+          "catches": null
+        },
+        {
+          "vraag_id": "O3-V9",
+          "number": 9,
+          "points": 1,
+          "lead": "Een woning staat 'onder water' als hij minder waard is dan de lening waarmee hij is gekocht.",
+          "task": "Hoe kan een huishouden met een woning die onder water staat een negatief vermogen hebben? Licht je antwoord toe.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 1,
+            "model_answer": "Een voorbeeld van een juist antwoord is: vermogen is bezittingen min schulden. Als de woning minder waard is dan de hypotheek en het huishouden weinig andere bezittingen (zoals spaargeld) heeft, zijn de schulden groter dan de bezittingen. Dan is het vermogen negatief.",
+            "calc": [],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "criterion_id": "H4.3-01-a",
+                "calc_ref": null,
+                "text": "uitleg dat de hypotheekschuld groter is dan de waarde van de woning plus de overige bezittingen, zodat de schulden groter zijn dan de bezittingen"
+              }
+            ],
+            "rules": [
+              "Als het negatieve vermogen is omschreven met inkomen en uitgaven (bijvoorbeeld: door de hoge maandlasten geeft het huishouden meer uit dan het verdient), het scorepunt niet toekennen."
+            ],
+            "alternatives": [],
+            "follow_through": null
+          },
+          "variant_mechanism": "het model op de context leggen",
+          "trap": {
+            "card_id": "H4.3-01-m1",
+            "calc": [],
+            "wrong_shown": null,
+            "wrong_conclusion": "het huishouden geeft meer uit dan het verdient",
+            "correct_conclusion": "schulden groter dan bezittingen",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [
+            "onder water staan (van een woning)"
+          ],
+          "builds_on_vragen": [],
+          "pattern": "P14",
+          "knobs": {
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "1",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "ja",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O3-V9",
+            "question_number": 9,
+            "opgave_id": "O3",
+            "first_of_opgave": false,
+            "points": 1,
+            "pattern": "P02",
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "gegeven",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "ja",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "begrijpen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "H4.3-01"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Een woning staat 'onder water' als hij minder waard is dan de lening waarmee hij is gekocht.",
+              "solo": "uitleg dat de hypotheekschuld groter is dan de waarde van de woning plus de overige bezittingen, zodat de schulden groter zijn dan de bezittingen",
+              "route": "Hoe kan een huishouden met een woning die onder water staat een negatief vermogen hebben? Licht je antwoord toe.",
+              "direction": "Hoe kan een huishouden met een woning die onder water staat een negatief vermogen hebben?",
+              "steps": "vermogen is bezittingen min schulden. Als de woning minder waard is dan de hypotheek",
+              "sources": "Een woning staat 'onder water' als hij minder waard is dan de lening waarmee hij is gekocht.",
+              "noise": "Hoe kan een huishouden met een woning die onder water staat een negatief vermogen hebben?",
+              "claim": "Hoe kan een huishouden met een woning die onder water staat een negatief vermogen hebben?",
+              "new_concept": "Een woning staat 'onder water' als hij minder waard is dan de lening waarmee hij is gekocht.",
+              "builds_on": "Hoe kan een huishouden met een woning die onder water staat een negatief vermogen hebben?"
+            },
+            "repaired_fields": [],
+            "disagreements": {}
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "H4.3-01-a",
+              "group_id": "H4.3-01",
+              "bloom": "begrijpen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "H4.3-01-m1",
+          "mechanism": "het model op de context leggen",
+          "catches": null
+        },
+        {
+          "vraag_id": "O3-V10",
+          "number": 10,
+          "points": 2,
+          "lead": "",
+          "task": "Toon aan dat de verhouding tussen rijkste en armste 20% bij vermogen ruim vijf keer zo groot is als bij inkomen.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 2,
+            "model_answer": "Een voorbeeld van een juist antwoord is: de rijkste 20% heeft 100% − 59% = 41% van het inkomen, dat is 41% / 7% = 5,9 keer zoveel als de armste 20%. Bij vermogen heeft de rijkste 20% er 100% − 36% = 64% van, dat is 64% / 2% = 32 keer zoveel. De verhouding bij vermogen is 32 / 5,9 = 5,4 keer zo groot als bij inkomen, dus ruim vijf keer.",
+            "calc": [
+              {
+                "name": "ink_top",
+                "expr": "(1 - ink_c80) * 100",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "41%"
+              },
+              {
+                "name": "ratio_ink",
+                "expr": "ink_top / (ink_c20 * 100)",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "5,9"
+              },
+              {
+                "name": "verm_top",
+                "expr": "(1 - verm_c80) * 100",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "64%"
+              },
+              {
+                "name": "ratio_verm",
+                "expr": "verm_top / (verm_c20 * 100)",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "32"
+              },
+              {
+                "name": "ratio_vergelijk",
+                "expr": "ratio_verm / ratio_ink",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "5,4"
+              }
+            ],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "criterion_id": "H4.1-02-b",
+                "calc_ref": "ratio_ink",
+                "text": "inkomen: het aandeel van de rijkste 20% (100% − 59% = 41%) gedeeld door het aandeel van de armste 20% (7%) = 5,9"
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "criterion_id": "H4.3-01-c",
+                "calc_ref": "ratio_vergelijk",
+                "text": "vermogen: (100% − 36%) / 2% = 32 en de vergelijking 32 / 5,9 = 5,4 (ruim vijf keer zo groot)"
+              }
+            ],
+            "rules": [
+              "Als met de cumulatieve aandelen is gerekend in plaats van met het eigen aandeel van de rijkste 20% (bijvoorbeeld 100 / 7 = 14,3 en 100 / 2 = 50, zodat 50 / 14,3 = 3,5), voor die berekening het scorepunt niet toekennen.",
+              "Als bij beide verhoudingen dezelfde fout is gemaakt, alleen het eerste scorepunt niet toekennen."
+            ],
+            "alternatives": [
+              "Een berekening met fracties in plaats van procenten (0,41 / 0,07 en 0,64 / 0,02) is ook goed.",
+              "Bij het tweede scorepunt mag de vergelijking ook zijn: 5 × 5,9 = 29,5 en 32 is groter dan 29,5."
+            ],
+            "follow_through": null
+          },
+          "variant_mechanism": "grondslag kiezen",
+          "trap": {
+            "card_id": "H4.1-02-m1",
+            "calc": [
+              {
+                "name": "fout_ink",
+                "expr": "1 / ink_c20",
+                "round": 1,
+                "rounding": "half_up"
+              },
+              {
+                "name": "fout_verm",
+                "expr": "1 / verm_c20",
+                "round": 0,
+                "rounding": "half_up"
+              },
+              {
+                "name": "fout_vergelijk",
+                "expr": "fout_verm / fout_ink",
+                "round": 1,
+                "rounding": "half_up"
+              }
+            ],
+            "wrong_shown": "3,5",
+            "wrong_conclusion": "klopt niet",
+            "correct_conclusion": "klopt",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P08",
+          "knobs": {
+            "solo": "relationeel",
+            "route": "zelf vinden",
+            "direction": "gegeven",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O3-V10",
+            "question_number": 10,
+            "opgave_id": "O3",
+            "first_of_opgave": false,
+            "points": 2,
+            "pattern": "P08",
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "gegeven",
+            "steps": "3",
+            "sources": "in vraagtekst",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 2,
+            "bloom": "toepassen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "H4.1-02"
+              },
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "H4.3-01"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "medium",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Toon aan dat de verhouding tussen rijkste en armste 20% bij vermogen ruim vijf keer zo groot is als bij inkomen.",
+              "solo": "inkomen: het aandeel van de rijkste 20% (100% − 59% = 41%) gedeeld door het aandeel van de armste 20% (7%) = 5,9",
+              "route": "Toon aan dat de verhouding tussen rijkste en armste 20% bij vermogen ruim vijf keer zo groot is als bij inkomen.",
+              "direction": "Toon aan dat de verhouding tussen rijkste en armste 20% bij vermogen ruim vijf keer zo groot is als bij inkomen.",
+              "steps": "de rijkste 20% heeft 100% − 59% = 41% van het inkomen, dat is 41% / 7% = 5,9 keer zoveel",
+              "sources": "Tabel 2  Cumulatief aandeel in het totaal, Lindenhoven, 2024",
+              "noise": "armste 40% | 19% | 7%",
+              "claim": "Toon aan dat de verhouding tussen rijkste en armste 20% bij vermogen ruim vijf keer zo groot is als bij inkomen.",
+              "new_concept": "Toon aan dat de verhouding tussen rijkste en armste 20% bij vermogen ruim vijf keer zo groot is als bij inkomen.",
+              "builds_on": "Toon aan dat de verhouding tussen rijkste en armste 20% bij vermogen ruim vijf keer zo groot is als bij inkomen."
+            },
+            "repaired_fields": [],
+            "disagreements": {
+              "solo": {
+                "A": "relationeel",
+                "B": "multistructureel"
+              }
+            }
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "H4.1-02-b",
+              "group_id": "H4.1-02",
+              "bloom": "toepassen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "H4.3-01-c",
+              "group_id": "H4.3-01",
+              "bloom": "toepassen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "H4.1-02-m1",
+          "mechanism": "zelf de relevante gegevens kiezen",
+          "catches": null
+        },
+        {
+          "vraag_id": "O3-V11",
+          "number": 11,
+          "points": 3,
+          "lead": "De wethouder stelt een energietoeslag van € 400 per jaar voor ieder huishouden voor. Huishouden A heeft een besteedbaar inkomen van € 20.000 per jaar, huishouden B van € 80.000.",
+          "task": "Leg uit of de energietoeslag nivellerend werkt. Motiveer je antwoord.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 3,
+            "model_answer": "Een voorbeeld van een juist antwoord is: ja. Het besteedbaar inkomen van A stijgt met 400 / 20.000 = 2,0%, dat van B met 400 / 80.000 = 0,5%. Het lage inkomen stijgt dus procentueel het meest: B had 4 keer zoveel inkomen als A, na de toeslag nog maar 80.400 / 20.400 = 3,94 keer zoveel. Het verschil in euro's blijft € 60.000, maar nivellering gaat over de relatieve inkomensverschillen, en die worden kleiner. De toeslag werkt dus nivellerend.",
+            "calc": [
+              {
+                "name": "stijg_a",
+                "expr": "toeslag / ink_a * 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "2,0%"
+              },
+              {
+                "name": "stijg_b",
+                "expr": "toeslag / ink_b * 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "0,5%"
+              },
+              {
+                "name": "verh_voor",
+                "expr": "ink_b / ink_a",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "4"
+              },
+              {
+                "name": "ink_a_na",
+                "expr": "ink_a + toeslag",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "20.400"
+              },
+              {
+                "name": "ink_b_na",
+                "expr": "ink_b + toeslag",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "80.400"
+              },
+              {
+                "name": "verh_na",
+                "expr": "ink_b_na / ink_a_na",
+                "round": 2,
+                "rounding": "half_up",
+                "shown": "3,94"
+              },
+              {
+                "name": "verschil",
+                "expr": "ink_b - ink_a",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 60.000"
+              }
+            ],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "criterion_id": "H4.4-01-d",
+                "calc_ref": "stijg_b",
+                "text": "de procentuele stijging van het inkomen van A (2,0%) is groter dan die van B (0,5%)"
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "criterion_id": "H4.4-01-b",
+                "calc_ref": "verh_na",
+                "text": "daardoor wordt de verhouding tussen de inkomens kleiner (van 4 naar 3,94): de relatieve verschillen nemen af"
+              },
+              {
+                "seq": 3,
+                "points": 1,
+                "criterion_id": "H4.4-01-b",
+                "calc_ref": null,
+                "text": "conclusie: de toeslag werkt nivellerend, omdat de relatieve inkomensverschillen kleiner worden, ook al blijft het verschil in euro's (€ 60.000) gelijk"
+              }
+            ],
+            "rules": [
+              "Als is geconcludeerd dat de toeslag niet nivellerend werkt omdat het verschil in euro's tussen A en B gelijk blijft, het tweede en het derde scorepunt niet toekennen.",
+              "Een uitleg zonder berekening, maar met een juiste redenering over de procentuele stijging van een laag en een hoog inkomen, kan het eerste scorepunt krijgen."
+            ],
+            "alternatives": [
+              "Het tweede scorepunt mag ook worden behaald met het aandeel van A in het gezamenlijke inkomen van A en B, dat na de toeslag groter is dan ervoor."
+            ],
+            "follow_through": null
+          },
+          "variant_mechanism": "veranderde voorwaarde doorrekenen",
+          "trap": {
+            "card_id": "H4.4-01-m1",
+            "calc": [
+              {
+                "name": "fout_verschil_na",
+                "expr": "(ink_b + toeslag) - (ink_a + toeslag)",
+                "round": 0,
+                "rounding": "half_up"
+              }
+            ],
+            "wrong_shown": "€ 60.000",
+            "wrong_conclusion": "niet nivellerend, want het verschil blijft € 60.000",
+            "correct_conclusion": "wel nivellerend",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P01",
+          "knobs": {
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O3-V11",
+            "question_number": 11,
+            "opgave_id": "O3",
+            "first_of_opgave": false,
+            "points": 3,
+            "pattern": "P04",
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "3",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "begrijpen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "H4.4-01"
+              },
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "H4.4-01"
+              },
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "H4.4-01"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "medium",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Leg uit of de energietoeslag nivellerend werkt. Motiveer je antwoord.",
+              "solo": "de procentuele stijging van het inkomen van A (2,0%) is groter dan die van B (0,5%)",
+              "route": "Leg uit of de energietoeslag nivellerend werkt. Motiveer je antwoord.",
+              "direction": "Leg uit of de energietoeslag nivellerend werkt.",
+              "steps": "daardoor wordt de verhouding tussen de inkomens kleiner (van 4 naar 3,94): de relatieve verschillen nemen af",
+              "sources": "Huishouden A heeft een besteedbaar inkomen van € 20.000 per jaar, huishouden B van € 80.000.",
+              "noise": "Huishouden A heeft een besteedbaar inkomen van € 20.000 per jaar, huishouden B van € 80.000.",
+              "claim": "De wethouder stelt een energietoeslag van € 400 per jaar voor ieder huishouden voor.",
+              "new_concept": "Leg uit of de energietoeslag nivellerend werkt.",
+              "builds_on": "Leg uit of de energietoeslag nivellerend werkt. Motiveer je antwoord."
+            },
+            "repaired_fields": [],
+            "disagreements": {
+              "solo": {
+                "A": "multistructureel",
+                "B": "relationeel"
+              }
+            }
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "H4.4-01-d",
+              "group_id": "H4.4-01",
+              "bloom": "begrijpen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "H4.4-01-b",
+              "group_id": "H4.4-01",
+              "bloom": "begrijpen"
+            },
+            {
+              "seq": 3,
+              "points": 1,
+              "criterion_id": "H4.4-01-b",
+              "group_id": "H4.4-01",
+              "bloom": "begrijpen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "H4.4-01-m1",
+          "mechanism": "veranderde voorwaarde doorrekenen",
+          "catches": null
+        }
+      ]
+    },
+    {
+      "opgave_id": "O4",
+      "title": "Bas gaat meer uren werken",
+      "context": "Bas is verpleegkundige in Ziekenhuis Rijnland en werkt 0,8 fte; de opgavetekst geeft zijn brutoloon over 2027 en de hypotheekrente die hij in 2027 betaalt (een aftrekpost). Informatiebron 1 geeft de tarieftabel van box 1 voor 2027 (twee schijven, met een aparte kolom voor AOW-gerechtigden) en de heffingskortingen die voor Bas gelden, als vaste bedragen. Informatiebron 2 is een deel van de cao-salaristabel van de ziekenhuizen: het jaarloon bij 1,0 fte in de schaal van Bas en in twee andere schalen. Het ziekenhuis vraagt Bas om 1,0 fte te gaan werken. In de verkiezingscampagne stelt een politieke partij voor om box 1 te vervangen door één tarief met één vaste heffingskorting.",
+      "context_tags": [
+        "ziekenhuis",
+        "verpleegkundige meer uren werken"
+      ],
+      "reused_from": null,
+      "intro": "Bas (34) is verpleegkundige in Ziekenhuis Rijnland. Hij werkt 0,8 fte en verdient in 2027 € 38.400 bruto. Hij betaalt € 6.200 hypotheekrente; die is aftrekbaar. In deze opgave hangen de heffingskortingen niet af van het inkomen en betaal je over loon alleen inkomstenbelasting.",
+      "data": {
+        "fte_nu": 0.8,
+        "brutoloon_08": 38400,
+        "grens": 40000,
+        "tarief1": 0.37,
+        "tarief2": 0.495,
+        "tarief1_aow": 0.19,
+        "ahk": 2500,
+        "ahk_aow": 1300,
+        "ak": 4800,
+        "ak_aow": 2400,
+        "brutoloon_10": 48000,
+        "loon_senior": 53500,
+        "loon_teamleider": 61200,
+        "tarief_vlak": 0.4,
+        "korting_vlak": 5000,
+        "inkomen_hoog": 76800,
+        "hypotheekrente": 6200,
+        "doel_netto": 5000,
+        "leeftijd_bas": 34
+      },
+      "sources": [
+        {
+          "n": 1,
+          "title": "Box 1 in 2027 (vereenvoudigd)",
+          "kind": "table",
+          "text": null,
+          "table": [
+            [
+              "",
+              "jonger dan AOW-leeftijd",
+              "vanaf AOW-leeftijd"
+            ],
+            [
+              "belastbaar inkomen tot € 40.000",
+              "37%",
+              "19%"
+            ],
+            [
+              "belastbaar inkomen boven € 40.000",
+              "49,5%",
+              "49,5%"
+            ],
+            [
+              "algemene heffingskorting",
+              "€ 2.500",
+              "€ 1.300"
+            ],
+            [
+              "arbeidskorting",
+              "€ 4.800",
+              "€ 2.400"
+            ]
+          ],
+          "figure_id": null,
+          "uses_data": [
+            "grens",
+            "tarief1",
+            "tarief2",
+            "ahk",
+            "ak"
+          ],
+          "noise_data": [
+            "tarief1_aow",
+            "ahk_aow",
+            "ak_aow"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "Jaarloon bij 1,0 fte, cao ziekenhuizen 2027 (deel)",
+          "kind": "table",
+          "text": null,
+          "table": [
+            [
+              "functie",
+              "jaarloon"
+            ],
+            [
+              "verpleegkundige",
+              "€ 48.000"
+            ],
+            [
+              "senior verpleegkundige",
+              "€ 53.500"
+            ],
+            [
+              "teamleider",
+              "€ 61.200"
+            ]
+          ],
+          "figure_id": null,
+          "uses_data": [
+            "brutoloon_10"
+          ],
+          "noise_data": [
+            "loon_senior",
+            "loon_teamleider"
+          ]
+        }
+      ],
+      "figures": [],
+      "vragen": [
+        {
+          "vraag_id": "O4-V12",
+          "number": 12,
+          "points": 2,
+          "lead": "",
+          "task": "Bereken hoeveel euro inkomstenbelasting Bas over 2027 moet betalen. Gebruik informatiebron 1.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 2,
+            "model_answer": "Een voorbeeld van een juist antwoord is: het belastbaar inkomen is € 38.400 − € 6.200 ofwel € 32.200. De belasting daarover is € 32.200 × 0,37 ofwel € 11.914. Bas betaalt € 11.914 min de heffingskortingen € 2.500 en € 4.800, dus € 4.614.",
+            "calc": [
+              {
+                "name": "belastbaar_08",
+                "expr": "brutoloon_08 - hypotheekrente",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 32.200"
+              },
+              {
+                "name": "belasting_08",
+                "expr": "min(belastbaar_08, grens) * tarief1 + max(belastbaar_08 - grens, 0) * tarief2",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 11.914"
+              },
+              {
+                "name": "ib_08",
+                "expr": "belasting_08 - ahk - ak",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 4.614"
+              }
+            ],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "criterion_id": "H4.6-02-b",
+                "calc_ref": "belasting_08",
+                "text": "berekening van de belasting over het inkomen na aftrek van de hypotheekrente"
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "criterion_id": "H4.6-02-b",
+                "calc_ref": "ib_08",
+                "text": "berekening van de te betalen inkomstenbelasting na aftrek van beide heffingskortingen"
+              }
+            ],
+            "rules": [
+              "Als de heffingskortingen van het inkomen zijn afgetrokken of de hypotheekrente van de belasting, het eerste scorepunt niet toekennen.",
+              "Als de gegevens voor AOW-gerechtigden zijn gebruikt, het tweede scorepunt niet toekennen."
+            ],
+            "alternatives": [],
+            "follow_through": null
+          },
+          "variant_mechanism": "grondslag kiezen",
+          "trap": {
+            "card_id": "H4.6-02-m1",
+            "calc": [
+              {
+                "name": "ib_08_fout",
+                "expr": "(brutoloon_08 - ahk - ak) * tarief1 - hypotheekrente",
+                "round": 0,
+                "rounding": "half_up"
+              }
+            ],
+            "wrong_shown": "€ 5.307",
+            "wrong_conclusion": null,
+            "correct_conclusion": null,
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P08",
+          "knobs": {
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "3",
+            "sources": "één bron",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": null
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O4-V12",
+            "question_number": 12,
+            "opgave_id": "O4",
+            "first_of_opgave": true,
+            "points": 2,
+            "pattern": "P08",
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "3",
+            "sources": "één bron",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": null,
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "toepassen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "H4.6-02"
+              },
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "H4.6-02"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Bereken hoeveel euro inkomstenbelasting Bas over 2027 moet betalen.",
+              "solo": "berekening van de te betalen inkomstenbelasting na aftrek van beide heffingskortingen",
+              "route": "Bereken hoeveel euro inkomstenbelasting Bas over 2027 moet betalen. Gebruik informatiebron 1.",
+              "direction": "Bereken hoeveel euro inkomstenbelasting Bas over 2027 moet betalen.",
+              "steps": "het belastbaar inkomen is € 38.400 − € 6.200 ofwel € 32.200. De belasting daarover is € 32.200 × 0,37 ofwel € 11.914.",
+              "sources": "Gebruik informatiebron 1.",
+              "noise": "| vanaf AOW-leeftijd |",
+              "claim": "Bereken hoeveel euro inkomstenbelasting Bas over 2027 moet betalen.",
+              "new_concept": "Bereken hoeveel euro inkomstenbelasting Bas over 2027 moet betalen."
+            },
+            "repaired_fields": [],
+            "disagreements": {}
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "H4.6-02-b",
+              "group_id": "H4.6-02",
+              "bloom": "toepassen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "H4.6-02-b",
+              "group_id": "H4.6-02",
+              "bloom": "toepassen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "H4.6-02-m1",
+          "mechanism": "grondslag kiezen",
+          "catches": null
+        },
+        {
+          "vraag_id": "O4-V13",
+          "number": 13,
+          "points": 2,
+          "lead": "Het ziekenhuis vraagt Bas om het hele jaar 2027 1,0 fte te werken. Dat doet hij alleen als hij er netto minstens € 5.000 op vooruitgaat.",
+          "task": "Bereken of Bas in 2027 1,0 fte gaat werken. Gebruik informatiebron 1 en 2.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 2,
+            "model_answer": "Een voorbeeld van een juist antwoord is: het belastbaar inkomen is € 48.000 − € 6.200 ofwel € 41.800. In de eerste schijf is de belasting € 40.000 × 0,37 ofwel € 14.800, in de tweede schijf € 1.800 × 0,495 ofwel € 891, samen € 15.691. Bas betaalt € 15.691 min € 2.500 en € 4.800, dus € 8.391. Netto houdt hij bij 1,0 fte € 48.000 − € 8.391 ofwel € 39.609 over en bij 0,8 fte € 38.400 − € 4.614 ofwel € 33.786. Hij gaat er € 39.609 − € 33.786 ofwel € 5.823 op vooruit. Dat is meer dan € 5.000, dus Bas gaat 1,0 fte werken.",
+            "calc": [
+              {
+                "name": "belastbaar_10",
+                "expr": "brutoloon_10 - hypotheekrente",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 41.800"
+              },
+              {
+                "name": "deel2_10",
+                "expr": "max(belastbaar_10 - grens, 0)",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 1.800"
+              },
+              {
+                "name": "s1_10",
+                "expr": "min(belastbaar_10, grens) * tarief1",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 14.800"
+              },
+              {
+                "name": "s2_10",
+                "expr": "deel2_10 * tarief2",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 891"
+              },
+              {
+                "name": "belasting_10",
+                "expr": "s1_10 + s2_10",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 15.691"
+              },
+              {
+                "name": "ib_10",
+                "expr": "belasting_10 - ahk - ak",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 8.391"
+              },
+              {
+                "name": "netto_10",
+                "expr": "brutoloon_10 - ib_10",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 39.609"
+              },
+              {
+                "name": "netto_08",
+                "expr": "brutoloon_08 - ib_08",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 33.786"
+              },
+              {
+                "name": "netto_extra",
+                "expr": "netto_10 - netto_08",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 5.823"
+              }
+            ],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "criterion_id": "H4.6-02-b",
+                "calc_ref": "ib_10",
+                "text": "berekening van de te betalen inkomstenbelasting bij 1,0 fte"
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "criterion_id": "H4.6-02-b",
+                "calc_ref": "netto_extra",
+                "text": "berekening van de netto vooruitgang met de conclusie dat Bas 1,0 fte gaat werken"
+              }
+            ],
+            "rules": [
+              "Als het tarief van 49,5% over het hele belastbaar inkomen bij 1,0 fte is berekend, het eerste scorepunt niet toekennen.",
+              "Als de conclusie ontbreekt of niet past bij de berekende vooruitgang, het tweede scorepunt niet toekennen."
+            ],
+            "alternatives": [
+              "Ook goed: de extra belasting berekenen over het extra belastbaar inkomen, deels tegen het tarief van de eerste en deels tegen dat van de tweede schijf, en die aftrekken van het extra brutoloon, met dezelfde conclusie."
+            ],
+            "follow_through": "Een doorrekenfout uit vraag 12 niet opnieuw aanrekenen."
+          },
+          "variant_mechanism": "twee tegengestelde effecten afwegen",
+          "trap": {
+            "card_id": "H4.6-02-m2",
+            "calc": [
+              {
+                "name": "ib_10_fout",
+                "expr": "belastbaar_10 * tarief2 - ahk - ak",
+                "round": 0,
+                "rounding": "half_up"
+              },
+              {
+                "name": "netto_extra_fout",
+                "expr": "(brutoloon_10 - ib_10_fout) - netto_08",
+                "round": 0,
+                "rounding": "half_up"
+              }
+            ],
+            "wrong_shown": "€ 823",
+            "wrong_conclusion": "€ 823 is minder dan € 5.000, dus Bas gaat geen 1,0 fte werken",
+            "correct_conclusion": "€ 5.823 is meer dan € 5.000, dus Bas gaat 1,0 fte werken",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [
+            12
+          ],
+          "pattern": "P08",
+          "knobs": {
+            "solo": "relationeel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "2",
+            "sources": "meerdere bronnen",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "ja"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O4-V13",
+            "question_number": 13,
+            "opgave_id": "O4",
+            "first_of_opgave": false,
+            "points": 2,
+            "pattern": "P09",
+            "solo": "relationeel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "4+",
+            "sources": "meerdere bronnen",
+            "noise": "ja",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "ja",
+            "example_quality": null,
+            "builds_on_questions": [
+              12
+            ],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "toepassen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "H4.6-02"
+              },
+              {
+                "points": 1,
+                "bloom": "toepassen",
+                "group_id": "H4.6-02"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Bereken of Bas in 2027 1,0 fte gaat werken.",
+              "solo": "Bereken of Bas in 2027 1,0 fte gaat werken. Gebruik informatiebron 1 en 2.",
+              "route": "Bereken of Bas in 2027 1,0 fte gaat werken. Gebruik informatiebron 1 en 2.",
+              "direction": "Bereken of Bas in 2027 1,0 fte gaat werken.",
+              "steps": "Hij gaat er € 39.609 − € 33.786 ofwel € 5.823 op vooruit. Dat is meer dan € 5.000, dus Bas gaat 1,0 fte werken.",
+              "sources": "Gebruik informatiebron 1 en 2.",
+              "noise": "| senior verpleegkundige | € 53.500 |",
+              "claim": "Dat doet hij alleen als hij er netto minstens € 5.000 op vooruitgaat.",
+              "new_concept": "Bereken of Bas in 2027 1,0 fte gaat werken.",
+              "builds_on": "Een doorrekenfout uit vraag 12 niet opnieuw aanrekenen."
+            },
+            "repaired_fields": [],
+            "disagreements": {}
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "H4.6-02-b",
+              "group_id": "H4.6-02",
+              "bloom": "toepassen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "H4.6-02-b",
+              "group_id": "H4.6-02",
+              "bloom": "toepassen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "H4.6-02-m2",
+          "mechanism": "resultaat opbouwen uit deelresultaten",
+          "catches": null
+        },
+        {
+          "vraag_id": "O4-V14",
+          "number": 14,
+          "points": 2,
+          "lead": "Een partij voert campagne met de leus 'Eén tarief voor iedereen: 40%'. Iedereen krijgt wel € 5.000 heffingskorting. Aftrekposten vervallen. Bas verdient bij 0,8 fte € 38.400 bruto per jaar, een arts in het ziekenhuis € 76.800.",
+          "task": "Kies of dit stelsel progressief, proportioneel of degressief is. Licht je keuze toe.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 2,
+            "model_answer": "Een voorbeeld van een juist antwoord is: bij € 38.400 is de belasting 0,40 × 38.400 − 5.000 ofwel € 10.360; het gemiddeld tarief is 10.360 / 38.400 × 100% ofwel 27,0%. Bij € 76.800 is de belasting 0,40 × 76.800 − 5.000 ofwel € 25.720; het gemiddeld tarief is 25.720 / 76.800 × 100% ofwel 33,5%. Het gemiddeld tarief stijgt als het inkomen stijgt, dus het stelsel is progressief.",
+            "calc": [
+              {
+                "name": "bel_laag",
+                "expr": "tarief_vlak * brutoloon_08 - korting_vlak",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 10.360"
+              },
+              {
+                "name": "gem_laag",
+                "expr": "bel_laag / brutoloon_08 * 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "27,0%"
+              },
+              {
+                "name": "bel_hoog",
+                "expr": "tarief_vlak * inkomen_hoog - korting_vlak",
+                "round": 0,
+                "rounding": "half_up",
+                "shown": "€ 25.720"
+              },
+              {
+                "name": "gem_hoog",
+                "expr": "bel_hoog / inkomen_hoog * 100",
+                "round": 1,
+                "rounding": "half_up",
+                "shown": "33,5%"
+              }
+            ],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "criterion_id": "H4.6-01-b",
+                "calc_ref": "gem_hoog",
+                "text": "berekening van het gemiddeld tarief bij beide inkomens"
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "criterion_id": "H4.6-01-b",
+                "calc_ref": null,
+                "text": "conclusie progressief, omdat het gemiddeld tarief stijgt als het inkomen stijgt"
+              }
+            ],
+            "rules": [
+              "Als het stelsel proportioneel is genoemd omdat het tarief van 40% bij elk inkomen gelijk is, het tweede scorepunt niet toekennen.",
+              "Als een juiste berekening tot een onjuiste keuze leidt, het tweede scorepunt niet toekennen."
+            ],
+            "alternatives": [
+              "Een berekening die laat zien dat de belasting bij het dubbele inkomen meer dan twee keer zo hoog is, met de conclusie progressief, levert ook beide scorepunten op.",
+              "Een juiste redenering zonder berekening, bijvoorbeeld dat de vaste heffingskorting van € 5.000 bij het hogere inkomen een kleiner deel van het inkomen is, zodat het gemiddeld tarief stijgt als het inkomen stijgt, levert ook het eerste scorepunt op."
+            ],
+            "follow_through": null
+          },
+          "variant_mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+          "trap": {
+            "card_id": "H4.6-01-m1",
+            "calc": [
+              {
+                "name": "gem_tarief_fout",
+                "expr": "tarief_vlak * 100",
+                "round": 1,
+                "rounding": "half_up"
+              }
+            ],
+            "wrong_shown": "40,0%",
+            "wrong_conclusion": "proportioneel",
+            "correct_conclusion": "progressief",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P05",
+          "knobs": {
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O4-V14",
+            "question_number": 14,
+            "opgave_id": "O4",
+            "first_of_opgave": false,
+            "points": 2,
+            "pattern": "P05",
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "3",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "begrijpen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "H4.6-01"
+              },
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "H4.6-01"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Kies of dit stelsel progressief, proportioneel of degressief is. Licht je keuze toe.",
+              "solo": "Het gemiddeld tarief stijgt als het inkomen stijgt, dus het stelsel is progressief.",
+              "route": "Kies of dit stelsel progressief, proportioneel of degressief is. Licht je keuze toe.",
+              "steps": "bij € 38.400 is de belasting 0,40 × 38.400 − 5.000 ofwel € 10.360; het gemiddeld tarief is 10.360 / 38.400 × 100% ofwel 27,0%.",
+              "sources": "Bas verdient bij 0,8 fte € 38.400 bruto per jaar, een arts in het ziekenhuis € 76.800.",
+              "noise": "Iedereen krijgt wel € 5.000 heffingskorting.",
+              "claim": "Kies of dit stelsel progressief, proportioneel of degressief is.",
+              "new_concept": "Kies of dit stelsel progressief, proportioneel of degressief is.",
+              "builds_on": "Bas verdient bij 0,8 fte € 38.400 bruto per jaar, een arts in het ziekenhuis € 76.800."
+            },
+            "repaired_fields": [],
+            "disagreements": {}
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "H4.6-01-b",
+              "group_id": "H4.6-01",
+              "bloom": "begrijpen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "H4.6-01-b",
+              "group_id": "H4.6-01",
+              "bloom": "begrijpen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "H4.6-01-m1",
+          "mechanism": "veranderde voorwaarde doorrekenen",
+          "catches": null
+        }
+      ]
+    },
+    {
+      "opgave_id": "O5",
+      "title": "Sem en Noor kopen een huis",
+      "context": "Sem (32, ict-consultant) en Noor (30, docent) kopen hun eerste huis in Amersfoort. Via een hypotheekadviseur sluiten ze een hypotheek af die ze in 30 jaar met maandelijkse betalingen aflossen. De opgavetekst geeft de koopsom, het hypotheekbedrag, de hypotheekrente per jaar, de aflossing per maand en de WOZ-waarde van de woning. Sem valt met zijn inkomen in de hoogste schijf van de inkomstenbelasting, Noor in de eerste schijf; ze mogen samen kiezen wie de hypotheekrente aftrekt (ga uit van aftrek tegen het eigen marginale tarief). De bank eist dat beiden een overlijdensrisicoverzekering hebben. Noors werkgever heeft een collectieve overlijdensrisicoverzekering waaraan alle werknemers verplicht meedoen; Sem kan zich alleen vrijwillig verzekeren bij een verzekeraar die geen gezondheidsverklaring vraagt.",
+      "context_tags": [
+        "hypotheekadvies",
+        "eerste koopwoning jong stel"
+      ],
+      "reused_from": null,
+      "intro": "Sem en Noor kopen in 2027 hun eerste huis in Amersfoort voor € 425.000 en lenen € 360.000 met een hypotheek. Elke maand lossen ze € 1.000 af en betalen ze 4% rente per jaar over de restschuld. Na 30 jaar is de hypotheek helemaal afgelost. De gemeente stelt elk jaar de WOZ-waarde vast (de waardebepaling van de woning door de gemeente).",
+      "data": {
+        "koopsom": 425000,
+        "hypotheek": 360000,
+        "looptijd_jaren": 30,
+        "aflossing_maand": 1000,
+        "rente": 0.04,
+        "woz": 410000
+      },
+      "sources": [],
+      "figures": [],
+      "vragen": [
+        {
+          "vraag_id": "O5-V15",
+          "number": 15,
+          "points": 1,
+          "lead": "",
+          "task": "Leg uit of er bij het kopen van hun eerste huis door Sem en Noor sprake is van ruilen over de tijd. Motiveer je antwoord.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 1,
+            "model_answer": "Een voorbeeld van een juist antwoord is: Ja. Met de geleende € 360.000 kopen Sem en Noor nu een woning die ze met hun eigen geld niet kunnen betalen: ze besteden nu meer. Daar staat tegenover dat ze 30 jaar lang € 1.000 per maand aflossen en 4% rente betalen, zodat ze later minder overhouden voor andere bestedingen. Ze halen koopkracht naar voren.",
+            "calc": [],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "criterion_id": "E1.2-01-b",
+                "calc_ref": null,
+                "text": "ja, met als motivering dat ze nu meer besteden (de woning) en later minder bestedingsruimte hebben door aflossing en rente (koopkracht naar voren)"
+              }
+            ],
+            "rules": [
+              "Als alleen is genoemd dat Sem en Noor door de hypotheek nu het huis kunnen kopen, zonder dat ze later minder kunnen besteden door aflossing en rente, het scorepunt niet toekennen.",
+              "Als is uitgelegd dat Sem en Noor koopkracht naar later schuiven omdat ze met de maandelijkse aflossing sparen voor een huis dat later van hen is, het scorepunt niet toekennen."
+            ],
+            "alternatives": [],
+            "follow_through": null
+          },
+          "variant_mechanism": "rechtstreekse toepassing",
+          "trap": {
+            "card_id": "E1.2-01-m1",
+            "calc": [],
+            "wrong_shown": null,
+            "wrong_conclusion": "ja, omdat ze door de hypotheek nu het huis kunnen kopen; dat ze later minder kunnen besteden door aflossing en rente ontbreekt",
+            "correct_conclusion": "ja: nu meer bestedingen (de woning), later minder bestedingsruimte door aflossing en rente; koopkracht naar voren",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P05",
+          "knobs": {
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "1",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": null
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O5-V15",
+            "question_number": 15,
+            "opgave_id": "O5",
+            "first_of_opgave": true,
+            "points": 1,
+            "pattern": "P04",
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": null,
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "begrijpen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "E1.2-01"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Leg uit of er bij het kopen van hun eerste huis door Sem en Noor sprake is van ruilen over de tijd.",
+              "solo": "ja, met als motivering dat ze nu meer besteden (de woning) en later minder bestedingsruimte hebben door aflossing en rente",
+              "route": "Leg uit of er bij het kopen van hun eerste huis door Sem en Noor sprake is van ruilen over de tijd.",
+              "direction": "Leg uit of er bij het kopen van hun eerste huis door Sem en Noor sprake is van ruilen over de tijd.",
+              "steps": "ze besteden nu meer. Daar staat tegenover dat ze 30 jaar lang € 1.000 per maand aflossen en 4% rente betalen",
+              "sources": "lenen € 360.000 met een hypotheek. Elke maand lossen ze € 1.000 af en betalen ze 4% rente per jaar over de restschuld.",
+              "noise": "Leg uit of er bij het kopen van hun eerste huis door Sem en Noor sprake is van ruilen over de tijd.",
+              "claim": "Leg uit of er bij het kopen van hun eerste huis door Sem en Noor sprake is van ruilen over de tijd.",
+              "new_concept": "Leg uit of er bij het kopen van hun eerste huis door Sem en Noor sprake is van ruilen over de tijd."
+            },
+            "repaired_fields": [
+              "noise"
+            ],
+            "disagreements": {
+              "noise": {
+                "A": "ja",
+                "B": "nee",
+                "R": "nee"
+              }
+            }
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "E1.2-01-b",
+              "group_id": "E1.2-01",
+              "bloom": "begrijpen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "E1.2-01-m1",
+          "mechanism": "rechtstreekse toepassing",
+          "catches": null
+        },
+        {
+          "vraag_id": "O5-V16",
+          "number": 16,
+          "points": 2,
+          "lead": "Voor 2027 is de WOZ-waarde € 410.000. Sem en Noor tellen elk jaar een klein deel daarvan bij hun inkomen op.",
+          "task": "Kies voor de WOZ-waarde en voor de aflossing in 2027 of het een voorraadgrootheid of een stroomgrootheid is. Motiveer je antwoorden.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 2,
+            "model_answer": "Een voorbeeld van een juist antwoord is:\n• De WOZ-waarde is een voorraadgrootheid, want ze geeft de waarde van de woning op één tijdstip (een peildatum).\n• De aflossing in 2027 is een stroomgrootheid, want die wordt gemeten over een periode: wat Sem en Noor in heel 2027 aflossen.",
+            "calc": [],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "criterion_id": "E1.8-01-b",
+                "calc_ref": null,
+                "text": "WOZ-waarde: voorraadgrootheid, met als motivering dat ze op een tijdstip wordt gemeten"
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "criterion_id": "E1.8-01-b",
+                "calc_ref": null,
+                "text": "aflossing in 2027: stroomgrootheid, met als motivering dat die over een periode wordt gemeten"
+              }
+            ],
+            "rules": [
+              "Als de WOZ-waarde een stroomgrootheid is genoemd omdat er elk jaar een deel van bij het inkomen wordt opgeteld, het eerste scorepunt niet toekennen.",
+              "Als de WOZ-waarde een stroomgrootheid is genoemd omdat de gemeente haar elk jaar opnieuw vaststelt, het eerste scorepunt niet toekennen.",
+              "Als de motivering niet het meetmoment noemt (op een tijdstip of over een periode), maar bijvoorbeeld alleen 'het gebeurt eens in de zoveel tijd', voor dat onderdeel het scorepunt niet toekennen."
+            ],
+            "alternatives": [],
+            "follow_through": null
+          },
+          "variant_mechanism": "irrelevante gegevens negeren",
+          "trap": {
+            "card_id": "E1.8-01-m1",
+            "calc": [],
+            "wrong_shown": null,
+            "wrong_conclusion": "de WOZ-waarde is een stroomgrootheid, omdat er elk jaar een bedrag uit voortkomt dat bij het inkomen wordt opgeteld",
+            "correct_conclusion": "de WOZ-waarde is een voorraadgrootheid: de waarde op een tijdstip",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [
+            "WOZ-waarde"
+          ],
+          "builds_on_vragen": [],
+          "pattern": "P05",
+          "knobs": {
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "1",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "ja",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O5-V16",
+            "question_number": 16,
+            "opgave_id": "O5",
+            "first_of_opgave": false,
+            "points": 2,
+            "pattern": "P05",
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "1",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "ja",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "begrijpen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "E1.8-01"
+              },
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "E1.8-01"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Kies voor de WOZ-waarde en voor de aflossing in 2027 of het een voorraadgrootheid of een stroomgrootheid is. Motiveer je antwoorden.",
+              "solo": "WOZ-waarde: voorraadgrootheid, met als motivering dat ze op een tijdstip wordt gemeten",
+              "route": "Kies voor de WOZ-waarde en voor de aflossing in 2027 of het een voorraadgrootheid of een stroomgrootheid is.",
+              "steps": "aflossing in 2027: stroomgrootheid, met als motivering dat die over een periode wordt gemeten",
+              "sources": "De gemeente stelt elk jaar de WOZ-waarde vast (de waardebepaling van de woning door de gemeente).",
+              "noise": "Kies voor de WOZ-waarde en voor de aflossing in 2027 of het een voorraadgrootheid of een stroomgrootheid is.",
+              "claim": "Kies voor de WOZ-waarde en voor de aflossing in 2027 of het een voorraadgrootheid of een stroomgrootheid is.",
+              "new_concept": "De gemeente stelt elk jaar de WOZ-waarde vast (de waardebepaling van de woning door de gemeente).",
+              "builds_on": "Kies voor de WOZ-waarde en voor de aflossing in 2027 of het een voorraadgrootheid of een stroomgrootheid is."
+            },
+            "repaired_fields": [
+              "new_concept"
+            ],
+            "disagreements": {
+              "new_concept": {
+                "A": "ja",
+                "B": "nee",
+                "R": "ja"
+              }
+            }
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "E1.8-01-b",
+              "group_id": "E1.8-01",
+              "bloom": "begrijpen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "E1.8-01-b",
+              "group_id": "E1.8-01",
+              "bloom": "begrijpen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "E1.8-01-m1",
+          "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+          "catches": null
+        },
+        {
+          "vraag_id": "O5-V17",
+          "number": 17,
+          "points": 1,
+          "lead": "Sem valt in de hoogste schijf van de inkomstenbelasting, Noor in de eerste. Ze mogen kiezen wie de hypotheekrente aftrekt; het bedrag is voor beiden gelijk.",
+          "task": "Noem wie de hypotheekrente moet aftrekken om samen zo veel mogelijk belasting te besparen. Licht je antwoord toe.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 1,
+            "model_answer": "Een voorbeeld van een juist antwoord is: Sem. De aftrek verlaagt het belastbaar inkomen van wie aftrekt, dus elke euro aftrek bespaart belasting tegen het tarief waarin het inkomen van die persoon valt. Dat tarief is bij Sem hoger dan bij Noor, die in de eerste schijf valt.",
+            "calc": [],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "criterion_id": "H4.6-02-d",
+                "calc_ref": null,
+                "text": "Sem, met als toelichting dat de aftrek belasting bespaart tegen het marginale tarief, dat bij Sem hoger is dan bij Noor"
+              }
+            ],
+            "rules": [
+              "Als is geantwoord dat het niet uitmaakt wie de hypotheekrente aftrekt, omdat het af te trekken bedrag voor beiden even groot is, het scorepunt niet toekennen.",
+              "Als Sem is gekozen zonder toelichting met het tarief waartegen de aftrek belasting bespaart (bijvoorbeeld alleen 'Sem verdient meer'), het scorepunt niet toekennen."
+            ],
+            "alternatives": [
+              "Een antwoord dat noemt dat de aftrek voor Sem beperkt is tot een lager tarief dan dat van de hoogste schijf, maar dat dit tarief nog steeds hoger is dan het tarief van Noor, ook goed rekenen."
+            ],
+            "follow_through": null
+          },
+          "variant_mechanism": "irrelevante gegevens negeren",
+          "trap": {
+            "card_id": "H4.6-02-m3",
+            "calc": [],
+            "wrong_shown": null,
+            "wrong_conclusion": "het maakt niet uit wie aftrekt, want het af te trekken bedrag is voor beiden even groot",
+            "correct_conclusion": "Sem, want de aftrek bespaart belasting tegen zijn hogere marginale tarief",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [],
+          "builds_on_vragen": [],
+          "pattern": "P14",
+          "knobs": {
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "1",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O5-V17",
+            "question_number": 17,
+            "opgave_id": "O5",
+            "first_of_opgave": false,
+            "points": 1,
+            "pattern": "P14",
+            "solo": "multistructureel",
+            "route": "zelf vinden",
+            "direction": null,
+            "steps": "2",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 1,
+            "bloom": "begrijpen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "H4.6-02"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Noem wie de hypotheekrente moet aftrekken om samen zo veel mogelijk belasting te besparen. Licht je antwoord toe.",
+              "solo": "Sem, met als toelichting dat de aftrek belasting bespaart tegen het marginale tarief, dat bij Sem hoger is dan bij Noor",
+              "route": "Noem wie de hypotheekrente moet aftrekken om samen zo veel mogelijk belasting te besparen.",
+              "steps": "De aftrek verlaagt het belastbaar inkomen van wie aftrekt, dus elke euro aftrek bespaart belasting tegen het tarief waarin het inkomen van die persoon valt.",
+              "sources": "Sem valt in de hoogste schijf van de inkomstenbelasting, Noor in de eerste.",
+              "noise": "Sem valt in de hoogste schijf van de inkomstenbelasting, Noor in de eerste.",
+              "claim": "Noem wie de hypotheekrente moet aftrekken om samen zo veel mogelijk belasting te besparen.",
+              "new_concept": "Noem wie de hypotheekrente moet aftrekken om samen zo veel mogelijk belasting te besparen.",
+              "builds_on": "Noem wie de hypotheekrente moet aftrekken om samen zo veel mogelijk belasting te besparen."
+            },
+            "repaired_fields": [],
+            "disagreements": {}
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "H4.6-02-d",
+              "group_id": "H4.6-02",
+              "bloom": "begrijpen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "H4.6-02-m3",
+          "mechanism": "grondslag kiezen",
+          "catches": null
+        },
+        {
+          "vraag_id": "O5-V18",
+          "number": 18,
+          "points": 3,
+          "lead": "De bank eist voor beiden een overlijdensrisicoverzekering. Sem kiest zelf zijn verzekeraar. Sems verzekeraar vraagt geen gezondheidsverklaring (vragen over gezondheid en leefstijl). Ook de verzekering van Noors werkgever vraagt niets over gezondheid en rekent iedereen dezelfde premie; alle werknemers doen verplicht mee.",
+          "task": "Leg uit of er averechtse selectie kan ontstaan bij Sems verzekering en of het kan ontstaan bij Noors verzekering.",
+          "uitwerkbijlage": null,
+          "cv": {
+            "maximumscore": 3,
+            "model_answer": "Een voorbeeld van een juist antwoord is:\n• Bij Sems verzekering kan wel averechtse selectie ontstaan. Sem kent zijn eigen gezondheid en leefstijl, maar de verzekeraar kent die niet, omdat hij geen gezondheidsverklaring vraagt.\n• De verzekeraar rekent daarom iedereen een gemiddelde premie. Voor mensen met een laag risico is die premie te hoog, zodat zij kiezen voor een andere verzekeraar, terwijl mensen met een hoog risico zich juist hier verzekeren.\n• Bij Noors verzekering kan geen averechtse selectie ontstaan. Alle werknemers doen verplicht mee, dus ook de werknemers met een laag risico blijven verzekerd; zij kunnen niet afhaken.",
+            "calc": [],
+            "scorepunten": [
+              {
+                "seq": 1,
+                "points": 1,
+                "criterion_id": "G2.2-01-b",
+                "calc_ref": null,
+                "text": "inzicht dat Sem zijn eigen risico (gezondheid, leefstijl) kent en de verzekeraar niet, omdat die geen gezondheidsverklaring vraagt"
+              },
+              {
+                "seq": 2,
+                "points": 1,
+                "criterion_id": "G4.4-01-a",
+                "calc_ref": null,
+                "text": "uitleg dat bij Sems verzekering averechtse selectie kan ontstaan: bij een gemiddelde premie haken de lage risico's af (of kiezen een andere verzekeraar) en verzekeren de hoge risico's zich"
+              },
+              {
+                "seq": 3,
+                "points": 1,
+                "criterion_id": "G4.4-01-c",
+                "calc_ref": null,
+                "text": "uitleg dat bij Noors verzekering geen averechtse selectie kan ontstaan, omdat alle werknemers verplicht meedoen en lage risico's dus niet kunnen afhaken"
+              }
+            ],
+            "rules": [
+              "Als is geconcludeerd dat ook bij de verzekering van Noors werkgever averechtse selectie kan ontstaan, het derde scorepunt niet toekennen.",
+              "Als is uitgelegd dat verzekerden na het afsluiten minder voorzichtig gaan leven, het tweede scorepunt niet toekennen."
+            ],
+            "alternatives": [
+              "Als bij het eerste scorepunt een juist voorbeeld is gegeven van informatie over gezondheid of leefstijl die Sem wel heeft en de verzekeraar niet (bijvoorbeeld roken of een gevaarlijke hobby), dit ook goed rekenen; een voorbeeld is niet vereist.",
+              "Voor het tweede scorepunt ook goed rekenen dat mensen met een laag risico een goedkopere verzekering kiezen bij een verzekeraar die wel naar de gezondheid vraagt."
+            ],
+            "follow_through": null
+          },
+          "variant_mechanism": "zelf de relevante gegevens kiezen",
+          "trap": {
+            "card_id": "G4.4-01-m2",
+            "calc": [],
+            "wrong_shown": null,
+            "wrong_conclusion": "ook bij de verzekering van Noors werkgever ontstaat averechtse selectie, want die verzekeraar weet niets over de gezondheid en rekent iedereen dezelfde premie",
+            "correct_conclusion": "bij Noors werkgever geen averechtse selectie: alle werknemers doen verplicht mee, lage risico's kunnen niet afhaken",
+            "cv_rule_index": 0
+          },
+          "new_concepts": [
+            "gezondheidsverklaring"
+          ],
+          "builds_on_vragen": [],
+          "pattern": "P06",
+          "knobs": {
+            "solo": "relationeel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "3",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "ja",
+            "schema": null,
+            "builds_on": "nee"
+          },
+          "label": {
+            "exam_id": null,
+            "question_id": "O5-V18",
+            "question_number": 18,
+            "opgave_id": "O5",
+            "first_of_opgave": false,
+            "points": 3,
+            "pattern": "P04",
+            "solo": "relationeel",
+            "route": "zelf vinden",
+            "direction": "open",
+            "steps": "3",
+            "sources": "in vraagtekst",
+            "noise": "nee",
+            "claim": "nee",
+            "new_concept": "nee",
+            "schema": null,
+            "builds_on": "nee",
+            "example_quality": null,
+            "builds_on_questions": [],
+            "proposed_pattern": null,
+            "example_quality_reason": null,
+            "combination": 2,
+            "bloom": "begrijpen",
+            "scorepunt_bloom": [
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "G2.2-01"
+              },
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "G4.4-01"
+              },
+              {
+                "points": 1,
+                "bloom": "begrijpen",
+                "group_id": "G4.4-01"
+              }
+            ],
+            "confidence": {
+              "pattern": "high",
+              "solo": "high",
+              "route": "high",
+              "direction": "high",
+              "steps": "high",
+              "sources": "high",
+              "noise": "high",
+              "claim": "high",
+              "new_concept": "high",
+              "schema": "high",
+              "builds_on": "high"
+            },
+            "evidence": {
+              "pattern": "Leg uit of er averechtse selectie kan ontstaan bij Sems verzekering en of het kan ontstaan bij Noors verzekering.",
+              "solo": "inzicht dat Sem zijn eigen risico (gezondheid, leefstijl) kent en de verzekeraar niet, omdat die geen gezondheidsverklaring vraagt",
+              "route": "Leg uit of er averechtse selectie kan ontstaan bij Sems verzekering en of het kan ontstaan bij Noors verzekering.",
+              "direction": "Leg uit of er averechtse selectie kan ontstaan bij Sems verzekering en of het kan ontstaan bij Noors verzekering.",
+              "steps": "bij een gemiddelde premie haken de lage risico's af (of kiezen een andere verzekeraar) en verzekeren de hoge risico's zich",
+              "sources": "Sems verzekeraar vraagt geen gezondheidsverklaring (vragen over gezondheid en leefstijl).",
+              "noise": "rekent iedereen dezelfde premie; alle werknemers doen verplicht mee.",
+              "claim": "Leg uit of er averechtse selectie kan ontstaan bij Sems verzekering en of het kan ontstaan bij Noors verzekering.",
+              "new_concept": "Sems verzekeraar vraagt geen gezondheidsverklaring (vragen over gezondheid en leefstijl).",
+              "builds_on": "Leg uit of er averechtse selectie kan ontstaan bij Sems verzekering en of het kan ontstaan bij Noors verzekering."
+            },
+            "repaired_fields": [],
+            "disagreements": {}
+          },
+          "scorepunten": [
+            {
+              "seq": 1,
+              "points": 1,
+              "criterion_id": "G2.2-01-b",
+              "group_id": "G2.2-01",
+              "bloom": "begrijpen"
+            },
+            {
+              "seq": 2,
+              "points": 1,
+              "criterion_id": "G4.4-01-a",
+              "group_id": "G4.4-01",
+              "bloom": "begrijpen"
+            },
+            {
+              "seq": 3,
+              "points": 1,
+              "criterion_id": "G4.4-01-c",
+              "group_id": "G4.4-01",
+              "bloom": "begrijpen"
+            }
+          ],
+          "open_findings": [],
+          "misconcept": "G4.4-01-m2",
+          "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+          "catches": null
+        }
+      ]
+    }
+  ],
+  "realised": {
+    "matrix": [
+      {
+        "group_id": "E1.2-01",
+        "ordered": 1,
+        "realised": 1,
+        "ok": true
+      },
+      {
+        "group_id": "E1.6-01",
+        "ordered": 1,
+        "realised": 1,
+        "ok": true
+      },
+      {
+        "group_id": "E1.8-01",
+        "ordered": 2,
+        "realised": 2,
+        "ok": true
+      },
+      {
+        "group_id": "E2.1-01",
+        "ordered": 2,
+        "realised": 2,
+        "ok": true
+      },
+      {
+        "group_id": "E2.1-02",
+        "ordered": 3,
+        "realised": 3,
+        "ok": true
+      },
+      {
+        "group_id": "G2.2-01",
+        "ordered": 1,
+        "realised": 1,
+        "ok": true
+      },
+      {
+        "group_id": "G4.4-01",
+        "ordered": 2,
+        "realised": 2,
+        "ok": true
+      },
+      {
+        "group_id": "G5.2-01",
+        "ordered": 1,
+        "realised": 1,
+        "ok": true
+      },
+      {
+        "group_id": "H4.1-01",
+        "ordered": 1,
+        "realised": 1,
+        "ok": true
+      },
+      {
+        "group_id": "H4.1-02",
+        "ordered": 1,
+        "realised": 1,
+        "ok": true
+      },
+      {
+        "group_id": "H4.3-01",
+        "ordered": 2,
+        "realised": 2,
+        "ok": true
+      },
+      {
+        "group_id": "H4.4-01",
+        "ordered": 3,
+        "realised": 3,
+        "ok": true
+      },
+      {
+        "group_id": "H4.6-01",
+        "ordered": 2,
+        "realised": 2,
+        "ok": true
+      },
+      {
+        "group_id": "H4.6-02",
+        "ordered": 5,
+        "realised": 5,
+        "ok": true
+      },
+      {
+        "group_id": "I1.1-02",
+        "ordered": 3,
+        "realised": 3,
+        "ok": true
+      },
+      {
+        "group_id": "I1.4-01",
+        "ordered": 2,
+        "realised": 2,
+        "ok": true
+      },
+      {
+        "group_id": "I1.4-02",
+        "ordered": 1,
+        "realised": 1,
+        "ok": true
+      }
+    ],
+    "bloom": {
+      "onthouden": {
+        "ordered": 0.003,
+        "planned": 0.0,
+        "realised": 0.0,
+        "planned_points": 0.0,
+        "realised_points": 0.0,
+        "outside": false
+      },
+      "begrijpen": {
+        "ordered": 0.656,
+        "planned": 0.576,
+        "realised": 0.606,
+        "planned_points": 19.0,
+        "realised_points": 20.0,
+        "outside": false
+      },
+      "toepassen": {
+        "ordered": 0.338,
+        "planned": 0.424,
+        "realised": 0.394,
+        "planned_points": 14.0,
+        "realised_points": 13.0,
+        "outside": true
+      },
+      "analyseren": {
+        "ordered": 0.003,
+        "planned": 0.0,
+        "realised": 0.0,
+        "planned_points": 0.0,
+        "realised_points": 0.0,
+        "outside": false
+      }
+    },
+    "outside_tolerance": [
+      {
+        "what": "bloom",
+        "value": "toepassen",
+        "ordered": 0.338,
+        "share": 0.394,
+        "points": 13.0,
+        "of": 33.0,
+        "slack": false
+      },
+      {
+        "what": "pattern",
+        "value": "P04",
+        "ordered": 0.03,
+        "share": 0.212,
+        "points": 7.0,
+        "of": 33.0,
+        "slack": false
+      },
+      {
+        "what": "pattern",
+        "value": "P08",
+        "ordered": 0.41,
+        "share": 0.273,
+        "points": 9.0,
+        "of": 33.0,
+        "slack": false
+      },
+      {
+        "what": "pattern",
+        "value": "P09",
+        "ordered": 0.07,
+        "share": 0.212,
+        "points": 7.0,
+        "of": 33.0,
+        "slack": false
+      },
+      {
+        "what": "steps",
+        "value": "1",
+        "ordered": 0.27,
+        "share": 0.152,
+        "points": 5.0,
+        "of": 33.0,
+        "slack": false
+      },
+      {
+        "what": "steps",
+        "value": "2",
+        "ordered": 0.46,
+        "share": 0.333,
+        "points": 11.0,
+        "of": 33.0,
+        "slack": false
+      },
+      {
+        "what": "steps",
+        "value": "3",
+        "ordered": 0.27,
+        "share": 0.455,
+        "points": 15.0,
+        "of": 33.0,
+        "slack": false
+      },
+      {
+        "what": "direction",
+        "value": "gegeven",
+        "ordered": 0.652,
+        "share": 0.192,
+        "points": 5.0,
+        "of": 26.0,
+        "slack": false
+      },
+      {
+        "what": "direction",
+        "value": "open",
+        "ordered": 0.348,
+        "share": 0.808,
+        "points": 21.0,
+        "of": 26.0,
+        "slack": false
+      }
+    ]
+  },
+  "findings_left": []
+}

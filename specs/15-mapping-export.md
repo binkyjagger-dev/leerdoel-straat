@@ -87,3 +87,50 @@ runs/<run_id>/
   17_ex_candidates.json 18_ex_judgements.* 18_ex_mappings.json 19_ex_verification.json   (part B)
   output/
 ```
+
+## 6. App upload (cross-run; decided 2026-12-02)
+
+One CSV per subject for the teacher's app (fields set by its developer), built from one
+`/generate` run and every current `/koppel` run of the subject. Script
+`scripts/mapping/app_export.py`; run folder `runs/<id>-app-upload-<subject>/`.
+
+**Rows.** Every success criterion of the generate run appears at least once:
+- one row per criterion × paragraph whose gradation is `leert` or `herhaalt` (treatment
+  *explains*); exercise fields empty;
+- one row per criterion × sub-question (part B link, every confidence); chapter and
+  paragraph are those of the sub-question;
+- one row with empty textbook fields for a criterion with neither.
+Sorted by criterion id, then method `volume_order`, paragraph order, sub-question order.
+
+**Columns** (comma-delimited, UTF-8, every field quoted, newlines allowed in a field):
+
+| Column | Source |
+|---|---|
+| year | syllabus year (`run.json` / source id, e.g. 2026) |
+| course / level | `Economie` / `vwo` (subject profile) |
+| exam_target_id / _description | `unit_id` (e.g. D1.4a) / unit text |
+| is_part_of_central_exam | `ja` when the unit's exam is CE, else `nee` |
+| learning_objective_id / _description | `group_id` / goal, student text |
+| success_criteria_id / _description | `criterion_id` / criterion, student text |
+| bloom_level | criterion Bloom 1–6 (onthouden … creëren) |
+| textbook_name / _version | `<publisher> <title>` / edition |
+| textbook_chapter / _paragraph | `1` / `1.2.1` |
+| exercise_id | `<method short name>-<unit_id>` |
+| exercise_description | the sub-question's own ask, verbatim (agent-extracted, checked) |
+| textbook_exercise_number / _sub_number | parent opgave code / rest of the code (`a`, `3`, empty) |
+| textbook_exercise_model_answer | the book's worked answer for this sub-question, cleaned of OCR line wraps and other sub-questions' text (agent, checked) |
+| textbook_exercise_explanation | 1–3 sentences: why the answer is right (agent-written, new text) |
+
+**Agent step (per chapter of a method, fresh agent).** Reads the sub-questions' text and
+answer files and writes `explanations/<method>-H<n>.json`: per sub-question `question`
+(verbatim substring of the text file), `model_answer` (only this sub-question's part of the
+answer file, line wraps and hyphenation repaired, no words or numbers added), `explanation`
+(Dutch, student level, ≤ 60 words, consistent with the model answer, no new facts that
+contradict it) and `answer_key_doubt` (null or a short note when the book's answer looks
+wrong or is only "zie figuur").
+
+**Checks (`app_export.py check`).** AU1 every linked sub-question has an entry; AU2
+`question` (each `[…]` fragment) is a whitespace-normalised substring of the text file of the sub-question or of a sibling sub-question of the same opgave (a lead can sit in a sibling's file); AU3 every number in
+`model_answer` occurs in the answer file, and ≥ 90 % of its words do (after de-hyphenation);
+AU4 explanation 8–60 words; AU5 every criterion of the generate run has ≥ 1 row.
+`answer_key_doubt` notes go to `output/twijfels_antwoordmodel.md` for the teacher.

@@ -10,6 +10,7 @@ the subject's effective verb table. Writes 24_mappings.json (one record per scor
 from __future__ import annotations
 
 import glob
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -38,6 +39,16 @@ def merged_bloom(rules: dict, js: dict) -> tuple[str, str | None]:
     by_table = [js[j]["bloom"] for j in js if js[j]["bloom"] in verb_levels(rules, js[j].get("bloom_verb"))]
     bloom = by_table[0] if len(set(by_table)) == 1 else min((js[j]["bloom"] for j in js), key=bloom_rank)
     return bloom, f"bloom A: {js['A']['bloom']} / B: {js['B']['bloom']}"
+
+
+def calc_exempt(run: dict, verb: str | None, qtext: str) -> bool:
+    """run.json `calc_raise_exempt` = {"decision": <answered level decision>, "verbs": [...], "patterns": [regex, ...]}:
+    the "antwoord is een berekening" raise does not override an answered level decision (e.g. economie-088:
+    'toon met een berekening aan' / arceren = begrijpen)."""
+    ex = run.get("calc_raise_exempt") or {}
+    if verb and verb.lower() in {v.lower() for v in ex.get("verbs", [])}:
+        return True
+    return any(re.search(p, qtext or "", re.I) for p in ex.get("patterns", []))
 
 
 def main(argv: list[str]) -> None:
@@ -118,7 +129,8 @@ def main(argv: list[str]) -> None:
             bloom = js[repaired]["bloom"]
         verb = jd.get("bloom_verb")
         lv = verb_levels(rules, verb)
-        if not lv and not repaired and computed(sp["text"], qtext) and bloom_rank(bloom) < bloom_rank("toepassen"):
+        if not lv and not repaired and not calc_exempt(run, verb, qtext) and computed(sp["text"], qtext) \
+                and bloom_rank(bloom) < bloom_rank("toepassen"):
             notes.append(f"antwoord is een berekening: {bloom} → toepassen")
             bloom = "toepassen"
         if lv and bloom not in lv:

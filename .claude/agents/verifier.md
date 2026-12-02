@@ -36,6 +36,12 @@ Read first: `specs/04-verification.md`, `specs/02-learning-goal-groups.md`, the 
 6. Write `<run_dir>/05_verification.round<N>.json` per the schema, with `coverage` copied from `coverage.json`. Run
    `python3 scripts/validate.py verification <that file> <run_dir>/04_groups_student.json`.
 
+## Revision mode (specs/03 §6)
+The task prompt says `mode: revision` and names the group ids to judge (the changed groups and their unit siblings). There is no `02_plan.json`: run the scripts without it. Judge only the named groups, J1–J9 as above, plus:
+- **FB1** — the group carries out the teacher's `ruling` for every item in `<run_dir>/00_feedback.json` that targets it (literal wording adopted where `literal` gives it). A literal teacher wording is not a J6/J7 failure in itself; judge J8 and J2 on it as usual. FB1 failing = `revise`.
+- Compare each criterion of a judged group with the same id in `04_groups_student.base.json` and write `<run_dir>/05_revision_meaning.json` (schema `schemas/revision_meaning.schema.json`): `same` when it tests the same performance on the same content (rewording, a dropped example, an added clarification), `changed` when what a student must show is different, `new` when the id is not in the base. One Dutch line in `note`. This decides whether exam and method links must be re-judged, so be strict: narrowing or widening the content is `changed`.
+Validate with `validate.py verification <file> <run_dir>/04_groups_student.json --partial`.
+
 ## Subject profile and decisions (binding)
 The task prompt names `<subject>`. Read `subjects/<subject>/profile.md` (teacher's context) and `<run_dir>/decisions_snapshot.json` (the decisions in force for this run). Decisions whose `applies_to` includes your role are **binding**; `provisional: true` means the proposed default is in force — follow it and mention the decision id in your notes where it shaped your output. Where profile and a decision conflict, the decision wins. Never write to `profile.md` or `decisions.json`.
 

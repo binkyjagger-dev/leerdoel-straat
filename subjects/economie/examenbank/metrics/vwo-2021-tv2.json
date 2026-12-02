@@ -1,0 +1,383 @@
+{
+  "exam_id": "vwo-2021-tv2",
+  "subject": "economie",
+  "built_at": "2026-11-29",
+  "duration_minutes": 180,
+  "duration_source": "cover",
+  "max_score": 60,
+  "n_opgaven": 6,
+  "n_vragen": 28,
+  "n_groups": 39,
+  "opgaven": [
+    {
+      "opgave_id": "vwo-2021-tv2-o1",
+      "number": 1,
+      "points": 11,
+      "n_vragen": 5,
+      "n_groups": 9,
+      "words_intro": 235,
+      "words_sources": 0,
+      "sources": []
+    },
+    {
+      "opgave_id": "vwo-2021-tv2-o2",
+      "number": 2,
+      "points": 10,
+      "n_vragen": 5,
+      "n_groups": 6,
+      "words_intro": 210,
+      "words_sources": 0,
+      "sources": []
+    },
+    {
+      "opgave_id": "vwo-2021-tv2-o3",
+      "number": 3,
+      "points": 12,
+      "n_vragen": 5,
+      "n_groups": 6,
+      "words_intro": 74,
+      "words_sources": 0,
+      "sources": []
+    },
+    {
+      "opgave_id": "vwo-2021-tv2-o4",
+      "number": 4,
+      "points": 9,
+      "n_vragen": 5,
+      "n_groups": 6,
+      "words_intro": 117,
+      "words_sources": 0,
+      "sources": []
+    },
+    {
+      "opgave_id": "vwo-2021-tv2-o5",
+      "number": 5,
+      "points": 12,
+      "n_vragen": 5,
+      "n_groups": 9,
+      "words_intro": 29,
+      "words_sources": 0,
+      "sources": []
+    },
+    {
+      "opgave_id": "vwo-2021-tv2-o6",
+      "number": 6,
+      "points": 6,
+      "n_vragen": 3,
+      "n_groups": 4,
+      "words_intro": 138,
+      "words_sources": 0,
+      "sources": []
+    }
+  ],
+  "vragen": [
+    {
+      "question_id": "vwo-2021-tv2-q1",
+      "number": 1,
+      "opgave_id": "vwo-2021-tv2-o1",
+      "points": 2,
+      "words_lead": 0,
+      "words_task": 28,
+      "n_tasks": 2,
+      "numbers_lead": 0,
+      "pattern": "P05"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q2",
+      "number": 2,
+      "opgave_id": "vwo-2021-tv2-o1",
+      "points": 3,
+      "words_lead": 20,
+      "words_task": 19,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P09"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q3",
+      "number": 3,
+      "opgave_id": "vwo-2021-tv2-o1",
+      "points": 2,
+      "words_lead": 20,
+      "words_task": 30,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P11"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q4",
+      "number": 4,
+      "opgave_id": "vwo-2021-tv2-o1",
+      "points": 2,
+      "words_lead": 73,
+      "words_task": 7,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P03"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q5",
+      "number": 5,
+      "opgave_id": "vwo-2021-tv2-o1",
+      "points": 2,
+      "words_lead": 88,
+      "words_task": 17,
+      "n_tasks": 1,
+      "numbers_lead": 1,
+      "pattern": "P05"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q6",
+      "number": 6,
+      "opgave_id": "vwo-2021-tv2-o2",
+      "points": 1,
+      "words_lead": 0,
+      "words_task": 15,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P05"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q7",
+      "number": 7,
+      "opgave_id": "vwo-2021-tv2-o2",
+      "points": 2,
+      "words_lead": 66,
+      "words_task": 6,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P08"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q8",
+      "number": 8,
+      "opgave_id": "vwo-2021-tv2-o2",
+      "points": 3,
+      "words_lead": 124,
+      "words_task": 18,
+      "n_tasks": 2,
+      "numbers_lead": 0,
+      "pattern": "P03"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q9",
+      "number": 9,
+      "opgave_id": "vwo-2021-tv2-o2",
+      "points": 2,
+      "words_lead": 43,
+      "words_task": 7,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P03"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q10",
+      "number": 10,
+      "opgave_id": "vwo-2021-tv2-o2",
+      "points": 2,
+      "words_lead": 48,
+      "words_task": 13,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P01"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q11",
+      "number": 11,
+      "opgave_id": "vwo-2021-tv2-o3",
+      "points": 2,
+      "words_lead": 0,
+      "words_task": 23,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P02"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q12",
+      "number": 12,
+      "opgave_id": "vwo-2021-tv2-o3",
+      "points": 2,
+      "words_lead": 93,
+      "words_task": 17,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P03"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q13",
+      "number": 13,
+      "opgave_id": "vwo-2021-tv2-o3",
+      "points": 2,
+      "words_lead": 38,
+      "words_task": 14,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P02"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q14",
+      "number": 14,
+      "opgave_id": "vwo-2021-tv2-o3",
+      "points": 3,
+      "words_lead": 86,
+      "words_task": 19,
+      "n_tasks": 2,
+      "numbers_lead": 2,
+      "pattern": "P09"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q15",
+      "number": 15,
+      "opgave_id": "vwo-2021-tv2-o3",
+      "points": 3,
+      "words_lead": 47,
+      "words_task": 6,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P03"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q16",
+      "number": 16,
+      "opgave_id": "vwo-2021-tv2-o4",
+      "points": 2,
+      "words_lead": 0,
+      "words_task": 17,
+      "n_tasks": 2,
+      "numbers_lead": 0,
+      "pattern": "P05"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q17",
+      "number": 17,
+      "opgave_id": "vwo-2021-tv2-o4",
+      "points": 1,
+      "words_lead": 31,
+      "words_task": 10,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P01"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q18",
+      "number": 18,
+      "opgave_id": "vwo-2021-tv2-o4",
+      "points": 2,
+      "words_lead": 20,
+      "words_task": 22,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P01"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q19",
+      "number": 19,
+      "opgave_id": "vwo-2021-tv2-o4",
+      "points": 2,
+      "words_lead": 76,
+      "words_task": 13,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P01"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q20",
+      "number": 20,
+      "opgave_id": "vwo-2021-tv2-o4",
+      "points": 2,
+      "words_lead": 53,
+      "words_task": 20,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P13"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q21",
+      "number": 21,
+      "opgave_id": "vwo-2021-tv2-o5",
+      "points": 2,
+      "words_lead": 0,
+      "words_task": 19,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P05"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q22",
+      "number": 22,
+      "opgave_id": "vwo-2021-tv2-o5",
+      "points": 2,
+      "words_lead": 166,
+      "words_task": 20,
+      "n_tasks": 1,
+      "numbers_lead": 5,
+      "pattern": "P01"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q23",
+      "number": 23,
+      "opgave_id": "vwo-2021-tv2-o5",
+      "points": 2,
+      "words_lead": 22,
+      "words_task": 14,
+      "n_tasks": 1,
+      "numbers_lead": 1,
+      "pattern": "P08"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q24",
+      "number": 24,
+      "opgave_id": "vwo-2021-tv2-o5",
+      "points": 2,
+      "words_lead": 21,
+      "words_task": 11,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P01"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q25",
+      "number": 25,
+      "opgave_id": "vwo-2021-tv2-o5",
+      "points": 4,
+      "words_lead": 161,
+      "words_task": 6,
+      "n_tasks": 1,
+      "numbers_lead": 15,
+      "pattern": "P03"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q26",
+      "number": 26,
+      "opgave_id": "vwo-2021-tv2-o6",
+      "points": 2,
+      "words_lead": 0,
+      "words_task": 13,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P08"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q27",
+      "number": 27,
+      "opgave_id": "vwo-2021-tv2-o6",
+      "points": 2,
+      "words_lead": 0,
+      "words_task": 12,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P01"
+    },
+    {
+      "question_id": "vwo-2021-tv2-q28",
+      "number": 28,
+      "opgave_id": "vwo-2021-tv2-o6",
+      "points": 2,
+      "words_lead": 52,
+      "words_task": 30,
+      "n_tasks": 1,
+      "numbers_lead": 0,
+      "pattern": "P02"
+    }
+  ]
+}

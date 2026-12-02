@@ -1,0 +1,700 @@
+{
+  "exam": "vwo-2024-tv1",
+  "in_bank": true,
+  "source": "E8 20261129-1216-examen-economie",
+  "cards": [
+    {
+      "vraag": 1,
+      "points": 2,
+      "group_ids": [
+        "F2.4-01"
+      ],
+      "criteria": [
+        "F2.4-01-b",
+        "F2.4-01-a"
+      ],
+      "p_value": 0.84,
+      "rit": null,
+      "rir": 0.2,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "extern effect benoemen en koppelen aan maatschappelijke kosten",
+      "mechanism_also": [],
+      "move": "Een voorbeeld van een nadelig gevolg voor derden noemen en zeggen dat die kosten niet door producent of koper worden gedragen.",
+      "skeleton": "Gegeven: een productie die schade veroorzaakt. Gevraagd: een voorbeeld van het externe effect en waarom dat maatschappelijke kosten geeft. Valkuil: alleen de schade noemen zonder te zeggen wie de kosten draagt.",
+      "why_hard": "De leerling noemt vervuiling maar legt niet uit dat de kosten buiten de prijs om bij derden terechtkomen, of noemt een kostenpost van het bedrijf zelf als extern effect.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 2,
+      "points": 2,
+      "group_ids": [
+        "D3.9-01"
+      ],
+      "criteria": [
+        "D3.9-01-a",
+        "D3.9-01-c"
+      ],
+      "p_value": 0.66,
+      "rit": null,
+      "rir": 0.37,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "doorberekend deel van een heffing uit een marktgrafiek",
+      "mechanism_also": [
+        "zelf de relevante gegevens kiezen"
+      ],
+      "move": "De heffing per stuk is de verticale afstand tussen oude en nieuwe aanbodlijn, niet de prijsstijging; het doorberekende deel is prijsstijging gedeeld door die afstand.",
+      "skeleton": "Gegeven: een marktgrafiek met de aanbodlijn voor en na een heffing per stuk. Gevraagd: welk percentage van de heffing in de marktprijs terechtkomt. Valkuil: de verkeerde noemer kiezen of de heffing aflezen als prijsverschil.",
+      "why_hard": "De leerling leest de prijsstijging af en noemt die de heffing (dus honderd procent), of deelt door de nieuwe prijs in plaats van door de heffing per stuk.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 3,
+      "points": 4,
+      "group_ids": [
+        "D1.23-01"
+      ],
+      "criteria": [
+        "D1.23-01-b"
+      ],
+      "p_value": 0.56,
+      "rit": null,
+      "rir": 0.41,
+      "mechanism": "twee tegengestelde effecten afwegen",
+      "mechanism_detail": "netto-effect van twee maatregelen op twee markten",
+      "mechanism_also": [
+        "veranderde voorwaarde doorrekenen"
+      ],
+      "move": "Op de ene markt daalt de hoeveelheid, op de andere stijgt die door de subsidie; per markt de hoeveelheidsverandering bepalen, met de uitstoot per stuk wegen en het saldo nemen.",
+      "skeleton": "Gegeven: een grafiek van de ene markt en functies van de andere markt, een subsidie per stuk en een uitstoot per stuk per product. Gevraagd: de netto afname van de totale uitstoot. Valkuil: de subsidie verkeerd in de aanbodfunctie verwerken of de stijging op de tweede markt vergeten.",
+      "why_hard": "De leerling telt de uitstoot van beide markten op als afname, verwerkt de subsidie met het verkeerde teken in de aanbodfunctie (prijs min in plaats van plus) of verschuift de vraagfunctie in plaats van de aanbodfunctie.",
+      "cv_signal": "Score per juist element: elke stap (afname eerste markt, oud evenwicht, nieuwe aanbodfunctie, nieuw evenwicht, saldo) telt apart.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 4,
+      "points": 2,
+      "group_ids": [
+        "D3.9-01",
+        "D3.9-02"
+      ],
+      "criteria": [
+        "D3.9-01-b",
+        "D3.9-02-b"
+      ],
+      "p_value": 0.39,
+      "rit": null,
+      "rir": 0.36,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "oppervlakken van heffingsopbrengst en welvaartsverlies arceren",
+      "mechanism_also": [],
+      "move": "Bij de heffing is de opbrengst de rechthoek tussen consumentenprijs en producentenprijs over de nieuwe hoeveelheid; bij de subsidie is het welvaartsverlies de driehoek voorbij het oude evenwicht.",
+      "skeleton": "Gegeven: twee marktgrafieken, een met heffing en een met subsidie. Gevraagd: het oppervlak van de belastingopbrengst en van het doelmatigheidsverlies aanwijzen. Valkuil: bij de subsidie het verliesdriehoekje links van het evenwicht zoeken zoals bij een heffing.",
+      "why_hard": "De leerling arceert bij de subsidie de driehoek aan de verkeerde kant van het oude evenwicht (gespiegeld naar het heffingsplaatje), of arceert het hele subsidiebedrag als verlies.",
+      "cv_signal": "Andere arceringen kunnen goed zijn; beoordeling per figuur.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 5,
+      "points": 2,
+      "group_ids": [
+        "D1.18-01"
+      ],
+      "criteria": [
+        "D1.18-01-c"
+      ],
+      "p_value": 0.17,
+      "rit": null,
+      "rir": 0.24,
+      "mechanism": "irrelevante gegevens negeren",
+      "mechanism_detail": "korte-termijnbeslissing: prijs tegenover variabele kosten inclusief heffing",
+      "mechanism_also": [
+        "grondslag kiezen"
+      ],
+      "move": "Voor doorgaan op korte termijn telt alleen of de prijs de variabele kosten per stuk dekt; de constante kosten blijven buiten beschouwing en de heffing hoort bij de variabele kosten.",
+      "skeleton": "Gegeven: een marktprijs uit een grafiek, constante en variabele kosten per stuk en een nieuwe heffing per stuk. Gevraagd: of het bedrijf doorgaat met produceren. Valkuil: de constante kosten meetellen, of de heffing vergeten.",
+      "why_hard": "De leerling telt constante kosten, variabele kosten en heffing op, ziet dat de prijs lager is en concludeert dat het bedrijf stopt; of vergeet de heffing bij de variabele kosten op te tellen.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 6,
+      "points": 2,
+      "group_ids": [
+        "D1.9-02"
+      ],
+      "criteria": [
+        "D1.9-02-b"
+      ],
+      "p_value": 0.74,
+      "rit": null,
+      "rir": 0.26,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [
+        "rechtstreekse toepassing"
+      ],
+      "move": "Een positieve kruislingse elasticiteit betekent substituten: een lagere prijs van het ene product verlaagt de vraag naar het andere, en via de productie daarvan daalt ook de uitstoot.",
+      "skeleton": "Gegeven: het teken van de kruislingse prijselasticiteit en een prijsdaling van het ene product. Gevraagd: of een gevolg van de productie van het andere product toe- of afneemt. Valkuil: de richting van de vraagverandering omdraaien.",
+      "why_hard": "De leerling denkt dat een lagere prijs van het ene goed ook meer vraag naar het andere geeft, of stopt bij de vraagverandering zonder de koppeling naar productie en uitstoot.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 7,
+      "points": 1,
+      "group_ids": [
+        "E1.5-02"
+      ],
+      "criteria": [
+        "E1.5-02-a"
+      ],
+      "p_value": 0.57,
+      "rit": null,
+      "rir": 0.27,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [],
+      "move": "Uit de figuur moet de leerling de stijgende schuldquote halen en die verbinden met een reden waarom geldverschaffers een hogere rente vragen.",
+      "skeleton": "Gegeven: een figuur met de ontwikkeling van een schuldquote en een rentepercentage. Gevraagd: een verklaring voor het rentepatroon. Valkuil: het verband alleen beschrijven zonder mechanisme.",
+      "why_hard": "De leerling beschrijft dat beide lijnen stijgen maar geeft geen reden (risico op wanbetaling, meer vraag naar vermogen), of draait de oorzaak om.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 8,
+      "points": 2,
+      "group_ids": [
+        "E2.2-02"
+      ],
+      "criteria": [
+        "E2.2-02-b"
+      ],
+      "p_value": 0.17,
+      "rit": null,
+      "rir": 0.27,
+      "mechanism": "grondslag kiezen",
+      "mechanism_detail": "percentages van verschillende grondslagen aan elkaar koppelen",
+      "mechanism_also": [
+        "zelf de relevante gegevens kiezen"
+      ],
+      "move": "De rente-uitgaven moeten eerst als deel van het bbp worden uitgedrukt (rentepercentage maal schuldquote) en daarna als deel van de overheidsuitgaven; drie percentages met elk een andere basis.",
+      "skeleton": "Gegeven: een rentepercentage over de schuld, een schuldquote ten opzichte van het bbp uit een figuur en de overheidsuitgaven als deel van het bbp. Gevraagd: of de rente-uitgaven boven een grens als deel van de uitgaven komen. Valkuil: percentages met verschillende basis direct vergelijken of optellen.",
+      "why_hard": "De leerling vergelijkt het rentepercentage direct met de grens, of deelt de rente door de overheidsuitgaven zonder eerst via de schuldquote naar het bbp om te rekenen; veel leerlingen laten de vraag open.",
+      "cv_signal": "Zonder conclusie geen maximumscore.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 9,
+      "points": 2,
+      "group_ids": [
+        "I2.3-01"
+      ],
+      "criteria": [
+        "I2.3-01-a"
+      ],
+      "p_value": 0.61,
+      "rit": null,
+      "rir": 0.33,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [
+        "twee tegengestelde effecten afwegen"
+      ],
+      "move": "De belastingverhoging verlaagt het besteedbaar inkomen, de bestedingen en daarmee het inkomen, waardoor de belastingopbrengst minder stijgt dan gedacht; de schuld daalt dus minder.",
+      "skeleton": "Gegeven: een belastingverhoging om de schuld te verlagen. Gevraagd: uitleggen waarom het effect via de terugkoppeling op inkomen kleiner is. Valkuil: alleen zeggen dat de opbrengst stijgt, of de stap via de bestedingen overslaan.",
+      "why_hard": "De leerling verwart uitverdienen met inverdienen, of zegt dat mensen minder belasting betalen zonder de stap via lagere consumptie en productie naar een lager inkomen.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 10,
+      "points": 2,
+      "group_ids": [
+        "H4.6-02",
+        "H4.5-01"
+      ],
+      "criteria": [
+        "H4.6-02-c",
+        "H4.5-01-a"
+      ],
+      "p_value": 0.59,
+      "rit": null,
+      "rir": 0.24,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [],
+      "move": "Eerst vaststellen dat de wig (verschil loonkosten en nettoloon) groter wordt, daarna een route kiezen naar minder productie: minder prikkel om te werken of minder consumptie.",
+      "skeleton": "Gegeven: een hoger tarief van de inkomstenbelasting. Gevraagd: uitleggen dat de wig groter wordt en dat het bbp daardoor kan dalen. Valkuil: alleen het eerste of alleen het tweede deel uitleggen.",
+      "why_hard": "De leerling omschrijft de wig niet als verschil tussen loonkosten en nettoloon, of springt van hogere belasting direct naar lager bbp zonder schakel via arbeidsaanbod of bestedingen.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 11,
+      "points": 2,
+      "group_ids": [
+        "E1.7-01",
+        "E2.2-02"
+      ],
+      "criteria": [
+        "E1.7-01-c",
+        "E2.2-02-d"
+      ],
+      "p_value": 0.44,
+      "rit": null,
+      "rir": 0.21,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [],
+      "move": "De leerling moet zien dat een hogere schuld tijdelijk kan, omdat de quote ook daalt als de noemer (het bbp) sneller groeit door hogere productiviteit.",
+      "skeleton": "Gegeven: een bewering dat overheidsinvesteringen op termijn een schuldquote verlagen. Gevraagd: een voorbeeld van publiek kapitaal en de uitleg via productiviteit en bbp. Valkuil: alleen naar de teller (de schuld) kijken.",
+      "why_hard": "De leerling denkt dat de investering zichzelf terugbetaalt via de schuld zelf, of noemt een voorbeeld zonder de schakel productiviteit, bbp en quote.",
+      "cv_signal": "Antwoord moet in relatie tot de context zijn: voorbeeld en de route via het bbp.",
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 12,
+      "points": 2,
+      "group_ids": [
+        "E1.5-02",
+        "I1.5-01"
+      ],
+      "criteria": [
+        "E1.5-02-d",
+        "I1.5-01-b"
+      ],
+      "p_value": 0.2,
+      "rit": null,
+      "rir": 0.27,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [
+        "twee tegengestelde effecten afwegen"
+      ],
+      "move": "Een overschot betekent minder vraag naar vermogen door de overheid, dus een lagere rente, waardoor investeringen en consumptie stijgen; dit compenseert de bezuiniging deels.",
+      "skeleton": "Gegeven: bezuinigingen die bestedingen verlagen maar een overschot opleveren. Gevraagd: hoe het overschot via de vermogensmarkt de bestedingen toch laat stijgen. Valkuil: het overschot als extra aanbod van geld door de overheid zien zonder rentestap.",
+      "why_hard": "De leerling legt uit dat de overheid het overschot uitgeeft, of mist de stap van minder overheidsvraag naar vermogen naar een lagere rente.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 13,
+      "points": 2,
+      "group_ids": [
+        "I3.8-01"
+      ],
+      "criteria": [
+        "I3.8-01-a"
+      ],
+      "p_value": 0.64,
+      "rit": null,
+      "rir": 0.22,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [
+        "rechtstreekse toepassing"
+      ],
+      "move": "Bij appreciatie van de eigen munt levert een vast bedrag in vreemde valuta bij omwisselen minder eigen munt op.",
+      "skeleton": "Gegeven: een exportcontract in vreemde valuta en een stijging van de eigen munt voor de betaling. Gevraagd: waarom dat nadelig is. Valkuil: appreciatie en depreciatie verwisselen.",
+      "why_hard": "De leerling verwisselt appreciatie met depreciatie, of praat over duurdere export voor buitenlandse kopers in plaats van over het omgerekende ontvangen bedrag.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 14,
+      "points": 2,
+      "group_ids": [
+        "G4.4-01"
+      ],
+      "criteria": [
+        "G4.4-01-a"
+      ],
+      "p_value": 0.77,
+      "rit": null,
+      "rir": 0.26,
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "mechanism_detail": "begrip toetsen aan de situatie",
+      "mechanism_also": [],
+      "move": "Nagaan of gedifferentieerde premies de lage risico's binnenhouden: wie een laag risico heeft betaalt minder dan een gemiddelde premie en verzekert zich dus eerder.",
+      "skeleton": "Gegeven: een verzekering met verschillende premies per risicogroep. Gevraagd: of dit averechtse selectie vermindert. Valkuil: averechtse selectie verwarren met moral hazard.",
+      "why_hard": "De leerling zegt dat hoge risico's meer betalen zonder te zien dat juist het binnenhouden van lage risico's het probleem vermindert, of haalt gedrag na afsluiten erbij.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 15,
+      "points": 1,
+      "group_ids": [
+        "G4.5-01"
+      ],
+      "criteria": [
+        "G4.5-01-a"
+      ],
+      "p_value": 0.31,
+      "rit": null,
+      "rir": 0.11,
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "mechanism_detail": "begrip toetsen aan de situatie",
+      "mechanism_also": [],
+      "move": "Moral hazard vereist dat de verzekerde na het afsluiten zijn gedrag aanpast en zo het risico vergroot; bij een risico dat de verzekerde niet kan beinvloeden is het afwezig.",
+      "skeleton": "Gegeven: een verzekering tegen een risico dat door marktkrachten ontstaat. Gevraagd: of de verzekeraar rekening moet houden met moral hazard. Valkuil: aannemen dat elke verzekering moral hazard geeft.",
+      "why_hard": "De leerling antwoordt automatisch ja, omdat verzekerden minder voorzichtig worden, zonder na te gaan of de verzekerde invloed heeft op het verzekerde risico.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 16,
+      "points": 1,
+      "group_ids": [
+        "F2.1-01"
+      ],
+      "criteria": [
+        "F2.1-01-a"
+      ],
+      "p_value": 0.65,
+      "rit": null,
+      "rir": 0.17,
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "mechanism_detail": "begrip toetsen aan de situatie",
+      "mechanism_also": [],
+      "move": "Nagaan of de gemaakte kosten bij afzien van de transactie nog terug te halen zijn; kunnen ze dat niet, dan zijn ze verzonken.",
+      "skeleton": "Gegeven: kosten die een partij al maakt tijdens onderhandelingen. Gevraagd: of dit verzonken kosten zijn, met argument. Valkuil: een antwoord zonder het kenmerk niet-terugverdienbaar.",
+      "why_hard": "De leerling noemt de kosten verzonken omdat ze al gemaakt zijn, zonder het argument dat ze niet terug te halen zijn, of verwart ze met constante kosten.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 17,
+      "points": 2,
+      "group_ids": [
+        "I3.8-01",
+        "G4.2-01"
+      ],
+      "criteria": [
+        "I3.8-01-a",
+        "G4.2-01-a"
+      ],
+      "p_value": 0.33,
+      "rit": null,
+      "rir": 0.28,
+      "mechanism": "twee tegengestelde effecten afwegen",
+      "mechanism_detail": "vermeden koersverlies afwegen tegen verzekeringskosten",
+      "mechanism_also": [
+        "tijdsafbakening",
+        "zelf de relevante gegevens kiezen"
+      ],
+      "move": "Eerst het koersverlies zonder verzekering berekenen via omrekenen heen en terug, dan de premie met het juiste tarief en het juiste aantal maanden, en die twee tegen elkaar zetten.",
+      "skeleton": "Gegeven: een contractbedrag in eigen munt, een koersverloop in een figuur en voorwaarden met vaste en variabele premie per risicoklasse per maand. Gevraagd: of verzekeren voordelig was. Valkuil: de verkeerde risicoklasse of looptijd kiezen, of alleen een van de twee kanten berekenen.",
+      "why_hard": "De leerling rekent met het tarief van de standaardklasse, met twaalf maanden of met een maandtarief zonder looptijd, of berekent alleen het koersverlies en vergeet de premie af te trekken.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 18,
+      "points": 2,
+      "group_ids": [
+        "I4.4-01"
+      ],
+      "criteria": [
+        "I4.4-01-b"
+      ],
+      "p_value": 0.38,
+      "rit": null,
+      "rir": 0.31,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [],
+      "move": "De verschuiving van de IS-curve geeft overbesteding en hogere inflatie dan verwacht; omdat lonen vastliggen stijgen de reele marges en breiden bedrijven de productie uit langs de GA-curve.",
+      "skeleton": "Gegeven: een model met een vraagschok bij productie op het potentiele niveau. Gevraagd: met de aanbodcurve uitleggen waarom de reele productie stijgt. Valkuil: de stijging alleen aan de vraag toeschrijven zonder de rol van onverwachte inflatie.",
+      "why_hard": "De leerling zegt dat meer vraag vanzelf meer productie geeft en laat de stap via hogere inflatie dan verwacht en dalende reele kosten weg, of verschuift de GA-curve zelf.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 19,
+      "points": 2,
+      "group_ids": [
+        "I4.3-01"
+      ],
+      "criteria": [
+        "I4.3-01-b"
+      ],
+      "p_value": 0.74,
+      "rit": null,
+      "rir": 0.26,
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "mechanism_detail": "beleidsdoel afleiden uit een curveverschuiving",
+      "mechanism_also": [],
+      "move": "Uit de richting van de verschuiving van de monetaire beleidscurve terugredeneren naar het doel: lagere rente bij elk inkomen hoort bij ruimer beleid en dus een hogere inflatiedoelstelling.",
+      "skeleton": "Gegeven: een figuur waarin de monetaire beleidscurve verschuift. Gevraagd: of dat wijst op een hogere of lagere inflatiedoelstelling. Valkuil: een lagere rente koppelen aan een strenger inflatiedoel.",
+      "why_hard": "De leerling denkt dat een centrale bank die de inflatie wil drukken de rente verlaagt, of beschrijft de verschuiving zonder het verband met de doelstelling.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 20,
+      "points": 2,
+      "group_ids": [
+        "I4.2-01",
+        "E1.2-01"
+      ],
+      "criteria": [
+        "I4.2-01-b",
+        "E1.2-01-a"
+      ],
+      "p_value": 0.66,
+      "rit": null,
+      "rir": 0.28,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [],
+      "move": "Een hogere reele rente maakt sparen aantrekkelijker en lenen duurder, zodat bestedingen naar later schuiven; dat is ruilen over de tijd en geeft het dalend verband.",
+      "skeleton": "Gegeven: het dalend verband tussen reele rente en inkomen. Gevraagd: uitleggen dat dit verband op intertemporele keuzes wijst. Valkuil: alleen het verband herhalen zonder de keuze tussen nu en later.",
+      "why_hard": "De leerling legt uit dat de rente invloed heeft op investeringen maar maakt de stap naar uitstellen of naar voren halen van bestedingen niet.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 21,
+      "points": 3,
+      "group_ids": [
+        "I4.4-02",
+        "I4.3-02"
+      ],
+      "criteria": [
+        "I4.4-02-c",
+        "I4.3-02-c"
+      ],
+      "p_value": 0.42,
+      "rit": null,
+      "rir": 0.37,
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "mechanism_detail": "nieuw evenwicht tekenen na terugkeer naar potentiele productie",
+      "mechanism_also": [],
+      "move": "De leerling moet nagaan hoe verwachtingen en beleid zich aanpassen tot de productie weer op het potentiele niveau ligt, beide curven daarop verschuiven en de nieuwe waarden van twee landen vergelijken.",
+      "skeleton": "Gegeven: twee modellen met elk een andere schok en de aanname dat beide naar potentiele productie terugkeren. Gevraagd: de aangepaste curven tekenen en de evenwichtswaarden voor beide modellen benoemen. Valkuil: maar een curve verschuiven of de schuifafstand niet uit het model afleiden.",
+      "why_hard": "De leerling verschuift alleen de aanbodcurve of alleen de beleidscurve, of tekent een verschuiving zonder dat het snijpunt op potentiele productie uitkomt.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 22,
+      "points": 3,
+      "group_ids": [
+        "D2.2-01",
+        "D1.11-01"
+      ],
+      "criteria": [
+        "D2.2-01-b",
+        "D1.11-01-a"
+      ],
+      "p_value": 0.52,
+      "rit": null,
+      "rir": 0.4,
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "mechanism_detail": "aantal aanbieders uit markthoeveelheid en optimum per aanbieder",
+      "mechanism_also": [
+        "rechtstreekse toepassing"
+      ],
+      "move": "Als prijsnemer is de marktprijs de marginale opbrengst; met prijs gelijk aan marginale kosten volgt de hoeveelheid per aanbieder, en de markthoeveelheid gedeeld door die hoeveelheid geeft het aantal aanbieders.",
+      "skeleton": "Gegeven: een totale kostenfunctie per aanbieder en een marktfiguur met prijs en totale hoeveelheid. Gevraagd: het aantal aanbieders. Valkuil: de totale kostenfunctie in plaats van de afgeleide gebruiken.",
+      "why_hard": "De leerling stelt de prijs gelijk aan de gemiddelde of totale kosten in plaats van de marginale kosten, of vergeet de stap van individuele naar markthoeveelheid.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 23,
+      "points": 2,
+      "group_ids": [
+        "D1.4b-01",
+        "D2.1-01"
+      ],
+      "criteria": [
+        "D1.4b-01-b",
+        "D2.1-01-b"
+      ],
+      "p_value": 0.54,
+      "rit": null,
+      "rir": 0.32,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [],
+      "move": "Twee aparte schakels: meer welvaart maakt de vraag minder prijsgevoelig, en meer welvaart geeft ruimte voor productdifferentiatie waardoor het product heterogeen wordt.",
+      "skeleton": "Gegeven: een markt met veel aanbieders en prijsbewuste kopers die welvarender worden, plus twee beweringen. Gevraagd: beide beweringen uitleggen. Valkuil: bij de marktvorm alleen naar het aantal aanbieders kijken.",
+      "why_hard": "De leerling zegt dat de elasticiteit stijgt, of legt de marktvorm uit met minder aanbieders in plaats van met een heterogeen product.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 24,
+      "points": 2,
+      "group_ids": [
+        "F1.5-01"
+      ],
+      "criteria": [
+        "F1.5-01-b",
+        "F1.5-01-d"
+      ],
+      "p_value": 0.73,
+      "rit": null,
+      "rir": 0.25,
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "mechanism_detail": "begrip toetsen aan de situatie",
+      "mechanism_also": [
+        "rechtstreekse toepassing"
+      ],
+      "move": "Twee kenmerken nalopen met getallen: beide spelers hebben een dominante strategie, en het evenwicht dat daaruit volgt is voor beiden samen slechter dan samenwerken.",
+      "skeleton": "Gegeven: een uitbetalingsmatrix voor twee spelers. Gevraagd: of het een gevangenendilemma is. Valkuil: alleen de dominante strategie aantonen en het tweede kenmerk vergeten.",
+      "why_hard": "De leerling toont de dominante strategieen aan maar vergelijkt de uitkomst niet met samenwerken, of leest de getallen van de verkeerde speler.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 25,
+      "points": 2,
+      "group_ids": [
+        "F1.11-01"
+      ],
+      "criteria": [
+        "F1.11-01-b"
+      ],
+      "p_value": 0.67,
+      "rit": null,
+      "rir": 0.16,
+      "mechanism": "rechtstreekse toepassing",
+      "mechanism_detail": "terugwaartse inductie in een spelboom met drie spelers",
+      "mechanism_also": [
+        "terugredeneren vanuit een uitkomst"
+      ],
+      "move": "Van achteren af redeneren: eerst de keuze van de laatste speler bepalen, dan die van de voorlaatste, en pas dan de keuze van de toetreder.",
+      "skeleton": "Gegeven: een spelboom met een toetreder en twee gevestigde aanbieders die op elkaar reageren. Gevraagd: met welke prijs de toetreder binnenkomt. Valkuil: van voren af kiezen voor de hoogste winst van de toetreder.",
+      "why_hard": "De leerling kiest voor de toetreder de tak met de hoogste eigen winst zonder de reacties van de anderen eerst te bepalen.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 26,
+      "points": 2,
+      "group_ids": [
+        "I4.6-02"
+      ],
+      "criteria": [
+        "I4.6-02-a"
+      ],
+      "p_value": 0.49,
+      "rit": null,
+      "rir": 0.18,
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "mechanism_detail": "begrip toetsen aan de situatie",
+      "mechanism_also": [],
+      "move": "Het kenmerk dat beide visies scheidt toetsen aan de figuur: als de vraag het inkomen bepaalt, is het een keynesiaans model.",
+      "skeleton": "Gegeven: een kringloopschema waarin bestedingen het inkomen bepalen. Gevraagd: welke stroming het model volgt. Valkuil: kiezen op grond van de aanwezigheid van overheid of belastingen.",
+      "why_hard": "De leerling noemt het model nieuw-klassiek of kiest op losse onderdelen (er is een overheid) zonder het kenmerk dat bestedingen het inkomen bepalen.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 27,
+      "points": 2,
+      "group_ids": [
+        "I4.1-02"
+      ],
+      "criteria": [
+        "I4.1-02-b"
+      ],
+      "p_value": 0.5,
+      "rit": null,
+      "rir": 0.2,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [
+        "veranderde voorwaarde doorrekenen"
+      ],
+      "move": "Nagaan langs welke pijlen elke impuls loopt: de ene loopt deels weg naar het buitenland, de andere niet, dus die heeft het grootste effect.",
+      "skeleton": "Gegeven: een kringloopschema met een lek naar het buitenland en twee mogelijke autonome impulsen. Gevraagd: welke impuls het inkomen het sterkst laat groeien. Valkuil: aannemen dat beide impulsen even sterk werken.",
+      "why_hard": "De leerling zegt dat beide dezelfde multiplier hebben, of kiest zonder te kijken waar het lek in het schema zit.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 28,
+      "points": 2,
+      "group_ids": [
+        "H2.2-02",
+        "D1.17-01"
+      ],
+      "criteria": [
+        "H2.2-02-c",
+        "D1.17-01-a"
+      ],
+      "p_value": 0.37,
+      "rit": null,
+      "rir": 0.3,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [],
+      "move": "Uit de afvlakkende curve afleiden dat elke extra arbeider minder extra productie geeft; bij gelijk loon stijgen de kosten per extra product en daalt dus de marginale winst.",
+      "skeleton": "Gegeven: een productiefunctie in een figuur. Gevraagd: waarom de marginale winst afneemt bij meer inzet van een factor. Valkuil: stoppen bij de afnemende meeropbrengst zonder de kostenstap.",
+      "why_hard": "De leerling zegt dat de productie daalt (in plaats van minder hard stijgt), of legt geen verband tussen minder extra productie en hogere kosten per extra eenheid.",
+      "cv_signal": null,
+      "status": "actief",
+      "status_note": null
+    },
+    {
+      "vraag": 29,
+      "points": 2,
+      "group_ids": [
+        "H2.3-01",
+        "H2.2-01"
+      ],
+      "criteria": [
+        "H2.3-01-c",
+        "H2.2-01-b"
+      ],
+      "p_value": 0.51,
+      "rit": null,
+      "rir": 0.31,
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "mechanism_detail": "oorzaak-gevolgketen aanvullen",
+      "mechanism_also": [],
+      "move": "Twee schakels: meer onderzoek verhoogt de totale factorproductiviteit, en een hogere productiviteit geeft bij elke inzet een hogere productie, dus verschuift de hele curve.",
+      "skeleton": "Gegeven: een conclusie dat stimulering van onderzoek de productiefunctie verschuift. Gevraagd: de conclusie uitleggen. Valkuil: het verschil tussen bewegen langs en verschuiven van de curve missen.",
+      "why_hard": "De leerling legt uit dat er meer kapitaal komt (beweging langs de curve) in plaats van een hogere productiviteit bij dezelfde inzet.",
+      "cv_signal": "Antwoord moet beide relaties bevatten: onderzoek naar productiviteit en productiviteit naar productie.",
+      "status": "actief",
+      "status_note": null
+    }
+  ],
+  "skipped": [],
+  "proposed_mechanisms": [],
+  "notes": "Alle 29 vragen in scope, geen overgeslagen. Het vocabulaire is gebouwd op bedrijfseconomie; voor economie ontbreken een causale-keten-beweging (13 vragen) en een begrip-toetsen-beweging (5 vragen); beide als NIEUW voorgesteld. Geen cv-aanvulling of erratum in R/text. v17 is gekoppeld aan G4.2 (premie tegenover verwachte schade), terwijl de vraag de premie afweegt tegen een gerealiseerd koersverlies; actief gehouden omdat de afweging dezelfde is. Figuren staan niet in de tekstlaag; grafiekwaarden zijn uit het cv gehaald. Laagste p: v5 en v8 (0,17), v12 (0,20). NIEUW-voorstellen opgelost via economie-115. NIEUW-voorstellen opgelost via economie-116."
+}

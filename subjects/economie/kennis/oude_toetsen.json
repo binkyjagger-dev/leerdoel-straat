@@ -1,0 +1,1579 @@
+{
+  "subject": "economie",
+  "toetsen": [
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "level": "4vwo",
+      "p_source": null,
+      "note": "Toetsweek 2 2024-25 (Woots-scan, 9 opgaven, 17 vragen, 25 p). Geen antwoordmodel en geen p-waarden; criteria eigen koppeling."
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "level": "4vwo",
+      "p_source": null,
+      "note": "Inhaal 30 januari 2025 (7 opgaven, 17 vragen, 26 p). Criteria uit de koppeling van de docent; geen p-waarden."
+    },
+    {
+      "toets": "4v-2425-tw2-herkansing",
+      "level": "4vwo",
+      "p_source": null,
+      "note": "Herkansing mei 2025: inhoudelijk identiek aan de inhaal van 30 januari 2025 (alleen kop en datum anders); vragen niet apart beschreven."
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "level": "4vwo",
+      "p_source": "resultatenoverzichten van drie klassen in 'Opmerkingen V4 TW 2.docx' (n = 19 + 21 + 20), gepoold naar punten",
+      "note": "Toetsweek 2 12 januari 2026 (5 opgaven, 17 vragen, 33 p). Criteria uit de koppeling van de docent; sectieopmerkingen per vraag gebruikt voor de valkuilen."
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "level": "4vwo",
+      "p_source": null,
+      "note": "Inhaal 27 januari 2026 (5 opgaven, 17 vragen, 31 p). Geen p-waarden; criteria eigen koppeling."
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "level": "4vwo",
+      "p_source": null,
+      "note": "Herkansing 26 mei 2026 (5 opgaven, 17 vragen, 32 p). Geen p-waarden; criteria eigen koppeling."
+    }
+  ],
+  "vragen": [
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "1",
+      "points": 2,
+      "group_ids": [
+        "E1.8-01"
+      ],
+      "criteria": [
+        "E1.8-01-b"
+      ],
+      "form": "classificeren, zonder uitleg",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Vier gezinsposten (inkomens, toelage, tegoed, rentebijschrijving) indelen als stroom- of voorraadgrootheid.",
+      "trap": "Noemt de rente een voorraad omdat ze eens per jaar op het tegoed komt, of het tegoed een stroom omdat er rente bij komt.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "2",
+      "points": 1,
+      "group_ids": [],
+      "criteria": [],
+      "form": "keuze met motivering",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Uit een urentabel van twee personen bepalen bij welke taak de een absoluut voordeel heeft.",
+      "trap": "Verwart absoluut met comparatief voordeel en vergelijkt verhoudingen in plaats van uren.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "3",
+      "points": 1,
+      "group_ids": [],
+      "criteria": [],
+      "form": "berekening + conclusie",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Met opofferingskosten of verhoudingen bepalen in welke taak de tragere persoon comparatief voordeel heeft.",
+      "trap": "Concludeert 'geen van beide' omdat de tragere persoon in beide taken meer uren nodig heeft.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "4",
+      "points": 3,
+      "group_ids": [
+        "H4.6-02"
+      ],
+      "criteria": [
+        "H4.6-02-b"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "grondslag kiezen (belastbaar inkomen = bruto − aftrekpost + bijtelling; nettoloon vanaf bruto)",
+      "what_it_asks": "Nettoloon na inkomensheffing berekenen met hypotheekrenteaftrek, eigenwoningforfait, twee schijven en een heffingskorting.",
+      "trap": "Rekent het tarief over het bruto-inkomen, trekt de heffingskorting van het inkomen af of telt het forfait niet bij; trekt de belasting van het belastbaar inkomen af in plaats van het bruto.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "5",
+      "points": 1,
+      "group_ids": [
+        "H4.4-01",
+        "H4.6-02"
+      ],
+      "criteria": [
+        "H4.4-01-b",
+        "H4.6-02-d"
+      ],
+      "form": "keuze met toelichting",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Bepalen of een gelijke verhoging van de heffingskorting voor iedereen de nettolonen nivelleert.",
+      "trap": "Kiest 'geen van beide' omdat iedereen er evenveel euro's op vooruitgaat; kijkt naar absolute in plaats van relatieve verschillen.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "6",
+      "points": 1,
+      "group_ids": [
+        "I1.1-02"
+      ],
+      "criteria": [
+        "I1.1-02-a"
+      ],
+      "form": "toon aan, berekening",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Met nieuwe wegingsfactoren na een inkomensdaling het gewogen prijsindexcijfer van een gezin narekenen.",
+      "trap": "Gebruikt nog de oude wegingsfactoren of laat de vervallen categorie meetellen.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "7",
+      "points": 2,
+      "group_ids": [
+        "E1.6-01",
+        "I1.4-01"
+      ],
+      "criteria": [
+        "E1.6-01-c",
+        "I1.4-01-b"
+      ],
+      "form": "berekening, procentuele verandering",
+      "mechanism": "veranderde voorwaarde doorrekenen (inkomen en prijsindex veranderen tegelijk)",
+      "what_it_asks": "Koopkrachtverandering van een gezin berekenen als het nominale inkomen daalt en het prijsindexcijfer door een ander bestedingspatroon verandert.",
+      "trap": "Geeft alleen de nominale daling van twintig procent, of trekt de indexcijfers van elkaar af in plaats van te delen.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "8",
+      "points": 1,
+      "group_ids": [
+        "H4.3-01"
+      ],
+      "criteria": [
+        "H4.3-01-b"
+      ],
+      "form": "keuze met toelichting",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Bepalen of de inkomens-Lorenzcurve dichter bij de diagonaal ligt dan die van het vermogen.",
+      "trap": "Draait de betekenis van de afstand tot de diagonaal om.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "9",
+      "points": 1,
+      "group_ids": [
+        "H4.1-01"
+      ],
+      "criteria": [
+        "H4.1-01-a"
+      ],
+      "form": "coördinaten bepalen",
+      "mechanism": "terugredeneren vanuit een uitkomst (aandeel van de top omzetten naar cumulatief vanaf de onderkant)",
+      "what_it_asks": "Uit het vermogensaandeel van de rijkste procent het ontbrekende punt van de Lorenzcurve afleiden.",
+      "trap": "Noteert het punt vanaf de rijke kant (1; 48) in plaats van cumulatief vanaf de armste inwoners.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "10",
+      "points": 1,
+      "group_ids": [
+        "H4.2-01",
+        "H4.3-01"
+      ],
+      "criteria": [
+        "H4.2-01-c",
+        "H4.3-01-b"
+      ],
+      "form": "uitleg",
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "what_it_asks": "Uitleggen hoe een scheve vermogensverdeling via inkomen uit vermogen tot een scheve inkomensverdeling leidt.",
+      "trap": "Slaat de schakel over dat vermogen zelf inkomen (rente, dividend, huur) oplevert.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "11",
+      "points": 1,
+      "group_ids": [
+        "E2.1-02"
+      ],
+      "criteria": [
+        "E2.1-02-b"
+      ],
+      "form": "keuze + citaat",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Herkennen dat de beschreven AOW-financiering een omslagstelsel is en dat met een tekstdeel onderbouwen.",
+      "trap": "Citeert een zin over vergrijzing of betaalbaarheid in plaats van de zin over de financiering in hetzelfde jaar.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "12",
+      "points": 1,
+      "group_ids": [
+        "E2.1-01"
+      ],
+      "criteria": [
+        "E2.1-01-c"
+      ],
+      "form": "berekening, percentage",
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "what_it_asks": "Uit de stijging van een waardevaste uitkering afleiden hoeveel hoger het prijspeil wordt.",
+      "trap": "Gebruikt de koopkrachtstijging van de lonen of de groei van het aantal ouderen; geeft de factor in plaats van het stijgingspercentage.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "13",
+      "points": 2,
+      "group_ids": [
+        "E2.1-02"
+      ],
+      "criteria": [
+        "E2.1-02-d"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "what_it_asks": "Gemiddelde AOW-premie per premieplichtige in een later jaar berekenen uit aantallen ouderen, uitkering en premieplichtig aandeel.",
+      "trap": "Rekent met het premieplichtige aandeel of de uitkering van het beginjaar, of deelt door de hele beroepsbevolking.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "14",
+      "points": 2,
+      "group_ids": [
+        "H4.6-02"
+      ],
+      "criteria": [
+        "H4.6-02-b"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "resultaat opbouwen uit deelresultaten (vrijstelling, schijven met fictief rendement, tarief)",
+      "what_it_asks": "Vermogensrendementsheffing berekenen met heffingsvrij deel, twee schijven met verschillend fictief rendement en een tarief.",
+      "trap": "Vergeet het heffingsvrije deel, rekent het hele vermogen tegen één rendement, of neemt het werkelijke rendement.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "15",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "berekening uit figuur",
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "what_it_asks": "Uit een figuur met keuzecombinaties het maximale bedrag ineens aflezen bij een minimale maanduitkering.",
+      "trap": "Leest de lijn van een verkeerde pensioenwaarde af of rekent het maandbedrag om naar een jaarbedrag.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "16",
+      "points": 1,
+      "group_ids": [
+        "E1.2-01"
+      ],
+      "criteria": [
+        "E1.2-01-b"
+      ],
+      "form": "verklaring",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Verklaren waarom deelnemen aan een pensioenstelsel ruilen over de tijd is.",
+      "trap": "Noemt alleen de premiebetaling zonder dat bestedingen nu worden opgeofferd voor bestedingen later.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-regulier",
+      "vraag": "17",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "uitleg",
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "what_it_asks": "Uitleggen wat een hogere rekenrente via de contante waarde van de verplichtingen met de dekkingsgraad doet.",
+      "trap": "Denkt dat een hogere rente de verplichtingen hoger maakt, of kijkt alleen naar het vermogen en niet naar de noemer.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "1",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "berekening + conclusie",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Met verhoudingen of opofferingskosten de huishoudtaak met comparatief voordeel voor de tragere persoon vinden.",
+      "trap": "Kiest de taak met het kleinste absolute verschil in uren in plaats van het kleinste relatieve verschil.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "2",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "invultabel met berekening",
+      "mechanism": "veranderde voorwaarde doorrekenen (urenplafond voor één persoon)",
+      "what_it_asks": "Een taakverdeling opstellen met minimale totale uren onder een maximum aantal uren voor één persoon.",
+      "trap": "Laat de overgenomen uren niet omrekenen naar de tijd van de andere persoon of vergeet het urenplafond.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "3",
+      "points": 2,
+      "group_ids": [
+        "E1.8-01"
+      ],
+      "criteria": [
+        "E1.8-01-b"
+      ],
+      "form": "classificeren + toelichting",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Spaargeld en rente indelen als voorraad of stroom en één keuze motiveren.",
+      "trap": "Noemt rente een voorraad omdat het een vast percentage is.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "4",
+      "points": 2,
+      "group_ids": [
+        "G5.2-01",
+        "H4.6-02"
+      ],
+      "criteria": [
+        "G5.2-01-c",
+        "H4.6-02-b"
+      ],
+      "form": "berekening, verschil",
+      "mechanism": "grondslag kiezen (werkelijk tegenover fictief rendement)",
+      "what_it_asks": "Werkelijk rendement uit rente en dividend berekenen, daarover de heffing bepalen en vergelijken met de fictieve heffing.",
+      "trap": "Neemt het heffingsvrije deel of de fictieve rendementen mee in de werkelijke berekening; past het verkeerde tarief toe.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "5",
+      "points": 3,
+      "group_ids": [
+        "H4.6-02"
+      ],
+      "criteria": [
+        "H4.6-02-b"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "zelf de relevante gegevens kiezen (juiste jaartabel; belastbaar in plaats van bruto inkomen)",
+      "what_it_asks": "Inkomensheffing na een loonsverhoging berekenen met de schijventabel van het nieuwe jaar en daarna de heffingskortingen.",
+      "trap": "Gebruikt de tabel van het vorige jaar of het bruto-inkomen, vergeet de loonsverhoging of trekt de kortingen van het inkomen af.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "6",
+      "points": 1,
+      "group_ids": [
+        "H4.6-02"
+      ],
+      "criteria": [
+        "H4.6-02-d"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "grondslag kiezen (aftrekpost maal marginaal tarief)",
+      "what_it_asks": "Belastingvoordeel van betaalde hypotheekrente berekenen.",
+      "trap": "Rekent met het gemiddeld tarief of het tarief van de eerste schijf, of trekt de rente rechtstreeks van de belasting af.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "7",
+      "points": 1,
+      "group_ids": [
+        "H4.6-01"
+      ],
+      "criteria": [
+        "H4.6-01-b"
+      ],
+      "form": "keuze met motivering",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Bepalen of de inkomstenbelasting voor iemand zonder aftrekposten en kortingen progressief, proportioneel of degressief is.",
+      "trap": "Kijkt alleen naar het marginale tarief binnen één schijf en kiest proportioneel.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "8",
+      "points": 1,
+      "group_ids": [
+        "I1.1-02"
+      ],
+      "criteria": [
+        "I1.1-02-a"
+      ],
+      "form": "verklaring in de context",
+      "mechanism": "het model op de context leggen",
+      "what_it_asks": "Verklaren waarom een wegingsfactor voor gepensioneerden afwijkt van die voor werknemers.",
+      "trap": "Verklaart het verschil uit prijzen in plaats van uit het bestedingspatroon.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "9",
+      "points": 1,
+      "group_ids": [
+        "I1.1-02"
+      ],
+      "criteria": [
+        "I1.1-02-a"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Samengesteld gewogen prijsindexcijfer voor gepensioneerden berekenen.",
+      "trap": "Gebruikt de wegingsfactoren van werknemers of telt de indexcijfers ongewogen op.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "10",
+      "points": 1,
+      "group_ids": [
+        "E2.1-01"
+      ],
+      "criteria": [
+        "E2.1-01-a"
+      ],
+      "form": "keuze met verklaring",
+      "mechanism": "veranderde voorwaarde doorrekenen (prijzen stijgen sneller dan lonen)",
+      "what_it_asks": "Bepalen welke van drie maatregelen de dekkingsgraad niet helpt als de prijzen harder stijgen dan de lonen.",
+      "trap": "Verwart waardevast en welvaartsvast en laat de premieverhoging afvallen.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "11",
+      "points": 1,
+      "group_ids": [
+        "I1.4-01"
+      ],
+      "criteria": [
+        "I1.4-01-b"
+      ],
+      "form": "berekening, percentage",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Koopkrachtdaling van een bevroren pensioenuitkering bij gegeven inflatie berekenen.",
+      "trap": "Rekent met de loonstijging in plaats van de inflatie.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "12",
+      "points": 2,
+      "group_ids": [
+        "H4.1-02"
+      ],
+      "criteria": [
+        "H4.1-02-b"
+      ],
+      "form": "berekening + conclusie",
+      "mechanism": "terugredeneren vanuit een uitkomst (gemiddeld inkomen uit cumulatieve percentages)",
+      "what_it_asks": "Toetsen of de hoogste inkomensgroep ongeveer dertig keer zoveel verdient als de laagste, met aandelen uit een cumulatieve tabel.",
+      "trap": "Rekent met de cumulatieve percentages van de top in plaats van het eigen aandeel van de groep.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "13",
+      "points": 2,
+      "group_ids": [
+        "H4.1-01",
+        "H4.4-01"
+      ],
+      "criteria": [
+        "H4.1-01-c",
+        "H4.4-01-b"
+      ],
+      "form": "keuze met uitleg",
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "what_it_asks": "Bepalen hoe de Lorenzcurve verschuift als iedereen hetzelfde bedrag erbij krijgt.",
+      "trap": "Zegt dat de curve niet verandert omdat de absolute verschillen gelijk blijven.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "14",
+      "points": 1,
+      "group_ids": [
+        "H4.1-01"
+      ],
+      "criteria": [
+        "H4.1-01-c"
+      ],
+      "form": "selecteren met uitleg",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Uit een tabel van Gini-coëfficiënten de landen kiezen waar de relatieve inkomensverschillen groter werden.",
+      "trap": "Kiest landen met een dalende coëfficiënt of met de hoogste waarde.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "15",
+      "points": 2,
+      "group_ids": [
+        "G4.4-01"
+      ],
+      "criteria": [
+        "G4.4-01-a",
+        "G4.4-01-c"
+      ],
+      "form": "uitleg",
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "what_it_asks": "Met averechtse selectie uitleggen waarom een verplichte basisverzekering lagere premies geeft dan een vrijwillige.",
+      "trap": "Noemt moral hazard of solidariteit in plaats van het afhaken van lage risico's.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "16",
+      "points": 1,
+      "group_ids": [
+        "G2.2-01",
+        "G4.5-01"
+      ],
+      "criteria": [
+        "G2.2-01-a",
+        "G4.5-01-b"
+      ],
+      "form": "invul, keuze uit opties",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Een redenering aanvullen met het juiste begrip en de juiste combinatie van maatregelen tegen moral hazard.",
+      "trap": "Kiest verplichte solidariteit of maar één van de twee maatregelen.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2425-tw2-inhaal",
+      "vraag": "17",
+      "points": 1,
+      "group_ids": [
+        "G2.2-01"
+      ],
+      "criteria": [
+        "G2.2-01-b"
+      ],
+      "form": "voorbeeld met uitleg",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Met een eigen voorbeeld uitleggen wat asymmetrische informatie is.",
+      "trap": "Geeft een voorbeeld waarin beide partijen even weinig weten (onvolledige informatie).",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "1",
+      "points": 2,
+      "group_ids": [
+        "I1.1-02"
+      ],
+      "criteria": [
+        "I1.1-02-a"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "what_it_asks": "Uit een totaal-CPI met een ontbrekende wegingsfactor het ontbrekende deelindexcijfer terugrekenen.",
+      "trap": "Middelt de deelindexcijfers ongewogen of vergeet eerst de ontbrekende wegingsfactor te bepalen.",
+      "score_p": 0.75,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "2",
+      "points": 2,
+      "group_ids": [
+        "E1.6-01",
+        "I1.4-01"
+      ],
+      "criteria": [
+        "E1.6-01-c",
+        "I1.4-01-b"
+      ],
+      "form": "berekening, procentuele verandering",
+      "mechanism": "grondslag kiezen (vorig jaar als basis in plaats van het basisjaar van de tabel)",
+      "what_it_asks": "Procentuele koopkrachtverandering tussen twee jaren berekenen uit nominale inkomensindex en CPI met een ander basisjaar.",
+      "trap": "Leest het reële indexcijfer van één jaar als groeipercentage, trekt indexcijfers van elkaar af of rondt tussentijds te grof af.",
+      "score_p": 0.51,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "3",
+      "points": 2,
+      "group_ids": [
+        "E1.8-01"
+      ],
+      "criteria": [
+        "E1.8-01-b"
+      ],
+      "form": "classificeren + toelichting",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Uit vier posten in een persoonlijke situatie de stroomgrootheden kiezen en de keuze toelichten.",
+      "trap": "Noemt een tegoed of schuld een stroom omdat er periodiek iets mee gebeurt; uitleg zonder 'over een periode gemeten'.",
+      "score_p": 0.53,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "4",
+      "points": 2,
+      "group_ids": [
+        "I1.4-01",
+        "I1.4-02"
+      ],
+      "criteria": [
+        "I1.4-01-a",
+        "I1.4-02-d"
+      ],
+      "form": "invultabel (voordeel/nadeel)",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Voor vier posten aangeven of inflatie de bezitter voordeel of nadeel geeft.",
+      "trap": "Ziet een hypotheekschuld als nadeel bij inflatie of een lage spaarrente als voordeel.",
+      "score_p": 0.52,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "5",
+      "points": 2,
+      "group_ids": [
+        "E1.2-01",
+        "E2.1-02"
+      ],
+      "criteria": [
+        "E1.2-01-b",
+        "E2.1-02-b"
+      ],
+      "form": "uitleg",
+      "mechanism": "het model op de context leggen",
+      "what_it_asks": "Uitleggen waarom opbouw van bedrijfspensioen ruilen over de tijd is.",
+      "trap": "Beschrijft alleen de premie-inleg en mist dat bestedingen nu dalen en later stijgen.",
+      "score_p": 0.49,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "6",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "berekening, procentuele verandering",
+      "mechanism": "terugredeneren vanuit een uitkomst (vermogen uit deelportefeuille, verplichtingen uit dekkingsgraad)",
+      "what_it_asks": "Uit een deelportefeuille en de dekkingsgraad de verplichtingen afleiden en de procentuele verandering ten opzichte van het jaar ervoor berekenen.",
+      "trap": "Neemt de aandelen als het obligatiedeel, of vermenigvuldigt het vermogen met de dekkingsgraad in plaats van te delen.",
+      "score_p": 0.48,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "7",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "uitleg van een voorwaarde",
+      "mechanism": "twee tegengestelde effecten afwegen (teller en noemer van de dekkingsgraad)",
+      "what_it_asks": "Uitleggen onder welke voorwaarde een hoger rendement de dekkingsgraad laat stijgen.",
+      "trap": "Noemt vaag dat de verplichtingen 'niet te hoog' mogen zijn zonder ze met de groei van het vermogen te vergelijken.",
+      "score_p": 0.29,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "8",
+      "points": 1,
+      "group_ids": [
+        "E2.1-02"
+      ],
+      "criteria": [
+        "E2.1-02-b"
+      ],
+      "form": "noem + omschrijf",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Het financieringsstelsel van de AOW benoemen en kort omschrijven.",
+      "trap": "Zegt dat jongeren betalen in plaats van de actieven; schrijft de contexttekst over zonder uitleg.",
+      "score_p": 0.56,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "9",
+      "points": 2,
+      "group_ids": [
+        "E2.1-02"
+      ],
+      "criteria": [
+        "E2.1-02-d"
+      ],
+      "form": "uitleg",
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "what_it_asks": "Uitleggen hoe een hogere pensioenleeftijd een omslagstelsel betaalbaar houdt.",
+      "trap": "Formuleert onvolledig: noemt de hogere leeftijd zonder de schakel langer premie betalen of later uitkeren.",
+      "score_p": 0.78,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "10",
+      "points": 2,
+      "group_ids": [
+        "E2.1-01"
+      ],
+      "criteria": [
+        "E2.1-01-c"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "zelf de relevante gegevens kiezen (juiste jaren in de inflatiebron; korting per jaar eerder)",
+      "what_it_asks": "Een maandelijkse AOW-uitkering indexeren met verwachte inflatie en verlagen voor eerder opnemen.",
+      "trap": "Indexeert met de inflatie van de verkeerde jaren of past de korting één keer toe; veel leerlingen lieten de vraag open.",
+      "score_p": 0.59,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "11",
+      "points": 3,
+      "group_ids": [
+        "H4.4-01"
+      ],
+      "criteria": [
+        "H4.4-01-d"
+      ],
+      "form": "uitleg bij een bewering",
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "what_it_asks": "Uitleggen hoe flexibel opnemen van AOW de relatieve inkomensverschillen tussen opleidingsgroepen vergroot.",
+      "trap": "Stopt bij 'hoogopgeleiden krijgen meer' zonder de stap naar relatieve verschillen en denivellering.",
+      "score_p": 0.64,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "12",
+      "points": 2,
+      "group_ids": [
+        "G4.4-01"
+      ],
+      "criteria": [
+        "G4.4-01-a",
+        "G4.4-01-c"
+      ],
+      "form": "uitleg",
+      "mechanism": "het model op de context leggen",
+      "what_it_asks": "Bepalen bij welke verzekering het aandeel hoge risico's het grootst is en wat dat met de gemiddelde uitkering doet.",
+      "trap": "Kiest de verplichte collectieve verzekering omdat de persoon met hoog risico daarop wacht; haalt andere verzekeringen erbij.",
+      "score_p": 0.36,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "13",
+      "points": 2,
+      "group_ids": [
+        "H4.4-01",
+        "H4.6-02"
+      ],
+      "criteria": [
+        "H4.4-01-b",
+        "H4.6-02-d"
+      ],
+      "form": "keuze met uitleg",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Uitleggen of vaste heffingskortingen nivellerend of denivellerend werken.",
+      "trap": "Mist de stap dat een gelijk bedrag relatief meer is voor lage inkomens.",
+      "score_p": 0.46,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "14",
+      "points": 2,
+      "group_ids": [
+        "H4.6-02"
+      ],
+      "criteria": [
+        "H4.6-02-b"
+      ],
+      "form": "berekening, verschil",
+      "mechanism": "irrelevante gegevens negeren (heffingskortingen gelijk voor beiden)",
+      "what_it_asks": "Belastingvoordeel van een startende zelfstandige berekenen uit zelfstandigen- en startersaftrek en een vrijstelling.",
+      "trap": "Past de vrijstelling toe op het bruto-inkomen in plaats van na de aftrekposten, of rekent heffingskortingen mee.",
+      "score_p": 0.54,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "15",
+      "points": 1,
+      "group_ids": [
+        "H4.3-01"
+      ],
+      "criteria": [
+        "H4.3-01-a"
+      ],
+      "form": "omschrijf",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Omschrijven wanneer een huishouden een negatief vermogen heeft.",
+      "trap": "Spreekt over inkomen of uitgaven in plaats van bezittingen en schulden.",
+      "score_p": 0.74,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "16",
+      "points": 2,
+      "group_ids": [
+        "H4.3-01"
+      ],
+      "criteria": [
+        "H4.3-01-c"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "zelf de relevante gegevens kiezen (vermogenscurve, niet de inkomenscurve)",
+      "what_it_asks": "Gemiddeld vermogen per huishouden in de rijkste groep berekenen uit totaal vermogen en het aandeel uit een figuur.",
+      "trap": "Leest de inkomenscurve af, neemt het cumulatieve in plaats van het eigen aandeel of deelt door alle huishoudens.",
+      "score_p": 0.5,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-regulier",
+      "vraag": "17",
+      "points": 2,
+      "group_ids": [
+        "H4.6-01"
+      ],
+      "criteria": [
+        "H4.6-01-b"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "what_it_asks": "Uit een maximum, een tarief en een vrijstelling het vermogen bepalen waarboven de belasting degressief wordt.",
+      "trap": "Vergeet de vrijstelling op te tellen, of rekent omgekeerd vanuit een gekozen bedrag zonder te laten zien waar dat vandaan komt.",
+      "score_p": 0.38,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "1",
+      "points": 1,
+      "group_ids": [
+        "I1.1-02"
+      ],
+      "criteria": [
+        "I1.1-02-a"
+      ],
+      "form": "verklaring in de context",
+      "mechanism": "het model op de context leggen",
+      "what_it_asks": "Verklaren waarom de wegingsfactor voor vrije tijd bij gepensioneerden anders is dan bij werknemers.",
+      "trap": "Verklaart uit prijsverschillen in plaats van uit het bestedingspatroon.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "2",
+      "points": 2,
+      "group_ids": [
+        "I1.1-02"
+      ],
+      "criteria": [
+        "I1.1-02-a"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "terugredeneren vanuit een uitkomst (eerst ontbrekend deelindexcijfer, dan nieuwe weging)",
+      "what_it_asks": "Een ontbrekend deelindexcijfer terugrekenen uit de CPI van één groep en daarmee de CPI van een andere groep bepalen.",
+      "trap": "Slaat het terugrekenen over of gebruikt de wegingsfactoren van de verkeerde groep.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "3",
+      "points": 1,
+      "group_ids": [
+        "E1.8-01"
+      ],
+      "criteria": [
+        "E1.8-01-b"
+      ],
+      "form": "keuze met toelichting",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Bepalen of de CPI een stroom- of voorraadgrootheid is.",
+      "trap": "Twijfelgeval: de CPI is een prijsniveau op een moment, de inflatie de verandering; het model rekent alleen 'stroom' goed.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "4",
+      "points": 2,
+      "group_ids": [
+        "G1.2-01",
+        "G4.1-01"
+      ],
+      "criteria": [
+        "G1.2-01-b",
+        "G4.1-01-a"
+      ],
+      "form": "keuze met toelichting",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Uit de bereidheid meer dan de verwachte schade te betalen afleiden welke risicohouding verzekerden hebben.",
+      "trap": "Kiest risicozoekend of geeft de juiste keuze zonder de vergelijking van premie met verwachte schade.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "5",
+      "points": 3,
+      "group_ids": [
+        "G4.2-01"
+      ],
+      "criteria": [
+        "G4.2-01-b"
+      ],
+      "form": "berekening, winst of verlies",
+      "mechanism": "resultaat opbouwen uit deelresultaten (premie-inkomsten min verwachte schade per groep min overige kosten)",
+      "what_it_asks": "Resultaat van een verzekeraar berekenen bij een uniforme premie op het niveau van de laagste betalingsbereidheid.",
+      "trap": "Laat de hoge risicogroep weg, vergeet de overige kosten of rekent de premie zonder de opslag boven de verwachte schade.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "6",
+      "points": 1,
+      "group_ids": [
+        "G4.5-01"
+      ],
+      "criteria": [
+        "G4.5-01-b"
+      ],
+      "form": "verklaring",
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "what_it_asks": "Verklaren waarom rijgedragregistratie met premiekorting moral hazard vermindert.",
+      "trap": "Legt het uit als averechtse selectie (andere klanten) in plaats van ander gedrag van dezelfde verzekerden.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "7",
+      "points": 2,
+      "group_ids": [
+        "G4.2-01",
+        "G4.5-01"
+      ],
+      "criteria": [
+        "G4.2-01-b",
+        "G4.5-01-a"
+      ],
+      "form": "uitleg",
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "what_it_asks": "Aangeven welke twee tabelgegevens door minder moral hazard veranderen en hoe de winst daardoor stijgt.",
+      "trap": "Noemt het aantal verzekerden of de premie in plaats van schadekans en schadebedrag.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "8",
+      "points": 1,
+      "group_ids": [
+        "E1.6-01",
+        "E2.1-01"
+      ],
+      "criteria": [
+        "E1.6-01-a",
+        "E2.1-01-a"
+      ],
+      "form": "invul, keuze uit opties",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Een redenering over een niet-waardevast pensioen aanvullen met nominaal/reëel en lonen/inflatie.",
+      "trap": "Kiest cao-lonen, dus verwart waardevast met welvaartsvast.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "9",
+      "points": 2,
+      "group_ids": [
+        "E1.2-01"
+      ],
+      "criteria": [
+        "E1.2-01-b"
+      ],
+      "form": "uitleg",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Uitleggen waarom bedrijfspensioen voor de werknemer ruilen over de tijd is.",
+      "trap": "Noemt alleen de premie zonder de opgeofferde bestedingen nu en het inkomen later.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "10",
+      "points": 2,
+      "group_ids": [
+        "E2.1-02"
+      ],
+      "criteria": [
+        "E2.1-02-a"
+      ],
+      "form": "voorbeeld met uitleg",
+      "mechanism": "het model op de context leggen",
+      "what_it_asks": "Met een levensloopvoorbeeld toelichten waarom flexibele premie-inleg beter past bij inkomen en bestedingen per levensfase.",
+      "trap": "Geeft een voorbeeld zonder verband tussen een levensfase en een hogere of lagere inleg.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "11",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "berekening, één getal",
+      "mechanism": "grondslag kiezen (verplichtingen eerst contant maken)",
+      "what_it_asks": "Dekkingsgraad berekenen na het contant maken van toekomstige verplichtingen met een rekenrente over een looptijd.",
+      "trap": "Deelt het vermogen door de nominale verplichtingen of rekent met enkelvoudige rente.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "12",
+      "points": 2,
+      "group_ids": [
+        "E1.6-01",
+        "E2.1-01"
+      ],
+      "criteria": [
+        "E1.6-01-c",
+        "E2.1-01-c"
+      ],
+      "form": "berekening, procentuele verandering",
+      "mechanism": "zelf de relevante gegevens kiezen (looncijfers bij welvaartsvast)",
+      "what_it_asks": "Koopkrachtverandering van een welvaartsvast pensioen berekenen uit loon- en prijsindexcijfers van twee jaren.",
+      "trap": "Indexeert met prijzen in plaats van lonen of trekt de procentuele stijgingen van elkaar af.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "13",
+      "points": 2,
+      "group_ids": [
+        "H4.1-02"
+      ],
+      "criteria": [
+        "H4.1-02-b"
+      ],
+      "form": "berekening + conclusie",
+      "mechanism": "terugredeneren vanuit een uitkomst (gemiddeld inkomen uit cumulatieve percentages)",
+      "what_it_asks": "Toetsen of de hoogste inkomensgroep ongeveer dertig keer zoveel verdient als de laagste.",
+      "trap": "Rekent met cumulatieve in plaats van eigen percentages per groep.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "14",
+      "points": 1,
+      "group_ids": [
+        "H4.1-01"
+      ],
+      "criteria": [
+        "H4.1-01-c"
+      ],
+      "form": "selecteren met uitleg",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Uit een tabel van Gini-coëfficiënten de landen met denivellering kiezen.",
+      "trap": "Kiest landen met een dalende of de hoogste coëfficiënt.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "15",
+      "points": 2,
+      "group_ids": [
+        "H4.4-01",
+        "H4.6-01"
+      ],
+      "criteria": [
+        "H4.4-01-d",
+        "H4.6-01-b"
+      ],
+      "form": "keuze met toelichting",
+      "mechanism": "het model op de context leggen",
+      "what_it_asks": "Bepalen voor welke leeftijdsgroep een schijventabel sterker nivelleert.",
+      "trap": "Kijkt naar de hoogte van de tarieven in plaats van naar hoe sterk ze per schijf oplopen.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "16",
+      "points": 3,
+      "group_ids": [
+        "E2.1-02"
+      ],
+      "criteria": [
+        "E2.1-02-d"
+      ],
+      "form": "berekening, percentage",
+      "mechanism": "grondslag kiezen (premiedeel = verschil tussen de twee tarieven van de eerste schijf)",
+      "what_it_asks": "Berekenen welk deel van een AOW-uitkering de premie volksverzekeringen van één werkende kan betalen.",
+      "trap": "Rekent met het hele eerste-schijftarief of met het tarief voor gepensioneerden in plaats van het verschil.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-inhaal",
+      "vraag": "17",
+      "points": 2,
+      "group_ids": [
+        "G5.2-01",
+        "H4.6-02"
+      ],
+      "criteria": [
+        "G5.2-01-c",
+        "H4.6-02-b"
+      ],
+      "form": "keuze met berekening",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Uit rente en dividend het inkomen uit vermogen berekenen en toetsen aan het heffingsvrije bedrag.",
+      "trap": "Rekent belasting over het hele vermogen of telt een koerswinst mee die er niet is.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "1",
+      "points": 1,
+      "group_ids": [
+        "I1.4-01"
+      ],
+      "criteria": [
+        "I1.4-01-a"
+      ],
+      "form": "uitleg",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Uitleggen waarom kleinere verpakkingen bij gelijke prijs de koopkracht verlagen.",
+      "trap": "Zegt dat de koopkracht gelijk blijft omdat de prijs niet verandert.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "2",
+      "points": 2,
+      "group_ids": [
+        "I1.1-02"
+      ],
+      "criteria": [
+        "I1.1-02-a"
+      ],
+      "form": "keuze met uitleg",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Bepalen of verborgen prijsverhoging via kleinere verpakkingen de gemeten inflatie over- of onderschat.",
+      "trap": "Kiest overschatting, of noemt onderschatting zonder dat de gemeten prijzen gelijk blijven.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "3",
+      "points": 2,
+      "group_ids": [
+        "I1.1-02"
+      ],
+      "criteria": [
+        "I1.1-02-a",
+        "I1.1-02-b"
+      ],
+      "form": "berekening, procentuele verandering",
+      "mechanism": "grondslag kiezen (vergelijken met de ongecorrigeerde CPI, niet met 100)",
+      "what_it_asks": "Een gecorrigeerde CPI uit deelindexcijfers en gewichten berekenen en de procentuele afwijking van de gemeten CPI bepalen.",
+      "trap": "Vergelijkt met het basisjaar in plaats van met de gemeten CPI, of middelt ongewogen.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "4",
+      "points": 3,
+      "group_ids": [
+        "H4.6-02"
+      ],
+      "criteria": [
+        "H4.6-02-a",
+        "H4.6-02-b"
+      ],
+      "form": "berekening + conclusie",
+      "mechanism": "veranderde voorwaarde doorrekenen (drie maatregelen naast elkaar)",
+      "what_it_asks": "Voor één loon de belasting bij tariefverlaging, extra heffingskorting en extra aftrekpost berekenen en de gunstigste kiezen.",
+      "trap": "Trekt de aftrekpost van de belasting af of de heffingskorting van het inkomen; vergeet de conclusie.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "5",
+      "points": 1,
+      "group_ids": [
+        "E1.8-01"
+      ],
+      "criteria": [
+        "E1.8-01-b"
+      ],
+      "form": "keuze met uitleg",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Uitleggen of vermogen een stroom- of voorraadgrootheid is.",
+      "trap": "Noemt vermogen een stroom omdat het rendement oplevert.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "6",
+      "points": 2,
+      "group_ids": [
+        "G5.2-01",
+        "H4.6-01"
+      ],
+      "criteria": [
+        "G5.2-01-c",
+        "H4.6-01-a"
+      ],
+      "form": "berekening, percentage",
+      "mechanism": "grondslag kiezen (belasting delen door het vermogen)",
+      "what_it_asks": "Gemiddeld belastingtarief over vermogen berekenen uit rente, dividend, heffingsvrij inkomen en tarief.",
+      "trap": "Deelt de belasting door het rendement in plaats van door het vermogen, of vergeet het heffingsvrije deel.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "7",
+      "points": 2,
+      "group_ids": [
+        "E1.2-01"
+      ],
+      "criteria": [
+        "E1.2-01-a"
+      ],
+      "form": "uitleg",
+      "mechanism": "rechtstreekse toepassing",
+      "what_it_asks": "Uitleggen dat lenen ruilen over de tijd is.",
+      "trap": "Noemt alleen dat je nu geld krijgt, zonder minder bestedingsruimte later door rente en aflossing.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "8",
+      "points": 2,
+      "group_ids": [
+        "G4.4-01"
+      ],
+      "criteria": [
+        "G4.4-01-a"
+      ],
+      "form": "keuze met uitleg",
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "what_it_asks": "Uitleggen of averechtse selectie de premies laat stijgen of dalen.",
+      "trap": "Slaat de schakel over dat lage risico's afhaken en de gemiddelde schadelast stijgt.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "9",
+      "points": 2,
+      "group_ids": [
+        "G2.2-01",
+        "G4.4-01"
+      ],
+      "criteria": [
+        "G2.2-01-b",
+        "G4.4-01-a"
+      ],
+      "form": "uitleg",
+      "mechanism": "het model op de context leggen (zelfselectie, niet gedrag)",
+      "what_it_asks": "Uitleggen hoe een keuze voor een hoger eigen risico de informatieachterstand van de verzekeraar verkleint.",
+      "trap": "Legt het uit als moral hazard (voorzichtiger gedrag) in plaats van als zelfselectie die het risicoprofiel zichtbaar maakt.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "10",
+      "points": 2,
+      "group_ids": [],
+      "criteria": [],
+      "form": "berekening + vergelijking",
+      "mechanism": "zelf de relevante gegevens kiezen (polis die aan de wensen voldoet; jaar- in plaats van maandpremie)",
+      "what_it_asks": "Uit polis- en eigen-risicotabellen de maximale jaarpremiebesparing berekenen en vergelijken met het extra eigen risico.",
+      "trap": "Kiest een polis die niet aan de wensen voldoet, rekent met maandpremies of vergelijkt met het hele eigen risico.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "11",
+      "points": 1,
+      "group_ids": [
+        "E2.1-02"
+      ],
+      "criteria": [
+        "E2.1-02-b"
+      ],
+      "form": "keuze + citaat",
+      "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
+      "what_it_asks": "Herkennen dat de beschreven AOW-financiering een omslagstelsel is en dat met een tekstdeel onderbouwen.",
+      "trap": "Citeert een zin over de vergrijzing in plaats van de zin over financiering uit premies van hetzelfde jaar.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "12",
+      "points": 1,
+      "group_ids": [
+        "E2.1-01"
+      ],
+      "criteria": [
+        "E2.1-01-c"
+      ],
+      "form": "berekening, percentage",
+      "mechanism": "terugredeneren vanuit een uitkomst",
+      "what_it_asks": "Uit de stijging van een waardevaste uitkering de verwachte stijging van het prijspeil afleiden.",
+      "trap": "Gebruikt de koopkrachtstijging van lonen of geeft de factor in plaats van het percentage.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "13",
+      "points": 2,
+      "group_ids": [
+        "E2.1-02"
+      ],
+      "criteria": [
+        "E2.1-02-d"
+      ],
+      "form": "berekening, één getal",
+      "mechanism": "zelf de relevante gegevens kiezen",
+      "what_it_asks": "Gemiddelde AOW-premie per premieplichtige in een later jaar berekenen.",
+      "trap": "Rekent met het premieplichtige aandeel of de uitkering van het beginjaar.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "14",
+      "points": 3,
+      "group_ids": [
+        "E2.1-01"
+      ],
+      "criteria": [
+        "E2.1-01-a"
+      ],
+      "form": "uitleg per maatregel",
+      "mechanism": "veranderde voorwaarde doorrekenen (prijzen stijgen sneller dan lonen)",
+      "what_it_asks": "Voor twee maatregelen uitleggen of de dekkingsgraad verbetert of verslechtert.",
+      "trap": "Denkt dat waardevast altijd goedkoper is dan welvaartsvast, ook als de inflatie hoger is dan de loonstijging.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "15",
+      "points": 2,
+      "group_ids": [
+        "E2.1-01",
+        "I1.4-01"
+      ],
+      "criteria": [
+        "E2.1-01-c",
+        "I1.4-01-b"
+      ],
+      "form": "berekening, procentuele verandering",
+      "mechanism": "veranderde voorwaarde doorrekenen",
+      "what_it_asks": "Koopkrachtverandering van een pensioenuitkering berekenen bij overstap op waardevaste indexering.",
+      "trap": "Onduidelijk wat vergeleken wordt: met waardevast blijft de koopkracht gelijk, het model vergelijkt met welvaartsvast.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "16",
+      "points": 2,
+      "group_ids": [
+        "H4.1-02"
+      ],
+      "criteria": [
+        "H4.1-02-b"
+      ],
+      "form": "berekening uit grafiek",
+      "mechanism": "terugredeneren vanuit een uitkomst (aandeel van de top = 100 min cumulatief)",
+      "what_it_asks": "De verhouding tussen rijkste en armste vijfde aflezen uit een Lorenzcurve en berekenen.",
+      "trap": "Leest de cumulatieve waarde als aandeel van de top, of rekent terug vanuit de gegeven ratio.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    },
+    {
+      "toets": "4v-2526-tw2-herkansing",
+      "vraag": "17",
+      "points": 2,
+      "group_ids": [
+        "H4.2-01",
+        "H4.6-01"
+      ],
+      "criteria": [
+        "H4.2-01-a",
+        "H4.6-01-b"
+      ],
+      "form": "uitleg",
+      "mechanism": "causale keten met tussenschakels doortrekken",
+      "what_it_asks": "Uitleggen hoe een progressief stelsel de secundaire inkomens gelijker verdeelt dan de primaire.",
+      "trap": "Mist 'relatief' of 'procentueel': hogere inkomens betalen meer euro's is niet genoeg.",
+      "score_p": null,
+      "rit": null,
+      "docent_oordeel": null
+    }
+  ],
+  "notes": "Criteria: voor 4v-2425-tw2-inhaal en 4v-2526-tw2-regulier overgenomen uit 'Koppeling oude toetsen economie 4V P2.xlsx' (blad Koppeling toetsvragen); voor 4v-2425-tw2-regulier, 4v-2526-tw2-inhaal en 4v-2526-tw2-herkansing eigen beste match met criteria.json (niet door de docent gecontroleerd). Zonder criterium (geen passend leerdoel): comparatief/absoluut voordeel en taakverdeling, dekkingsgraad van pensioenfondsen (ook contant maken van verplichtingen), keuze bedrag ineens tegenover maanduitkering uit een figuur, en de polis-/eigen-risicoberekening in 4v-2526-tw2-herkansing v10. p-waarden alleen voor 4v-2526-tw2-regulier: per klas uit de docentoverzichten, gepoold als totaal gescoorde punten gedeeld door maximaal haalbare punten; geen Rit beschikbaar. Laagst: v7 (0,29), v12 (0,36), v17 (0,38); v12 en v16 lopen sterk uiteen per klas (0,21 tot 0,63). Hergebruik: de herkansing van 2024-25 is gelijk aan de inhaal van 2024-25; 4v-2526-tw2-herkansing neemt de AOW-premieopgave over uit 4v-2425-tw2-regulier (v11-13) en de dekkingsgraadmaatregelen en de vermogensopgave uit 2024-25; 4v-2526-tw2-inhaal neemt de CPI-ouderenopgave en de inkomensgroepen/Gini-vragen over uit 4v-2425-tw2-inhaal. Opvallend in de antwoordmodellen: 4v-2526-tw2-inhaal v2 heeft een verschreven tussenregel (de som van de bekende termen klopt niet, de uitkomst wel); v3 rekent de CPI als stroomgrootheid goed, wat betwistbaar is; 4v-2526-tw2-herkansing v15 deelt in de laatste regel door 99,9 waar 99,4 berekend is, en het model geeft een koopkrachtstijging ten opzichte van welvaartsvast, terwijl een waardevaste uitkering koopkracht behoudt; bij v10 ontbreekt de puntentelling in het model. 4v-2425-tw2-inhaal: het uitwerkingenblad nummert twee keer 'Opgave 5' en geeft opgave 7 4 p terwijl de toets 5 p vermeldt. Sectieopmerkingen 4v-2526-tw2-regulier: v7 en v9 kregen een aangepast model, v12 moet worden herzien (verwarrende uitspraak), bij v8 kan de leerling de contexttekst overschrijven.",
+  "review": null
+}

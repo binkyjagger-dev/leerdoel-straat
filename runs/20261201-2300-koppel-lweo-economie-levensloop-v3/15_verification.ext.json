@@ -1,0 +1,71 @@
+{
+ "links": [
+  {
+   "criterion_id": "F1.6-02-b",
+   "unit_id": "H1.4",
+   "verdict": "dispute",
+   "treatment_should_be": "none",
+   "confidence_adjust": null,
+   "reason": "Het citaat is de algemene definitie van het Nash-evenwicht in een simultaan spel (al gekoppeld aan F1.4-01); §1.4 beperkt zich expliciet tot simultane spelen ('In deze lesbrief beperken we ons tot een spelsituatie waarbij beide spelers simultaan ... moeten kiezen'). Sequentieel spel, spelboom en terugredeneren, de kern van F1.6-02-b, komen nergens voor, ook niet als term; judge B gaf ook none."
+  },
+  {
+   "criterion_id": "H4.6-03-c",
+   "unit_id": "H2.1",
+   "verdict": "pass",
+   "treatment_should_be": null,
+   "confidence_adjust": null,
+   "reason": "'btw' komt als voorbeeld van indirecte belasting voor zonder prijs exclusief/inclusief btw of berekening; noemt is juist (de indeling zelf hoort bij H4.6-03-a)."
+  }
+ ],
+ "missing_links": [],
+ "gradation_findings": [
+  {
+   "criterion_id": "F1.6-02-a",
+   "unit_id": null,
+   "finding": "Geen leert, en dat klopt: geen enkele paragraaf of opgave in H1–H4 bevat een spelboom of sequentieel spel; §1.4 zegt 'In deze lesbrief beperken we ons tot een spelsituatie waarbij beide spelers simultaan ... moeten kiezen'. Het gat 'niet in deze methode' is echt, geen retrievalfout (ook H1.1, H3.2 en H4.3 uit de scope bevatten niets daarvan)."
+  },
+  {
+   "criterion_id": "F1.6-02-b",
+   "unit_id": null,
+   "finding": "Geen leert; na de dispute op H1.4 wordt het gat 'niet in deze methode' in plaats van 'alleen genoemd'. Echt gat: terugredeneren in een spelboom komt in de lesbrief niet voor (het herhaalde spel in opgave 1.16 is een herhaald simultaan spel, geen spelboom)."
+  },
+  {
+   "criterion_id": "F1.6-02-c",
+   "unit_id": null,
+   "finding": "Geen leert, en dat klopt: de eerste speler die met het beste antwoord van de ander rekening houdt, komt nergens voor; H1.1 (keuzes, opofferingskosten) bevat geen spelsituatie. Echt gat."
+  },
+  {
+   "criterion_id": "H4.6-03-c",
+   "unit_id": null,
+   "finding": "Geen leert, en dat klopt: in geen paragraaf in scope (H1.2, H2.1–H2.3, H3.2, H3.3, H4.1, H4.2, H4.4) wordt een prijs inclusief btw berekend. btw komt alleen voor als voorbeeld van indirecte belasting (H2.1, noemt) en als tariefverhoging zonder prijsberekening (opgaven 2.7c, 2.17). Het gat 'alleen genoemd' is echt."
+  }
+ ],
+ "proposed_decisions": [
+  {
+   "key": "sequentieel-spel-levensloop-scope",
+   "question": "Hoort de nieuwe groep F1.6-02 (Nash-evenwicht in een sequentieel spel via terugredeneren in de spelboom) bij de criteria die we in de lesbrief Levensloop verwachten?",
+   "context": "economie-050 zette F1.6 in scope maar sloot de spelboomgroep F1.2-02 uit. De nieuwe groep F1.6-02 (leerdoelen v3) gaat ook over de spelboom. §1.4 zegt letterlijk: 'In deze lesbrief beperken we ons tot een spelsituatie waarbij beide spelers simultaan, dat wil zeggen gelijktijdig en zonder overleg, tussen twee strategieën moeten kiezen.' Zonder besluit staan F1.6-02-a/b/c als gat ('niet in deze methode') in het gatenrapport van Levensloop.",
+   "options": [
+    "F1.6-02 uitsluiten uit scope_criteria van Levensloop, zoals F1.2-02 (sequentiële spelen horen bij Marktgedrag); koppelingen blijven bewaard",
+    "F1.6-02 in scope houden: het gat is echt en moet in het gatenrapport blijven staan"
+   ],
+   "proposed": "Optie 1: de lesbrief sluit sequentiële spelen expliciet uit, net als bij F1.2-02.",
+   "impact": "low",
+   "applies_to": [
+    "mapping-judge",
+    "exercise-judge",
+    "mapping-verifier",
+    "exporter"
+   ],
+   "affects_units": [
+    "F1.6"
+   ],
+   "scope": "lweo-economie-vwo-levensloop-2025"
+  }
+ ],
+ "sample": {
+  "mode": "rebind",
+  "note": "geen steekproef: alle 2 gekoppelde scopeparen beoordeeld (1 low, 1 high); recall over alle 18 scopeparen",
+  "run_id": "20261201-2300-koppel-lweo-economie-levensloop-v3"
+ }
+}

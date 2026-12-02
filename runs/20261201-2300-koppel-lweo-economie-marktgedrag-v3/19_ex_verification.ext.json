@@ -1,0 +1,466 @@
+{
+  "mode": "exercises",
+  "sample": "Rebind-variant (specs/13 par. 6 K3): geen steekproef; alle koppelingen op de 41 deelvragen uit 17_rebind_scope.json beoordeeld (ook high), plus recall per scope-deelvraag.",
+  "links": [
+    {
+      "unit_id": "H1.1-opg1.1b",
+      "criterion_id": "D1.24-01-a",
+      "verdict": "pass",
+      "reason": "Verklaring van de prijsdaling via verschuiving van aanbod of vraag; begrijpen klopt.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H1.1-opg1.2c",
+      "criterion_id": "D1.23-01-c",
+      "verdict": "pass",
+      "reason": "Evenwichtsprijs bepalen waar Qv = Qa (tabel i.p.v. grafiek, zelfde handeling).",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H1.1-opg1.4a",
+      "criterion_id": "D2.1-01-a",
+      "verdict": "pass",
+      "reason": "Kenmerk homogeen/heterogeen toepassen op soorten goederen; laag blijft passend.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H1.1-opg1.4a",
+      "criterion_id": "D2.1-01-b",
+      "verdict": "dispute",
+      "criterion_should_be": "none",
+      "reason": "Er wordt geen markt als marktvorm geclassificeerd, alleen homogeniteit van goederen beoordeeld (zelfde lijn als 2.1a in de vorige run); D2.1-01-a dekt dit.",
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H1.2-opg1.8c",
+      "criterion_id": "D1.20-01-c",
+      "verdict": "pass",
+      "confidence_adjust": "up",
+      "reason": "Kostendekkende prijs (minimum GTK) aflezen in de grafiek (economie-067 (3)); leerling bepaalt de prijs zelf, dus toepassen volgens economie-063.",
+      "criterion_should_be": null,
+      "bloom_should_be": null
+    },
+    {
+      "unit_id": "H1.2.1-opg1.12a",
+      "criterion_id": "D2.2-01-b",
+      "verdict": "pass",
+      "reason": "TW en MW opstellen als stap naar p = MK bij gegeven prijs 16 (economie-047, -067 (1)); alleen eerste stap, laag blijft.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H1.3-opg1.14c",
+      "criterion_id": "D1.12-01-c",
+      "verdict": "pass",
+      "reason": "Nieuwe collectieve aanbodlijn tekenen na toetreding: evenwijdige verschuiving naar rechts tot de prijs op het langetermijnevenwicht ligt; past bij het aangescherpte criterium.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H1.3-opg1.14c",
+      "criterion_id": "D1.24-01-b",
+      "verdict": "pass",
+      "reason": "Verschuiving van de aanbodlijn tekenen bij een gebeurtenis (toetreding) met nieuw evenwicht; economie-067 (6).",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H1.3-opg1.15e",
+      "criterion_id": "D1.18-01-c",
+      "verdict": "pass",
+      "reason": "Stopregel p < GVK aan D1.18-01-c (economie-041); 'leg uit dat' met gegeven conclusie = begrijpen (economie-063).",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H1.4-opg1.18d",
+      "criterion_id": "D1.12-01-c",
+      "verdict": "pass",
+      "reason": "Nieuwe aanbodlijn Qa = 2P - 70 tekenen naast Qa = 2P - 50: evenwijdig (zelfde helling), naar links; precies het aangescherpte criterium.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H1.6-opg1.33a",
+      "criterion_id": "D2.1-01-b",
+      "verdict": "dispute",
+      "criterion_should_be": "D2.1-01-a",
+      "reason": "De vraag beoordeelt of rode wijn homogeen is (kenmerk van het goed), geen indeling van de markt in een van de vier marktvormen.",
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H2.2-opg2.5b",
+      "criterion_id": "D1.5-01-d",
+      "verdict": "pass",
+      "reason": "Elasticiteit interpreteren als elastisch; begrijpen.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.1-opg3.2c",
+      "criterion_id": "D2.1-01-b",
+      "verdict": "pass",
+      "reason": "Supermarktmarkt classificeren als heterogeen oligopolie.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.3-opg3.10b",
+      "criterion_id": "F1.6-01-a",
+      "verdict": "pass",
+      "confidence_adjust": "up",
+      "reason": "Dominante strategie per speler bepalen uit de matrix; leerling bepaalt de uitkomst zelf, toepassen volgens economie-063.",
+      "criterion_should_be": null,
+      "bloom_should_be": null
+    },
+    {
+      "unit_id": "H3.3-opg3.11d",
+      "criterion_id": "F1.6-01-d",
+      "verdict": "pass",
+      "reason": "Matrix 3.5 heeft twee Nash-evenwichten (8;6 en 6;7); uitleggen dat simultane keuze niet tot een ervan hoeft te leiden. Begrijpen klopt.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.3-opg3.11e",
+      "criterion_id": "F1.2-02-b",
+      "verdict": "pass",
+      "reason": "Pay-offs per eindpunt invullen in een gegeven spelboom voor beide volgordes; deel van spelboom opstellen.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.3-opg3.11f",
+      "criterion_id": "F1.6-02-b",
+      "verdict": "pass",
+      "reason": "Terugredeneren in de spelboom met Cool als eerste: (souvenirs; badkleding) = 8;6. Precies F1.6-02-b.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.3-opg3.11g",
+      "criterion_id": "F1.6-02-b",
+      "verdict": "pass",
+      "reason": "Terugredeneren met Hot als eerste: Hot souvenirs, Cool badkleding (6;7). Precies F1.6-02-b.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.3-opg3.11h",
+      "criterion_id": "F1.6-02-b",
+      "verdict": "pass",
+      "reason": "First mover advantage = verschil tussen de evenwichtspay-offs van beide sequentiele spelen; vereist het evenwicht met pay-offs van beide volgordes.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.3-opg3.12a",
+      "criterion_id": "F1.10-01-c",
+      "verdict": "pass",
+      "reason": "Afleiden dat in het herhaalde spel prijs gelijk houden de beste reactie wordt, in het eenmalige spel niet; kwalitatief maar dezelfde afleiding.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.3-opg3.7e",
+      "criterion_id": "F1.7-01-c",
+      "verdict": "pass",
+      "reason": "Laagste-prijsgarantie is zelfbinding van Boonman; afleiden dat Aalberts dan hoog kiest (15;15).",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.3-opg3.9a",
+      "criterion_id": "F1.3-01-b",
+      "verdict": "pass",
+      "reason": "Spel als sequentieel herkennen aan de spelboom.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.3-opg3.9b",
+      "criterion_id": "F1.6-01-a",
+      "verdict": "pass",
+      "confidence_adjust": "up",
+      "reason": "Dominante strategie van FD bepalen (de spelboom bevat dezelfde pay-offs als matrix 3.6); toepassen volgens economie-063.",
+      "criterion_should_be": null,
+      "bloom_should_be": null
+    },
+    {
+      "unit_id": "H3.3-opg3.9b",
+      "criterion_id": "F1.6-02-a",
+      "verdict": "pass",
+      "confidence_adjust": "up",
+      "reason": "Het antwoord bepaalt bij elke laatste beslissingsknoop (elke SW-prijs) de beste keuze van FD door pay-offs te vergelijken; dat is F1.6-02-a letterlijk.",
+      "criterion_should_be": null,
+      "bloom_should_be": null
+    },
+    {
+      "unit_id": "H3.3-opg3.9c",
+      "criterion_id": "F1.6-02-b",
+      "verdict": "pass",
+      "confidence_adjust": "up",
+      "reason": "SW redeneert terug via de reactie van FD per prijs en houdt EUR 11 (8,0; 16,0); open conclusie met gegevens = toepassen (economie-063).",
+      "criterion_should_be": null,
+      "bloom_should_be": null
+    },
+    {
+      "unit_id": "H3.3-opg3.9d",
+      "criterion_id": "F1.4-01-b",
+      "verdict": "pass",
+      "confidence_adjust": "up",
+      "reason": "Met de beste-antwoordredenering bepalen of (11; 12) een Nash-evenwicht is; leerling bepaalt de uitkomst, toepassen (economie-063).",
+      "criterion_should_be": null,
+      "bloom_should_be": null
+    },
+    {
+      "unit_id": "H3.4-opg3.13h",
+      "criterion_id": "F1.10-01-c",
+      "verdict": "pass",
+      "reason": "'Leg uit dat' met gegeven conclusie: begrijpen onder een analyseer-criterium is juist (economie-063).",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.4-opg3.13i",
+      "criterion_id": "F1.5-01-b",
+      "verdict": "dispute",
+      "criterion_should_be": "none",
+      "reason": "Er worden geen dominante strategieen of Nash-evenwicht bepaald; het antwoord vergelijkt kartelwinst min boete met de winst zonder kartel. economie-071 (effectief optie 1): alleen koppelen als de deelvraag de handeling van het criterium vraagt; G3.4-01-c blijft.",
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.4-opg3.13i",
+      "criterion_id": "G3.4-01-c",
+      "verdict": "pass",
+      "reason": "Afschrikkende werking van de boete van de toezichthouder met een berekening beoordelen (economie-068 (2)); toepassen want de leerling bepaalt de uitkomst.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.6-opg3.15.6",
+      "criterion_id": "F1.4-01-b",
+      "verdict": "pass",
+      "reason": "Juist/onjuist over de beste-antwoordmethode = onthouden (economie-072).",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.6-opg3.22b",
+      "criterion_id": "F1.6-01-a",
+      "verdict": "pass",
+      "confidence_adjust": "up",
+      "reason": "Dominante strategie per speler bepalen uit tabel 3.11; toepassen volgens economie-063.",
+      "criterion_should_be": null,
+      "bloom_should_be": null
+    },
+    {
+      "unit_id": "H3.6-opg3.22c",
+      "criterion_id": "F1.4-01-c",
+      "verdict": "pass",
+      "reason": "Bij (l; r) uitleggen welke speler eenzijdig afwijkt; begrijpen klopt.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H3.6-opg3.24d",
+      "criterion_id": "D1.2-01-b",
+      "verdict": "pass",
+      "confidence_adjust": "up",
+      "reason": "Gevraagde hoeveelheden uit de vraagfuncties bij gegeven prijzen (economie-038); marktaandeel zelf buiten syllabus (economie-067 (4)). Toepassen volgens economie-063.",
+      "criterion_should_be": null,
+      "bloom_should_be": null
+    },
+    {
+      "unit_id": "H3.6-opg3.25b",
+      "criterion_id": "D1.9-01-c",
+      "verdict": "pass",
+      "reason": "Kruiscoefficienten in vraagfuncties vergelijken om de sterkste concurrent (substituut) te bepalen; deels (grootte i.p.v. teken), medium blijft.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H4.4-opg4.9a",
+      "criterion_id": "F1.3-01-b",
+      "verdict": "pass",
+      "reason": "Toetredingsspel classificeren als sequentieel.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H4.4-opg4.9b",
+      "criterion_id": "F1.2-02-c",
+      "verdict": "pass",
+      "reason": "Pay-offs uit de spelboom aflezen (10 vs 5 + 5).",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H4.4-opg4.9c",
+      "criterion_id": "F1.11-01-b",
+      "verdict": "dispute",
+      "criterion_should_be": "none",
+      "reason": "Gevraagd is alleen de keuze van Geox in de laatste knoop (5 > 2) = F1.6-02-a; geloofwaardigheid van de dreiging wordt pas in 4.9d gevraagd en is daar aan F1.11-01-a/b gekoppeld. Ook de finding 'bloom niet bereikt' vervalt hiermee.",
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H4.4-opg4.9c",
+      "criterion_id": "F1.6-02-a",
+      "verdict": "pass",
+      "reason": "Keuze in de laatste beslissingsknoop bepalen door pay-offs te vergelijken; 'leg uit waarom' met gegeven conclusie = begrijpen (economie-063).",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H4.4-opg4.9e",
+      "criterion_id": "D1.16-01-b",
+      "verdict": "pass",
+      "reason": "Constante kosten over meer producten verdelen; antwoord gebruikt TCK (economie-041).",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H4.6-opg4.18c",
+      "criterion_id": "D1.14-01-b",
+      "verdict": "pass",
+      "reason": "Omzet berekenen als p x q en indexcijfer.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H4.6-opg4.18c",
+      "criterion_id": "D1.2-01-b",
+      "verdict": "pass",
+      "reason": "Afzet uit de vraagfunctie bij gegeven prijzen (economie-038).",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H4.6-opg4.18d",
+      "criterion_id": "F1.11-01-b",
+      "verdict": "pass",
+      "reason": "Met getallen uit de spelboom bepalen dat de dreiging geloofwaardig is (104,6 > 100; 97,9 > 92,5) en welke keuze Amador maakt; terecht F1.11 gebleven. Begrijpen want de stelling is gegeven (economie-063).",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    },
+    {
+      "unit_id": "H4.6-opg4.18d",
+      "criterion_id": "F1.5-01-c",
+      "verdict": "pass",
+      "reason": "Evenwicht (96,3; 97,9) vergelijken met (100; 100) en uitleggen waarom het suboptimaal is.",
+      "criterion_should_be": null,
+      "bloom_should_be": null,
+      "confidence_adjust": null
+    }
+  ],
+  "missing_links": [
+    {
+      "unit_id": "H3.3-opg3.9c",
+      "criterion_id": "F1.6-02-c",
+      "bloom": "toepassen",
+      "quote": "Zal SW zijn prijs aanpassen? Leg het antwoord uit.",
+      "reason": "Het antwoord legt uit dat SW rekening houdt met het beste antwoord van FD (bij EUR 12,10 houdt FD EUR 12,00, winst SW zakt naar 5,6): daardoor is de hoogste pay-off van SW (15,4) niet haalbaar. Enige oefening voor F1.6-02-c (nu 'niet geoefend'); open conclusie met gegevens = toepassen (economie-063)."
+    }
+  ],
+  "findings": [
+    {
+      "unit_id": "H4.4-opg4.9f",
+      "criterion_id": null,
+      "finding": "Gat 'oefenstof buiten syllabus' is echt: alleen uitleggen dat investeringen verzonken kosten zijn; geen aangepaste spelboom (F1.11-01-c/d) en geen zelfbinding met lagere pay-off (F1.7-01-a). Conform economie-071 (effectief optie 1)."
+    },
+    {
+      "unit_id": "H4.4-opg4.9g",
+      "criterion_id": null,
+      "finding": "Gat echt: verzonken kosten als toetredingsdrempel voor Roppa, zonder spelboom of pay-offs; geen criterium vraagt dit."
+    },
+    {
+      "unit_id": "H2.2-opg2.7a",
+      "criterion_id": null,
+      "finding": "Gat volgt economie-041 (soort variabele kosten = buiten syllabus, via economie-065). Let op: economie-084 koppelt dezelfde prestatie in examens analoog aan D1.16/D1.17; zie proposed_decisions."
+    },
+    {
+      "unit_id": "H4.1-opg4.1b",
+      "criterion_id": null,
+      "finding": "Gat echt: verband prijs merkproduct en piraterij; D3.11-01-d (octrooi en innovatieprikkel) wordt niet gevraagd."
+    },
+    {
+      "unit_id": "H4.2-opg4.4a",
+      "criterion_id": null,
+      "finding": "Gat echt: lokale economische effecten van startups; geen criterium."
+    },
+    {
+      "unit_id": null,
+      "criterion_id": "F1.11-01-c",
+      "finding": "'Niet geoefend' is binnen de scope echt: geen deelvraag past pay-offs in de spelboom aan na zelfbinding (4.9e-g gaan over kostprijs en verzonken kosten)."
+    },
+    {
+      "unit_id": null,
+      "criterion_id": "F1.11-01-d",
+      "finding": "'Niet geoefend' is binnen de scope echt: geen deelvraag leidt uit een aangepaste spelboom af hoe zelfbinding de uitkomst verandert."
+    },
+    {
+      "unit_id": "H4.6-opg4.18d",
+      "criterion_id": "F1.6-02-c",
+      "finding": "4.18d raakt ook F1.6-02-c (Amador houdt rekening met de reactie van Badlands, uitkomst 96,3 ligt onder zijn hoogste pay-off); niet voorgesteld omdat de deelvraag al 2 koppelingen heeft."
+    }
+  ],
+  "proposed_decisions": [
+    {
+      "question": "Koppelen we 'soort variabele kosten' (proportioneel/progressief/degressief) in Marktgedrag analoog aan D1.16/D1.17, zoals economie-084 voor examens, of blijft het buiten syllabus zoals economie-041?",
+      "context": "economie-041 (Vraag en aanbod, overgenomen in Marktgedrag via economie-065) zegt 'alleen GCK/GVK of de soort variabele kosten = buiten syllabus'. economie-084 (algemeen, examens) koppelt 2025-II v1 (degressief/proportioneel/progressief) analoog aan het meest verwante kostencriterium (D1.16/D1.17). Daardoor staat 2.7a (Geox, TVK = 20q, GVK constant dus proportioneel) in de methode als 'oefenstof buiten syllabus' terwijl dezelfde prestatie in de examenbank wel een criterium heeft.",
+      "options": [
+        "Methode volgt economie-084: soort variabele kosten analoog aan D1.16-01-c/D1.17-01-b met notitie 'analoog: geen eigen eindterm'",
+        "economie-041 blijft voor de methodes: buiten syllabus (examens en methodes mogen verschillen)"
+      ],
+      "proposed": "Optie 1: dan tellen methode en examenbank dezelfde prestatie gelijk.",
+      "impact": "low",
+      "applies_to": [
+        "exercise-judge",
+        "mapping-verifier",
+        "exporter"
+      ],
+      "affects_units": [
+        "D1.16",
+        "D1.17"
+      ],
+      "scope": "lweo-economie-vwo-marktgedrag-2023"
+    }
+  ]
+}

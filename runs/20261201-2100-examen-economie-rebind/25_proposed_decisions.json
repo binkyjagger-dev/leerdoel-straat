@@ -1,0 +1,25 @@
+{
+  "subject": "economie",
+  "questions": [
+    {
+      "question": "Aan welk criterium koppelen we examenpunten die kwantitatieve structurele (natuurlijke) werkloosheid in woorden verklaren uit een tekort aan arbeidsplaatsen, vakbondsmacht of een minimumloon, zonder grafiek?",
+      "context": "2024-II v11 ('Geef een verklaring dat er in de uitgangssituatie (Y0) sprake is van natuurlijke werkloosheid'; cv: te weinig arbeidsplaatsen / vakbondsmacht / minimumloon). Na economie-120 noemt het groepsdoel H5.3-01 kwantitatieve structurele werkloosheid en institutionele oorzaken, maar de bladen dekken alleen frictie en seizoen (-a), kwalitatief (-b), de uitkering (-c) en het minimumloon in een grafiek (-d). Nu gekoppeld aan I1.2-01-b (onthouden), wat 'examen boven criterium' geeft.",
+      "options": [
+        "I1.2-01-b houden (natuurlijke werkloosheid omschrijven), H5.3-01-d als raakt-ook",
+        "Koppelen aan H5.3-01-d met notitie 'analoog: zonder grafiek'",
+        "Bij de volgende revisie een blad aan H5.3-01 toevoegen: legt uit hoe een tekort aan arbeidsplaatsen of een minimumloon boven het evenwichtsloon tot kwantitatieve structurele werkloosheid leidt"
+      ],
+      "proposed": "Optie 1 nu (geen herkoppeling), optie 3 meenemen in de volgende /generate --revise.",
+      "impact": "low",
+      "applies_to": [
+        "exam-judge",
+        "mapping-verifier",
+        "generator"
+      ],
+      "affects_units": [
+        "H5.3",
+        "I1.2"
+      ]
+    }
+  ]
+}

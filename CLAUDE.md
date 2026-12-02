@@ -28,15 +28,15 @@ subjects/<vak>/toetsbank/  (toets-straat) register.json toetsen/ contexts.json o
 subjects/<vak>/kennis/  (specs/38) misconcepten.json mechanismen.json (merged) mechanismen_vak.json oude_toetsen.json reviews/ output/ — written only by scripts/toets/kennis.py; examenbank/mechanismen/<exam>.json (E8) + examenbank/tia/<exam>.json
 schemas/          JSON schemas per artefact
 data/             rule files (Bloom verbs, student-language rules)
-scripts/          validate.py bloom_check.py student_language_check.py coverage.py merge_groups.py apply_verdicts.py export.py decisions.py verb_table.py glossary.py
+scripts/          validate.py bloom_check.py student_language_check.py coverage.py merge_groups.py apply_verdicts.py export.py decisions.py verb_table.py glossary.py revise.py (/generate --revise: feedback on a finished run, ids kept, specs/03 §6)
 subjects/<vak>/   profile.md (human) + decisions.json (straat, via decisions.py) + bloom_verbs.json (optional, via verb_table.py) + glossary.json (optional, via glossary.py) — see specs/06
 docs/             HANDLEIDING.md (one-page tutorial, Dutch) · HANDLEIDING-toets.md (toets-straat, step by step for non-technical teachers)
 .claude/agents/   ingest intake planner generator student-language verifier
 .claude/commands/ generate (/generate orchestrator) · koppel (/koppel orchestrator) · examen (/examen orchestrator, incl. E7 and --label) · toets (/toets; T0–T6)
 .claude/agents/   method-ingest mapping-judge mapping-verifier exercise-judge   (methode-straat; intake is shared, mapping mode)
 .claude/agents/   exam-ingest exam-judge exam-mechanist (E8)   (examen-straat; intake exam mode, mapping-verifier exam mode) · item-labeller (E7 exam mode, /toets T4 toets mode) · misconcept-proposer (T1b) toets-planner toets-writer toets-solver toets-verifier (toets-straat)
-scripts/mapping/  ocr_pdf ocr_images docx_text validate_method candidates gradation check_mappings export_mappings compare_baseline · part B: ex_candidates ex_merge check_ex_mappings export_exercises · koppel_extend (/koppel --extend, specs/13 §5)
-scripts/exam/     exam_text validate_exam exam_candidates exam_merge check_exam_mappings bank_add bank_export exam_sample (ecommon = shared helpers, reuses scripts/mapping) · E7: label_merge (--fields) check_labels bank_labels_add profile_build (lcommon) · specs/36: exam_metrics (B/metrics/) house_rules · specs/38 E8: tia_import (B/tia/) check_mechanisms
+scripts/mapping/  ocr_pdf ocr_images docx_text validate_method candidates gradation check_mappings export_mappings compare_baseline · part B: ex_candidates ex_merge check_ex_mappings export_exercises · koppel_extend (/koppel --extend, specs/13 §5) · koppel_rebind (/koppel --rebind to a revision run, specs/13 §6) · app_export (app upload CSV over generate + koppel runs, specs/15 §6)
+scripts/exam/     exam_text validate_exam exam_candidates exam_merge check_exam_mappings bank_add bank_export exam_sample bank_rebind (/examen --rebind to a revision run, specs/23 §6) (ecommon = shared helpers, reuses scripts/mapping) · E7: label_merge (--fields) check_labels bank_labels_add profile_build (lcommon) · specs/36: exam_metrics (B/metrics/) house_rules · specs/38 E8: tia_import (B/tia/) check_mechanisms
 scripts/toets/    kennis (specs/38: validate review merge report scope check-proposals set-focus record-use vocabulary mechanism-add) · patterns (catalogue) form_build validate_toets (order|blueprint|items|verification) · T2: blueprint_check blueprint_report blueprint_apply · T3: exam_examples items_check calc_check figures overlap_check · T4: student_build (--check-unchanged) solver_compare realized · specs/38: misconcept_cards misconcept_check variants_report blind_compare (kcommon; checks take --file for variants) · T6: export_toets (docmodel: md + python-docx) toetsbank_add (+ --history) · reuse_copy · specs/36: tasks (shared with exam_metrics) house_checks (IT8–IT11, RB, --budget) (tcommon toetsrun shares nlnum = shared helpers)
 subjects/<vak>/examenbank/  (examen-straat) register.json + links/<exam>.json + output/ — bound to one criteria run; see specs/25
 input/examens-<vak>/<jaar TVn>/  CvTE exam PDFs (-o opgaven, -c correctievoorschrift, -b bijlage); not committed
@@ -94,6 +94,34 @@ python3 tests/run_kennis_fixture.py                  # exercise the specs/38 kno
 - L3 fired 352 times; formula criteria and enumerations cannot stay under 20 words. Count a formula as one word or make the limit a subject setting.
 - An intake proposal can require a straat change to be executable (019 → `source.concept_corrections`). Intake should flag that so the orchestrator pauses for the build before planning.
 
+## Lessons from revision run economie v3 (colleague feedback, 2026-12-01)
+- First `/generate --revise` (specs/03 §6): 12 remarks → 15 groups changed, 1 new (F1.6-02), all ids kept, 147 groups byte-identical (RV1). Verifier round 1 15/17 pass; four verify rounds in total because a teacher ruling (seizoenswerkloosheid) came after round 2.
+- A remark on one goal can contradict an answered decision that other groups follow (H5.2 → economie-011 also in H5.3 and I1.2). Search the base run for the term before the read-back and ask whether to widen.
+- Literal colleague text can collide with G2 (a fifth criterion) and with ids used downstream; ask per case (new group vs merge; keep a criterion vs retire it) and show the number of exam/koppel links it carries.
+- Student-language repeatedly dropped a qualifier (J6: "seizoens-", "of te aanvaarden", "van werkzoekenden en werkgevers"), as in runs 1–4.
+- The revision run's JSON (04_groups_student.json, 00_feedback.json, 05_*) is force-added to git: later rebinding of the exam bank needs it, and earlier runs lost theirs.
+
+## Lessons from the economie bank rebind to v3 (2026-12-01)
+- First `/examen --rebind` (specs/23 §6): 22 of 692 scorepunten in scope (2 RB-a, 8 RB-b, 12 RB-c), 9 opgaven, 18 judges + 1 verifier, 22/22 pass, no repair. 16 links changed; the six spelboom points moved from F1.11-01-b to the new F1.6-02. Full rebuild would have been ~200 agent calls.
+- RB-c (whole question) matters: RB-b alone put q5-s2 in scope without q5-s1.
+- EP2 (whole-exam sums) cannot run on a partial run; skipped in rebind, checked as RB1 at apply.
+- Mechanism cards carry the vraag's primary criteria; apply syncs them (RB3), then `kennis.py merge`. Dated backups (links/labels `*.<date>.json`) must not be rewritten.
+- Open: 2021-II v2 s1 keeps also_touches H4.6-03-c although v3 limits it to btw (verifier finding, no points); decision proposed on explaining kwantitatieve structurele werkloosheid in H5.3. No fixture test for bank_rebind yet.
+
+## Lessons from the economie koppel rebind to v3 (2026-12-01)
+- First `/koppel --rebind` (specs/13 §6) on the three current LWEO runs (Vraag en aanbod-ext, Levensloop-ext, Marktgedrag) into new `*-v3` runs. Part A: 36 pairs (26 paragraphs), part B: 60 sub-questions; 6 A/B part-A judges (one per method and letter, all paragraphs), 4 exercise judges, 5 verifiers, 4 repair judges. 0 differences outside the scope (checked by comparing 14_mappings).
+- Old judgements on scope pairs are left out of the copied A/B/R folders instead of being overridden by file order; new files are `<unit>.rb.json` (an extend run already has `.ext.json`).
+- Exercise judges read the earlier run's outcome for the same sub-questions although not asked to; add "do not open earlier runs" to every rebind judge prompt (done for the repair judges).
+- Marktgedrag's spelboom exercises (3.9c, 3.11f–h, 4.9c) moved from F1.11-01-b to F1.6-02; D1.12-01-c got its *leert* in H1.4. Levensloop has no sequential games: F1.6-02 stays a gap (open decision on scope).
+- Open: no fixture test for koppel_rebind; `steekproef*.md` still samples the whole run, not only the scope.
+
+## Lessons from the economie app upload (2026-12-02)
+- First `app_export.py` (specs/15 §6): v3 criteria + three LWEO v3 koppel runs → 1755 rows (235 explains-paragraph, 1194 exercise, 326 unlinked criteria). 12 `exercise-explainer` agents (one per chapter), 1 sample verifier, 3 question-repair agents.
+- Verbatim checks (AU2/AU3) let agents clean OCR answers without inventing text; 0 issues on 1003 sub-questions.
+- The sample verifier found 3/60 questions without the lead they need; a full pass then added leads to 251 of 1003. A sub-question's lead often sits in a sibling's text file (OCR split) — AU2 accepts siblings. "Could a student answer from the question alone" is not checked by a script; keep the repair pass.
+- 135 answer-key doubts (mostly "Zie figuur"; real errors e.g. Marktgedrag 3.21, V&A 1.26, Levensloop 4.15a). OCR drops superscripts (1,022³ → 1,0223): AU3 cannot catch it.
+- The CSV and explanations contain book text: kept in the run folder and the teacher's OneDrive, not committed.
+
 ## Methode-straat ground rules (specs/10–15, decided 2026-10-22)
 - Links are criterion × paragraph; judges output treatment (explains/practises/mentions) + verbatim quote (≤ 25 words); the gradation is computed from book order (first explains = leert). Never let an agent set gradations.
 - Two judges (A, B) per paragraph in separate Agent calls; confidence from agreement + quote validity; verifier in fresh context does precision (sample), recall (per paragraph) and gradation checks; one repair round (judge R).
@@ -145,6 +173,14 @@ python3 tests/run_kennis_fixture.py                  # exercise the specs/38 kno
 - In exam mode, labellers read other labellers' files of the same letter "for consistency". `item-labeller.md` now forbids opening any `26_labels.*`/`34_labels.*` file except its own output (R mode excepted).
 - LB4 accepts only the question's own texts and the bronnen in its `sources` list; one labeller quoted bron 4, which the opgave names but q23 does not list. The labeller now gets the exact list of evidence texts.
 - Graphs and figures are images in the text layer: labellers read their values from the cv. Fine for labels; a writer's style example from such a vraag lacks the figure.
+
+## Lessons from toets run economie 1 (Toetsweek 2 – 4 VWO – Levensloop, specs/38 knowledge route, 2026-11-29/12-02)
+- First full knowledge-driven run on economie: pause K approved all 45 proposed cards (17 leerdoelen), pause V on 17 vragen. Final 5 opgaven, 18 vragen, 33 p, matrix exact; verifier round 1 13/18, round 2 18/18 (one repair round, 4 writers). Cost ≈ 75 agent calls.
+- Pause V answers changed the plan: one vraag dropped, three new, a 3-p vraag rewritten, a new opgave-opening vraag (17 → 18 vragen). `blueprint_apply` cannot add or remove vragen, so this went through `replan` + `n_vragen` in the order; the variant files keep the old ids, so `keuze.json` maps them ("Variant X van oude …"). Consider a renumbering-aware assemble step.
+- Teacher-dictated task texts cause plan deviations (direction open, Bloom 58/42, O1 5 p, n_tasks): accepted via `accept_deviation` entries. `blueprint_check` now lets a vraag-level acceptance cover its opgave's BP11 points. `n_tasks` is not a review field, so IT8 on a dictated task stays as a should finding (open decision: dictated texts accept their consequences automatically).
+- A writer silently added words to a dictated task to satisfy IT8; the verifier caught it. Tell writers: dictated texts are literal, checks yield.
+- Labellers applied *open* decisions' proposals (economie-101/102) and one cited a bedrijfseconomie decision; say "answered economie decisions only" in labeller prompts.
+- Removing a teacher-requested simplification sentence ("aftrek vereenvoudigd") made a tax vraag depend on the real-world cap (solver flagged 2023 rule; verifier: from 2025 capped at the second-schijf rate, answer stands). Realism notes in tax contexts need a year.
 
 ## Lessons from koppel run 1 (LWEO Vraag en aanbod H1–H2, 2026-10-22/23)
 - The source run's `04_groups_student.json` was gone (only `output/*.csv` is kept); `10_criteria.json` was rebuilt from the export CSV (script in the run folder). Keep the generate run's JSON, or make the CSV rebuild a straat script.
