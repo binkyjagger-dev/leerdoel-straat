@@ -385,8 +385,8 @@ Niet-examenpatroon: 0 punten.
 | O5 | 1 fout(en) | nagerekend | geslaagd | geslaagd |
 
 - Blinde oplosser: explanation 8, match 9, mismatch 1
-- Verifier: 3 ronde(n); open bevindingen: 1
-- Twijfellijst: 22 punt(en) (twijfellijst.md)
+- Verifier: 4 ronde(n); open bevindingen: 1
+- Twijfellijst: 20 punt(en) (twijfellijst.md)
 
 ### Geaccepteerde afwijkingen (pauze 2)
 

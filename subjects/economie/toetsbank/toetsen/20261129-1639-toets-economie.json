@@ -19,7 +19,7 @@
         "omslag en kapitaaldekking"
       ],
       "reused_from": null,
-      "intro": "Yara is leerling-schilder. Ze betaalt AOW-premie en premie aan het pensioenfonds van de schilders. Yara vreest de vergrijzing. Haar collega Gerrit is gepensioneerd. In 2027 stijgen de cao-lonen met 4,5%.\n\nTabel 1  Aantallen in miljoenen (2040: verwachting)\n\n| | 2027 | 2040 |\n|---|---|---|\n| inwoners | 18,2 | 19,0 |\n| AOW'ers | 3,6 | 4,5 |\n| premiebetalers | 9,0 | 8,6 |",
+      "intro": "Yara is leerling-schilder. Ze betaalt AOW-premie en premie aan het pensioenfonds van de schilders. Yara vreest de vergrijzing. Haar collega Gerrit is gepensioneerd. In 2027 stegen de cao-lonen met 4,5%.\n\nTabel 1  Aantallen in miljoenen (2040: verwachting)\n\n| | 2027 | 2040 |\n|---|---|---|\n| inwoners | 18,2 | 19,0 |\n| AOW'ers | 3,6 | 4,5 |\n| premiebetalers | 9,0 | 8,6 |",
       "data": {
         "inw27": 18.2,
         "inw40": 19.0,
@@ -57,12 +57,14 @@
               }
             ],
             "rules": [
-              "Als de toelichting stelt dat bij dit fonds door de vergrijzing de werkenden meer premie moeten betalen, geen scorepunt toekennen.",
+              "Als de toelichting stelt dat de werkenden met hun premies de pensioenen van de huidige gepensioneerden betalen (zodat door de vergrijzing de werkenden meer premie moeten betalen), geen scorepunt toekennen.",
               "Als is geantwoord dat er sprake is van een omslagstelsel, omdat door de vergrijzing minder werkenden de pensioenen van meer gepensioneerden moeten betalen, geen scorepunt toekennen.",
               "Voor een antwoord dat alleen de pijler of de soort pensioen noemt (bijvoorbeeld tweede pijler, aanvullend pensioen of het nieuwe pensioenstelsel) zonder de wijze van financiering, geen scorepunt toekennen.",
               "Voor alleen de naam van het stelsel zonder toelichting geen scorepunt toekennen."
             ],
-            "alternatives": [],
+            "alternatives": [
+              "Ook goed: de toelichting dat de premies worden belegd of gespaard en dat daaruit later het eigen pensioen wordt betaald."
+            ],
             "follow_through": null
           },
           "variant_mechanism": "begrip toetsen aan de voorwaarden in de situatie",
@@ -510,7 +512,7 @@
               "route": "Toon met een berekening aan of Gerrit gelijk heeft.",
               "direction": "Toon met een berekening aan of Gerrit gelijk heeft.",
               "steps": "Welvaartsvast had Gerrit dus € 16,25 per maand meer gekregen. Dat is ruim € 16, dus Gerrit heeft gelijk.",
-              "sources": "In 2027 stijgen de cao-lonen met 4,5%.",
+              "sources": "In 2027 stegen de cao-lonen met 4,5%.",
               "noise": "In 2027 stegen de prijzen met 3,2%. Het fonds verhoogde Gerrits pensioen van € 1.250 per maand waardevast.",
               "claim": "Gerrit zegt: \"Welvaartsvast had ik ruim € 16 per maand meer.\"",
               "new_concept": "Het fonds verhoogde Gerrits pensioen van € 1.250 per maand waardevast.",

@@ -13,13 +13,17 @@ Een kapitaaldekkingsstelsel, want het fonds belegt de premies van iedere deelnem
 
 - kapitaaldekkingsstelsel, met als toelichting dat iedere deelnemer met zijn eigen premies een vermogen opbouwt waaruit later zijn eigen pensioen wordt betaald — 1
 
-*Als de toelichting stelt dat bij dit fonds door de vergrijzing de werkenden meer premie moeten betalen, geen scorepunt toekennen.*
+*Als de toelichting stelt dat de werkenden met hun premies de pensioenen van de huidige gepensioneerden betalen (zodat door de vergrijzing de werkenden meer premie moeten betalen), geen scorepunt toekennen.*
 
 *Als is geantwoord dat er sprake is van een omslagstelsel, omdat door de vergrijzing minder werkenden de pensioenen van meer gepensioneerden moeten betalen, geen scorepunt toekennen.*
 
 *Voor een antwoord dat alleen de pijler of de soort pensioen noemt (bijvoorbeeld tweede pijler, aanvullend pensioen of het nieuwe pensioenstelsel) zonder de wijze van financiering, geen scorepunt toekennen.*
 
 *Voor alleen de naam van het stelsel zonder toelichting geen scorepunt toekennen.*
+
+Ook goed:
+
+- Ook goed: de toelichting dat de premies worden belegd of gespaard en dat daaruit later het eigen pensioen wordt betaald.
 
 ### Vraag 2
 

@@ -19,7 +19,7 @@
         "omslag en kapitaaldekking"
       ],
       "reused_from": null,
-      "intro": "Yara is leerling-schilder. Ze betaalt AOW-premie en premie aan het pensioenfonds van de schilders. Dat fonds belegt de premies van de deelnemers en betaalt daaruit later hun pensioen. Yara vreest de vergrijzing. Haar collega Gerrit is gepensioneerd. In 2027 stijgen de cao-lonen met 4,5%.\n\nTabel 1  Aantallen in miljoenen (2040: verwachting)\n\n| | 2027 | 2040 |\n|---|---|---|\n| inwoners | 18,2 | 19,0 |\n| AOW'ers | 3,6 | 4,5 |\n| premiebetalers | 9,0 | 8,6 |",
+      "intro": "Yara is leerling-schilder. Ze betaalt AOW-premie en premie aan het pensioenfonds van de schilders. Yara vreest de vergrijzing. Haar collega Gerrit is gepensioneerd. In 2027 stijgen de cao-lonen met 4,5%.\n\nTabel 1  Aantallen in miljoenen (2040: verwachting)\n\n| | 2027 | 2040 |\n|---|---|---|\n| inwoners | 18,2 | 19,0 |\n| AOW'ers | 3,6 | 4,5 |\n| premiebetalers | 9,0 | 8,6 |",
       "data": {
         "inw27": 18.2,
         "inw40": 19.0,
@@ -135,12 +135,12 @@
             },
             "evidence": {
               "pattern": "Van welk stelsel is er sprake bij het pensioen van het schildersfonds? Licht je antwoord toe.",
-              "solo": "Dat fonds belegt de premies van de deelnemers en betaalt daaruit later hun pensioen.",
+              "solo": "Ze betaalt AOW-premie en premie aan het pensioenfonds van de schilders.",
               "route": "Van welk stelsel is er sprake bij het pensioen van het schildersfonds? Licht je antwoord toe.",
-              "steps": "Dat fonds belegt de premies van de deelnemers en betaalt daaruit later hun pensioen.",
-              "sources": "Dat fonds belegt de premies van de deelnemers en betaalt daaruit later hun pensioen.",
-              "noise": "Dat fonds belegt de premies van de deelnemers en betaalt daaruit later hun pensioen.",
-              "claim": "Van welk stelsel is er sprake bij het pensioen van het schildersfonds?",
+              "steps": "Voor alleen de naam van het stelsel zonder toelichting geen scorepunt toekennen.",
+              "sources": "Ze betaalt AOW-premie en premie aan het pensioenfonds van de schilders.",
+              "noise": "Van welk stelsel is er sprake bij het pensioen van het schildersfonds?",
+              "claim": "Van welk stelsel is er sprake bij het pensioen van het schildersfonds? Licht je antwoord toe.",
               "new_concept": "Van welk stelsel is er sprake bij het pensioen van het schildersfonds?"
             },
             "repaired_fields": [],
@@ -302,7 +302,7 @@
               "solo": "high",
               "route": "high",
               "direction": "high",
-              "steps": "medium",
+              "steps": "high",
               "sources": "high",
               "noise": "high",
               "claim": "high",
@@ -312,22 +312,18 @@
             },
             "evidence": {
               "pattern": "Bereken met hoeveel procent de gemiddelde AOW-premie per premiebetaler stijgt van 2027 tot 2040.",
-              "solo": "Premie per premiebetaler in 2027: 3,6 miljoen AOW'ers maal € 16.000 gedeeld door 9,0 miljoen premiebetalers is € 6.400.",
+              "solo": "De premie stijgt van € 6.400 naar € 8.372, dat is een stijging van 30,8%.",
               "route": "Bereken met hoeveel procent de gemiddelde AOW-premie per premiebetaler stijgt van 2027 tot 2040.",
               "direction": "Bereken met hoeveel procent de gemiddelde AOW-premie per premiebetaler stijgt van 2027 tot 2040.",
-              "steps": "AOW-premie per premiebetaler in 2027 (€ 6.400) en in 2040 (€ 8.372)",
+              "steps": "Ook goed: een berekening met het aantal AOW'ers per premiebetaler in 2027 en in 2040, omdat de uitkering per AOW'er gelijk blijft",
               "sources": "Tabel 1 Aantallen in miljoenen (2040: verwachting)",
-              "noise": "| inwoners | 18,2 | 19,0 |",
+              "noise": "inwoners | 18,2 | 19,0",
               "claim": "Bereken met hoeveel procent de gemiddelde AOW-premie per premiebetaler stijgt van 2027 tot 2040.",
-              "new_concept": "In deze opgave wordt de AOW alleen uit AOW-premie betaald: € 16.000 per AOW'er per jaar, in beide jaren."
+              "new_concept": "In deze opgave wordt de AOW alleen uit AOW-premie betaald: € 16.000 per AOW'er per jaar, in beide jaren.",
+              "builds_on": "Bereken met hoeveel procent de gemiddelde AOW-premie per premiebetaler stijgt van 2027 tot 2040."
             },
             "repaired_fields": [],
-            "disagreements": {
-              "steps": {
-                "A": "3",
-                "B": "2"
-              }
-            }
+            "disagreements": {}
           },
           "scorepunten": [
             {
@@ -348,7 +344,7 @@
           "open_findings": [],
           "misconcept": "E2.1-02-m2",
           "mechanism": "veranderde voorwaarde doorrekenen",
-          "catches": null
+          "catches": "ja"
         },
         {
           "vraag_id": "O1-V3",
@@ -500,7 +496,7 @@
               "solo": "high",
               "route": "high",
               "direction": "high",
-              "steps": "medium",
+              "steps": "high",
               "sources": "high",
               "noise": "high",
               "claim": "high",
@@ -510,22 +506,31 @@
             },
             "evidence": {
               "pattern": "Toon met een berekening aan of Gerrit gelijk heeft.",
-              "solo": "Welvaartsvast verhogen gaat met de loonstijging: € 1.250 maal 1,045 geeft een pensioen van € 1.306,25 per maand.",
+              "solo": "berekening van het waardevaste pensioen (€ 1.290) en van het welvaartsvaste pensioen (€ 1.306,25)",
               "route": "Toon met een berekening aan of Gerrit gelijk heeft.",
               "direction": "Toon met een berekening aan of Gerrit gelijk heeft.",
               "steps": "Welvaartsvast had Gerrit dus € 16,25 per maand meer gekregen. Dat is ruim € 16, dus Gerrit heeft gelijk.",
               "sources": "In 2027 stijgen de cao-lonen met 4,5%.",
               "noise": "In 2027 stegen de prijzen met 3,2%. Het fonds verhoogde Gerrits pensioen van € 1.250 per maand waardevast.",
               "claim": "Gerrit zegt: \"Welvaartsvast had ik ruim € 16 per maand meer.\"",
-              "new_concept": "Het fonds verhoogde Gerrits pensioen van € 1.250 per maand waardevast."
+              "new_concept": "Het fonds verhoogde Gerrits pensioen van € 1.250 per maand waardevast.",
+              "builds_on": "Toon met een berekening aan of Gerrit gelijk heeft."
             },
             "repaired_fields": [
+              "solo",
+              "steps",
               "noise"
             ],
             "disagreements": {
+              "solo": {
+                "A": "multistructureel",
+                "B": "relationeel",
+                "R": "multistructureel"
+              },
               "steps": {
-                "A": "2",
-                "B": "3"
+                "A": "3",
+                "B": "2",
+                "R": "2"
               },
               "noise": {
                 "A": "ja",
@@ -553,7 +558,7 @@
           "open_findings": [],
           "misconcept": "E2.1-01-m1",
           "mechanism": "zelf de relevante gegevens kiezen",
-          "catches": null
+          "catches": "ja"
         }
       ]
     },
@@ -1075,7 +1080,7 @@
           "open_findings": [],
           "misconcept": "I1.1-02-m1",
           "mechanism": "zelf de relevante gegevens kiezen",
-          "catches": null
+          "catches": "ja"
         },
         {
           "vraag_id": "O2-V7",
@@ -1311,7 +1316,7 @@
           "open_findings": [],
           "misconcept": "G5.2-01-m1",
           "mechanism": "grondslag kiezen",
-          "catches": null
+          "catches": "ja"
         }
       ]
     },
@@ -1807,7 +1812,7 @@
           "open_findings": [],
           "misconcept": "H4.1-02-m1",
           "mechanism": "zelf de relevante gegevens kiezen",
-          "catches": null
+          "catches": "ja"
         },
         {
           "vraag_id": "O3-V11",
@@ -2033,7 +2038,7 @@
           "open_findings": [],
           "misconcept": "H4.4-01-m1",
           "mechanism": "veranderde voorwaarde doorrekenen",
-          "catches": null
+          "catches": "ja"
         }
       ]
     },
@@ -2319,7 +2324,7 @@
           "open_findings": [],
           "misconcept": "H4.6-02-m1",
           "mechanism": "grondslag kiezen",
-          "catches": null
+          "catches": "ja"
         },
         {
           "vraag_id": "O4-V13",
@@ -2545,7 +2550,7 @@
           "open_findings": [],
           "misconcept": "H4.6-02-m2",
           "mechanism": "resultaat opbouwen uit deelresultaten",
-          "catches": null
+          "catches": "ja"
         },
         {
           "vraag_id": "O4-V14",
@@ -2726,7 +2731,7 @@
           "open_findings": [],
           "misconcept": "H4.6-01-m1",
           "mechanism": "veranderde voorwaarde doorrekenen",
-          "catches": null
+          "catches": "ja"
         }
       ]
     },
@@ -3044,7 +3049,7 @@
           "uitwerkbijlage": null,
           "cv": {
             "maximumscore": 1,
-            "model_answer": "Een voorbeeld van een juist antwoord is: Sem. De aftrek verlaagt het belastbaar inkomen van wie aftrekt, dus elke euro aftrek bespaart belasting tegen het tarief waarin het inkomen van die persoon valt. Dat tarief is bij Sem hoger dan bij Noor, die in de eerste schijf valt.",
+            "model_answer": "Een voorbeeld van een juist antwoord is: Sem. De aftrek verlaagt het belastbaar inkomen van wie aftrekt. Bij Sem bespaart elke euro aftrek belasting tegen een hoger tarief dan bij Noor, die in de eerste schijf valt (het tarief waartegen Sem aftrekt is beperkt tot dat van de tweede schijf, maar dat is nog steeds hoger dan het tarief van de eerste schijf).",
             "calc": [],
             "scorepunten": [
               {
@@ -3052,7 +3057,7 @@
                 "points": 1,
                 "criterion_id": "H4.6-02-d",
                 "calc_ref": null,
-                "text": "Sem, met als toelichting dat de aftrek belasting bespaart tegen het marginale tarief, dat bij Sem hoger is dan bij Noor"
+                "text": "Sem, met als toelichting dat de aftrek bij Sem belasting bespaart tegen een hoger tarief dan bij Noor"
               }
             ],
             "rules": [
@@ -3070,7 +3075,7 @@
             "calc": [],
             "wrong_shown": null,
             "wrong_conclusion": "het maakt niet uit wie aftrekt, want het af te trekken bedrag is voor beiden even groot",
-            "correct_conclusion": "Sem, want de aftrek bespaart belasting tegen zijn hogere marginale tarief",
+            "correct_conclusion": "Sem, want de aftrek bespaart bij hem belasting tegen een hoger tarief dan bij Noor",
             "cv_rule_index": 0
           },
           "new_concepts": [],
@@ -3134,9 +3139,9 @@
             },
             "evidence": {
               "pattern": "Noem wie de hypotheekrente moet aftrekken om samen zo veel mogelijk belasting te besparen. Licht je antwoord toe.",
-              "solo": "Sem, met als toelichting dat de aftrek belasting bespaart tegen het marginale tarief, dat bij Sem hoger is dan bij Noor",
+              "solo": "Sem, met als toelichting dat de aftrek bij Sem belasting bespaart tegen een hoger tarief dan bij Noor",
               "route": "Noem wie de hypotheekrente moet aftrekken om samen zo veel mogelijk belasting te besparen.",
-              "steps": "De aftrek verlaagt het belastbaar inkomen van wie aftrekt, dus elke euro aftrek bespaart belasting tegen het tarief waarin het inkomen van die persoon valt.",
+              "steps": "De aftrek verlaagt het belastbaar inkomen van wie aftrekt. Bij Sem bespaart elke euro aftrek belasting tegen een hoger tarief dan bij Noor",
               "sources": "Sem valt in de hoogste schijf van de inkomstenbelasting, Noor in de eerste.",
               "noise": "Sem valt in de hoogste schijf van de inkomstenbelasting, Noor in de eerste.",
               "claim": "Noem wie de hypotheekrente moet aftrekken om samen zo veel mogelijk belasting te besparen.",
@@ -3322,7 +3327,9 @@
               "bloom": "begrijpen"
             }
           ],
-          "open_findings": [],
+          "open_findings": [
+            "V12"
+          ],
           "misconcept": "G4.4-01-m2",
           "mechanism": "begrip toetsen aan de voorwaarden in de situatie",
           "catches": null
@@ -3553,5 +3560,13 @@
       }
     ]
   },
-  "findings_left": []
+  "findings_left": [
+    {
+      "vraag_id": "O5-V18",
+      "id": "V12",
+      "severity": "must",
+      "evidence": "Leg uit of er averechtse selectie kan ontstaan bij Sems verzekering en of het kan ontstaan bij Noors verzekering.",
+      "fix_hint": "IT8-fail staat nog open in 33_checks/O5.json (1 taak, blauwdruk plant 2). Geen itemfout: de taak is letterlijk van de docent en 1 taak valt binnen het gerealiseerde patroon P04. Herstel alleen in de blauwdruk: n_tasks 1 (en patroon P04) als accepted_deviation, daarna items_check O5 opnieuw; geen schrijver nodig."
+    }
+  ]
 }
