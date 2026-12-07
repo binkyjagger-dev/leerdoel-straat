@@ -8,7 +8,7 @@ Bij elke vraag staat hoeveel punten je ermee kunt behalen. Gebruik bij de opgave
 
 ## Opgave 1 Pensioen in de schildersbranche
 
-Yara is leerling-schilder. Ze betaalt AOW-premie en premie aan het pensioenfonds van de schilders. Dat fonds belegt de premies van de deelnemers en betaalt daaruit later hun pensioen. Yara vreest de vergrijzing. Haar collega Gerrit is gepensioneerd. In 2027 stijgen de cao-lonen met 4,5%.
+Yara is leerling-schilder. Ze betaalt AOW-premie en premie aan het pensioenfonds van de schilders. Yara vreest de vergrijzing. Haar collega Gerrit is gepensioneerd. In 2027 stijgen de cao-lonen met 4,5%.
 
 Tabel 1  Aantallen in miljoenen (2040: verwachting)
 

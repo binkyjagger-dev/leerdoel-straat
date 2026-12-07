@@ -157,9 +157,13 @@ class Toets:
             B.append(("h2", f"Opgave {self.onum[og['opgave_id']]} {it['title']}"))
             for v in sorted(it["vragen"], key=lambda x: x["number"]):
                 cv = v["cv"]
-                B += [("h3", f"Vraag {v['number']}"), ("p", f"**maximumscore {cv['maximumscore']}**"),
-                      ("p", ("Een voorbeeld van een juiste berekening is:" if cv["calc"] else "Een voorbeeld van een juist antwoord is:")),
-                      ("p", cv["model_answer"]),
+                B += [("h3", f"Vraag {v['number']}"), ("p", f"**maximumscore {cv['maximumscore']}**")]
+                # writers often open the model answer with its own "Een voorbeeld van een juist(e) …" line:
+                # then the export adds no heading (it doubled, or said "berekening" above a leg-uit answer)
+                if not re.match(r"\s*een voorbeeld van een juist", cv["model_answer"], re.I):
+                    B.append(("p", "Een voorbeeld van een juiste berekening is:" if cv["calc"]
+                              else "Een voorbeeld van een juist antwoord is:"))
+                B += [("p", cv["model_answer"]),
                       ("bullets", [f"{s['text']} — {s['points']}" for s in cv["scorepunten"]])]
                 for r in cv["rules"]:
                     B.append(("p", f"*{r}*"))

@@ -9,8 +9,6 @@ Maximumscore 33. Per vraag: het maximum, een voorbeeld van een juist antwoord en
 **maximumscore 1**
 
 Een voorbeeld van een juist antwoord is:
-
-Een voorbeeld van een juist antwoord is:
 Een kapitaaldekkingsstelsel, want het fonds belegt de premies van iedere deelnemer en betaalt daaruit later het pensioen van diezelfde deelnemer: iedere deelnemer bouwt een eigen vermogen op.
 
 - kapitaaldekkingsstelsel, met als toelichting dat iedere deelnemer met zijn eigen premies een vermogen opbouwt waaruit later zijn eigen pensioen wordt betaald — 1
@@ -26,8 +24,6 @@ Een kapitaaldekkingsstelsel, want het fonds belegt de premies van iedere deelnem
 ### Vraag 2
 
 **maximumscore 2**
-
-Een voorbeeld van een juiste berekening is:
 
 Een voorbeeld van een juiste berekening is:
 Premie per premiebetaler in 2027: 3,6 miljoen AOW'ers maal € 16.000 gedeeld door 9,0 miljoen premiebetalers is € 6.400.
@@ -48,8 +44,6 @@ Ook goed:
 ### Vraag 3
 
 **maximumscore 2**
-
-Een voorbeeld van een juiste berekening is:
 
 Een voorbeeld van een juist antwoord is:
 Waardevast verhogen gaat met de prijsstijging: € 1.250 maal 1,032 geeft een pensioen van € 1.290 per maand.
@@ -73,8 +67,6 @@ Ook goed:
 
 **maximumscore 1**
 
-Een voorbeeld van een juiste berekening is:
-
 Een voorbeeld van een juist antwoord is:
 De wegingsfactoren van de CPI zijn samen 1. Voor Overig blijft over: 1 min 0,02 min 0,29 min 0,14, dat is 0,55.
 
@@ -89,8 +81,6 @@ Ook goed:
 ### Vraag 5
 
 **maximumscore 2**
-
-Een voorbeeld van een juist antwoord is:
 
 Een voorbeeld van een juist antwoord is:
 • De CPI weegt de prijsstijgingen met het bestedingspatroon van een gemiddeld huishouden. Het gezin van Fatma besteedt een groter deel van zijn geld aan kinderopvang en aan wonen en energie, de categorieën met de sterkste prijsstijging. Daardoor stijgt het prijspeil voor dit gezin sterker dan de CPI aangeeft.
@@ -110,8 +100,6 @@ Ook goed:
 ### Vraag 6
 
 **maximumscore 2**
-
-Een voorbeeld van een juiste berekening is:
 
 Een voorbeeld van een juist antwoord is:
 • De persoonlijke inflatie is de som van wegingsfactor maal prijsstijging: kinderopvang 0,20 × 9%, wonen en energie 0,35 × 5%, voeding 0,15 × 3%, overig 0,30 × 1%; samen 4,3%.
@@ -133,8 +121,6 @@ Ook goed:
 ### Vraag 7
 
 **maximumscore 3**
-
-Een voorbeeld van een juiste berekening is:
 
 Een voorbeeld van een juist antwoord is:
 • Het rendement is het dividend van € 1,60 plus de koersstijging van € 6,00, gedeeld door de aankoopkoers van € 40,00: dat is 19,0%.
@@ -164,8 +150,6 @@ Ook goed:
 
 **maximumscore 1**
 
-Een voorbeeld van een juist antwoord is:
-
 Een voorbeeld van een juist antwoord is: alleen in Nederland, want daar is de Gini-coëfficiënt gestegen van 0,28 naar 0,30. In Lindenhoven is hij gedaald van 0,33 naar 0,31; dat Lindenhoven hoger ligt dan Nederland, zegt niets over de verandering.
 
 - alleen in Nederland, met als toelichting dat de Gini-coëfficiënt daar is gestegen en in Lindenhoven is gedaald — 1
@@ -178,8 +162,6 @@ Een voorbeeld van een juist antwoord is: alleen in Nederland, want daar is de Gi
 
 **maximumscore 1**
 
-Een voorbeeld van een juist antwoord is:
-
 Een voorbeeld van een juist antwoord is: vermogen is bezittingen min schulden. Als de woning minder waard is dan de hypotheek en het huishouden weinig andere bezittingen (zoals spaargeld) heeft, zijn de schulden groter dan de bezittingen. Dan is het vermogen negatief.
 
 - uitleg dat de hypotheekschuld groter is dan de waarde van de woning plus de overige bezittingen, zodat de schulden groter zijn dan de bezittingen — 1
@@ -189,8 +171,6 @@ Een voorbeeld van een juist antwoord is: vermogen is bezittingen min schulden. A
 ### Vraag 10
 
 **maximumscore 2**
-
-Een voorbeeld van een juiste berekening is:
 
 Een voorbeeld van een juist antwoord is: de rijkste 20% heeft 100% − 59% = 41% van het inkomen, dat is 41% / 7% = 5,9 keer zoveel als de armste 20%. Bij vermogen heeft de rijkste 20% er 100% − 36% = 64% van, dat is 64% / 2% = 32 keer zoveel. De verhouding bij vermogen is 32 / 5,9 = 5,4 keer zo groot als bij inkomen, dus ruim vijf keer.
 
@@ -209,8 +189,6 @@ Ook goed:
 ### Vraag 11
 
 **maximumscore 3**
-
-Een voorbeeld van een juiste berekening is:
 
 Een voorbeeld van een juist antwoord is: ja. Het besteedbaar inkomen van A stijgt met 400 / 20.000 = 2,0%, dat van B met 400 / 80.000 = 0,5%. Het lage inkomen stijgt dus procentueel het meest: B had 4 keer zoveel inkomen als A, na de toeslag nog maar 80.400 / 20.400 = 3,94 keer zoveel. Het verschil in euro's blijft € 60.000, maar nivellering gaat over de relatieve inkomensverschillen, en die worden kleiner. De toeslag werkt dus nivellerend.
 
@@ -232,8 +210,6 @@ Ook goed:
 
 **maximumscore 2**
 
-Een voorbeeld van een juiste berekening is:
-
 Een voorbeeld van een juist antwoord is: het belastbaar inkomen is € 38.400 − € 6.200 ofwel € 32.200. De belasting daarover is € 32.200 × 0,37 ofwel € 11.914. Bas betaalt € 11.914 min de heffingskortingen € 2.500 en € 4.800, dus € 4.614.
 
 - berekening van de belasting over het inkomen na aftrek van de hypotheekrente — 1
@@ -246,8 +222,6 @@ Een voorbeeld van een juist antwoord is: het belastbaar inkomen is € 38.400 �
 ### Vraag 13
 
 **maximumscore 2**
-
-Een voorbeeld van een juiste berekening is:
 
 Een voorbeeld van een juist antwoord is: het belastbaar inkomen is € 48.000 − € 6.200 ofwel € 41.800. In de eerste schijf is de belasting € 40.000 × 0,37 ofwel € 14.800, in de tweede schijf € 1.800 × 0,495 ofwel € 891, samen € 15.691. Bas betaalt € 15.691 min € 2.500 en € 4.800, dus € 8.391. Netto houdt hij bij 1,0 fte € 48.000 − € 8.391 ofwel € 39.609 over en bij 0,8 fte € 38.400 − € 4.614 ofwel € 33.786. Hij gaat er € 39.609 − € 33.786 ofwel € 5.823 op vooruit. Dat is meer dan € 5.000, dus Bas gaat 1,0 fte werken.
 
@@ -267,8 +241,6 @@ Een doorrekenfout uit vraag 12 niet opnieuw aanrekenen.
 ### Vraag 14
 
 **maximumscore 2**
-
-Een voorbeeld van een juiste berekening is:
 
 Een voorbeeld van een juist antwoord is: bij € 38.400 is de belasting 0,40 × 38.400 − 5.000 ofwel € 10.360; het gemiddeld tarief is 10.360 / 38.400 × 100% ofwel 27,0%. Bij € 76.800 is de belasting 0,40 × 76.800 − 5.000 ofwel € 25.720; het gemiddeld tarief is 25.720 / 76.800 × 100% ofwel 33,5%. Het gemiddeld tarief stijgt als het inkomen stijgt, dus het stelsel is progressief.
 
@@ -290,8 +262,6 @@ Ook goed:
 
 **maximumscore 1**
 
-Een voorbeeld van een juist antwoord is:
-
 Een voorbeeld van een juist antwoord is: Ja. Met de geleende € 360.000 kopen Sem en Noor nu een woning die ze met hun eigen geld niet kunnen betalen: ze besteden nu meer. Daar staat tegenover dat ze 30 jaar lang € 1.000 per maand aflossen en 4% rente betalen, zodat ze later minder overhouden voor andere bestedingen. Ze halen koopkracht naar voren.
 
 - ja, met als motivering dat ze nu meer besteden (de woning) en later minder bestedingsruimte hebben door aflossing en rente (koopkracht naar voren) — 1
@@ -303,8 +273,6 @@ Een voorbeeld van een juist antwoord is: Ja. Met de geleende € 360.000 kopen S
 ### Vraag 16
 
 **maximumscore 2**
-
-Een voorbeeld van een juist antwoord is:
 
 Een voorbeeld van een juist antwoord is:
 • De WOZ-waarde is een voorraadgrootheid, want ze geeft de waarde van de woning op één tijdstip (een peildatum).
@@ -323,11 +291,9 @@ Een voorbeeld van een juist antwoord is:
 
 **maximumscore 1**
 
-Een voorbeeld van een juist antwoord is:
+Een voorbeeld van een juist antwoord is: Sem. De aftrek verlaagt het belastbaar inkomen van wie aftrekt. Bij Sem bespaart elke euro aftrek belasting tegen een hoger tarief dan bij Noor, die in de eerste schijf valt (het tarief waartegen Sem aftrekt is beperkt tot dat van de tweede schijf, maar dat is nog steeds hoger dan het tarief van de eerste schijf).
 
-Een voorbeeld van een juist antwoord is: Sem. De aftrek verlaagt het belastbaar inkomen van wie aftrekt, dus elke euro aftrek bespaart belasting tegen het tarief waarin het inkomen van die persoon valt. Dat tarief is bij Sem hoger dan bij Noor, die in de eerste schijf valt.
-
-- Sem, met als toelichting dat de aftrek belasting bespaart tegen het marginale tarief, dat bij Sem hoger is dan bij Noor — 1
+- Sem, met als toelichting dat de aftrek bij Sem belasting bespaart tegen een hoger tarief dan bij Noor — 1
 
 *Als is geantwoord dat het niet uitmaakt wie de hypotheekrente aftrekt, omdat het af te trekken bedrag voor beiden even groot is, het scorepunt niet toekennen.*
 
@@ -340,8 +306,6 @@ Ook goed:
 ### Vraag 18
 
 **maximumscore 3**
-
-Een voorbeeld van een juist antwoord is:
 
 Een voorbeeld van een juist antwoord is:
 • Bij Sems verzekering kan wel averechtse selectie ontstaan. Sem kent zijn eigen gezondheid en leefstijl, maar de verzekeraar kent die niet, omdat hij geen gezondheidsverklaring vraagt.

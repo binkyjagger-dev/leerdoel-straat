@@ -329,7 +329,7 @@ Per punt, alleen over de vragen waar de knop telt; tolerantie ±10 procentpunt, 
 | 15 | 1 | P05 → P04 | E1.2-01-b (begrijpen) | direction: None → open; steps: 1 → 2 | Sem en Noor kopen een huis | – |
 | 16 | 2 | P05 → P05 | E1.8-01-b (begrijpen); E1.8-01-b (begrijpen) | zoals gepland | Sem en Noor kopen een huis | – |
 | 17 | 1 | P14 → P14 | H4.6-02-d (begrijpen) | steps: 1 → 2 | Sem en Noor kopen een huis | – |
-| 18 | 3 | P06 → P04 | G2.2-01-b (begrijpen); G4.4-01-a (begrijpen); G4.4-01-c (begrijpen) | new_concept: ja → nee | Sem en Noor kopen een huis | – |
+| 18 | 3 | P06 → P04 | G2.2-01-b (begrijpen); G4.4-01-a (begrijpen); G4.4-01-c (begrijpen) | new_concept: ja → nee | Sem en Noor kopen een huis | V12 |
 
 ## 5a. Misconcepten en mechanismen
 
@@ -337,20 +337,20 @@ Per vraag het misconcept dat de vraag moet vangen (goedgekeurd kenniskaartje), h
 
 | vraag | misconcept | mechanisme (voorbeeld) | vangt | opmerking |
 |---|---|---|---|---|
-| 1 | E2.1-02-m1: De leerling denkt dat vergrijzing (meer gepensioneerden per werkende) elk pensioenstelsel in de problemen brengt, ook kapitaaldekking; hij ziet niet dat bij kapitaaldekking alleen een langere uitkeringsduur het eigen gespaarde vermogen onder druk zet. | begrip toetsen aan de voorwaarden in de situatie | – | – |
-| 2 | E2.1-02-m2: De leerling denkt dat je de omslagpremie per werkende krijgt door de totale uitkeringen te delen door de hele (beroeps)bevolking, of rekent met de aantallen of uitkering van het beginjaar, in plaats van door het aantal premiebetalers in dat jaar. | veranderde voorwaarde doorrekenen (vwo-2021-tv3 v10) | – | – |
-| 3 | E2.1-01-m1: De leerling verwart waardevast en welvaartsvast: hij denkt dat welvaartsvast indexeren met de prijsstijging gaat (of waardevast met de loonstijging). | zelf de relevante gegevens kiezen (vwo-2025-tv2 v8) | – | – |
+| 1 | E2.1-02-m1: De leerling denkt dat vergrijzing (meer gepensioneerden per werkende) elk pensioenstelsel in de problemen brengt, ook kapitaaldekking; hij ziet niet dat bij kapitaaldekking alleen een langere uitkeringsduur het eigen gespaarde vermogen onder druk zet. | begrip toetsen aan de voorwaarden in de situatie | explanation | – |
+| 2 | E2.1-02-m2: De leerling denkt dat je de omslagpremie per werkende krijgt door de totale uitkeringen te delen door de hele (beroeps)bevolking, of rekent met de aantallen of uitkering van het beginjaar, in plaats van door het aantal premiebetalers in dat jaar. | veranderde voorwaarde doorrekenen (vwo-2021-tv3 v10) | ja | – |
+| 3 | E2.1-01-m1: De leerling verwart waardevast en welvaartsvast: hij denkt dat welvaartsvast indexeren met de prijsstijging gaat (of waardevast met de loonstijging). | zelf de relevante gegevens kiezen (vwo-2025-tv2 v8) | ja | – |
 | 4 | geen (openingsvraag: de wegingsfactoren aanvullen tot 100 heeft geen passende goedgekeurde misconceptiekaart) | rechtstreekse toepassing | – | – |
-| 5 | I1.1-02-m2: De leerling denkt dat een groep een andere wegingsfactor heeft omdat de prijzen voor die groep anders zijn, in plaats van omdat de groep een ander bestedingspatroon heeft. | causale keten met tussenschakels doortrekken | – | – |
-| 6 | I1.1-02-m1: De leerling denkt dat je de CPI krijgt door de deelindexcijfers gewoon te middelen, zonder de wegingsfactoren van het bestedingspatroon. | zelf de relevante gegevens kiezen | – | – |
-| 7 | G5.2-01-m1: De leerling denkt dat je het rendement berekent ten opzichte van de nominale waarde of de nieuwe koers, in plaats van ten opzichte van de aankoopkoers. | grondslag kiezen | – | – |
-| 8 | H4.1-01-m1: De leerling denkt dat een hoge Gini-coëfficiënt betekent dat de ongelijkheid is toegenomen; hij verwart het niveau met de verandering. | rechtstreekse toepassing (vwo-2023-tv1 v10) | – | – |
-| 9 | H4.3-01-m1: De leerling denkt dat vermogen een inkomen of een spaarstroom is, en omschrijft negatief vermogen met inkomen en uitgaven in plaats van met bezittingen en schulden. | het model op de context leggen | – | – |
-| 10 | H4.1-02-m1: De leerling denkt dat je de inkomensverhouding tussen hoge en lage groep berekent met de cumulatieve percentages uit de tabel, in plaats van met het eigen inkomensaandeel van elke groep. | zelf de relevante gegevens kiezen | – | – |
-| 11 | H4.4-01-m1: De leerling denkt dat een gelijk bedrag voor iedereen (zelfde euro's erbij of eraf) de inkomensverdeling niet verandert, omdat de absolute verschillen gelijk blijven. | veranderde voorwaarde doorrekenen (vwo-2022-tv2 v14) | – | – |
-| 12 | H4.6-02-m1: De leerling verwisselt aftrekpost en heffingskorting: hij trekt de heffingskorting van het inkomen af en/of de aftrekpost van de te betalen belasting. | grondslag kiezen (vwo-2022-tv2 v15) | – | – |
-| 13 | H4.6-02-m2: De leerling denkt dat het tarief van de hoogste bereikte schijf over het hele (belastbaar) inkomen geldt. | resultaat opbouwen uit deelresultaten | – | – |
-| 14 | H4.6-01-m1: De leerling denkt dat een belasting met één vast tarief altijd proportioneel is; hij kijkt naar het marginale tarief en ziet niet dat een vrijstelling of vaste heffingskorting het gemiddeld tarief met het inkomen laat stijgen. | veranderde voorwaarde doorrekenen (vwo-2026-tv1 v11) | – | – |
+| 5 | I1.1-02-m2: De leerling denkt dat een groep een andere wegingsfactor heeft omdat de prijzen voor die groep anders zijn, in plaats van omdat de groep een ander bestedingspatroon heeft. | causale keten met tussenschakels doortrekken | explanation | – |
+| 6 | I1.1-02-m1: De leerling denkt dat je de CPI krijgt door de deelindexcijfers gewoon te middelen, zonder de wegingsfactoren van het bestedingspatroon. | zelf de relevante gegevens kiezen | ja | – |
+| 7 | G5.2-01-m1: De leerling denkt dat je het rendement berekent ten opzichte van de nominale waarde of de nieuwe koers, in plaats van ten opzichte van de aankoopkoers. | grondslag kiezen | ja | – |
+| 8 | H4.1-01-m1: De leerling denkt dat een hoge Gini-coëfficiënt betekent dat de ongelijkheid is toegenomen; hij verwart het niveau met de verandering. | rechtstreekse toepassing (vwo-2023-tv1 v10) | explanation | – |
+| 9 | H4.3-01-m1: De leerling denkt dat vermogen een inkomen of een spaarstroom is, en omschrijft negatief vermogen met inkomen en uitgaven in plaats van met bezittingen en schulden. | het model op de context leggen | explanation | – |
+| 10 | H4.1-02-m1: De leerling denkt dat je de inkomensverhouding tussen hoge en lage groep berekent met de cumulatieve percentages uit de tabel, in plaats van met het eigen inkomensaandeel van elke groep. | zelf de relevante gegevens kiezen | ja | – |
+| 11 | H4.4-01-m1: De leerling denkt dat een gelijk bedrag voor iedereen (zelfde euro's erbij of eraf) de inkomensverdeling niet verandert, omdat de absolute verschillen gelijk blijven. | veranderde voorwaarde doorrekenen (vwo-2022-tv2 v14) | ja | – |
+| 12 | H4.6-02-m1: De leerling verwisselt aftrekpost en heffingskorting: hij trekt de heffingskorting van het inkomen af en/of de aftrekpost van de te betalen belasting. | grondslag kiezen (vwo-2022-tv2 v15) | ja | – |
+| 13 | H4.6-02-m2: De leerling denkt dat het tarief van de hoogste bereikte schijf over het hele (belastbaar) inkomen geldt. | resultaat opbouwen uit deelresultaten | ja | – |
+| 14 | H4.6-01-m1: De leerling denkt dat een belasting met één vast tarief altijd proportioneel is; hij kijkt naar het marginale tarief en ziet niet dat een vrijstelling of vaste heffingskorting het gemiddeld tarief met het inkomen laat stijgen. | veranderde voorwaarde doorrekenen (vwo-2026-tv1 v11) | ja | – |
 | 15 | E1.2-01-m1: De leerling denkt dat ruilen over de tijd alleen het nu-deel is: lenen = nu geld krijgen, pensioensparen = premie betalen. De keerzijde (later minder bestedingsruimte door aflossing en rente, of nu minder bestedingen voor meer bestedingen later) ziet hij niet als deel van de ruil. | rechtstreekse toepassing (vwo-2022-tv1 v6) | explanation | – |
 | 16 | E1.8-01-m1: De leerling denkt dat een grootheid een stroom is omdat er regelmatig iets mee gebeurt of omdat er een opbrengst uit voortkomt (vermogen levert rente op, een tegoed krijgt rente bij), in plaats van te kijken of de grootheid op een tijdstip of over een periode wordt gemeten. | begrip toetsen aan de voorwaarden in de situatie | explanation | – |
 | 17 | H4.6-02-m3: De leerling denkt dat een aftrekpost evenveel belasting bespaart als zijn eigen bedrag (of rekent met het gemiddeld tarief of de eerste schijf), in plaats van bedrag × marginaal tarief. | grondslag kiezen (vwo-2022-tv2 v15) | explanation | – |
@@ -384,9 +384,9 @@ Niet-examenpatroon: 0 punten.
 | O4 | geslaagd | nagerekend | geslaagd | geslaagd |
 | O5 | 1 fout(en) | nagerekend | geslaagd | geslaagd |
 
-- Blinde oplosser: explanation 4
-- Verifier: 2 ronde(n); open bevindingen: 0
-- Twijfellijst: 21 punt(en) (twijfellijst.md)
+- Blinde oplosser: explanation 8, match 9, mismatch 1
+- Verifier: 3 ronde(n); open bevindingen: 1
+- Twijfellijst: 22 punt(en) (twijfellijst.md)
 
 ### Geaccepteerde afwijkingen (pauze 2)
 
@@ -403,8 +403,8 @@ De huisregels van het centraal examen (specs/36): leeslast, opgavegrootte, taken
 | regel | opdracht | gerealiseerd | eindexamen |
 |---|---|---|---|
 | minuten per punt | 2,7 (90 min / 33 p) | – | 3 |
-| woorden (hele toets) | ≤ 1109,3 (80 %, met 10 % speling) | 1060 | 1260,6 voor 33 punten |
-| woorden O1 (5 p) | ≤ 168,1 | 166 | 191 |
+| woorden (hele toets) | ≤ 1109,3 (80 %, met 10 % speling) | 1046 | 1260,6 voor 33 punten |
+| woorden O1 (5 p) | ≤ 168,1 | 152 | 191 |
 | woorden O2 (8 p) | ≤ 268,9 | 236 | 305,6 |
 | woorden O3 (7 p) | ≤ 235,3 | 223 | 267,4 |
 | woorden O4 (6 p) | ≤ 201,7 | 201 | 229,2 |
