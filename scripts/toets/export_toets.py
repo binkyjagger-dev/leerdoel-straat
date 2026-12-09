@@ -106,12 +106,18 @@ class Toets:
     def leerling(self) -> list[tuple]:
         o = self.order
         n = sum(1 for _ in self.vragen())
+        has_sources = any(it["sources"] for it in self.items.values())
+        has_ub = any(v.get("uitwerkbijlage") for _, _, v in self.vragen())
+        cover = "Bij elke vraag staat hoeveel punten je ermee kunt behalen."
+        if has_sources:  # only mention parts the toets actually has
+            cover += " Gebruik bij de opgaven de informatiebronnen achteraan."
+        if has_ub:
+            cover += " Vragen met een schema of figuur werk je uit op de uitwerkbijlage."
         B = [("h1", self.title),
              ("p", f"**{LEVEL_NL.get(o.get('level'), o.get('level') or '')}** · "
                    + (f"tijd {o['duration_minutes']} minuten · " if o.get("duration_minutes") else "")
                    + f"{n} vragen · maximaal {self.max_score} punten"),
-             ("p", "Bij elke vraag staat hoeveel punten je ermee kunt behalen. Gebruik bij de opgaven de informatiebronnen "
-                   "achteraan. Vragen met een schema of figuur werk je uit op de uitwerkbijlage."),
+             ("p", cover),
              ("pagebreak",)]
         for og in self.opgaven:
             it = self.items.get(og["opgave_id"])

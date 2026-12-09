@@ -311,6 +311,18 @@
       ],
       "level": "5vwo",
       "date": "2026-11-29"
+    },
+    {
+      "toets_id": "20261208-1625-toets-bedrijfseconomie",
+      "opgave_id": "O1",
+      "title": "Lampenwinkel Lichtpunt",
+      "context_tags": [
+        "verlichtingsbranche",
+        "lampenwinkel",
+        "designlampen"
+      ],
+      "level": "5vwo",
+      "date": "2026-12-09"
     }
   ]
 }

@@ -87,6 +87,13 @@
           "catches": "ja",
           "teacher": null,
           "note": null
+        },
+        {
+          "toets_id": "20261208-1625-toets-bedrijfseconomie",
+          "vraag_id": "O1-V1",
+          "catches": "ja",
+          "teacher": null,
+          "note": null
         }
       ]
     },
@@ -393,6 +400,13 @@
           "catches": "ja",
           "teacher": "aanpassen",
           "note": "blinde vergelijking 2026-11-27"
+        },
+        {
+          "toets_id": "20261208-1625-toets-bedrijfseconomie",
+          "vraag_id": "O1-V3",
+          "catches": "ja",
+          "teacher": null,
+          "note": null
         }
       ]
     },
@@ -558,6 +572,13 @@
         {
           "toets_id": "20261129-0948-toets-bedrijfseconomie",
           "vraag_id": "O2-V8",
+          "catches": "ja",
+          "teacher": null,
+          "note": null
+        },
+        {
+          "toets_id": "20261208-1625-toets-bedrijfseconomie",
+          "vraag_id": "O1-V2",
           "catches": "ja",
           "teacher": null,
           "note": null
@@ -914,6 +935,13 @@
         {
           "toets_id": "20261129-0948-toets-bedrijfseconomie",
           "vraag_id": "O4-V16",
+          "catches": "ja",
+          "teacher": null,
+          "note": null
+        },
+        {
+          "toets_id": "20261208-1625-toets-bedrijfseconomie",
+          "vraag_id": "O1-V4",
           "catches": "ja",
           "teacher": null,
           "note": null
