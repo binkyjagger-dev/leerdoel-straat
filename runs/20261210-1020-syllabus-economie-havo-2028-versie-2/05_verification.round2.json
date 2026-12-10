@@ -1,0 +1,2192 @@
+{
+  "round": 2,
+  "coverage": {
+    "units_total": 101,
+    "units_covered": 101,
+    "units_uncovered": [],
+    "groups_total": 160,
+    "groups_orphan": [],
+    "groups_quote_mismatch": [],
+    "coverage_pct": 100.0,
+    "complete": true,
+    "bloom_distribution": {
+      "onthouden": 19,
+      "begrijpen": 249,
+      "toepassen": 240,
+      "analyseren": 0,
+      "evalueren": 0,
+      "creëren": 0
+    },
+    "per_unit": [
+      {
+        "unit_id": "D1.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D1.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D2.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D2.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D3.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D3.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D3.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D4.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D4.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D4.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D5.1",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D5.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.5",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.6",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.6",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.7",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.8",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.9",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.10",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D8.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D8.2",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D8.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D8.4",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D8.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen"
+        ]
+      },
+      {
+        "unit_id": "D8.6",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D9.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D9.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D9.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D9.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E1.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E1.2",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E1.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E1.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E1.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E2.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E2.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E2.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E2.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E2.5",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E3.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.6",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.7",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.8",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F2.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F2.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F2.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F2.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F2.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F3.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F3.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F3.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F3.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G1.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G1.2",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G1.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G1.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G2.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G2.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G2.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G3.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G3.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.1",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.2",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.3",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.5",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.6",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.1",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.2",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.5",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.6",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H3.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H3.2",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H3.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H3.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H3.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H4.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H4.2",
+        "planned": 4,
+        "produced": 4,
+        "accepted": 4,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I1.1",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I1.2",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I1.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I2.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I2.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I2.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I2.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      }
+    ],
+    "concepts_total": 0,
+    "concepts_uncovered": [],
+    "concept_coverage_pct": null
+  },
+  "groups": [
+    {
+      "group_id": "D1.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D1.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D2.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D2.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D3.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D3.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D3.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D3.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D3.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D4.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D4.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D4.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D4.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D5.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D5.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D5.1-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D5.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.5-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "D6.5-02-a",
+          "reason": "Leerlingtekst maakt van 'inkomenselasticiteit' tweemaal 'elasticiteit' ('(elasticiteit groter dan 0)', 'met een elasticiteit tussen 0 en 1'); het vakbegrip verliest de kwalificatie en kan als prijselasticiteit gelezen worden."
+        }
+      ],
+      "suggested_fix": "Zet in de leerlingtekst van -a 'inkomenselasticiteit' terug op beide plaatsen (experttekst is goed)."
+    },
+    {
+      "group_id": "D6.6-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.4-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.6-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.7-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.8-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.9-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.9-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.10-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.2-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.3-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "D8.3-02-a",
+          "reason": "Leerlingtekst vervangt de reden 'omdat het bij aanbod via alleen de markt minder wordt gebruikt dan maatschappelijk gewenst is' door 'anders', laat '(geen of kleine externe effecten)' en de term 'quasi collectief goed' weg; 'bijvoorbeeld door positieve externe effecten' hangt nu aan 'betaalt ze (mede)' en leest alsof de overheid via externe effecten betaalt."
+        }
+      ],
+      "suggested_fix": "Herschrijf alleen de leerlingtekst van -a zodat 'quasi collectief goed' en de reden 'via alleen de markt minder gebruikt dan maatschappelijk gewenst, bijvoorbeeld door positieve externe effecten' blijven staan; splits zo nodig in twee bijzinnen zonder de experttekst te wijzigen."
+    },
+    {
+      "group_id": "D8.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.4-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.4-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.6-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.6-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J5",
+          "criterion_id": "D8.6-02-c",
+          "reason": "De ronde-2-herschrijving laat -c ook berekenen 'of de som gelijk blijft of daalt' na een verandering (bijvoorbeeld overheidsingrijpen); dat is de prestatie van zustergroep D8.6-01-c (verandering van de som na overheidsingrijpen berekenen). Bovendien sluit 'gelijk blijft of daalt' een stijging van de som uit, wat bij 'een verandering' in het algemeen niet klopt."
+        }
+      ],
+      "suggested_fix": "Laat -c alleen de verschuiving tussen consumenten- en producentensurplus berekenen bij een gegeven gelijkblijvende of bekende som en aangeven dat de som die verschuiving niet zichtbaar maakt; schrap 'en of de som gelijk blijft of daalt'."
+    },
+    {
+      "group_id": "D9.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.4-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.4-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": "E2.4-02-c",
+          "reason": "Leerlingzin van -c (ruim 35 woorden, drie in elkaar geschoven hoeveelheden) is zonder hulp moeilijk te lezen; betekenis is wel gelijk aan de experttekst. Zacht punt."
+        }
+      ],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.5-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E3.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E3.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.6-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.7-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.7-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.8-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F2.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F2.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F2.3-01",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": "F2.3-01-b",
+          "reason": "Leerlingzin van -b bevat een puntkomma en ruim 50 woorden; het spelboomvoorbeeld mist de inhoud van de binding ('samenwerken van de ander met samenwerken beantwoorden'), waardoor alleen 'na de ander kiezen' als voorbeeld overblijft. De voorwaarde zelf staat er; zacht punt."
+        }
+      ],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F2.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F2.4-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F2.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F3.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F3.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F3.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F3.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F3.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F3.4-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.2-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G2.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G2.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G2.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G2.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G3.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G3.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H1.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H1.1-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.1-03",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H1.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H1.3-01",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.3-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.3-03",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H1.5-01",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.5-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.6-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.1-03",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H2.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.2-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.5-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "H2.5-02-c",
+          "reason": "Expert: 'gegeven prijzen en kosten ..., zoals de prijs op de binnenlandse markt, de prijs in het land van herkomst en de kostprijs' (open lijst); leerlingtekst maakt er een gesloten haakjeslijst van '(prijs op de binnenlandse markt, prijs in het land van herkomst en kostprijs)'."
+        }
+      ],
+      "suggested_fix": "Zet in de leerlingtekst van -c 'zoals' terug vóór de lijst (of 'bijvoorbeeld'), geen haakjeslijst."
+    },
+    {
+      "group_id": "H2.5-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.6-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.4-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.5-01",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": "H3.5-01-d",
+          "reason": "Leerlingtekst verwijst naar 'verklaring uit -a, -b of -c': curriculumverwijzing die een leerling niet zelfstandig kan lezen als het criterium los getoond wordt; ook 'bbp' niet voluit (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Vervang in de leerlingtekst van -d 'uit -a, -b of -c' door 'welke van de verklaringen hierboven (prikkel om te werken of investeren, minder onderwijs voor lage inkomens, meer herverdeling) past'; schrijf bbp bij eerste gebruik voluit."
+    },
+    {
+      "group_id": "H4.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H4.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H4.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H4.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H4.2-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H4.2-04",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'CAO' zonder het bij eerste gebruik voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in het leerlingdoel 'collectieve arbeidsovereenkomst (CAO)', daarna 'CAO'."
+    },
+    {
+      "group_id": "I1.1-01",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "I1.1-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "I1.1-03",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "I1.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I1.2-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "I1.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I1.3-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "I2.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I2.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I2.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I2.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I2.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I2.4-01",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": "I2.4-01-c",
+          "reason": "Leerlingtekst gebruikt 'ECB' zonder voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in -c 'de Europese Centrale Bank (ECB)'."
+    }
+  ],
+  "unit_findings": [
+    {
+      "unit_id": "D8.6",
+      "finding": "Zusteroverlap (J5) D8.6-01-c en D8.6-02-c: beide berekenen de verandering van de som van de surplussen na overheidsingrijpen; zie revise op D8.6-02."
+    },
+    {
+      "unit_id": "E2.4",
+      "finding": "E2.4-01-c (totaal en aandeel per soort uit een begroting) en E2.4-02-c (verandering per gegroepeerde soort bij een verschuiving) zijn beide optellen van bedragen met gegeven soort; de toepassen-criteria zijn mechanisch en leunen op de indeling. Beide generatornotities vragen om de twijfellijst (economie-hav-004, watch-point 5): op de twijfellijst zetten."
+    },
+    {
+      "unit_id": "D8.5",
+      "finding": "Zuiver institutionele eindterm zonder toepassen-criterium (plafond begrijpen) volgens de uitzondering in economie-hav-004: op de twijfellijst markeren, geen fout."
+    },
+    {
+      "unit_id": "F3.4",
+      "finding": "F3.4-01-a ('legt uit dat verzonken kosten kosten zijn die al gemaakt zijn en niet kunnen worden teruggedraaid') is een zuivere definitie op begrijpen, terwijl vergelijkbare definitiecriteria in deze ronde naar onthouden/omschrijven zijn gezet (D6.6-01-a, D7.1-01-a, D5.1-03-a). Zelfde patroon in F1.5-01-a (definitie evenwicht) en G2.1-01-a (definitie asymmetrische informatie). Niet als J2 afgekeurd omdat het open besluit economie-hav-013 precies deze vraag regelt; na het antwoord consistent maken."
+    },
+    {
+      "unit_id": "H3.1",
+      "finding": "H3.1-01 meet nivelleren nu relatief (volgt het open besluit economie-hav-016); economisch correct. H3.4-01-b spreekt nog van 'inkomensverschillen' zonder 'relatieve'; de Lorenzcurve meet relatieve verdeling, dus na het antwoord op economie-hav-016 H3.4-01-b gelijktrekken."
+    },
+    {
+      "unit_id": "H1.6",
+      "finding": "'producentensurplus' ontbreekt in concepts omdat source.concept_corrections de drukfout 'producenten surplus' niet kent (zelfde voor 'processinnovatie' in H2.1-03); ingest-correctie gewenst, geen J9."
+    }
+  ],
+  "proposed_decisions": [
+    {
+      "key": "d7-3-prijs-aflezen-of-to-delen-door-q",
+      "question": "Mag bij D7.3 (integrale benadering, 'alleen verbaal en grafisch, niet rekenkundig') de prijs van een monopolist bij de gekozen afzet worden bepaald als P = TO / q uit de TO-lijn, of alleen afgelezen uit een gegeven prijs-afzetlijn of prijskolom?",
+      "context": "Economie-hav-005 verbiedt zelf rekenen bij deze beperking; D7.3-01-c laat de prijs daarom aflezen 'uit de gegeven grafiek of tabel'. In een grafiek met alleen TO en TK staat de prijs niet, dus de opgave moet dan een prijsgegeven bevatten. Het CE vraagt bij de integrale benadering vaak de prijs bij maximale winst, wat zonder prijs-afzetlijn een deling TO/q is.",
+      "options": [
+        "Alleen aflezen: de opgave geeft een prijs-afzetlijn of prijskolom; geen TO/q",
+        "TO/q telt als aflezen van een helling/verhouding en mag",
+        "TO/q mag alleen bij een tabel, niet bij een grafiek"
+      ],
+      "proposed": "Alleen aflezen: de opgave geeft een prijs-afzetlijn of prijskolom; geen TO/q",
+      "impact": "medium",
+      "applies_to": [
+        "planner",
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "D7.3",
+        "D7.4"
+      ]
+    }
+  ]
+}

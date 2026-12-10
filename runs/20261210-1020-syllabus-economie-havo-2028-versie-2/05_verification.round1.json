@@ -1,0 +1,2597 @@
+{
+  "round": 1,
+  "coverage": {
+    "units_total": 101,
+    "units_covered": 101,
+    "units_uncovered": [],
+    "groups_total": 160,
+    "groups_orphan": [],
+    "groups_quote_mismatch": [],
+    "coverage_pct": 100.0,
+    "complete": true,
+    "bloom_distribution": {
+      "onthouden": 13,
+      "begrijpen": 255,
+      "toepassen": 240,
+      "analyseren": 0,
+      "evalueren": 0,
+      "creëren": 0
+    },
+    "per_unit": [
+      {
+        "unit_id": "D1.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D1.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D2.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D2.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D3.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D3.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D3.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D4.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D4.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D4.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D5.1",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D5.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.5",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D6.6",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.6",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.7",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.8",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.9",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D7.10",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D8.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D8.2",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D8.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D8.4",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D8.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen"
+        ]
+      },
+      {
+        "unit_id": "D8.6",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D9.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D9.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D9.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "D9.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E1.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E1.2",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E1.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E1.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E1.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E2.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E2.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E2.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E2.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E2.5",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "E3.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.6",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.7",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F1.8",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F2.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F2.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F2.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F2.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F2.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F3.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F3.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F3.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "F3.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G1.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G1.2",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G1.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G1.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G2.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G2.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G2.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G3.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "G3.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.1",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.2",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.3",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.5",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H1.6",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.1",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.2",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.3",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.5",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H2.6",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H3.1",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H3.2",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H3.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H3.4",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H3.5",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H4.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "H4.2",
+        "planned": 4,
+        "produced": 4,
+        "accepted": 4,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I1.1",
+        "planned": 3,
+        "produced": 3,
+        "accepted": 3,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I1.2",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "onthouden",
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I1.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I2.1",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I2.2",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I2.3",
+        "planned": 2,
+        "produced": 2,
+        "accepted": 2,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      },
+      {
+        "unit_id": "I2.4",
+        "planned": 1,
+        "produced": 1,
+        "accepted": 1,
+        "bloom_levels": [
+          "begrijpen",
+          "toepassen"
+        ]
+      }
+    ],
+    "concepts_total": 0,
+    "concepts_uncovered": [],
+    "concept_coverage_pct": null
+  },
+  "groups": [
+    {
+      "group_id": "D1.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D1.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D2.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D2.2-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": "D2.2-01-a",
+          "reason": "Leerlingtekst vervangt de syllabusterm 'technologische ontwikkeling' door 'technologie' (economie-hav-010: syllabustermen zoals gedrukt)."
+        },
+        {
+          "rule": "J7",
+          "criterion_id": "D2.2-01-c",
+          "reason": "Leerlingtekst schrijft 'productiefactorprijzen' en 'technologie' i.p.v. 'prijzen van productiefactoren' en 'technologische ontwikkeling' (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Student-language: houd in -a en -c de gedrukte termen 'prijzen van productiefactoren' en 'technologische ontwikkeling' aan."
+    },
+    {
+      "group_id": "D3.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D3.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D3.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D3.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D3.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D4.1-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J9",
+          "criterion_id": null,
+          "reason": "Kernbegrip 'marktvormen' wordt door geen criterium gebruikt of verondersteld; het indelen in marktvormen hoort volgens de groep zelf bij D4.2."
+        }
+      ],
+      "suggested_fix": "Haal 'marktvormen' uit concepts (of laat een criterium er werkelijk naar verwijzen)."
+    },
+    {
+      "group_id": "D4.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D4.2-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "D4.2-01-b",
+          "reason": "'Legt uit dat een duopolie een oligopolie met twee aanbieders is' is het reproduceren van een definitie: onthouden, geen begrijpen."
+        },
+        {
+          "rule": "J2",
+          "criterion_id": "D4.2-01-a",
+          "reason": "'Beschrijft per marktvorm welke combinatie van marktkenmerken erbij hoort' reproduceert het geleerde kenmerkenschema (onthouden); 'beschrijven' is dubbelzinnig en hier geen begrijpen."
+        },
+        {
+          "rule": "J7",
+          "criterion_id": "D4.2-01-a",
+          "reason": "Leerlingtekst vervangt de term 'homogeen of heterogeen goed' door 'soort goed': de vakterm verdwijnt (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Zet -a en -b op onthouden (bv. 'noemen'/'omschrijven') of geef ze een echte uitleg (waarom een kenmerk bij die vorm hoort); student-language: 'homogeen of heterogeen goed' laten staan."
+    },
+    {
+      "group_id": "D4.3-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": "D4.3-01-b",
+          "reason": "Leerlingtekst vervangt 'homogeen of heterogeen goed' door 'soort goed'; vakterm verdwijnt (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Student-language: in -b 'homogeen of heterogeen goed' laten staan."
+    },
+    {
+      "group_id": "D5.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D5.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D5.1-03",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "D5.1-03-a",
+          "reason": "'Legt uit dat variabele kosten proportioneel zijn als …, progressief als …, degressief als …' geeft alleen de drie definities, zonder reden of gevolg: onthouden (vgl. D7.10-01-a, daar wel als omschrijven/onthouden)."
+        }
+      ],
+      "suggested_fix": "Maak -a 'omschrijven' (onthouden) of laat het een reden uitleggen, bv. waarom kwantumkorting tot degressieve variabele kosten leidt."
+    },
+    {
+      "group_id": "D5.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D6.5-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "D6.5-01-c",
+          "reason": "Voorspellen of de vraag naar een gegeven normaal of inferieur goed stijgt of daalt bij een inkomensverandering is 'voorspellen (op basis van een gegeven verband)', dat de effectieve tabel (bijlage 3) op begrijpen zet; de soort goed is gegeven, er wordt geen procedure op gegevens uitgevoerd. Daarmee steunt de ondergrens toepassen (economie-hav-004) op een begrijpen-prestatie."
+        }
+      ],
+      "suggested_fix": "Laat -c een vaste procedure op gegeven gegevens uitvoeren binnen 'alleen verbaal', bv. met gegeven (beschreven) inkomens- en vraagontwikkelingen van meerdere goederen in een context bepalen welk goed inferieur is en wat een inkomensdaling voor de vraag betekent; of wacht op het voorgestelde besluit over 'voorspellen' bij verbale eindtermen."
+    },
+    {
+      "group_id": "D6.5-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "D6.5-02-c",
+          "reason": "Voorspellen of de vraag naar een gegeven noodzakelijk goed of luxegoed procentueel sterker of minder sterk verandert dan het inkomen is 'voorspellen (op basis van een gegeven verband)' = begrijpen in de effectieve tabel; de soort goed is gegeven. De ondergrens toepassen (economie-hav-004) rust zo op een begrijpen-prestatie."
+        }
+      ],
+      "suggested_fix": "Laat -c een vaste procedure op gegeven gegevens uitvoeren (bv. bepalen met beschreven procentuele inkomens- en vraagveranderingen in een context welk goed luxe is en hoe het aandeel ervan in de bestedingen verandert), zonder rekenen; of wacht op het voorgestelde besluit."
+    },
+    {
+      "group_id": "D6.6-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "D6.6-01-a",
+          "reason": "'Legt uit dat het consumentensurplus het verschil is tussen betalingsbereidheid en marktprijs, opgeteld' is een definitie: onthouden. De spiegelgroep D7.10-01-a zet dezelfde prestatie voor het producentensurplus terecht op omschrijven/onthouden; nu staan twee gelijke prestaties op verschillende niveaus."
+        }
+      ],
+      "suggested_fix": "Maak -a 'omschrijven' (onthouden), gelijk aan D7.10-01-a, of laat het uitleggen waarom een lagere prijs het surplus van bestaande kopers vergroot."
+    },
+    {
+      "group_id": "D7.1-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J9",
+          "criterion_id": null,
+          "reason": "Kernbegrip 'producentengedrag' (kop van de lijst) wordt door geen criterium gebruikt; de criteria gaan over resultaat, winst/verlies en kostendekkend."
+        }
+      ],
+      "suggested_fix": "Haal 'producentengedrag' uit concepts."
+    },
+    {
+      "group_id": "D7.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.3-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J5",
+          "criterion_id": "D7.3-01-c",
+          "reason": "-b leest al af bij welke afzet winst maximaal is, opbrengst maximaal is en TO = TK (break-even); -c 'bepaalt gegeven de doelstelling welke afzet hij kiest' herhaalt precies die drie aflezingen en voegt alleen de prijs toe."
+        }
+      ],
+      "suggested_fix": "Laat -b alleen de afzet per doelstelling aflezen en -c alleen de bijbehorende prijs (en het verschil volledige mededinging/monopolie), of voeg ze samen en geef het vrijgekomen criterium een andere prestatie, bv. vergelijken van prijs en afzet bij twee doelstellingen."
+    },
+    {
+      "group_id": "D7.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.4-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.6-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J5",
+          "criterion_id": "D7.6-01-c",
+          "reason": "-b bepaalt in de grafiek 'welk deel daarvan de monopolist afroomt'; -c 'geeft aan welk vlak van consument naar monopolist verschuift' in dezelfde grafiek: hetzelfde vlak, dezelfde prestatie."
+        }
+      ],
+      "suggested_fix": "Geef -c een eigen prestatie, bv. vergelijken van het consumentensurplus van beide groepen afnemers vóór en na prijsdiscriminatie, of voeg -b en -c samen."
+    },
+    {
+      "group_id": "D7.7-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.8-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.9-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.9-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D7.10-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.1-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "D8.1-01-c",
+          "reason": "'Bepaalt welke partij het externe effect veroorzaakt, welke derden het ondervinden en of het een voordeel of nadeel is' is herkennen in een context (begrijpen, economie-hav-003), alleen met het werkwoord 'bepalen'; er wordt geen procedure op gegevens uitgevoerd (watch-point classificatie als toepassen)."
+        },
+        {
+          "rule": "J5",
+          "criterion_id": "D8.1-01-c",
+          "reason": "Het deel 'voordeel of nadeel voor derden' van -c herhaalt -b (positief = voordeel, negatief = nadeel voor derden)."
+        }
+      ],
+      "suggested_fix": "Maak -c een toepassing met gegevens binnen het eigen begrip, bv. in een context met gegeven kosten en baten voor koper, verkoper en derden bepalen welke kosten of baten extern zijn en of het externe effect positief of negatief is; laat de gevolgen voor productie en prijs bij D8.2."
+    },
+    {
+      "group_id": "D8.1-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J4",
+          "criterion_id": null,
+          "reason": "Het doel zegt 'herkennen als bron van marktfalen', maar geen criterium legt het verband tussen marktmacht en marktfalen; -a, -b en -c gaan alleen over marktmacht zelf."
+        },
+        {
+          "rule": "J5",
+          "criterion_id": "D8.1-02-c",
+          "reason": "-c ('met marktaandelen bepalen welke aanbieder de meeste marktmacht heeft') is vrijwel gelijk aan D4.1-02-c; economie-hav-008 staat in de niet-eigenaar hooguit één opstapcriterium in andere woorden toe."
+        }
+      ],
+      "suggested_fix": "Vervang -c door een criterium dat marktmacht aan marktfalen koppelt (bv. in een context bepalen dat een aanbieder met marktmacht een hogere prijs en kleinere hoeveelheid kan kiezen dan bij volledige mededinging), zonder D8.2-03's 'misbruik' over te nemen; laat het marktaandeel-rekenen bij D4.1-02."
+    },
+    {
+      "group_id": "D8.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.2-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.3-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J4",
+          "criterion_id": null,
+          "reason": "De eindterm vraagt waarom de overheid goederen 'geheel of onder voorwaarden aan de markt overlaat'; doel en criteria behandelen alleen zelf aanbieden en 'onder voorwaarden' (subsidie, maximumtarief, kwaliteitseisen). Het 'geheel aan de markt overlaten' (bv. waarom een quasi collectief of individueel goed zonder ingrijpen via de markt kan) ontbreekt in alle groepen van D8.3."
+        }
+      ],
+      "suggested_fix": "Voeg in -a of -c de keuze 'geheel aan de markt overlaten' toe: wanneer de overheid een goed volledig aan de markt overlaat en waarom (uitsluitbaar, geen of kleine externe effecten)."
+    },
+    {
+      "group_id": "D8.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.4-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.4-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.5-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "D8.5-01-a",
+          "reason": "'Beschrijft de taak van de Autoriteit Consument en Markt' reproduceert feitelijke kennis (onthouden); 'beschrijven' is dubbelzinnig onthouden/begrijpen en hier geen begrijpen."
+        },
+        {
+          "rule": "J2",
+          "criterion_id": "D8.5-01-b",
+          "reason": "Idem voor 'beschrijft de taak van de Autoriteit Financiële Markten': reproductie van feiten, onthouden."
+        }
+      ],
+      "suggested_fix": "Zet -a en -b op onthouden ('omschrijven'/'noemen'); het groepsniveau blijft begrijpen via -c en -d (uitzondering economie-hav-004, twijfellijst)."
+    },
+    {
+      "group_id": "D8.6-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D8.6-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "D8.6-02-c",
+          "reason": "'Bepaalt in een context welk welvaartsgevolg de som niet meet, zoals een verschuiving van surplus of een extern effect' is herkennen welke van de twee in -a/-b uitgelegde beperkingen in de context speelt: herkennen in een context = begrijpen (economie-hav-003), alleen het werkwoord is 'bepalen'."
+        }
+      ],
+      "suggested_fix": "Laat -c een procedure op gegeven grafiekwaarden of gegevens uitvoeren, bv. bij een gegeven verandering van consumenten- en producentensurplus bepalen hoeveel surplus van consumenten naar producenten verschuift terwijl de som gelijk blijft of daalt (D8.6 heeft geen rekenbeperking)."
+    },
+    {
+      "group_id": "D9.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "D9.4-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J5",
+          "criterion_id": "D9.4-02-b",
+          "reason": "-b (flexibiliteit positief voor de werkgever, minder inkomenszekerheid negatief voor de werknemer) herhaalt D9.4-01-b (flexibel contract geeft werkgever flexibiliteit, werknemer minder zekerheid); -c overlapt met D9.4-01-d (per partij aangeven wat een contractvorm in een context betekent). De twee groepen van D9.4 verschillen zo nauwelijks in focus."
+        }
+      ],
+      "suggested_fix": "Laat D9.4-02 over welvaartsgevolgen gaan die D9.4-01 niet noemt (bv. productiviteit, loonkosten, scholingskansen op lange termijn, inkomen) en schrap in -b de herhaling van zekerheid/flexibiliteit; of verplaats zekerheid/flexibiliteit helemaal naar D9.4-01."
+    },
+    {
+      "group_id": "E1.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.2-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "E1.2-01-a",
+          "reason": "Expert: 'in verschillende levensfasen, zoals de studietijd, ...' (open lijst); student: 'levensfasen (studietijd, jonge kinderen, werkende jaren voor pensioen, pensioenjaren)' — 'zoals' vervalt, de haakjes maken er een gesloten lijst van."
+        }
+      ],
+      "suggested_fix": "Zet in -a de leerlingzin terug op een open lijst: 'in verschillende levensfasen, zoals studietijd, ...'."
+    },
+    {
+      "group_id": "E1.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E1.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.1-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "E2.1-01-a",
+          "reason": "Expert: 'beleidskeuzes van de overheid, zoals hogere overheidsuitgaven, lagere belastingen of steun aan banken of bedrijven' (open lijst van oorzaken); student zet ze tussen haakjes zonder 'zoals', waardoor de oorzaken een gesloten lijst lijken."
+        }
+      ],
+      "suggested_fix": "Houd in de leerlingzin van -a 'zoals' vóór de opsomming van beleidskeuzes."
+    },
+    {
+      "group_id": "E2.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.3-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "E2.3-01-a",
+          "reason": "Expert: 'grootheden van de overheid, zoals de belastingontvangsten in een jaar, ...' ; student: '(belastingontvangsten in een jaar, uitgaven in een jaar, tekort over een jaar, schuld op 31 december)' — 'zoals' vervalt, gesloten lijst: de leerling kan denken dat alleen deze vier ingedeeld worden."
+        }
+      ],
+      "suggested_fix": "Houd in de leerlingzin van -a 'zoals' vóór de voorbeelden van grootheden."
+    },
+    {
+      "group_id": "E2.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.4-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "E2.4-02-c",
+          "reason": "'Berekent ... welk bedrag direct bestedingen van de overheid zijn en welk bedrag via inkomens van gezinnen of kosten van bedrijven doorwerkt' is posten indelen in twee groepen en optellen: de prestatie is indelen (begrijpen) met een optelling, geen toepassing van de betekenis voor de economische ontwikkeling."
+        },
+        {
+          "rule": "J5",
+          "criterion_id": "E2.4-02-c",
+          "reason": "Valt samen met E2.4-01-b/-c (posten indelen naar soort en totaal per soort berekenen); de tweede groep van de eenheid voegt met -c geen eigen prestatie toe."
+        }
+      ],
+      "suggested_fix": "Vervang -c door een toepassing binnen de focus 'betekenis voor de economische ontwikkeling', bv. met gegeven bedragen bepalen hoeveel de bestedingen direct en hoeveel de productiecapaciteit verandert bij een gegeven verschuiving tussen soorten uitgaven, zonder opnieuw in te delen; of meld -c op de twijfellijst (economie-hav-004)."
+    },
+    {
+      "group_id": "E2.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E2.5-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E3.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "E3.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.4-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "F1.4-01-c",
+          "reason": "Expert: 'voor elke speler is afwijken van samenwerken voordeliger, wat de ander ook kiest'; student: 'afwijken van samenwerken loont voor elke speler' — de voorwaarde 'wat de ander ook kiest' (de kern van de dominante strategie) valt weg."
+        }
+      ],
+      "suggested_fix": "Neem 'wat de ander ook kiest' op in de leerlingzin van -c."
+    },
+    {
+      "group_id": "F1.5-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "F1.5-01-b",
+          "reason": "Expert: 'of een andere actie hem bij de gegeven actie van de andere speler een hogere opbrengst geeft'; student: 'of een andere actie een speler een hogere opbrengst geeft' — de voorwaarde dat de andere speler zijn actie houdt valt weg, waardoor de evenwichtstoets een andere (foute) procedure kan worden."
+        }
+      ],
+      "suggested_fix": "Zet in de leerlingzin van -b terug: '... als de andere speler zijn actie houdt'."
+    },
+    {
+      "group_id": "F1.6-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.7-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.7-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F1.8-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F2.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F2.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F2.3-01",
+      "verdict": "reject",
+      "issues": [
+        {
+          "rule": "J8",
+          "criterion_id": "F2.3-01-b",
+          "reason": "'Legt uit waarom zelfbinding samenwerken van meerdere partijen mogelijk maakt: de andere partij kan erop rekenen dat de speler die zich heeft gebonden niet afwijkt van samenwerken' — als algemene verklaring onjuist: in een simultaan gevangenendilemma blijft afwijken de dominante strategie van de andere speler, ook als hij erop rekent dat de gebonden speler samenwerkt; eenzijdige zelfbinding levert dan geen samenwerking op (en de gebonden speler is slechter af). Zelfbinding leidt alleen tot samenwerken als samenwerken daardoor de beste reactie van de ander wordt (bv. in een sequentieel spel waarin de gebonden speler later kiest) of als beide spelers zich binden."
+        },
+        {
+          "rule": "J6",
+          "criterion_id": "F2.3-01-b",
+          "reason": "Student laat 'van meerdere partijen' weg ('zelfbinding samenwerken mogelijk maakt'); klein, maar het is het eindtermelement dat de voorwaarde draagt."
+        }
+      ],
+      "suggested_fix": "Beperk de verklaring in -b tot de situatie waarin ze geldt: 'zelfbinding maakt samenwerken mogelijk als samenwerken daardoor de beste reactie van de andere speler wordt, bv. in een spelboom waarin de gebonden speler na de ander kiest', of laat beide spelers zich binden. Toets -c/-d op dezelfde voorwaarde en zet 'van meerdere partijen' terug in de leerlingzin."
+    },
+    {
+      "group_id": "F2.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F2.4-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F2.5-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "F2.5-01-a",
+          "reason": "Expert: '... levert de speler bijvoorbeeld schaamte, afkeuring of reputatieverlies op, zodat de opbrengst van die actie lager wordt'; student laat 'zodat de opbrengst van die actie lager wordt' weg — precies het gevolg voor de opbrengst dat het criterium vraagt."
+        }
+      ],
+      "suggested_fix": "Neem in de leerlingzin van -a 'waardoor die actie minder oplevert' op. Kijk meteen naar het ultimatumvoorbeeld: zeg welke actie tegen de norm ingaat (een oneerlijk voorstel aanvaarden levert de ontvanger minder op), want nu is dat onduidelijk."
+    },
+    {
+      "group_id": "F3.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F3.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F3.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F3.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "F3.4-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "F3.4-01-c",
+          "reason": "Expert bepaalt drie dingen: (1) of afwijken van de afspraken nog voordelig is, (2) de keuze van de andere partij, (3) de uitkomst. Student: 'in een spelboom of opbrengstenmatrix waarin verzonken kosten van een partij zijn verwerkt of afwijken van de afspraken nog voordelig is, bepalen welke keuze ...' — (1) is een bijzin bij de spelboom geworden ('of' leest als 'of/en-of') en is geen prestatie meer."
+        }
+      ],
+      "suggested_fix": "Herschrijf de leerlingzin van -c met (1) als eigen handeling: 'Ik kan in een spelboom of matrix met verzonken kosten bepalen of afwijken van de afspraken nog loont, welke keuze de ander dan maakt en wat de uitkomst is.'"
+    },
+    {
+      "group_id": "F3.4-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.2-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "G1.2-01-b",
+          "reason": "'Bepaalt voor twee gegeven partijen met een verschillende mate van risico-aversie ... welke partij zich eerder verzekert en waarom': het antwoord volgt rechtstreeks uit het verband in -a (meer risico-avers = eerder verzekeren); premie en verwacht schadebedrag worden niet gebruikt. Dat is voorspellen op basis van een gegeven verband (begrijpen), geen toepassen; ook bijna een herhaling van -a (J5-achtig)."
+        }
+      ],
+      "suggested_fix": "Maak -b een toepassing op gegevens binnen de eigen focus, bv. 'berekent het verschil tussen premie en verwacht schadebedrag en bepaalt met het gegeven bedrag dat elke partij bereid is boven het verwachte schadebedrag te betalen of die partij zich verzekert'."
+    },
+    {
+      "group_id": "G1.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.2-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G1.4-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G2.1-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "G2.1-01-b",
+          "reason": "Expert-keten: 'kan vóór het contract goede en slechte risico's (of kwaliteiten) niet onderscheiden en rekent een gemiddelde premie of prijs ...'; student begint bij 'rekent een gemiddelde premie of prijs' — de eerste schakel (vóór het contract niet kunnen onderscheiden) valt weg, terwijl de generator juist alle schakels expliciet maakte."
+        }
+      ],
+      "suggested_fix": "Zet in de leerlingzin van -b de eerste schakel terug: 'de partij met minder informatie kan vóór het contract goede en slechte risico's niet uit elkaar houden en rekent daarom een gemiddelde premie of prijs ...'."
+    },
+    {
+      "group_id": "G2.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G2.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G2.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G3.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "G3.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H1.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H1.1-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.1-03",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.2-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "H1.2-01-a",
+          "reason": "Expert: 'zoals lonen, consumptieve bestedingen, …, export of import' (open lijst); leerling: '(lonen, consumptieve bestedingen, belastingen, besparingen, investeringen, export of import)' zonder 'zoals': de lijst is gesloten, andere geldstromen (subsidies, uitkeringen, overheidsbestedingen) vallen erbuiten."
+        }
+      ],
+      "suggested_fix": "Leerlingtekst -a: houd de lijst open, bv. 'bij een geldstroom, zoals lonen, belastingen, besparingen of export, aangeven van welke sector naar welke sector die loopt'."
+    },
+    {
+      "group_id": "H1.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H1.3-01",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.3-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.3-03",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.4-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "H1.4-01-a",
+          "reason": "Expert: 'zoals de export of import …, ontvangen of betaalde rente, dividend of lonen, of een inkomensoverdracht zoals ontwikkelingshulp' (open lijst); leerling zet de lijst tussen haakjes zonder 'zoals' (gesloten) en laat 'ontvangen of betaalde' weg."
+        }
+      ],
+      "suggested_fix": "Leerlingtekst -a: 'bij een transactie met het buitenland, zoals export of import, ontvangen of betaalde rente of dividend, of ontwikkelingshulp, aangeven …'; desnoods splitsen om onder de woordgrens te blijven."
+    },
+    {
+      "group_id": "H1.5-01",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.5-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H1.6-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "H1.6-01-a",
+          "reason": "'Legt uit dát de som … een indicatie is van de welvaart' herhaalt de eindtermzin; er wordt geen redenering gevraagd, dus reproductie (onthouden), geen begrijpen."
+        },
+        {
+          "rule": "J6",
+          "criterion_id": "H1.6-01-c",
+          "reason": "Expert: 'zoals doordat externe effecten, de verdeling van het surplus … en zaken zonder marktprijs' (open lijst van redenen); leerling: 'doordat externe effecten, de verdeling van het surplus en zaken zonder marktprijs' — 'zoals' weg, lijst gesloten; ook 'over consumenten en producenten' weg."
+        }
+      ],
+      "suggested_fix": "-a: vraag waaróm de som een welvaartsindicatie is (wat consumenten- en producentensurplus elk meten), of zet het op onthouden met 'omschrijven'; -c leerling: houd 'bijvoorbeeld doordat' en 'over consumenten en producenten'."
+    },
+    {
+      "group_id": "H2.1-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "H2.1-01-a",
+          "reason": "'Legt uit dat structurele groei de ontwikkeling van de aanbodzijde van de economie is: …' herhaalt de apposite uit de eindterm plus een definitie: reproductie (onthouden), geen begrijpen."
+        }
+      ],
+      "suggested_fix": "Herschrijf -a naar een verklaring (bv. waarom meer of betere productiefactoren de productiecapaciteit en dus de structurele groei vergroten) of label het als onthouden met 'omschrijven'."
+    },
+    {
+      "group_id": "H2.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.1-03",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "H2.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.2-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.3-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "H2.3-01-a",
+          "reason": "Expert: 'zoals door lagere loonkosten per product of een hogere kwaliteit van producten' (open); leerling: 'door lagere loonkosten per product of hogere kwaliteit' — 'zoals' weg, de twee oorzaken worden de enige."
+        }
+      ],
+      "suggested_fix": "Leerlingtekst -a: 'bijvoorbeeld door lagere loonkosten per product of hogere kwaliteit'."
+    },
+    {
+      "group_id": "H2.4-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "H2.4-01-b",
+          "reason": "Expert: 'infrastructuur, zoals wegen, havens en digitale netwerken' (open); leerling: 'infrastructuur (wegen, havens, digitale netwerken)' — gesloten lijst."
+        }
+      ],
+      "suggested_fix": "Leerlingtekst -b: 'infrastructuur, zoals wegen, havens en digitale netwerken'."
+    },
+    {
+      "group_id": "H2.5-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.5-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J2",
+          "criterion_id": "H2.5-02-a",
+          "reason": "'Legt uit dat er sprake is van dumping wanneer … onder de kostprijs of onder de prijs in het eigen land' is de definitie van dumping: reproductie (onthouden), geen begrijpen."
+        },
+        {
+          "rule": "J6",
+          "criterion_id": "H2.5-02-b",
+          "reason": "Expert: 'zoals doordat binnenlandse producenten uit de markt worden gedrukt, waarna …' (één voorbeeldredenering); leerling: dubbele punt ': binnenlandse producenten worden verdrongen, …' — de voorbeeldketen wordt de enige reden (bekend patroon 'zoals' → dubbele punt)."
+        }
+      ],
+      "suggested_fix": "-a: label als onthouden met 'omschrijven' (of vraag waarom verkopen onder de kostprijs tijdelijk kan lonen); -b leerling: 'bijvoorbeeld doordat binnenlandse producenten worden verdrongen, waarna …'."
+    },
+    {
+      "group_id": "H2.5-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H2.6-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.1-01",
+      "verdict": "reject",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "H3.1-01-b",
+          "reason": "Expert: '(zoals een hoger tarief in de hoogste schijf, één vast tarief voor alle inkomens of een vaste heffingskorting voor iedereen)' (open) en 'tussen individuen of groepen'; leerling: haakjeslijst zonder 'zoals' (gesloten) en 'tussen individuen of groepen' weg."
+        },
+        {
+          "rule": "J8",
+          "criterion_id": "H3.1-01-c",
+          "reason": "'door de verhouding of het verschil tussen de netto inkomens te vergelijken met die tussen de bruto inkomens' (leerling: alleen 'verschillen'): bij een proportioneel tarief worden absolute verschillen kleiner terwijl de verhouding gelijk blijft, dus de twee maatstaven geven tegengestelde uitkomsten. Nivelleren gaat in het CE om relatieve inkomensverschillen; 'of het verschil' maakt het criterium economisch onjuist."
+        }
+      ],
+      "suggested_fix": "-c: bepaal nivelleren/denivelleren met de verhouding (of het netto inkomen als percentage van het bruto inkomen) en schrap 'of het verschil', ook in de leerlingtekst ('relatieve verschillen'); -b leerling: houd 'zoals' en 'tussen individuen of groepen'. Zie voorgestelde beslissing nivelleren-relatief."
+    },
+    {
+      "group_id": "H3.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H3.4-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "H3.4-01-a",
+          "reason": "Expert: 'hogere inkomensgroepen bij een stijgend tarief een groter deel van hun inkomen afdragen'; leerling: 'hogere inkomens bij een stijgend tarief meer afdragen' — relatief wordt absoluut; meer afdragen geldt ook bij een proportioneel tarief en verklaart dan geen herverdeling. Ook 'tussen inkomensgroepen' weg."
+        }
+      ],
+      "suggested_fix": "Leerlingtekst -a: 'een groter deel van hun inkomen afdragen' terugzetten."
+    },
+    {
+      "group_id": "H3.4-02",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J6",
+          "criterion_id": "H3.4-02-b",
+          "reason": "Expert: '(zoals een hogere sociale uitkering, een toeslag die lager wordt naarmate het inkomen stijgt, of een subsidie die vooral hogere inkomensgroepen gebruiken)' (open); leerling: haakjeslijst zonder 'zoals' — gesloten lijst van maatregelen."
+        }
+      ],
+      "suggested_fix": "Leerlingtekst -b: 'een maatregel, zoals een hogere uitkering, een toeslag die daalt als het inkomen stijgt of een subsidie die vooral hogere inkomens gebruiken, …'."
+    },
+    {
+      "group_id": "H3.5-01",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": "H3.5-01-d",
+          "reason": "Leerlingtekst verwijst naar 'verklaring uit -a, -b of -c': curriculumverwijzing die een leerling niet zelfstandig kan lezen als het criterium los getoond wordt; ook 'bbp' niet voluit (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Vervang in de leerlingtekst van -d 'uit -a, -b of -c' door 'welke van de verklaringen hierboven (prikkel om te werken of investeren, minder onderwijs voor lage inkomens, meer herverdeling) past'; schrijf bbp bij eerste gebruik voluit."
+    },
+    {
+      "group_id": "H4.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H4.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H4.2-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H4.2-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H4.2-03",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "H4.2-04",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'CAO' zonder het bij eerste gebruik voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in het leerlingdoel 'collectieve arbeidsovereenkomst (CAO)', daarna 'CAO'."
+    },
+    {
+      "group_id": "I1.1-01",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "I1.1-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "I1.1-03",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "I1.2-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        },
+        {
+          "rule": "J6",
+          "criterion_id": "I1.2-01-c",
+          "reason": "Expert: 'conjunctuurindicatoren per periode (zoals de groei van het bbp, …, de werkloosheid en de inflatie)' (open); leerling: haakjeslijst zonder 'zoals' — gesloten, waardoor export en werkgelegenheid (ook 'genoemde conjunctuurindicatoren' uit I1.1) buiten de lijst vallen."
+        }
+      ],
+      "suggested_fix": "Leerlingtekst -c: 'uit een reeks conjunctuurindicatoren, zoals bbp-groei, werkloosheid en inflatie, bepalen …'; overweeg in de experttekst export en werkgelegenheid toe te voegen zodat de lijst de indicatoren van I1.1 volgt; schrijf bbp bij eerste gebruik voluit."
+    },
+    {
+      "group_id": "I1.2-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "I1.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I1.3-02",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in de eerste leerlingzin van de groep 'bruto binnenlands product (bbp)', daarna 'bbp'."
+    },
+    {
+      "group_id": "I2.1-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I2.1-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I2.2-01",
+      "verdict": "revise",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": null,
+          "reason": "Leerlingtekst gebruikt 'bbp' zonder het bij eerste gebruik in de groep voluit te schrijven (economie-hav-010)."
+        },
+        {
+          "rule": "J2",
+          "criterion_id": "I2.2-01-a",
+          "reason": "'Legt uit dat anticyclisch begrotingsbeleid tegen de conjunctuur in werkt: bij laagconjunctuur stimulerend beleid (hogere uitgaven en/of lagere belastingen) …' is vrijwel letterlijk de eindtermtekst: reproductie (onthouden), geen begrijpen."
+        }
+      ],
+      "suggested_fix": "-a: vraag waaróm stimuleren bij laagconjunctuur en afremmen bij hoogconjunctuur de schommeling dempt (bestedingen t.o.v. productiecapaciteit), of label als onthouden met 'omschrijven'; schrijf bbp in de leerlingtekst bij eerste gebruik voluit."
+    },
+    {
+      "group_id": "I2.3-01",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I2.3-02",
+      "verdict": "pass",
+      "issues": [],
+      "suggested_fix": null
+    },
+    {
+      "group_id": "I2.4-01",
+      "verdict": "pass",
+      "issues": [
+        {
+          "rule": "J7",
+          "criterion_id": "I2.4-01-c",
+          "reason": "Leerlingtekst gebruikt 'ECB' zonder voluit te schrijven (economie-hav-010)."
+        }
+      ],
+      "suggested_fix": "Schrijf in -c 'de Europese Centrale Bank (ECB)'."
+    }
+  ],
+  "unit_findings": [
+    {
+      "unit_id": "D8.5",
+      "finding": "Uitzondering economie-hav-004 (zuiver institutionele eindterm): groep D8.5-01 heeft geen toepassen-criterium, doelniveau begrijpen. Voor de twijfellijst."
+    },
+    {
+      "unit_id": "D8.2",
+      "finding": "Bullet 3 'wanneer producten niet ... worden geproduceerd' (het geval dat de markt een goed helemaal niet aanbiedt) heeft binnen D8.2 geen criterium; de drie groepen dekken alleen te veel/te weinig productie. Het 'niet' komt alleen in D8.3-01-c (collectieve goederen) voor. Voor de twijfellijst: toewijzen aan D8.2-01 of bewust aan D8.3 laten."
+    },
+    {
+      "unit_id": "D8.1",
+      "finding": "Dubbele prestatie tussen units: D8.1-02-c en D4.1-02-c bepalen allebei met marktaandelen welke aanbieder de meeste marktmacht heeft (economie-hav-008: één eigenaar, D4.1)."
+    },
+    {
+      "unit_id": "D6.5",
+      "finding": "Beide groepen halen de ondergrens toepassen (economie-hav-004) alleen via 'voorspellen' vanuit een gegeven soort goed, wat de effectieve tabel als begrijpen telt; zie voorgesteld besluit over voorspellen bij verbale eindtermen. Raakt ook D6.4-01-c."
+    },
+    {
+      "unit_id": "E2.4",
+      "finding": "Ondergrens toepassen (economie-hav-004) wordt in E2.4-01-c gehaald met een rekensom (totaal en aandeel per soort uit een begroting) die vooral de indeling herhaalt. Het verdict is pass, maar E2.4 staat in economie-hav-004 als mogelijk feitelijke eindterm: zet de eenheid op de twijfellijst."
+    },
+    {
+      "unit_id": "E2.5",
+      "finding": "Net als bij E2.4: E2.5-01-c (totaal en aandeel per soort ontvangsten) is een rekenkundige ondergrens bij een eindterm die economie-hav-004 als mogelijk feitelijk noemt; E2.5-02-c (prijs inclusief btw) raakt de 'betekenis voor de economische ontwikkeling' maar zijdelings. Zet de eenheid op de twijfellijst."
+    },
+    {
+      "unit_id": "F1.7",
+      "finding": "F1.7-02 (keuzes en uitkomst bepalen door terug te redeneren) gaat verder dan de letterlijke eindterm, die alleen de basiselementen in een spelboom noemt. De groep is te verdedigen als ondergrens toepassen en als voorwaarde voor F1.8, F2.4 en F3.4, maar de docent moet het bevestigen (twijfellijst)."
+    },
+    {
+      "unit_id": "F1.6",
+      "finding": "F1.6-01 kiest voor terugredeneren ('één keer herhalen verandert de keuzes niet'). Dat klopt bij complete informatie en een bekend einde, maar de eindterm spreekt van 'mogelijke uitkomst' en lesmethoden laten herhalen vaak samenwerking mogelijk maken (dreigen met straf in ronde 2). Er is een beslissing voorgesteld (proposed_decisions: herhaald-spel-eenmaal)."
+    },
+    {
+      "unit_id": "G1.3",
+      "finding": "G1.3-01 omschrijft solidariteit bij verzekeren alleen als risicosolidariteit (lage risico's betalen mee voor hoge). Inkomenssolidariteit (premie of bijdrage naar inkomen, zoals bij de zorgverzekering) komt in geen enkele groep voor. Er is een beslissing voorgesteld (proposed_decisions: solidariteit-soorten-verzekeren)."
+    },
+    {
+      "unit_id": "E3.1",
+      "finding": "E3 heeft geen eigen aanhef (ingest). Het plafond toepassen is aangehouden via economie-hav-002; de groepen volgen dat. Ter informatie, geen gebrek."
+    },
+    {
+      "unit_id": "H1.5",
+      "finding": "H1.5-02 (Human Development Index, World Happiness Index) heeft geen toepassen-criterium: zuiver feitelijke maatstaven, conform economie-hav-004 op de twijfellijst (geen fout)."
+    },
+    {
+      "unit_id": "H1.2",
+      "finding": "Drukfout 'saldo va van de betalingsbalans' (economie-hav-011): citaat letterlijk, criteria correct; melding voor het dekkingsrapport. Kernbegrip 'saldo van de betalingsbalans' kan daardoor niet in concepts (alleen 'betalingsbalans')."
+    },
+    {
+      "unit_id": "H1.6",
+      "finding": "Gedrukt 'producenten surplus'; criteria schrijven 'producentensurplus' (economie-hav-011), maar het kernbegrip ontbreekt in concepts omdat source.concept_corrections leeg is. Voorstel ingest: concept_correction 'producenten surplus' -> 'producentensurplus'; melding dekkingsrapport."
+    },
+    {
+      "unit_id": "H2.1",
+      "finding": "Gedrukt 'processinnovatie' is een kennelijke drukfout (niet in de lijst van economie-hav-011, wel in de geest ervan); criteria schrijven 'procesinnovatie', kernbegrip ontbreekt in concepts. Voorstel ingest: concept_correction 'processinnovatie' -> 'procesinnovatie'; melding dekkingsrapport."
+    },
+    {
+      "unit_id": "H4.2",
+      "finding": "H4.2-04-c is dezelfde berekening als H2.3-01-b (procentuele verandering loonkosten per product uit loon per werknemer en arbeidsproductiviteit); economie-hav-008 vraagt één eigenaar. Overweeg H4.2-04-c te vervangen door een toepassing op werkloosheid (bv. bepalen uit gegevens of stijgende loonkosten per product samengaan met dalende werkgelegenheid) of H2.3-01-b als eigenaar te noemen."
+    },
+    {
+      "unit_id": "H3.4",
+      "finding": "H3.4-01-a overlapt sterk met H3.1-01-b (stijgend tarief / vaste heffingskorting maakt inkomensverschillen kleiner); de eindtermen overlappen zelf. Economie-hav-008: H3.1 is eigenaar van nivelleren; houd in H3.4-01 de nadruk op de instrumenten en de Lorenzcurve, of formuleer H3.1-01-b als opstap naar H3.4."
+    }
+  ],
+  "proposed_decisions": [
+    {
+      "key": "voorspellen-verbale-eindtermen",
+      "question": "Telt 'voorspellen' in een context bij eindtermen met '(alleen verbaal ...)' als toepassen, of als begrijpen zoals bijlage 3 'voorspellen (op basis van een gegeven verband)' zegt?",
+      "context": "Bij D6.4 en D6.5 (alleen verbaal, niet rekenkundig en niet grafisch) is de enige toepassen-route een voorspelling: 'de vraag naar een normaal/inferieur/luxegoed stijgt/daalt of verandert sterker/minder sterk dan het inkomen'. Bijlage 3 (economie-hav-001) zet 'voorspellen (op basis van een gegeven verband)' op begrijpen; economie-hav-006 noemt toepassen 'een aangeleerde redenering uitvoeren in een nieuwe context'; economie-hav-004 eist een ondergrens toepassen. Zonder besluit hebben D6.5-01 en D6.5-02 geen echte toepassen-prestatie.",
+      "options": [
+        "Begrijpen (bijlage 3); bij strikt verbale eindtermen mag de groep dan op begrijpen blijven als uitzondering op economie-hav-004 (twijfellijst)",
+        "Toepassen, als de voorspelling in een nieuwe context met een beschreven situatie gebeurt (economie-hav-006 gaat voor)",
+        "Begrijpen; de generator moet een toepassen-criterium maken met gegeven (beschreven) gegevens, bv. uit beschreven inkomens- en vraagontwikkelingen de soort goed en het gevolg bepalen"
+      ],
+      "proposed": "Begrijpen; de generator moet een toepassen-criterium maken met gegeven (beschreven) gegevens, bv. uit beschreven inkomens- en vraagontwikkelingen de soort goed en het gevolg bepalen",
+      "impact": "medium",
+      "applies_to": [
+        "planner",
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "D6.4",
+        "D6.5"
+      ]
+    },
+    {
+      "key": "definitie-met-uitleggen-niveau",
+      "question": "Telt een criterium dat alleen een definitie weergeeft maar het werkwoord 'uitleggen' of 'beschrijven' gebruikt als onthouden (wat er gevraagd wordt) of als begrijpen (het werkwoord in bijlage 3)?",
+      "context": "economie-hav-001 laat bijlage 3 het niveau van een werkwoord bepalen ('uitleggen' = begrijpen), terwijl de beoordelingsregel J2 naar de prestatie kijkt ('uitleggen' dat een definitie reproduceert is onthouden). De generator is niet consequent: D7.10-01-a (producentensurplus) staat als omschrijven/onthouden, het spiegelcriterium D6.6-01-a (consumentensurplus) als uitleggen/begrijpen; ook D4.2-01-b (duopolie = oligopolie met twee aanbieders), D5.1-03-a en D8.3-01-a zijn definities onder 'uitleggen'. Dit raakt alleen opstapcriteria, niet het doelniveau, maar wel het Bloomprofiel in de export.",
+      "options": [
+        "Onthouden: een definitie weergeven telt als onthouden, welk werkwoord er ook staat; de generator gebruikt dan 'omschrijven'",
+        "Begrijpen: het werkwoord uit bijlage 3 beslist, ook bij een definitie",
+        "Onthouden voor een losse definitie; begrijpen zodra er een reden of gevolg bij staat ('doordat', 'zodat', 'waardoor')"
+      ],
+      "proposed": "Onthouden voor een losse definitie; begrijpen zodra er een reden of gevolg bij staat ('doordat', 'zodat', 'waardoor')",
+      "impact": "low",
+      "applies_to": [
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "*"
+      ]
+    },
+    {
+      "key": "herhaald-spel-eenmaal",
+      "question": "Welke uitkomst geldt bij F1.6 voor een gevangenendilemma dat één keer herhaald wordt: verandert de herhaling niets (terugredeneren vanaf de laatste ronde), of kan herhaling tot samenwerking in de eerste ronde leiden (vertrouwen of dreigen met straf)?",
+      "context": "F1.6: 'De invloed bepalen van het één keer herhalen van een simultaan spel op de keuzes en mogelijke uitkomst, indien er sprake is van een gevangenendilemma.' De generator koos (planfocus) voor terugredeneren: in de laatste ronde kiest ieder zijn dominante strategie, dus ook in de eerste. Dat is speltheoretisch juist bij complete informatie en een bekend einde. Het woord 'mogelijke' en de manier waarop lesmethoden het herhaalde spel behandelen, laten ook de lezing 'herhaling kan samenwerken opleveren' toe. Bepaalt hoe F1.6-01-b en -c en latere toetsvragen en koppelingen worden beoordeeld.",
+      "options": [
+        "Terugredeneren: één keer herhalen verandert keuzes en uitkomst niet (huidige groep)",
+        "Herhaling kan samenwerking in ronde 1 opleveren (dreiging of vertrouwen); criteria laten beide uitkomsten bepalen afhankelijk van de gegeven situatie",
+        "Beide: eerst terugredeneren als standaard, daarna uitleggen waarom spelers in de praktijk soms toch samenwerken"
+      ],
+      "proposed": "Terugredeneren: één keer herhalen verandert keuzes en uitkomst niet (huidige groep)",
+      "impact": "medium",
+      "applies_to": [
+        "planner",
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "F1.6"
+      ]
+    },
+    {
+      "key": "solidariteit-soorten-verzekeren",
+      "question": "Valt onder 'solidariteit bij verzekeren' (G1.3) alleen risicosolidariteit (gelijke premie bij ongelijke risico's), of ook inkomenssolidariteit (premie of bijdrage naar inkomen)?",
+      "context": "G1.3: 'Solidariteit bij verzekeren en op welke wijze er sprake is van solidariteit die risico's kan verkleinen.' G1.3-01 omschrijft solidariteit als 'deelnemers met een laag risico betalen via een gelijke premie mee aan de schade van deelnemers met een hoog risico'. Inkomenssolidariteit, bijvoorbeeld de inkomensafhankelijke bijdrage zorgverzekering, komt in geen enkele groep voor. De verplichte contexten (bijlage 2) noemen sociale zekerheid.",
+      "options": [
+        "Alleen risicosolidariteit (huidige groepen)",
+        "Risico- en inkomenssolidariteit: G1.3-01 krijgt een criterium over inkomenssolidariteit"
+      ],
+      "proposed": "Alleen risicosolidariteit (huidige groepen)",
+      "impact": "low",
+      "applies_to": [
+        "planner",
+        "generator",
+        "verifier"
+      ],
+      "affects_units": [
+        "G1.3",
+        "G2.2"
+      ]
+    },
+    {
+      "key": "nivelleren-relatief-of-absoluut",
+      "question": "Meten we nivelleren en denivelleren aan relatieve inkomensverschillen (verhouding, netto als percentage van bruto) of ook aan absolute verschillen in euro's?",
+      "context": "H3.1-01-c laat de leerling vergelijken via 'de verhouding of het verschil'; bij een proportioneel tarief worden absolute verschillen kleiner terwijl de verhouding gelijk blijft, dus de maatstaven spreken elkaar tegen. Ook H3.4 (vorm van de Lorenzcurve, die relatief is) en I2.1 hangen ervan af.",
+      "options": [
+        "Alleen relatief: nivelleren = de verhouding tussen hoge en lage netto inkomens wordt kleiner (proportioneel tarief is neutraal)",
+        "Relatief als standaard, absolute verschillen alleen als de context er expliciet om vraagt",
+        "Beide toegestaan, de leerling vermeldt welke maatstaf hij gebruikt"
+      ],
+      "proposed": "Alleen relatief: nivelleren = de verhouding tussen hoge en lage netto inkomens wordt kleiner (proportioneel tarief is neutraal)",
+      "impact": "medium",
+      "applies_to": [
+        "generator",
+        "student-language",
+        "verifier"
+      ],
+      "affects_units": [
+        "H3.1",
+        "H3.2",
+        "H3.4",
+        "I2.1"
+      ]
+    },
+    {
+      "key": "afkorting-voluit-per-groep",
+      "question": "Geldt \"afkortingen bij eerste gebruik voluit\" (economie-hav-010) per leerdoelgroep, per criterium (zoals de app ze los toont) of één keer per hoofdstuk?",
+      "context": "In domein H en I schrijven 15 groepen 'bbp' zonder het in de groep voluit te schrijven; H1.1-01 doet het wel. Per criterium voluit maakt formulecriteria nog langer (L3).",
+      "options": [
+        "Per groep: eerste leerlingzin van de groep voluit",
+        "Per criterium: elke leerlingzin die de afkorting gebruikt voluit",
+        "Eén keer per subdomein; bekende afkortingen (bbp) nooit voluit"
+      ],
+      "proposed": "Per groep: eerste leerlingzin van de groep voluit",
+      "impact": "low",
+      "applies_to": [
+        "student-language",
+        "verifier"
+      ],
+      "affects_units": null
+    }
+  ]
+}
