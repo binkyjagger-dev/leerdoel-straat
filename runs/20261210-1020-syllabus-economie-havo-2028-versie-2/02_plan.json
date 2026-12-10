@@ -1,0 +1,1351 @@
+{
+ "units": [
+  {
+   "unit_id": "D1.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Beweging langs de collectieve vraaglijn: een prijsverandering leidt tot een verandering van de gevraagde hoeveelheid (aflezen in grafiek of tabel, berekenen met een gegeven vraaglijn)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme. Geen beperking in de eindterm, dus rekenen mag waar het natuurlijk is (economie-hav-005)."
+  },
+  {
+   "unit_id": "D1.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Verschuiving van de collectieve vraaglijn door een verandering in inkomen, behoeften, prijzen van andere producten of het aantal vragers: richting van de verschuiving bepalen (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005); de redenering substitutie/complementariteit zelf hoort bij D6.2"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme (verschuiving) met vier oorzaken; prijzen van andere producten alleen als oorzaak, eigenaar is D6.2 (economie-hav-008)."
+  },
+  {
+   "unit_id": "D2.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Beweging langs de collectieve aanbodlijn: een prijsverandering leidt tot een verandering van de aangeboden hoeveelheid (aflezen in grafiek of tabel, berekenen met een gegeven aanbodlijn)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme, spiegel van D1.1; geen beperking, rekenen mag."
+  },
+  {
+   "unit_id": "D2.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Verschuiving van de collectieve aanbodlijn door een verandering van prijzen van productiefactoren, technologische ontwikkeling, natuurlijke omstandigheden of het aantal aanbieders: richting bepalen (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme met vier oorzaken; beperking verbaal/grafisch."
+  },
+  {
+   "unit_id": "D3.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Rekenen met het marktmodel Qv = aP + b en Qa = cP + d: evenwichtsprijs en evenwichtshoeveelheid berekenen uit Qv = Qa, ook na een gegeven wijziging van een constante"
+    },
+    {
+     "slot": 2,
+     "focus": "Met het marktmodel bij een gegeven prijs buiten het evenwicht Qv en Qa berekenen en het verschil als vraagoverschot (tekort) of aanbodoverschot benoemen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Rekenvaardigheid met het model; twee bewerkingen (evenwicht bepalen, hoeveelheden bij een niet-evenwichtsprijs). Alle modelberekeningen horen hier, D3.2/D3.3 redeneren verbaal/grafisch (economie-hav-008)."
+  },
+  {
+   "unit_id": "D3.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Prijsvorming via het marktmechanisme bij volledige mededinging (volkomen concurrentie): bij een tekort stijgt en bij een overschot daalt de prijs tot het evenwicht (verbaal en grafisch; berekeningen met het model horen bij D3.1)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme; rekenwerk ligt bij D3.1 om overlap te voorkomen."
+  },
+  {
+   "unit_id": "D3.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Nieuw marktevenwicht als alleen de collectieve vraag of alleen het collectieve aanbod verandert: richting van prijs en hoeveelheid bepalen (verbaal en grafisch)"
+    },
+    {
+     "slot": 2,
+     "focus": "Nieuw marktevenwicht als collectieve vraag en collectief aanbod tegelijk veranderen: bepalen welke richting vaststaat en welke afhangt van de grootte van de verschuivingen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'en/of' bundelt twee situaties met een verschillende redenering; herberekening met vergelijkingen ligt bij D3.1."
+  },
+  {
+   "unit_id": "D4.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Marktkenmerken aantal vragers, aantal aanbieders, homogeen of heterogeen goed, toetredingsbarrières en transparantie herkennen in een beschreven markt"
+    },
+    {
+     "slot": 2,
+     "focus": "Marktaandeel berekenen uit gegeven afzet- of omzetcijfers en daarmee de marktmacht van aanbieders bepalen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Begrippenlijst (economie-hav-004: geen zuiver feitelijke eindterm, ondergrens toepassen via marktaandeel). Indelen in marktvormen hoort bij D4.2."
+  },
+  {
+   "unit_id": "D4.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Een markt aan de hand van marktkenmerken indelen als volledige mededinging (volkomen concurrentie) of als vorm van onvolledige mededinging (onvolkomen concurrentie): monopolistische concurrentie, oligopolie, duopolie, monopolie"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén vaardigheid (indelen, bijlage 3: begrijpen); plafond toepassen via indelen van een markt op basis van gegeven gegevens (economie-hav-002/004)."
+  },
+  {
+   "unit_id": "D4.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Bepalen of een producent hoeveelheidsaanpasser (prijsnemer) of (beperkt) prijszetter is, op grond van de marktvorm en marktkenmerken in een context"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén onderscheid, toegepast op een context."
+  },
+  {
+   "unit_id": "D5.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Opbrengstbegrippen afzet (q en Q), omzet / totale opbrengsten (TO), verkoopprijs (P) / gemiddelde opbrengst (GO) en marginale opbrengst (MO) berekenen uit gegeven gegevens"
+    },
+    {
+     "slot": 2,
+     "focus": "Kostenbegrippen (gemiddelde) constante kosten (GCK/CK), (gemiddelde) variabele kosten (GVK/VK), (gemiddelde) totale kosten (GTK/TK) en marginale kosten (MK) berekenen uit gegeven gegevens"
+    },
+    {
+     "slot": 3,
+     "focus": "Variabele kosten in een tabel of beschrijving indelen als proportioneel, progressief of degressief (het verloop van MK daarbij hoort bij D5.2)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Begrippenlijst zonder beperking: rekenen met opbrengsten en met kosten zijn twee vaardigheden, het kostenverloop een derde begrip; MK-verloop is eigendom van D5.2."
+  },
+  {
+   "unit_id": "D5.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Verloop van de marginale kosten bepalen (constant, stijgend, dalend) bij proportioneel, progressief of degressief variabele kosten, uit een tabel of grafiek"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén verband, toe te passen op gegevens."
+  },
+  {
+   "unit_id": "D6.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Betalingsbereidheid: uit gegeven betalingsbereidheden van consumenten bepalen hoeveel er bij een gegeven prijs gevraagd wordt (consumentensurplus hoort bij D6.6)"
+    },
+    {
+     "slot": 2,
+     "focus": "Begrippen prijselasticiteit van de vraag, inkomenselasticiteit van de vraag, complementaire goederen en substitutiegoederen herkennen in een context (alleen opstap: de redeneringen zijn eigendom van D6.2 tot en met D6.5)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Begrippenlijst; de begrippen hebben elk een specifiekere eigenaar (economie-hav-008), dus slot 2 is opstap en slot 1 neemt betalingsbereidheid als eigen begrip."
+  },
+  {
+   "unit_id": "D6.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Met substitueerbaarheid en complementariteit bepalen hoe een prijsverandering van het ene product de vraag naar het andere product verandert (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme; beperking verbaal/grafisch."
+  },
+  {
+   "unit_id": "D6.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Prijselasticiteit van de vraag (segmentelasticiteit) berekenen uit procentuele prijs- en hoeveelheidsveranderingen, en met een gegeven elasticiteit de procentuele vraagverandering berekenen"
+    },
+    {
+     "slot": 2,
+     "focus": "Aan de hand van de prijselasticiteit bepalen of de vraag elastisch of inelastisch is en wat dat zegt over de mate van de vraagverandering ten opzichte van de prijsverandering"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Geen beperking: rekenen en het interpreteren van de waarde zijn twee vaardigheden binnen één verband."
+  },
+  {
+   "unit_id": "D6.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Verband tussen de mate van inkomensverandering, de mate van vraagverandering en de inkomenselasticiteit: richting en relatieve grootte van de vraagverandering bepalen (alleen verbaal: niet rekenkundig en niet grafisch; economie-hav-005); de indeling normaal/inferieur/primair/luxe hoort bij D6.5"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén verband; strenge beperking verbaal (economie-hav-005)."
+  },
+  {
+   "unit_id": "D6.5",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Onderscheid tussen normale goederen (Ey > 0) en inferieure goederen (Ey < 0) en de gevolgen van een inkomensverandering voor de vraag ernaar (alleen verbaal: niet rekenkundig en niet grafisch; economie-hav-005)"
+    },
+    {
+     "slot": 2,
+     "focus": "Onderscheid tussen noodzakelijke/primaire goederen (0 < Ey < 1) en luxegoederen (Ey > 1) als soorten normale goederen en de gevolgen van een inkomensverandering voor de vraag ernaar (alleen verbaal: niet rekenkundig en niet grafisch; economie-hav-005)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Twee onderscheiden ('en tussen'); indeling volgens economie-hav-007. Toepassen via voorspellen in een context, gegeven Ey-waarden aflezen mag."
+  },
+  {
+   "unit_id": "D6.6",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Verandering van het consumentensurplus door een verandering in betalingsbereidheid en/of marktprijs bepalen (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eigenaar van het consumentensurplus (economie-hav-008: D8.6 gebruikt het alleen in de som)."
+  },
+  {
+   "unit_id": "D7.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Resultaat (winst of verlies) berekenen als totale opbrengsten minus totale kosten en bepalen of een producent kostendekkend produceert"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Begrippenlijst met één samenhangend begrip (resultaat, kostendekkend); rekenbaar, dus ondergrens toepassen."
+  },
+  {
+   "unit_id": "D7.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Gedrag van een producent verbinden met zijn doelstelling: (maximale) winst, (maximale) opbrengst, marktaandeel, kostendekking/break-even of continuïteit herkennen en de gevolgen voor zijn keuzes bepalen (verbaal; de keuze van prijs en afzet in grafiek of tabel hoort bij D7.3/D7.4)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén begrip (doelstelling stuurt gedrag); het bepalen van prijs en afzet is eigendom van D7.3/D7.4."
+  },
+  {
+   "unit_id": "D7.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Integrale benadering: in een grafiek of tabel met TK en TO de prijs en afzet aflezen die horen bij maximale winst, maximale omzet of break-even, bij volledige mededinging en bij monopolie (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén procedure (integrale benadering) voor verschillende doelstellingen en twee marktvormen."
+  },
+  {
+   "unit_id": "D7.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Marginale benadering bij winstmaximalisatie: in een grafiek of tabel met MK, GTK, MO en GO prijs en afzet aflezen via MO = MK, bij volledige mededinging en bij monopolie (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005)"
+    },
+    {
+     "slot": 2,
+     "focus": "Marginale benadering bij andere doelstellingen: prijs en afzet aflezen bij maximale omzet (MO = 0) en bij break-even/kostendekking (GO = GTK), bij volledige mededinging en bij monopolie (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Winstmaximalisatie (MO = MK) en de overige doelstellingen vragen verschillende aflees-regels; beperking verbaal/grafisch."
+  },
+  {
+   "unit_id": "D7.5",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Prijsdiscriminatie door een monopolist: voorwaarden (scheidbare groepen, geen doorverkoop) en hoe verschillende prijzen per groep bijdragen aan zijn doelstelling (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005); het afromen van consumentensurplus hoort bij D7.6"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme; afromen van surplus is aparte eindterm D7.6."
+  },
+  {
+   "unit_id": "D7.6",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Hoe een monopolist met prijsdiscriminatie een deel van het consumentensurplus afroomt, aangewezen in een grafiek (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme; surplusbegrip zelf bij D6.6."
+  },
+  {
+   "unit_id": "D7.7",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Hoe een producent bij monopolistische concurrentie met productdifferentiatie zijn doelstelling dichterbij brengt (minder vervangbaar product, ruimte voor hogere prijs) (alleen verbaal: niet rekenkundig en niet grafisch; economie-hav-005)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme; strenge beperking verbaal."
+  },
+  {
+   "unit_id": "D7.8",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Handelen van een producent in een duopolie gegeven zijn doelstelling: rekening houden met de reactie van de andere aanbieder bij de keuze van prijs of afzet (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005); het oplossen van een opbrengstenmatrix of spelboom is eigendom van F1"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Duopolie verwijst naar F1; volgens economie-hav-008 blijft het spel-rekenwerk bij F1 en hooguit één opstap hier."
+  },
+  {
+   "unit_id": "D7.9",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Toetredingsbeslissing op basis van de break-even-afzet: de break-even-afzet berekenen (CK gedeeld door P minus GVK) en vergelijken met de verwachte afzet"
+    },
+    {
+     "slot": 2,
+     "focus": "Toetredingsbeslissing op basis van (maximale) winst: bepalen of de verwachte winst op een nieuwe markt toetreding rechtvaardigt"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Twee overwegingen ('of'); geen beperking, dus rekenen mag."
+  },
+  {
+   "unit_id": "D7.10",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Verandering van het producentensurplus door een verandering in de minimale prijs waartegen men wil aanbieden en/of de marktprijs bepalen (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eigenaar van het producentensurplus (economie-hav-008); drukfout 'producenten surplus' correct schrijven (economie-hav-011)."
+  },
+  {
+   "unit_id": "D8.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Positieve en negatieve externe effecten herkennen in een context: wie het effect ondervindt en dat het niet in de marktprijs zit (eigenaar van het begrip; gevolgen voor productie en prijs horen bij D8.2)"
+    },
+    {
+     "slot": 2,
+     "focus": "Onvolledige mededinging (onvolkomen concurrentie) en marktmacht herkennen als bron van marktfalen in een context (opstap: marktaandeel en marktvormen zijn eigendom van D4.1/D4.2, misbruik van marktmacht van D8.2)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Begrippenlijst met twee begrippen; economie-hav-008: D8.1 bezit het begrip extern effect, D8.2 de marktfalen-situaties, F3.1 het gevangenendilemma, H1.3 de bbp-beperking. Drukfout 'markt falen' correct (economie-hav-011)."
+  },
+  {
+   "unit_id": "D8.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Marktfalen door externe effecten: bepalen dat er meer of minder geproduceerd wordt en de marktprijs hoger of lager is dan maatschappelijk gewenst"
+    },
+    {
+     "slot": 2,
+     "focus": "Marktfalen doordat bij productie en/of consumptie geen of onvoldoende rekening wordt gehouden met de welvaart van toekomstige generaties"
+    },
+    {
+     "slot": 3,
+     "focus": "Marktfalen door misbruik van marktmacht (marktmacht correct gespeld, economie-hav-011): te hoge prijs en te kleine hoeveelheid ten opzichte van maatschappelijk gewenst"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Vijf opsommingstekens, drie situaties: bullets 1, 3 en 4 beschrijven samen de externe-effecten-situatie, bullet 2 en 5 zijn eigen situaties."
+  },
+  {
+   "unit_id": "D8.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Collectieve goederen (niet-uitsluitbaar, niet-rivaliserend) herkennen en verklaren waarom de overheid de productie zelf organiseert (meeliftersprobleem als opstap; F2.2 bezit meeliften)"
+    },
+    {
+     "slot": 2,
+     "focus": "Quasi-collectieve goederen herkennen en verklaren waarom de overheid ze geheel of onder voorwaarden aan de markt overlaat of zelf aanbiedt"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'collectieve en quasi collectieve goederen' zijn twee begrippen met een eigen redenering."
+  },
+  {
+   "unit_id": "D8.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Minimumprijs en maximumprijs: gevolgen voor prijs, gevraagde en aangeboden hoeveelheid en overschot of tekort (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005)"
+    },
+    {
+     "slot": 2,
+     "focus": "Kostprijsverhogende belastingen en kostprijsverlagende subsidies: verschuiving van de aanbodlijn en het nieuwe marktevenwicht (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005)"
+    },
+    {
+     "slot": 3,
+     "focus": "Productiequota: gevolgen voor hoeveelheid en prijs (alleen verbaal en grafisch: gegeven waarden aflezen mag, zelf rekenen niet; economie-hav-005); welvaartsgevolgen van alle instrumenten horen bij D8.6"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Opsomming van instrumenten met drie verschillende mechanismen (prijsgrens, kostprijs, hoeveelheidsgrens)."
+  },
+  {
+   "unit_id": "D8.5",
+   "target_bloom_max": "begrijpen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Hoe de overheid toezicht houdt op de markt: taken van de Autoriteit Consument en Markt en de Autoriteit Financiële Markten en het kartelverbod herkennen en koppelen aan een situatie in een context"
+    }
+   ],
+   "rationale": "Zuiver institutionele eindterm: plafond begrijpen, geen toepassen-criterium forceren; op de twijfellijst markeren (economie-hav-004)."
+  },
+  {
+   "unit_id": "D8.6",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "(Verandering van) de som van consumentensurplus en producentensurplus op één markt bepalen, bijvoorbeeld na overheidsingrijpen, als indicatie van (verandering in) welvaart (geen beperking: rekenen met gegeven grafiekwaarden mag)"
+    },
+    {
+     "slot": 2,
+     "focus": "Waarom de som van de surplussen een beperkte indicatie van welvaart is (externe effecten en verdeling tellen niet mee), op één markt"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eigenaar van de surplus-als-welvaart-redenering op één markt; H1.6 krijgt de macro-variant (economie-hav-008). De losse surplussen horen bij D6.6/D7.10."
+  },
+  {
+   "unit_id": "D9.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Arbeidsmarkt op marktniveau: vraag naar arbeid (werkgevers), aanbod van arbeid (werknemers), prijs van arbeid (uurloon) en werkloosheid als aanbodoverschot bij een gegeven uurloon, in een grafiek of tabel"
+    },
+    {
+     "slot": 2,
+     "focus": "Vaste contracten en flexibele contracten onderscheiden in een context (eigenaar van het onderscheid; gevolgen horen bij D9.4)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Begrippenlijst; economie-hav-008 richting: D9.1 bezit de micro/marktbegrippen, H4.1 de macro-indeling (beroepsbevolking, werkgelegenheid + vacatures)."
+  },
+  {
+   "unit_id": "D9.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Gevolgen van een verandering in het aanbod van of de vraag naar arbeid voor uurloon, werkgelegenheid en werkloosheid op een arbeidsmarkt bepalen (grafisch of met gegeven waarden)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme (verschuiving op de arbeidsmarkt)."
+  },
+  {
+   "unit_id": "D9.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Invloed van een minimumloon op de arbeidsmarkt: gevolgen voor gevraagde en aangeboden hoeveelheid arbeid, werkloosheid en prijs van arbeid (eigenaar van dit mechanisme; H4.2 verwijst ernaar)"
+    },
+    {
+     "slot": 2,
+     "focus": "Invloed van vakbonden, werkgeversorganisaties en cao's op de prijs van arbeid en daarmee op gevraagde en aangeboden hoeveelheid en werkloosheid"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Twee soorten instituties (wettelijk minimum, onderhandelde lonen); economie-hav-008: D9.3 bezit het arbeidsmarktmechanisme, H4.2 de macro-verklaring 'te hoge loonkosten'."
+  },
+  {
+   "unit_id": "D9.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Hoe vaste en flexibele contracten de relatie tussen werkgever en werknemer beïnvloeden (zekerheid, flexibiliteit, binding en investeren in personeel)"
+    },
+    {
+     "slot": 2,
+     "focus": "Positieve en negatieve gevolgen van een contractvorm voor de welvaart van werkgever en werknemer in een context bepalen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'en hoe dit' koppelt twee ideeën: invloed op de relatie en het welvaartsgevolg."
+  },
+  {
+   "unit_id": "E1.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Samenhang tussen inkomsten en uitgaven per periode (stroomgrootheden) en vermogen of schulden op een moment (voorraadgrootheden) bij gezinnen: vermogen of schuld aan het eind van een periode berekenen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén verband (stroom-voorraad), rekenbaar."
+  },
+  {
+   "unit_id": "E1.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Keuzes van gezinnen voor sparen en lenen in verschillende levensfasen, mede gegeven hun tijdsvoorkeur"
+    },
+    {
+     "slot": 2,
+     "focus": "Hoe keuzes voor sparen en lenen doorwerken op het verloop van vermogen en schulden van een gezin (berekenen of aflezen uit gegeven gegevens)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Twee ideeën ('en hoe deze keuzes doorwerken'): de keuze en het gevolg voor vermogen."
+  },
+  {
+   "unit_id": "E1.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Hoe rente en inflatie doorwerken op de keuze voor sparen en lenen, met de reële rente als nominale rente minus inflatie (eigenaar van rente bij gezinskeuzes; G3.1 bezit de opbouw van de rente)"
+    },
+    {
+     "slot": 2,
+     "focus": "Hoe de conjuncturele situatie en het consumentenvertrouwen doorwerken op de keuze voor sparen en lenen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Vier factoren, twee soorten redenering (prijs van ruil over de tijd versus verwachtingen); rente-overlap met G3.1 en I2.4 volgens economie-hav-008."
+  },
+  {
+   "unit_id": "E1.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Dat sparen beslag legt op consumptie in de toekomst en lenen op consumptie nu, toegepast op een gezin in een context (met gegeven bedragen)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén inzicht; toepassen via een concrete situatie."
+  },
+  {
+   "unit_id": "E1.5",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Dat sparen beslag legt op productie in de toekomst en lenen op productie nu, toegepast op een onderneming of de economie in een context"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén inzicht, spiegel van E1.4 op productie."
+  },
+  {
+   "unit_id": "E2.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Oorzaken van veranderingen in de overheidsschuld (begrotingstekort of -overschot, onder meer door conjunctuur of beleid) bepalen in een context"
+    },
+    {
+     "slot": 2,
+     "focus": "Betekenis van (de omvang van) de overheidsschuld: rentelasten en de schuld in verhouding tot het bbp"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'betekenis en oorzaken' zijn twee ideeën; het stroom-voorraadverband zelf is eigendom van E2.3."
+  },
+  {
+   "unit_id": "E2.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Een overheidstekort zien als uitgestelde belastingheffing: lenen nu betekent rente en aflossing uit belastingen later, toegepast op een context"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén inzicht."
+  },
+  {
+   "unit_id": "E2.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Inkomsten en uitgaven van de overheid als stroomgrootheden en de overheidsschuld als voorraadgrootheid: de schuld aan het eind van een periode berekenen uit begin-schuld en tekort of overschot"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén verband; overheidsvariant van E1.1."
+  },
+  {
+   "unit_id": "E2.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Overheidsuitgaven indelen als overheidssubsidies, overheidsconsumptie, overdrachtsuitgaven of overheidsinvesteringen (uit een gegeven begroting)"
+    },
+    {
+     "slot": 2,
+     "focus": "Betekenis van de soorten overheidsuitgaven voor de economische ontwikkeling: welke uitgaven direct bestedingen zijn en welke via inkomens of productiecapaciteit werken (structurele groei zelf hoort bij H2.4)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Indeling en betekenis zijn twee ideeën. Economie-hav-004 noemt E2.4 als mogelijk feitelijk; ondergrens toepassen is haalbaar via een gegeven begroting, anders twijfellijst."
+  },
+  {
+   "unit_id": "E2.5",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Overheidsontvangsten indelen als directe belastingen, indirecte belastingen, sociale premies of niet-belastingontvangsten (zoals dividend uit staatsdeelnemingen), uit een gegeven begroting"
+    },
+    {
+     "slot": 2,
+     "focus": "Betekenis van de soorten overheidsontvangsten voor de economische ontwikkeling (bijvoorbeeld het effect van een hogere indirecte belasting op prijzen en bestedingen)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Zoals E2.4: indeling en betekenis; economie-hav-004 noemt E2.5, toepassen via gegeven gegevens, anders twijfellijst."
+  },
+  {
+   "unit_id": "E3.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Financiering van pensioenen via het omslagstelsel en via het kapitaaldekkingsstelsel onderscheiden en toepassen op een context (wie betaalt voor wie)"
+    },
+    {
+     "slot": 2,
+     "focus": "Dilemma's bij de keuze tussen omslagstelsel en kapitaaldekkingsstelsel, zoals vergrijzing, rendement en inflatie, in een context"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). E3 heeft geen aanhef; economie-hav-002 geldt voor alle eindtermen, dus plafond toepassen. Stelsels en dilemma's zijn twee ideeën."
+  },
+  {
+   "unit_id": "F1.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Basiselementen van een simultaan spel (spelers, acties, doelstellingen, opbrengsten) aflezen uit of weergeven in een opbrengstenmatrix voor twee spelers met complete informatie"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén vaardigheid; toepassen door een context in een matrix te zetten of eruit af te lezen."
+  },
+  {
+   "unit_id": "F1.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Bepalen dat in een simultaan spel een gevangenendilemma optreedt als beide spelers een dominante strategie hebben en de uitkomst voor beiden slechter is dan bij samenwerken"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén begrip; bepalen dominantie zelf is eigendom van F1.3, de uitkomst van F1.4."
+  },
+  {
+   "unit_id": "F1.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Uit een opbrengstenmatrix bepalen of beide spelers, één speler of geen speler een dominante strategie heeft"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'Onderscheid' = begrijpen (economie-hav-003), uitgevoerd als procedure op een matrix = toepassen."
+  },
+  {
+   "unit_id": "F1.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Keuzes en uitkomst bepalen in een eenmalig gespeeld simultaan spel met een gevangenendilemma"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'bepalen' = toepassen (economie-hav-003)."
+  },
+  {
+   "unit_id": "F1.5",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Uit een opbrengstenmatrix bepalen of een simultaan spel één of meerdere evenwichten heeft (voorkeuren van spelers voor verschillende evenwichten horen bij F2.1)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén onderscheid als procedure; overlap met F2.1 gescheiden."
+  },
+  {
+   "unit_id": "F1.6",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "De invloed bepalen van het één keer herhalen van een simultaan spel met een gevangenendilemma op keuzes en mogelijke uitkomst (terugredeneren vanaf de laatste ronde)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'bepalen' = toepassen."
+  },
+  {
+   "unit_id": "F1.7",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Basiselementen van een sequentieel spel (spelers, acties, doelstellingen, opbrengsten) aflezen uit of weergeven in een spelboom voor twee spelers die eenmalig na elkaar kiezen"
+    },
+    {
+     "slot": 2,
+     "focus": "Keuzes en uitkomst van een sequentieel spel bepalen door in de spelboom terug te redeneren (ultimatumspel zelf hoort bij F1.8)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Elementen weergeven en een spelboom oplossen zijn twee vaardigheden; zonder oplossen blijft een spelboom op begrijpen (ondergrens economie-hav-004)."
+  },
+  {
+   "unit_id": "F1.8",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Keuzes en uitkomst bepalen in een ultimatumspel (laagste aanbod dat de ontvanger nog accepteert)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'bepalen' = toepassen; drukfout 'ultimatum spel' correct schrijven (economie-hav-011)."
+  },
+  {
+   "unit_id": "F2.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "In een spel met meerdere evenwichten bepalen welk evenwicht elke speler verkiest en waarom dat tot een coördinatieprobleem leidt"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén begrip; het vinden van evenwichten is eigendom van F1.5."
+  },
+  {
+   "unit_id": "F2.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Meeliftersgedrag: bepalen dat bij een dominante strategie van niet-bijdragen een niet-optimale uitkomst ontstaat"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme."
+  },
+  {
+   "unit_id": "F2.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Zelfbinding als alternatief voor de eigen dominante strategie: bepalen hoe dit samenwerken mogelijk maakt en de keuze en uitkomst van een spel verandert"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme."
+  },
+  {
+   "unit_id": "F2.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Geloofwaardigheid van een dreiging: bepalen of een dreiging geloofwaardig is en hoe dat de keuze van een of beide partijen en de uitkomst van een spel beïnvloedt"
+    },
+    {
+     "slot": 2,
+     "focus": "Vertrouwen: hoe vertrouwen tussen partijen de keuze van een of beide partijen en de uitkomst van een spel beïnvloedt"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'dreiging of vertrouwen': twee verschillende mechanismen."
+  },
+  {
+   "unit_id": "F2.5",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Sociale normen veranderen de opbrengsten van spelers: de nieuwe keuze en uitkomst van een spel bepalen (eigenaar van sociale normen; F3.3 verwijst)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme; eigenaar volgens economie-hav-008 tegenover F3.3."
+  },
+  {
+   "unit_id": "F3.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Een situatie met positieve of negatieve externe effecten als gevangenendilemma weergeven en bepalen dat het collectieve belang wordt geschaad doordat spelers het individuele belang vooropstellen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme; economie-hav-008: het begrip extern effect is eigendom van D8.1."
+  },
+  {
+   "unit_id": "F3.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Bepalen hoe een gegeven verandering in opbrengsten de keuze van een of beide spelers en de uitkomst van een spel verandert (algemeen; specifieke instrumenten horen bij F3.3)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme."
+  },
+  {
+   "unit_id": "F3.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Instrumenten collectieve dwang, contracten en boetes: bepalen hoe ze de opbrengsten veranderen en daarmee keuze en uitkomst van een spel"
+    },
+    {
+     "slot": 2,
+     "focus": "Collectieve uitkomsten als individuele doelstelling (en sociale normen hooguit als opstap; eigenaar F2.5): bepalen hoe dit de keuze en uitkomst van een spel verandert"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Opsomming van instrumenten in twee soorten: externe afdwinging versus andere doelstelling."
+  },
+  {
+   "unit_id": "F3.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Positief effect van verzonken kosten op de uitkomst van een spel: vertrouwen dat partijen afspraken nakomen"
+    },
+    {
+     "slot": 2,
+     "focus": "Negatief effect van verzonken kosten op de uitkomst van een spel: kosten die niet terug te draaien zijn door het specifieke karakter van de investering"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). De eindterm noemt zelf twee effecten."
+  },
+  {
+   "unit_id": "G1.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Verschil tussen risico als kans op een gebeurtenis en risico als verwacht schadebedrag in euro's (kans maal schade) berekenen en toepassen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén onderscheid; rekenbaar."
+  },
+  {
+   "unit_id": "G1.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Invloed van de mate van risico-aversie op de beslissing om zich wel of niet te verzekeren"
+    },
+    {
+     "slot": 2,
+     "focus": "Afweging tussen (financiële) kosten en opbrengsten van een verzekering: premie vergelijken met de verwachte schade (eigen risico en premiekorting horen bij G1.4)"
+    },
+    {
+     "slot": 3,
+     "focus": "Invloed van de eigen beschikbare financiële middelen om risico's af te dekken op de verzekeringsbeslissing"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Drie opsommingstekens, drie verschillende factoren."
+  },
+  {
+   "unit_id": "G1.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Solidariteit bij verzekeren: bepalen wie in een verzekering voor wie betaalt (gelijke premie bij ongelijke risico's)"
+    },
+    {
+     "slot": 2,
+     "focus": "Hoe risicodeling via een verzekering het risico per deelnemer verkleint (verplichte solidariteit tegen averechtse selectie hoort bij G2.2)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Twee ideeën: solidariteit als overdracht en als risicoverkleining."
+  },
+  {
+   "unit_id": "G1.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Afweging al dan niet verzekeren in relatie tot de hoogte van een eigen risico en/of premiekorting: varianten doorrekenen en de voordeligste kiezen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'een afweging maken' = toepassen (economie-hav-003): berekenen en kiezen."
+  },
+  {
+   "unit_id": "G2.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Hoe asymmetrische informatie leidt tot averechtse selectie (verborgen kenmerken vóór het contract), herkend en toegepast in een context"
+    },
+    {
+     "slot": 2,
+     "focus": "Hoe asymmetrische informatie leidt tot moral hazard (verborgen gedrag na het contract), herkend en toegepast in een context"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Twee gevolgen; de middelen ertegen horen bij G2.2 en G2.3."
+  },
+  {
+   "unit_id": "G2.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Middelen tegen averechtse selectie (verplichte solidariteit, verplichte verzekering, collectieve verzekering): bepalen hoe een middel in een context averechtse selectie beperkt"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Economie-hav-004 noemt G2.2 als mogelijk feitelijk; toepassen kan door een middel op een context toe te passen."
+  },
+  {
+   "unit_id": "G2.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Middelen tegen moral hazard (eigen risico, bonusmalussysteem, premiedifferentiatie): bepalen hoe een middel in een context moral hazard beperkt"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Zoals G2.2."
+  },
+  {
+   "unit_id": "G3.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Opbouw van de rente: vergoeding voor het uitstellen van consumptie, voor inflatierisico en voor het risico van wanbetaling, toegepast op verschillen in rente tussen leningen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Economie-hav-008: G3.1 bezit de opbouw van de rente; E1.3 de doorwerking op gezinskeuzes, I2.4 het rente-instrument van de centrale bank."
+  },
+  {
+   "unit_id": "G3.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Onderpand en waarom het het risico voor de kredietgever vermindert, toegepast op een lening in een context (bijvoorbeeld een hypotheek)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén begrip met verklaring."
+  },
+  {
+   "unit_id": "H1.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Bbp berekenen vanuit de productie: som van toegevoegde waarden (omzet minus ingekochte grond- en hulpstoffen en leveringen door derden)"
+    },
+    {
+     "slot": 2,
+     "focus": "Bbp berekenen vanuit de bestedingen: consumptie + investeringen + overheidsbestedingen + export − import"
+    },
+    {
+     "slot": 3,
+     "focus": "Bbp berekenen vanuit het inkomen: arbeidsinkomen (loonsom werknemers + toegerekende lonen zelfstandigen) + kapitaalinkomen (rente, dividend, pacht, huur en winst)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Drie berekeningswijzen in de opsomming."
+  },
+  {
+   "unit_id": "H1.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Geldstromen in de economische kringloop tussen gezinnen, bedrijven, overheid, banken en buitenland weergeven of aflezen en ontbrekende stromen berekenen"
+    },
+    {
+     "slot": 2,
+     "focus": "Saldi in de kringloop: particulier spaarsaldo, overheidssaldo en saldo van de betalingsbalans berekenen en met elkaar in verband brengen ((S − I) + (B − O) = (E − M))"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Twee bullets met eigen vaardigheid; drukfout 'saldo va van' correct (economie-hav-011)."
+  },
+  {
+   "unit_id": "H1.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Nominaal en reëel bbp onderscheiden: reële groei berekenen uit nominale groei en prijsstijging"
+    },
+    {
+     "slot": 2,
+     "focus": "Bbp per hoofd van de bevolking tegenover het totale bbp: berekenen en bepalen wat dat zegt over welvaart"
+    },
+    {
+     "slot": 3,
+     "focus": "Informele sector en negatieve en positieve externe effecten als redenen dat het bbp welvaart onvolledig meet (eigenaar van externe effecten als bbp-beperking; het begrip zelf hoort bij D8.1)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Vier bullets, drie vaardigheden: twee rekenbare correcties en de niet-gemeten posten."
+  },
+  {
+   "unit_id": "H1.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Transacties met het buitenland boeken op de lopende rekening van de betalingsbalans en het saldo van de lopende rekening berekenen (zonder wisselkoersen)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Economie-hav-004 noemt H1.4 als mogelijk feitelijk; boeken en saldo berekenen is toepassen. Wisselkoersen uitgesloten (voetnoot)."
+  },
+  {
+   "unit_id": "H1.5",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Groen bbp (per hoofd) berekenen: bbp minus geschatte waarde van milieuschade plus geschatte waarde van milieuverbetering"
+    },
+    {
+     "slot": 2,
+     "focus": "Human Development Index en World Happiness Index als alternatieve welvaartsmaatstaven herkennen en vergelijken met het bbp"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Groen bbp is rekenbaar (toepassen); HDI en World Happiness Index zijn zuiver feitelijk: slot 2 op begrijpen en op de twijfellijst (economie-hav-004)."
+  },
+  {
+   "unit_id": "H1.6",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Som van het totale producentensurplus en consumentensurplus als beperkte indicatie van (verandering in) welvaart op het niveau van de hele economie"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Economie-hav-008: D8.6 bezit de redenering op één markt, H1.6 de macro-variant."
+  },
+  {
+   "unit_id": "H2.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Structurele groei door verandering van de hoeveelheid en kwaliteit van de productiefactoren arbeid, kapitaal, natuur en ondernemerschap"
+    },
+    {
+     "slot": 2,
+     "focus": "Toename van de arbeidsproductiviteit door onderwijs, learning by doing en samenwerking (arbeidsproductiviteit berekenen uit gegeven gegevens)"
+    },
+    {
+     "slot": 3,
+     "focus": "Innovatie als bron van structurele groei: productinnovatie en procesinnovatie, research en development, octrooien en patenten"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Drie bullets, drie bronnen van groei; overheidsrol hoort bij H2.4."
+  },
+  {
+   "unit_id": "H2.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Relatie tussen internationale handelsstromen en economische groei"
+    },
+    {
+     "slot": 2,
+     "focus": "Relatie tussen internationale kennisstromen en economische groei"
+    },
+    {
+     "slot": 3,
+     "focus": "Relatie tussen internationale investeringsstromen, zoals door multinationals, en economische groei"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'relatie' trekt naar analyseren, maar economie-hav-002: toepassen op gegevens of context. Drie stromen, drie groepen."
+  },
+  {
+   "unit_id": "H2.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Relatie tussen de internationale concurrentiepositie en economische groei, toegepast op gegevens over concurrentiepositie of export"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén verband; plafond toepassen volgens economie-hav-002."
+  },
+  {
+   "unit_id": "H2.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Rol en invloed van de overheid via onderwijs, infrastructuur en wetgeving op structurele groei (de groeibronnen zelf horen bij H2.1)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme (overheid beïnvloedt de aanbodzijde) met drie terreinen."
+  },
+  {
+   "unit_id": "H2.5",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Infant industry-argument als motief voor overheidsbeleid inzake internationale handel, in relatie tot welvaart en groei"
+    },
+    {
+     "slot": 2,
+     "focus": "Voorkomen van dumping als motief voor overheidsbeleid inzake internationale handel"
+    },
+    {
+     "slot": 3,
+     "focus": "Bescherming van strategische sectoren als motief voor overheidsbeleid inzake internationale handel en samenwerking"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Drie motieven met elk een eigen redenering; de maatregelen zelf horen bij H2.6. Engelse term letterlijk (economie-hav-010)."
+  },
+  {
+   "unit_id": "H2.6",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Gevolgen van protectiemaatregelen (importtarieven, importquota, importvoorschriften) voor internationale vrijhandel en de invoer in een context bepalen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Economie-hav-004 noemt H2.6 als mogelijk feitelijk; toepassen kan via het gevolg van een maatregel op prijs of invoer."
+  },
+  {
+   "unit_id": "H3.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Bepalen of een stelsel voor de inkomstenbelasting nivelleert of denivelleert en wat dat betekent voor de inkomensongelijkheid tussen individuen en groepen (eigenaar van nivelleren/denivelleren)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén begrip; economie-hav-008: H3.2 bezit de berekeningen, H3.4 de herverdeling en de Lorenzcurve."
+  },
+  {
+   "unit_id": "H3.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Gemiddeld en marginaal belastingtarief berekenen en daarmee een belastingstelsel indelen als progressief, proportioneel of degressief, met gevolgen voor netto inkomens"
+    },
+    {
+     "slot": 2,
+     "focus": "Aftrekposten (vóór belastingheffing) en heffingskortingen (ná belastingheffing) toepassen in een berekening van belasting en netto inkomen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Twee groepen parameters met eigen rekenwerk; eigenaar van het progressieve stelsel, I2.1 gebruikt het als stabilisator (economie-hav-008)."
+  },
+  {
+   "unit_id": "H3.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Lorenzcurve tekenen of aflezen uit gegevens over de inkomensverdeling"
+    },
+    {
+     "slot": 2,
+     "focus": "Primaire en secundaire inkomensverdeling onderscheiden en hun Lorenzcurven vergelijken (hoe instrumenten de vorm veranderen hoort bij H3.4)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Lorenzcurve als techniek en het onderscheid primair/secundair zijn twee ideeën."
+  },
+  {
+   "unit_id": "H3.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Herverdeling via het belastingstelsel (belastingen, aftrekposten, heffingskortingen) en de invloed op de vorm van de Lorenzcurve (nivelleren als opstap; eigenaar H3.1)"
+    },
+    {
+     "slot": 2,
+     "focus": "Herverdeling via het sociale zekerheidsstelsel (sociale uitkeringen, toeslagen, subsidies, persoonsgebonden overdrachten) en de invloed op de vorm van de Lorenzcurve"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Twee bullets, twee stelsels; overlap met H3.1/H3.2 volgens economie-hav-008."
+  },
+  {
+   "unit_id": "H3.5",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Relatie tussen inkomensongelijkheid en economische ontwikkeling, toegepast op gegevens of een context"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'relatie' op toepassen begrensd (economie-hav-002)."
+  },
+  {
+   "unit_id": "H4.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Arbeidsmarkt op macroniveau: arbeidsaanbod (= beroepsbevolking), arbeidsvraag (werkgelegenheid + openstaande vacatures) en werkloosheid berekenen uit gegeven gegevens"
+    },
+    {
+     "slot": 2,
+     "focus": "Loonontwikkeling en de verhouding tussen vaste en flexibele contracten in de werkgelegenheid bepalen uit gegevens (het onderscheid zelf hoort bij D9.1)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Economie-hav-008: H4.1 bezit de macro-indeling, D9.1 de marktbegrippen en het contractonderscheid."
+  },
+  {
+   "unit_id": "H4.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Werkloosheid verklaren door fricties op de arbeidsmarkt en door hoogte en voorwaarden van sociale uitkeringen bij werkloosheid (frictiewerkloosheid mag als naam)"
+    },
+    {
+     "slot": 2,
+     "focus": "Werkloosheid verklaren door mismatch tussen arbeidsvraag en arbeidsaanbod naar opleiding, kwaliteiten of regio en door vrijhandel, nieuwe technologie en outsourcing (structurele werkloosheid mag als naam)"
+    },
+    {
+     "slot": 3,
+     "focus": "Werkloosheid verklaren door te weinig vraag naar producten: binnenlandse vraag en exportvraag (conjuncturele werkloosheid mag als naam)"
+    },
+    {
+     "slot": 4,
+     "focus": "Werkloosheid verklaren door te hoge loonkosten (cao, minimumloon) op macroniveau (het arbeidsmarktmechanisme van het minimumloon hoort bij D9.3)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Zes bullets in vier soorten verklaring, ingedeeld volgens economie-hav-009 (indeling VWO economie-120); loonkosten volgens economie-hav-008 met D9.3 als eigenaar van het mechanisme."
+  },
+  {
+   "unit_id": "I1.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Economische ontwikkeling op korte termijn relateren aan economische indicatoren bbp, export, investeringen en consumptie (niveau en veranderingen)"
+    },
+    {
+     "slot": 2,
+     "focus": "Economische ontwikkeling op korte termijn relateren aan vertrouwensindicatoren consumentenvertrouwen en producentenvertrouwen"
+    },
+    {
+     "slot": 3,
+     "focus": "Economische ontwikkeling op korte termijn relateren aan arbeidsmarktindicatoren werkloosheid en werkgelegenheid"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'relateren' = toepassen (economie-hav-003); drie soorten indicatoren. Conjunctuurfasen benoemen hoort bij I1.2."
+  },
+  {
+   "unit_id": "I1.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Hoogconjunctuur (overbesteding, lage werkloosheid, toenemende inflatie) en laagconjunctuur (onderbesteding, hoge werkloosheid, afnemende inflatie) onderscheiden aan de hand van indicatoren"
+    },
+    {
+     "slot": 2,
+     "focus": "Recessie (minimaal een half jaar negatieve groei) en depressie (deflatie en recessie) onderscheiden aan de hand van indicatoren"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'onderscheiden' = begrijpen, 'relateren' = toepassen (economie-hav-003); twee paren situaties met eigen criteria."
+  },
+  {
+   "unit_id": "I1.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Gevolgen van conjuncturele ontwikkelingen voor inflatie of deflatie"
+    },
+    {
+     "slot": 2,
+     "focus": "Gevolgen van conjuncturele ontwikkelingen voor werkloosheid, werkgelegenheid en inkomensontwikkelingen"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Prijzen versus arbeidsmarkt/inkomens zijn twee ketens; overlap met I2.3 gescheiden (oorzaak conjunctuur versus beleid)."
+  },
+  {
+   "unit_id": "I2.1",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Progressief belastingstelsel als automatische stabilisator: invloed van conjuncturele veranderingen op de belastingontvangsten en de begroting (de tariefberekening zelf hoort bij H3.2)"
+    },
+    {
+     "slot": 2,
+     "focus": "Sociale uitkeringen bij werkloosheid als automatische stabilisator: invloed van conjuncturele veranderingen op de uitgaven en de begroting"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Twee stabilisatoren; economie-hav-008: H3.2 bezit het progressieve stelsel."
+  },
+  {
+   "unit_id": "I2.2",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Anticyclisch begrotingsbeleid: bepalen welk beleid past bij laagconjunctuur (stimulerend: hogere uitgaven en/of lagere belastingen) en bij hoogconjunctuur (afremmend: lagere uitgaven en/of hogere belastingen)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme (anticyclisch); de gevolgen voor inflatie en werkloosheid horen bij I2.3."
+  },
+  {
+   "unit_id": "I2.3",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Hoe begrotingsbeleid de inflatie of deflatie beïnvloedt"
+    },
+    {
+     "slot": 2,
+     "focus": "Hoe begrotingsbeleid werkloosheid, werkgelegenheid en inkomensontwikkelingen beïnvloedt"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). 'op welke manier' begrensd op toepassen (economie-hav-002); twee ketens zoals I1.3."
+  },
+  {
+   "unit_id": "I2.4",
+   "target_bloom_max": "toepassen",
+   "groups": [
+    {
+     "slot": 1,
+     "focus": "Hoe een centrale bank het rente-instrument inzet om inflatie of deflatie te beïnvloeden (renteverhoging of -verlaging en doorwerking op bestedingen)"
+    }
+   ],
+   "rationale": "Plafond toepassen (aanhef; economie-hav-002 streng, geen +1; ondergrens economie-hav-004). Eén mechanisme; economie-hav-008: G3.1 bezit de opbouw van de rente, E1.3 de gezinskeuze."
+  }
+ ]
+}

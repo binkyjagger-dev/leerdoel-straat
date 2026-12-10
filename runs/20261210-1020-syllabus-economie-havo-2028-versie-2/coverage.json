@@ -1,0 +1,1046 @@
+{
+  "units_total": 101,
+  "units_covered": 101,
+  "units_uncovered": [],
+  "groups_total": 160,
+  "groups_orphan": [],
+  "groups_quote_mismatch": [],
+  "coverage_pct": 100.0,
+  "complete": true,
+  "bloom_distribution": {
+    "onthouden": 19,
+    "begrijpen": 249,
+    "toepassen": 240,
+    "analyseren": 0,
+    "evalueren": 0,
+    "creëren": 0
+  },
+  "per_unit": [
+    {
+      "unit_id": "D1.1",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D1.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D2.1",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D2.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D3.1",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D3.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D3.3",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D4.1",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D4.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D4.3",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D5.1",
+      "planned": 3,
+      "produced": 3,
+      "accepted": 3,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D5.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D6.1",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D6.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D6.3",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D6.4",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D6.5",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D6.6",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "onthouden",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D7.1",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "onthouden",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D7.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D7.3",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D7.4",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D7.5",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D7.6",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D7.7",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D7.8",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D7.9",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D7.10",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D8.1",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D8.2",
+      "planned": 3,
+      "produced": 3,
+      "accepted": 3,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D8.3",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D8.4",
+      "planned": 3,
+      "produced": 3,
+      "accepted": 3,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D8.5",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen"
+      ]
+    },
+    {
+      "unit_id": "D8.6",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D9.1",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D9.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D9.3",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "D9.4",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "E1.1",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "E1.2",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "E1.3",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "E1.4",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "E1.5",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "E2.1",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "E2.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "E2.3",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "E2.4",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "E2.5",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "E3.1",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F1.1",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F1.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F1.3",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F1.4",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F1.5",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F1.6",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F1.7",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F1.8",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F2.1",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F2.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F2.3",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F2.4",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F2.5",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F3.1",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F3.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F3.3",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "F3.4",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "G1.1",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "G1.2",
+      "planned": 3,
+      "produced": 3,
+      "accepted": 3,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "G1.3",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "G1.4",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "G2.1",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "G2.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "G2.3",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "G3.1",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "G3.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H1.1",
+      "planned": 3,
+      "produced": 3,
+      "accepted": 3,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H1.2",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H1.3",
+      "planned": 3,
+      "produced": 3,
+      "accepted": 3,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H1.4",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H1.5",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H1.6",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H2.1",
+      "planned": 3,
+      "produced": 3,
+      "accepted": 3,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H2.2",
+      "planned": 3,
+      "produced": 3,
+      "accepted": 3,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H2.3",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H2.4",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H2.5",
+      "planned": 3,
+      "produced": 3,
+      "accepted": 3,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H2.6",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H3.1",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H3.2",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H3.3",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H3.4",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H3.5",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H4.1",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "H4.2",
+      "planned": 4,
+      "produced": 4,
+      "accepted": 4,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "I1.1",
+      "planned": 3,
+      "produced": 3,
+      "accepted": 3,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "I1.2",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "onthouden",
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "I1.3",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "I2.1",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "I2.2",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "I2.3",
+      "planned": 2,
+      "produced": 2,
+      "accepted": 2,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    },
+    {
+      "unit_id": "I2.4",
+      "planned": 1,
+      "produced": 1,
+      "accepted": 1,
+      "bloom_levels": [
+        "begrijpen",
+        "toepassen"
+      ]
+    }
+  ],
+  "concepts_total": 0,
+  "concepts_uncovered": [],
+  "concept_coverage_pct": null
+}
